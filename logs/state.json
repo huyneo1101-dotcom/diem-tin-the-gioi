@@ -9,14 +9,15 @@
     }
   },
   "web-scan": {
-    "lastRunAt": "2026-11-28T04:59:26+07:00",
+    "lastRunAt": "2026-11-29T04:03:04+07:00",
     "lastSlot": "sang",
-    "lastStatus": "DONE",
-    "note": "+22 tin (Doi ngoai My 4, Noi bo My 7, Anh 5, Australia 6, Bien Dong 4, KHCN-QS 5); hut san 2 muc (da ghi scan-gaps.json)",
+    "lastStatus": "RUNNING",
+    "note": "dang quet",
     "lastSuccess": {
       "toi": "2026-09-12",
       "sang": "2026-11-28"
-    }
+    },
+    "heartbeat": "2026-11-29T04:03:04+07:00"
   },
   "event-scan": {
     "lastRunAt": "2026-11-28T05:10:34+07:00",
