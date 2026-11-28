@@ -9,15 +9,14 @@
     }
   },
   "web-scan": {
-    "lastRunAt": "2026-11-29T04:03:04+07:00",
+    "lastRunAt": "2026-11-29T05:04:15+07:00",
     "lastSlot": "sang",
-    "lastStatus": "RUNNING",
-    "note": "dang quet",
+    "lastStatus": "DONE",
+    "note": "+20 tin (4 chu de: Noi bo My 3, Uc&BD 11, CNQS My 2, Tap tran 1) - hut san nhieu muc do Thanksgiving My + cuoi tuan Uc/Anh, xem scan-gaps.json",
     "lastSuccess": {
       "toi": "2026-09-12",
-      "sang": "2026-11-28"
-    },
-    "heartbeat": "2026-11-29T05:01:14+07:00"
+      "sang": "2026-11-29"
+    }
   },
   "event-scan": {
     "lastRunAt": "2026-11-28T05:10:34+07:00",

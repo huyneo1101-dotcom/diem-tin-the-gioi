@@ -1,15 +1,55 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "session": "sang",
   "topics": [
-    {"name":"Đối ngoại Mỹ","count":4,"target":"5","min":5,"thieu":true,
-     "reason":"Hụt 1 tin. Tuần lễ Tạ Ơn (26/11 Thứ Năm) khiến Quốc hội nghỉ họp và các bộ gần như không ra thông cáo 2 ngày liền — tra site:armedservices.house.gov, site:foreignaffairs.house.gov, site:judiciary.senate.gov, Congress.gov đều không ra hearing/vote mới trong khung 27-28/11. Đã tự kiểm và LOẠI 2 tin đối ngoại ứng viên vì ngày thật quá cũ (Bessent-Iran-economy ArabNews thật ra đăng 20/11; Washington Times Trump-Thanksgiving-Iran thật ra đăng 26/11) — thà thiếu còn hơn nạp tin ngoài khung."},
-    {"name":"Nội bộ Mỹ","count":7,"target":"5","min":5,"thieu":false,"reason":""},
-    {"name":"Địa bàn › Anh","count":5,"target":"5","min":5,"thieu":false,"reason":""},
-    {"name":"Địa bàn › Australia","count":6,"target":"5","min":5,"thieu":false,"reason":""},
-    {"name":"Địa bàn › Biển Đông","count":4,"target":"5","min":5,"thieu":true,
-     "reason":"Hụt 1 tin. Một ứng viên tưởng thuộc Biển Đông (Philippines bác bỏ Trung Quốc về thoả thuận quốc phòng Philippines-Australia) bị máy phân mục tự xếp sang nhánh Australia vì câu chữ nhắc 'Australia' nhiều hơn — đúng thiết kế (Úc giành trước Anh/Biển Đông khi tin dính cả hai). Đã tìm thêm (FONOP USS Hopper gần Hoàng Sa 25/11, vụ Panata Island 23-24/11, Scarborough patrol) nhưng đều quá cũ (ngoài khung 1 ngày), ghi vào logs/loai-tin.md."},
-    {"name":"KHCN-QS","count":5,"target":"5","min":5,"thieu":false,"reason":"4 tin CNQS Mỹ + 1 diễn biến tập trận (Harimau Shakti-VI)."}
+    {
+      "name": "Đối ngoại Mỹ",
+      "count": 2,
+      "target": "5-10",
+      "min": 5,
+      "thieu": true,
+      "reason": "Tuần lễ Thanksgiving Mỹ (Thứ Năm 26/11/2026) khiến các cơ quan liên bang gần như ngừng ra thông cáo 27-29/11. Agent chính và vòng bổ sung tìm được 7 tin đối ngoại chất lượng (Iraq chống buôn lậu, Venezuela/Iraq-OPEC, Gaza plan Israel, Mauritania, Congress-Iran funding...) nhưng xác minh ngày đăng thật qua WebSearch/WebFetch thì phần lớn gốc 27/11 hoặc cũ hơn — ngoài khung 1 ngày. Chỉ giữ được 2 tin xác nhận đúng khung (Trump hậu thuẫn Iraq, Israel cabinet Gaza). Đã dùng hết 1/1 lượt agent bổ sung theo TRẦN AGENT CON, không giao vòng thứ hai."
+    },
+    {
+      "name": "Nội bộ Mỹ",
+      "count": 1,
+      "target": "5-10",
+      "min": 5,
+      "thieu": true,
+      "reason": "Cùng lý do Thanksgiving: GDP investigation, thuế quan Cộng hoà xem lại, thẩm phán chặn sắc lệnh quyền công dân, United Fidelity Bank — đều xác minh ngày thật là 27/11 hoặc không tìm được bài publish 28-29/11 có metadata ngày đọc được (kể cả dùng dateProofUrl). Chỉ giữ được 1 tin (Trump giữ nguyên chính sách sau bầu cử, US News/AP, 28/11). Không có phiên tối bù — đã bỏ hẳn 18/09/2026."
+    },
+    {
+      "name": "Địa bàn › Australia",
+      "count": 2,
+      "target": "5-10 (riêng nhánh ≥5)",
+      "min": 5,
+      "thieu": true,
+      "reason": "28-29/11/2026 là cuối tuần tại Úc, defence.gov.au/ABC News AU không ra tin mới. Nhiều ứng viên tìm được (AUKUS defence bill, DEFCOMM Nhật, Anduril Ghost Shark) xác minh ngày thật đều ≥27/11 hoặc (Anduril) là bài cũ từ 2024 bị trích dẫn nhầm làm tin mới — đã gỡ. Chỉ giữ 2 tin (hiệp ước đảo quốc Thái Bình Dương 29/11, cảnh báo AUKUS của cựu chỉ huy Hải quân 28/11)."
+    },
+    {
+      "name": "Địa bàn › Anh",
+      "count": 5,
+      "target": "5-10 (riêng nhánh ≥5)",
+      "min": 5,
+      "thieu": false,
+      "reason": ""
+    },
+    {
+      "name": "Địa bàn › Biển Đông",
+      "count": 4,
+      "target": "5-10 (riêng nhánh ≥5)",
+      "min": 5,
+      "thieu": true,
+      "reason": "Thiếu 1 tin so với sàn. Một ứng viên (Philippines-Australia JDCC lần 24) bị loại vì ngày thật 27/11, ngoài khung. 4 tin còn lại (tàu Liêu Ninh, đàm phán COC, Philippines phản bác Trung Quốc, 33 máy bay Trung Quốc quanh Đài Loan ngày bầu cử) đều xác nhận đúng khung."
+    },
+    {
+      "name": "KHCN-QS",
+      "count": 3,
+      "target": "6-10",
+      "min": 5,
+      "thieu": true,
+      "reason": "7 ứng viên CNQS Mỹ ban đầu, xác minh ngày thật loại mất: Dark Eagle (gốc phát biểu 19/11, Breaking Defense đăng 25/11 — quá cũ), Golden Dome/MQ-9 (Air & Space Forces, ngày thật 25/11 — quá cũ), DoD Contracts Rolls-Royce (trang gộp, không có metadata ngày riêng), Raytheon SLCM-N (trùng tin đã nạp 24/11, gỡ bằng prune_news.py). Còn lại 2 tin CNQS (HII REMUS 620, Thuỷ quân lục chiến rút sớm) + 1 tin tập trận (Narrow Waters 26.2) = 3."
+    }
   ],
-  "note":"Phiên sáng sớm 28/11: 4 agent chủ đề + 1 agent bổ sung (đã dùng hết TRẦN AGENT CON 5/6 lần giao). Tự kiểm bằng WebFetch/WebSearch từng URL trước khi nạp, bắt và loại 8 tin sai ngày thật (quá cũ hoặc không đọc được metadata, dùng --bo-cong-ngay-that cho 5 tin đã tự xác minh qua đường khác) và 3 tin TRÙNG với tin đã có sẵn trong DATA (Trump GDP fake, Raytheon SLCM-N, RTX F135 — đã gỡ bằng scripts/prune_news.py). Chi tiết tin loại: logs/loai-tin.md."
+  "note": "Phiên sáng sớm 29/11: đã dùng đủ 6/6 agent con (5 luồng gốc + 1 bổ sung) theo TRẦN AGENT CON, không giao vòng thứ hai dù nhiều mục còn dưới sàn. Nguyên nhân chính là lịch nghỉ cuối tuần/lễ trùng khung ngày quét (Thanksgiving Mỹ 26/11, cuối tuần Úc-Anh 28-29/11) khiến nguồn tin đặc thù cho các chủ đề này đăng dồn vào 26-27/11 rồi im — xác minh ngày đăng thật qua WebSearch/WebFetch (không phải chỉ dựa vào ngày agent khai) đã chặn phần lớn ứng viên tưởng-hợp-lệ. Cổng Báo Mới: loại 4 tin về Nga (ngân sách quốc phòng, tàu ngầm hạt nhân Zircon) vì không neo được vào Mỹ/Úc/Anh/Biển Đông dù trúng từ khoá — xem logs/loai-tin.md. Chi tiết đầy đủ từng tin bị loại và lý do: logs/loai-tin.md."
 }
