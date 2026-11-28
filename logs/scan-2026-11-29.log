@@ -10,3 +10,4 @@
 [22:04Z] START event-scan (CI, gop vao sang som)
 [22:18Z] event-scan: +1 tap tran moi (Golden Dragon 2026 TQ-Campuchia) + 5 bai think-tank (MP-IDSA x2, USSC, ORF, Timbuktu Institute) kem 9 khai niem + bao cao tuan (Chu nhat 29/11, us/cn/ru). Khong co su kien ngoai giao ky ket moi trong khung 27-29/11 (cuoi tuan+Thanksgiving).
 [22:18Z] DONE event-scan: commit "Cap nhat su kien 29/11: +1 tap tran, +5 bai think-tank, bao cao tuan" da push origin main. HET PHIEN.
+[22:20Z] SKIP web-scan (CI, phien moi) - state.py claim tra exit 10: phien sang som 29/11 DA XONG (lastRunAt 2026-11-29T05:04:15+07:00, commit aa478a7b), event-scan cung DA XONG (lastRunAt 05:18:41+07:00). Kiem ngoai le exit 10: so_da_gui.py --xem co dong "2026-11-29T05:19:51+07:00 [sang] 16 tin" xac nhan ban tin DA TOI TAY, khong phai co noi doi. Khong quet lai, khong lam gi them.
