@@ -9,3 +9,8 @@
 [22:16Z] chua kich duoc bot telegram-bot.yml (gh requires approval) - khong co file Jay Lam trong hang cho (tin_jaylam.py --liet-ke exit 10)
 [22:20Z] XAC MINH: phien local 04:35-04:40 chi FAIL o buoc claim/pre-check, KHONG chay add_news.py, KHONG nap tin nao vao index.html/data/. Commit "Don ton du truoc phien quet" (902ee113) chi sua scripts/cat_nhe_trang.py + test, khong dung index.html/data/. An toan tiep tuc voi noi dung CI da nap.
 [21:57Z] START event-scan (CI, gop vao sang som)
+[21:58Z] do_tap_tran_thieu.py: 9 ung vien, khong co cuoc moi dang nap (Harimau Shakti da co san trong DATA)
+[22:05Z] agent su kien+tap tran: khong tim duoc dien bien moi trong khung 29-30/11 (Narrow Waters, Harimau Shakti deu khong co tin moi; cac su kien ngoai giao tim duoc deu ngoai khung) -> exerciseUpdates/newDipEvents/dipEventUpdates rong
+[22:10Z] think-tank: add_analyses.py --candidates (220 ung vien), chon 5 bai (AUKUS Lowy, Kasandigan ASPI, Solomon ASPI, Taiwan election Jamestown, East Asia Forum Iran-Asia). Agent doc duoc 4/5 (East Asia Forum 403), nap 4 bai + sua region + gan 2 khai niem cho bai Kasandigan
+[22:12Z] Thu Hai (khong phai Chu nhat) -> bo qua bao cao tuan
+[22:13Z] DONE event-scan: +4 bai think-tank
