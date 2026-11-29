@@ -14,3 +14,4 @@
 [22:10Z] think-tank: add_analyses.py --candidates (220 ung vien), chon 5 bai (AUKUS Lowy, Kasandigan ASPI, Solomon ASPI, Taiwan election Jamestown, East Asia Forum Iran-Asia). Agent doc duoc 4/5 (East Asia Forum 403), nap 4 bai + sua region + gan 2 khai niem cho bai Kasandigan
 [22:12Z] Thu Hai (khong phai Chu nhat) -> bo qua bao cao tuan
 [22:13Z] DONE event-scan: +4 bai think-tank
+[22:07Z] SKIP phien moi (CI): web-scan claim exit 10 (DA XONG, lastRunAt 04:55:08 VN) va event-scan claim exit 10 (DA XONG, lastRunAt 05:05:28 VN). Kiem ngoai le exit 10: so_da_gui.py --xem co dong "2026-11-30T05:06:31+07:00 [sang] 18 tin" va "[sukien] 0 tin" dung ca nay -> ban tin DA toi tay thuc, khong phai co noi doi. Khong quet lai.
