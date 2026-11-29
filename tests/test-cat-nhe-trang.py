@@ -30,6 +30,7 @@ INDEX = REPO / "index.html"
 SW = REPO / "sw.js"
 PAGES = REPO / ".github" / "workflows" / "pages.yml"
 CANARY = REPO / ".github" / "scripts" / "canary.py"
+SCRIPT = REPO / "scripts" / "cat_nhe_trang.py"
 
 sys.path.insert(0, str(REPO / "scripts"))
 from cat_nhe_trang import LAT_TIN, cat_nhe, da_cat  # noqa: E402
@@ -300,6 +301,29 @@ def ca_lat_dau_du_cho_trang_chu(html, sw, pages, canary):
         return "lát đầu mất hẳn tập trận — dải điểm nhấn trang chủ sẽ trống"
     return None
 
+_CAT = cat_nhe   # tu_kiem() thay bằng bản cắt đã bẻ khi dựng bản hỏng của chính script cắt
+
+
+def ca_tom_tat_tap_tran_bi_rut(html, sw, pages, canary):
+    """Lát đầu rút chữ tóm tắt tập trận (vá 27/11/2026: trang vượt trần nén 125.000 byte), còn
+    kho.json phải giữ NGUYÊN VĂN. Hỏng chiều rút ⇒ trang nặng lại; hỏng chiều giữ ⇒ mất chữ mãi."""
+    import cat_nhe_trang as m  # noqa: PLC0415
+    nhe, kho = _CAT(html)
+    goc = json.loads(html[slice(*m.find_data_span(html))])
+    dau = json.loads(nhe[slice(*m.find_data_span(nhe))])
+    for e in dau.get("exercises", []):
+        if len(e.get("summary", "")) > m.EX_TOM_TAT_TOI_DA + 1:
+            return f"tóm tắt cuộc '{e.get('name')}' dài {len(e['summary'])} ký tự trong lát đầu (trần {m.EX_TOM_TAT_TOI_DA})"
+        for it in e.get("items", []):
+            if len(it.get("summary", "")) > m.ITEM_TOM_TAT_TOI_DA + 1:
+                return f"tóm tắt tin con của '{e.get('name')}' dài {len(it['summary'])} ký tự (trần {m.ITEM_TOM_TAT_TOI_DA})"
+    if not any(len(e.get("summary", "")) > m.EX_TOM_TAT_TOI_DA for e in goc.get("exercises", [])):
+        return None   # kho hôm nay chưa có cuộc nào dài quá trần: không đủ dữ liệu để đo chiều giữ
+    kho_ex = json.loads(kho).get("exercises", [])
+    if [e.get("summary") for e in kho_ex] != [e.get("summary") for e in goc["exercises"]]:
+        return "kho.json KHÔNG giữ nguyên văn tóm tắt tập trận — rút chữ lan sang kho"
+    return None
+
 
 CA = [
     ("index.html trong repo vẫn là bản ĐỦ kho", ca_repo_con_du_kho),
@@ -319,6 +343,7 @@ CA = [
     ("canary so bản web với bản ĐÃ DỰNG, không so bản thô", ca_canary_so_ban_da_dung),
     ("bản dựng ra thật sự nhẹ và kho không mang analyses", ca_cat_that_su_nhe),
     ("lát đầu đủ tin cho trang chủ (và ngưỡng không bị nới)", ca_lat_dau_du_cho_trang_chu),
+    ("lát đầu rút tóm tắt tập trận, kho.json giữ nguyên văn", ca_tom_tat_tap_tran_bi_rut),
 ]
 
 
@@ -418,6 +443,15 @@ BAN_HONG = [
     ("canary quay lại so bản thô", "canary",
      lambda s: s.replace("tren_main = bam_blob(mong_doi)", "tren_main = bam_blob(raw_cu)"),
      "canary so bản web với bản ĐÃ DỰNG, không so bản thô"),
+    ("bỏ rút tóm tắt cuộc tập trận (trang phình lại)", "script",
+     lambda t: t.replace('e2["summary"] = _rut(e2["summary"], EX_TOM_TAT_TOI_DA)', 'pass', 1),
+     "lát đầu rút tóm tắt tập trận, kho.json giữ nguyên văn"),
+    ("bỏ rút tóm tắt tin con của tập trận", "script",
+     lambda t: t.replace('dict(it, summary=_rut(it["summary"], ITEM_TOM_TAT_TOI_DA))', 'dict(it)', 1),
+     "lát đầu rút tóm tắt tập trận, kho.json giữ nguyên văn"),
+    ("rút chữ lan sang kho.json (mất chữ vĩnh viễn)", "script",
+     lambda t: t.replace('kho["exercises"] = data["exercises"]', 'kho["exercises"] = lat_tap_tran(data["exercises"])', 1),
+     "lát đầu rút tóm tắt tập trận, kho.json giữ nguyên văn"),
 ]
 
 
@@ -458,7 +492,8 @@ def tu_kiem() -> int:
         print("\n✗ Bản thật đã có ca không đạt — sửa xong hãy tự kiểm.")
         return 1
     goc = {"html": INDEX.read_text(encoding="utf-8"), "sw": SW.read_text(encoding="utf-8"),
-           "pages": PAGES.read_text(encoding="utf-8"), "canary": CANARY.read_text(encoding="utf-8")}
+           "pages": PAGES.read_text(encoding="utf-8"), "canary": CANARY.read_text(encoding="utf-8"),
+           "script": SCRIPT.read_text(encoding="utf-8")}
     hong = 0
     print("\n=== Chạy trên các bản HỎNG (ca đã khai phải BÁO KHÔNG ĐẠT) ===")
     for ten, loai, lam_hong, ca_phai_do in BAN_HONG:
@@ -469,10 +504,18 @@ def tu_kiem() -> int:
             hong += 1
             continue
         fn = dict(CA)[ca_phai_do]
+        global _CAT
+        _CAT = cat_nhe
         try:
+            if loai == "script":
+                ns = {"__file__": str(SCRIPT), "__name__": "cat_nhe_hong"}
+                exec(compile(moi["script"], str(SCRIPT), "exec"), ns)  # noqa: S102
+                _CAT = ns["cat_nhe"]
             do = fn(moi["html"], moi["sw"], moi["pages"], moi["canary"]) is not None
         except Exception:  # noqa: BLE001
             do = True
+        finally:
+            _CAT = cat_nhe
         print(f"{'✅' if do else '❌'} {ten}\n     → ca '{ca_phai_do}' "
               f"{'báo không đạt, đúng như khai' if do else 'VẪN ĐẠT — ca đó vô dụng'}")
         hong += 0 if do else 1

@@ -52,6 +52,17 @@ BO_HAN = ["workCafes", "weeklyArchive", "weeklyReport", "dipEvents", "rejectedNe
 EX_BO_TRUONG = ["concepts", "background", "backgroundDoc"]
 EX_GIU_ITEM = 1          # trang chủ chỉ cần dòng "Mới nhất:" của cuộc đang diễn ra
 KHONG_TACH = ["analyses"]  # xem rào (1) ở đầu file
+# Tóm tắt tập trận trong lát đầu bị rút (27/11/2026, trang vượt trần nén 125.000 byte, đo bản nhẹ
+# 134.776): trang chủ chỉ hiện vài dòng, bản đủ về cùng kho.json. Định danh tin dùng URL nên
+# rút chữ không làm lệch nhãn MỚI. Rút xuống nữa thì trang chủ cụt chữ; nới lên thì quay lại nặng.
+EX_TOM_TAT_TOI_DA = 200       # `summary` của cuộc tập trận
+ITEM_TOM_TAT_TOI_DA = 140     # `summary` của tin con trong cuộc tập trận
+
+
+def _rut(s, toi_da: int):
+    if not isinstance(s, str) or len(s) <= toi_da:
+        return s
+    return s[:toi_da].rstrip() + "…"
 
 
 def _nen(s: str) -> str:
@@ -70,9 +81,13 @@ def lat_tap_tran(exs: list) -> list:
     ra = []
     for e in exs:
         e2 = {k: v for k, v in e.items() if k not in EX_BO_TRUONG}
+        if "summary" in e2:
+            e2["summary"] = _rut(e2["summary"], EX_TOM_TAT_TOI_DA)
         if "items" in e:
-            e2["items"] = sorted(e["items"] or [],
-                                 key=lambda x: str(x.get("date", "")), reverse=True)[:EX_GIU_ITEM]
+            moi = sorted(e["items"] or [],
+                         key=lambda x: str(x.get("date", "")), reverse=True)[:EX_GIU_ITEM]
+            e2["items"] = [dict(it, summary=_rut(it["summary"], ITEM_TOM_TAT_TOI_DA))
+                           if "summary" in it else it for it in moi]
         ra.append(e2)
     return ra
 
