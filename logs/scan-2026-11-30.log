@@ -8,3 +8,4 @@
 [22:15Z] add_news.py OK (CI): +12 worldNews, +6 usNews. Con thieu san: Doi ngoai My 0/5, Noi bo My 3/5, Anh 4/5, Australia 3/5, KHCN-QS 3/5. Bien Dong 5/5 OK.
 [22:16Z] chua kich duoc bot telegram-bot.yml (gh requires approval) - khong co file Jay Lam trong hang cho (tin_jaylam.py --liet-ke exit 10)
 [22:20Z] XAC MINH: phien local 04:35-04:40 chi FAIL o buoc claim/pre-check, KHONG chay add_news.py, KHONG nap tin nao vao index.html/data/. Commit "Don ton du truoc phien quet" (902ee113) chi sua scripts/cat_nhe_trang.py + test, khong dung index.html/data/. An toan tiep tuc voi noi dung CI da nap.
+[21:57Z] START event-scan (CI, gop vao sang som)
