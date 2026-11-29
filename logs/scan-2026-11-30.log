@@ -1,1 +1,2 @@
 [21:03Z] START (CI) phien sang som
+[21:10Z] FAIL web-scan (local sang 04:05 VN): repo co viec do chua commit: index.html, data/analyses.json (+ file NONG .github/workflows/_thu-hong-93156-ca15160a-claude-web-scan.yml bi xoa). pull --rebase bi chan, origin/main hon HEAD 17 commit. Khong stash, khong commit ho. Khong quet.
