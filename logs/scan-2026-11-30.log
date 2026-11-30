@@ -15,3 +15,4 @@
 [22:12Z] Thu Hai (khong phai Chu nhat) -> bo qua bao cao tuan
 [22:13Z] DONE event-scan: +4 bai think-tank
 [22:07Z] SKIP phien moi (CI): web-scan claim exit 10 (DA XONG, lastRunAt 04:55:08 VN) va event-scan claim exit 10 (DA XONG, lastRunAt 05:05:28 VN). Kiem ngoai le exit 10: so_da_gui.py --xem co dong "2026-11-30T05:06:31+07:00 [sang] 18 tin" va "[sukien] 0 tin" dung ca nay -> ban tin DA toi tay thuc, khong phai co noi doi. Khong quet lai.
+[02:12Z] SKIP phien moi (CI): claim web-scan exit 12 (SAI GIO) - 09:12 VN ngoai khung "sang" (03:00-09:00). Cron tre bat dinh. Khong dung --bo-cong-gio de lach. Khong quet.
