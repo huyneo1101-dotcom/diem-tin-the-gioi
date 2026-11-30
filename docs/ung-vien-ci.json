@@ -1,5 +1,5 @@
 {
-  "tao_luc": "2026-11-30T09:07:53+07:00",
+  "tao_luc": "2026-11-30T09:54:12+07:00",
   "moi_truong": "CI",
   "khung_ngay": [
     "2026-11-29",
@@ -434,17 +434,17 @@
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "2026-11-30",
-      "tieu_de": "Man charged after alleged assault, ramming in road rage incident",
+      "tieu_de": "Australia news LIVE: Taylor seizes on Labor blame game after Victorian election result; US production of AUKUS subs unchanged despite government’s claims of improvement",
       "nguon": "Sydney Morning Herald",
-      "url": "https://www.smh.com.au/national/man-charged-after-alleged-assault-ramming-in-road-rage-incident-20261130-p61iex.html?ref=rss&utm_medium=rss&utm_source=rss_national"
+      "url": "https://www.smh.com.au/national/australia-news-live-us-production-of-aukus-subs-unchanged-despite-government-s-claims-of-improvement-greens-leader-says-party-is-ready-to-form-opposition-in-victoria-20261130-p61ia1.html?ref=rss&utm_medium=rss&utm_source=rss_national"
     },
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "2026-11-30",
-      "tieu_de": "Australia news LIVE: US production of AUKUS subs unchanged despite government’s claims of improvement; Greens leader says party is ready to form opposition in Victoria",
+      "tieu_de": "Man charged after alleged assault, ramming in road rage incident",
       "nguon": "Sydney Morning Herald",
-      "url": "https://www.smh.com.au/national/australia-news-live-us-production-of-aukus-subs-unchanged-despite-government-s-claims-of-improvement-greens-leader-says-party-is-ready-to-form-opposition-in-victoria-20261130-p61ia1.html?ref=rss&utm_medium=rss&utm_source=rss_national"
+      "url": "https://www.smh.com.au/national/man-charged-after-alleged-assault-ramming-in-road-rage-incident-20261130-p61iex.html?ref=rss&utm_medium=rss&utm_source=rss_national"
     },
     {
       "lop": "RSS",
@@ -501,6 +501,14 @@
       "tieu_de": "‘So happy’: Meet the 5-year-old traditional martial art star who charmed Indonesia's President Prabowo",
       "nguon": "Channel News Asia — Asia",
       "url": "https://www.channelnewsasia.com/asia/ujang-zhafran-pencak-silat-prabowo-6589276"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-11-30",
+      "tieu_de": "Papua New Guinea leader says closed Taiwan office to secure China backing",
+      "nguon": "The Straits Times — Asia",
+      "url": "https://www.straitstimes.com/asia/australianz/papua-new-guinea-leader-says-closed-taiwan-office-to-secure-china-backing"
     },
     {
       "lop": "RSS",
@@ -632,6 +640,14 @@
     },
     {
       "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-11-30",
+      "tieu_de": "Cựu Tổng thống Philippines Duterte bị đưa ra xét xử",
+      "nguon": "VietnamNet",
+      "url": "https://vietnamnet.vn/cuu-tong-thong-philippines-duterte-bi-dua-ra-xet-xu-2580149.html"
+    },
+    {
+      "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
       "ngay": "2026-11-30",
       "tieu_de": "Trump hails Spanish PM Sanchez’s election defeat as ‘great news’",
@@ -656,6 +672,15 @@
       "nguon": "The Straits Times",
       "url": "https://www.straitstimes.com/world/united-states/who-chief-urges-us-to-lift-sanctions-on-cuba",
       "nhom": 4
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-11-30",
+      "tieu_de": "Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election",
+      "nguon": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
+      "nhom": 5
     },
     {
       "lop": "RSS",
@@ -723,15 +748,6 @@
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-11-29",
-      "tieu_de": "Unity to be tested at ICC assembly after U.S. sanctions",
-      "nguon": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/news/2026/11/29/japan/politics/unity-tested-icc-assembly/",
-      "nhom": 4
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
       "ngay": "2026-11-30",
       "tieu_de": "Iran’s currency collapses as US sanctions, inflation bite",
       "nguon": "Semafor",
@@ -746,6 +762,15 @@
       "nguon": "VietnamPlus (TTXVN)",
       "url": "https://www.vietnamplus.vn/tong-thong-trump-bao-ve-chinh-sach-thue-quan-sau-that-bai-bau-cu-giua-ky-post1151203.vnp",
       "nhom": 4
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-11-30",
+      "tieu_de": "Ông Trump lên tiếng sau thất bại bầu cử của Thủ tướng Tây Ban Nha",
+      "nguon": "VietnamNet",
+      "url": "https://vietnamnet.vn/ong-trump-len-tieng-sau-that-bai-bau-cu-cua-thu-tuong-tay-ban-nha-2580089.html",
+      "nhom": 5
     },
     {
       "lop": "HTML",
