@@ -1,19 +1,11 @@
 {
-  "tao_luc": "2026-12-01T16:31:46+07:00",
+  "tao_luc": "2026-12-01T17:08:04+07:00",
   "moi_truong": "CI",
   "khung_ngay": [
     "2026-11-30",
     "2026-12-01"
   ],
   "ung_vien": [
-    {
-      "lop": "RSS",
-      "chu_de": "Tập trận",
-      "ngay": "2026-12-01",
-      "tieu_de": "Iran war live: IRGC Navy says 2 tankers struck by naval mines off Oman",
-      "nguon": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss"
-    },
     {
       "lop": "RSS",
       "chu_de": "Tập trận",
@@ -101,14 +93,6 @@
       "tieu_de": "Chuyến thăm của Thủ tướng Singapore sẽ tạo thêm xung lực để hai nước khai thác tốt hơn các tiềm năng hợp tác",
       "nguon": "Báo Thế giới & Việt Nam",
       "url": "https://baoquocte.vn/chuyen-tham-cua-thu-tuong-singapore-se-tao-them-xung-luc-de-hai-nuoc-khai-thac-tot-hon-cac-tiem-nang-hop-tac-475857.html"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Tập trận",
-      "ngay": "2026-12-01",
-      "tieu_de": "Giá cà phê hôm nay 1 12 robusta tăng liên tiếp xuất hiện dấu hiệu phục hồi Thủ tướng Singapore phản hồi về chính sách thuế mới của Mỹ",
-      "nguon": "Báo Thế giới & Việt Nam",
-      "url": "https://baoquocte.vn/gia-ca-phe-hom-nay-1-12-robusta-tang-lien-tiep-xuat-hien-dau-hieu-phuc-hoi-thu-tuong-singapore-phan-hoi-ve-chinh-sach-thue-moi-cua-my-475777.html"
     },
     {
       "lop": "RSS",
@@ -321,10 +305,26 @@
     {
       "lop": "RSS",
       "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-01",
+      "tieu_de": "The Pentagon’s ‘NATO 3.0’ makes only Russia happy",
+      "nguon": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/commentary/2026/12/01/world/pentagons-nato-30-russia-happy/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
       "ngay": "?",
       "tieu_de": "Lầu Năm Góc công bố chi phí quân sự của Mỹ trong xung đột tại Iran",
       "nguon": "Báo Chính phủ",
       "url": "https://baochinhphu.vn/my-chua-noi-lai-tan-cong-iran-thuong-vien-bac-nghi-quyet-han-che-quyen-cua-tong-thong-trump-102261120092132661.htm"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-01",
+      "tieu_de": "Mỹ lạc quan về tiến trình đàm phán, Ukraine lo Patriot bị dùng làm &amp;apos;con tin&amp;apos;",
+      "nguon": "VietnamNet",
+      "url": "https://vietnamnet.vn/my-lac-quan-ve-tien-trinh-dam-phan-ukraine-lo-thieu-patriot-2580691.html"
     },
     {
       "lop": "RSS",
@@ -477,6 +477,14 @@
       "tieu_de": "Việt Nam và Indonesia thúc đẩy hợp tác gìn giữ hòa bình Liên hợp quốc",
       "nguon": "Tuổi Trẻ",
       "url": "https://tuoitre.vn/viet-nam-va-indonesia-thuc-day-hop-tac-gin-giu-hoa-binh-lien-hop-quoc-100261130220151608.htm"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "?",
+      "tieu_de": "Taiwan-India direct flights resume after more than 6-year hiatus",
+      "nguon": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/travel-leisure/taiwan-india-direct-flights-resume-after-more-than-6-year-hiatus"
     },
     {
       "lop": "RSS",
@@ -777,6 +785,14 @@
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-01",
+      "tieu_de": "FACT CHECK: P22.9-billion ASEAN budget not just for 3-day Manila summit",
+      "nguon": "Rappler",
+      "url": "https://www.rappler.com/newsbreak/fact-check/asean-budget-not-just-manila-summit/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
       "ngay": "2026-11-30",
       "tieu_de": "One Nation is rewriting the rules of Australian politics. No party is immune",
       "nguon": "Sydney Morning Herald — Politics/Federal",
@@ -829,6 +845,14 @@
       "tieu_de": "Should we have our own ‘big tech’ alternatives? What Australia can learn from Europe’s successes",
       "nguon": "The Conversation (Úc)",
       "url": "https://theconversation.com/should-we-have-our-own-big-tech-alternatives-what-australia-can-learn-from-europes-successes-297387"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-01",
+      "tieu_de": "Malaysia asks US for names of firms importing advanced Nvidia chips",
+      "nguon": "Channel News Asia — Asia",
+      "url": "https://www.channelnewsasia.com/asia/malaysia-asks-us-names-firms-import-nvidia-chips-6595596"
     },
     {
       "lop": "RSS",
@@ -1032,6 +1056,14 @@
     },
     {
       "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-11-30",
+      "tieu_de": "Cựu Tổng thống Philippines Duterte bị đưa ra xét xử",
+      "nguon": "VietnamNet",
+      "url": "https://vietnamnet.vn/cuu-tong-thong-philippines-duterte-bi-dua-ra-xet-xu-2580149.html"
+    },
+    {
+      "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
       "ngay": "2026-12-01",
       "tieu_de": "France's Macron warns US President Trump not to interfere in election",
@@ -1101,15 +1133,6 @@
       "nguon": "Thanh Niên",
       "url": "https://thanhnien.vn/ong-macron-keu-goi-ong-trump-khong-can-thiep-bau-cu-phap-185261201093127647.htm",
       "nhom": 5
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "?",
-      "tieu_de": "Jensen Huang's China testimony, Duterte trial, Bangkok motor show",
-      "nguon": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/spotlight/your-week-in-asia/jensen-huang-s-china-testimony-duterte-trial-bangkok-motor-show",
-      "nhom": 1
     },
     {
       "lop": "RSS",
@@ -1222,6 +1245,15 @@
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-01",
+      "tieu_de": "What to expect from Huang's closed-door testimony",
+      "nguon": "Semafor",
+      "url": "https://www.semafor.com/article/12/01/2026/what-to-expect-from-nvidia-chiefs-closed-door-testimony",
+      "nhom": 1
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
       "ngay": "2026-11-30",
       "tieu_de": "Iran’s currency collapses as US sanctions, inflation bite",
       "nguon": "Semafor",
@@ -1245,6 +1277,24 @@
       "nguon": "VietnamPlus (TTXVN)",
       "url": "https://www.vietnamplus.vn/hang-luat-my-can-nhac-khoi-kien-cac-muc-thue-quan-moi-cua-chinh-quyen-ong-trump-post1151549.vnp",
       "nhom": 4
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-01",
+      "tieu_de": "Nvidia thành lập bộ phận an ninh quốc gia trước khi CEO ra điều trần",
+      "nguon": "VietnamNet",
+      "url": "https://vietnamnet.vn/nvidia-thanh-lap-bo-phan-an-ninh-phoi-hop-voi-tinh-bao-my-2580540.html",
+      "nhom": 1
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-11-30",
+      "tieu_de": "Ông Trump lên tiếng sau thất bại bầu cử của Thủ tướng Tây Ban Nha",
+      "nguon": "VietnamNet",
+      "url": "https://vietnamnet.vn/ong-trump-len-tieng-sau-that-bai-bau-cu-cua-thu-tuong-tay-ban-nha-2580089.html",
+      "nhom": 5
     },
     {
       "lop": "HTML",
