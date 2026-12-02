@@ -33,7 +33,7 @@ jobs:
   deploy:
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment2.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -73,6 +73,18 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: '.'
+      # Vá 02/12/2026: GitHub liệt kê gói trang CHẬM hơn lúc tải lên vài giây — deploy-pages
+      # báo "Found 0 artifact(s)" dù bước trên vừa tải xong (đo: 03 lượt liền trượt 02/12,
+      # API liệt kê lại thấy gói ngay sau đó). Trượt lần đầu thì chờ 45 giây rồi phát hành lại;
+      # lần hai vẫn trượt thì job ĐỎ như cũ, không nuốt lỗi.
       - name: Deploy to Pages
         id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+      - name: Cho GitHub liet ke goi trang
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 45
+      - name: Deploy to Pages (lan 2)
+        id: deployment2
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v5
