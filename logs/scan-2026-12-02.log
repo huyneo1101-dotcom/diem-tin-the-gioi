@@ -4,3 +4,7 @@
 [01:49Z] agent xong: A=13 tin, B=15 tin (5/5/5 nhanh), C=6 tin, D=0 tin (khong co dien bien moi trong khung)
 [01:57Z] chua kich duoc bot telegram-bot.yml (gh bi chan requires approval) - tin_jaylam --liet-ke exit 10 (khong co file trong khung), bo qua buoc loc Jay Lam
 [01:57Z] add_news.py nap xong: +15 worldNews, +18 usNews (vong 1) + 1 bo sung CNQS (Tho Nhi Ky F-35) = tong +15 TG / +19 US. kiem_trang_chay.py: OK
+[01:58Z] web-scan DONE, commit "Cap nhat ban tin 02/12: +34 tin (4 chu de)" da push. Bat dau event-scan.
+[02:00Z] do_tap_tran_thieu.py: +1 tap tran moi "Lapland Steel 26" (NATO FLF Finland, Rovajarvi, 29/11-04/12), da gan background+concepts
+[02:05Z] agent su kien ngoai giao: +1 dipEvent moi "Saudi Arabia - Qatar ky thoa thuan hop tac quoc phong" (01/12)
+[02:08Z] think-tank: +4 bai (Belfer Center, USSC, MP-IDSA, AGSI) + 6 khai niem. kiem_trang_chay.py: OK. Khong phai Chu nhat, bo qua bao cao tuan.
