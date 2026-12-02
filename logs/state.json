@@ -9,14 +9,15 @@
     }
   },
   "web-scan": {
-    "lastRunAt": "2026-11-30T04:55:08+07:00",
+    "lastRunAt": "2026-12-02T08:31:50+07:00",
     "lastSlot": "sang",
-    "lastStatus": "DONE",
-    "note": "+18 tin (5 chu de) - thieu san: doi ngoai My 0/5, Noi bo My 3/5, Anh 4/5, Australia 3/5, KHCN-QS 3/5",
+    "lastStatus": "RUNNING",
+    "note": "dang quet",
     "lastSuccess": {
       "toi": "2026-09-12",
       "sang": "2026-11-30"
-    }
+    },
+    "heartbeat": "2026-12-02T08:31:50+07:00"
   },
   "event-scan": {
     "lastRunAt": "2026-11-30T05:05:28+07:00",
