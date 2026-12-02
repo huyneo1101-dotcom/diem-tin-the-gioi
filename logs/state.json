@@ -9,15 +9,14 @@
     }
   },
   "web-scan": {
-    "lastRunAt": "2026-12-02T08:31:50+07:00",
+    "lastRunAt": "2026-12-02T08:58:28+07:00",
     "lastSlot": "sang",
-    "lastStatus": "RUNNING",
-    "note": "dang quet",
+    "lastStatus": "DONE",
+    "note": "02/12: +34 tin (Noi bo My 12, Uc&Anh&Bien Dong 15 [5/5/5], CNQS My 7, Tap tran 0)",
     "lastSuccess": {
       "toi": "2026-09-12",
-      "sang": "2026-11-30"
-    },
-    "heartbeat": "2026-12-02T08:57:24+07:00"
+      "sang": "2026-12-02"
+    }
   },
   "event-scan": {
     "lastRunAt": "2026-11-30T05:05:28+07:00",
