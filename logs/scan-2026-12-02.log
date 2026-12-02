@@ -8,3 +8,4 @@
 [02:00Z] do_tap_tran_thieu.py: +1 tap tran moi "Lapland Steel 26" (NATO FLF Finland, Rovajarvi, 29/11-04/12), da gan background+concepts
 [02:05Z] agent su kien ngoai giao: +1 dipEvent moi "Saudi Arabia - Qatar ky thoa thuan hop tac quoc phong" (01/12)
 [02:08Z] think-tank: +4 bai (Belfer Center, USSC, MP-IDSA, AGSI) + 6 khai niem. kiem_trang_chay.py: OK. Khong phai Chu nhat, bo qua bao cao tuan.
+[16:29Z] SKIP (CI) - mocc schedule tre bat thuong, fire luc 23:26 VN. Lich chi con 2 cron sang (03:47/04:47 VN), KHONG con cron toi tu 18/09/2026. claim web-scan van tra exit 0 o o "toi" vi KHUNG_GIO["toi"]=19:30-23:30 chua go sau khi bo phien toi - lo hong can vao dung khung nay. Ban tin sang 02/12 da xong tu 01:58Z (xem tren). Khong quet, da goi state.py skip web-scan de nha khoa, KHONG dung --bo-cong-gio. Can sua KHUNG_GIO["toi"] trong scripts/state.py (thu hep hoac bo o "toi") de mocc tre khong con lot vao duoc.

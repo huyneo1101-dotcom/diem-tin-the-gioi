@@ -9,20 +9,20 @@
     }
   },
   "web-scan": {
-    "lastRunAt": "2026-12-02T08:58:28+07:00",
-    "lastSlot": "sang",
-    "lastStatus": "DONE",
-    "note": "02/12: +34 tin (Noi bo My 12, Uc&Anh&Bien Dong 15 [5/5/5], CNQS My 7, Tap tran 0)",
+    "lastRunAt": "2026-12-02T23:29:14+07:00",
+    "lastSlot": "toi",
+    "lastStatus": "SKIP",
+    "note": "CI mocc tre bat thuong: fire luc 23:26 VN (schedule event, lich chi con 2 cron sang 03:47/04:47), ngoai khung thuc te vi KHUNG_GIO 'toi' cu (19:30-23:30) chua go sau khi bo phien toi 18/09/2026. Ban tin sang 2026-12-02 da xong tu som (lastSuccess.sang). Khong quet de tranh cam lai phien toi da bo han.",
     "lastSuccess": {
       "toi": "2026-09-12",
       "sang": "2026-12-02"
     }
   },
   "event-scan": {
-    "lastRunAt": "2026-12-02T09:09:21+07:00",
-    "lastSlot": "sang",
-    "lastStatus": "DONE",
-    "note": "02/12: +1 tap tran moi (Lapland Steel 26), +1 su kien ngoai giao (Saudi-Qatar), +4 bai think-tank",
+    "lastRunAt": "2026-12-02T23:29:48+07:00",
+    "lastSlot": "toi",
+    "lastStatus": "SKIP",
+    "note": "CI mocc tre bat thuong (xem ghi chu web-scan cung phien). event-scan cho ngay 02/12 DA XONG THAT tu 09:09 VN sang nay (lastSuccess.sang=2026-12-02, DONE: +1 tap tran, +1 dip event, +4 bai think-tank). Claim o nay tra exit 0 duoi nhan 'CHAY BU (chieu/toi)' vi slot suy tu gio tuong (23:26 VN) chu khong phai vi thieu viec thuc. Chay lai se la lam trung viec da xong, khong lam de tranh trung.",
     "lastSuccess": {
       "toi": "2026-07-24",
       "sang": "2026-12-02"
