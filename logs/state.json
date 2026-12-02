@@ -9,15 +9,14 @@
     }
   },
   "web-scan": {
-    "lastRunAt": "2026-12-03T04:00:45+07:00",
+    "lastRunAt": "2026-12-03T04:40:03+07:00",
     "lastSlot": "sang",
-    "lastStatus": "RUNNING",
-    "note": "dang quet",
+    "lastStatus": "DONE",
+    "note": "25 tin (4 chu de): Noi bo My 6+Doi ngoai 2, Uc/Anh/Bien Dong Anh5+Uc4+BD2, CNQS 6, tap tran 0",
     "lastSuccess": {
       "toi": "2026-09-12",
-      "sang": "2026-12-02"
-    },
-    "heartbeat": "2026-12-03T04:38:43+07:00"
+      "sang": "2026-12-03"
+    }
   },
   "event-scan": {
     "lastRunAt": "2026-12-03T04:09:44+07:00",
