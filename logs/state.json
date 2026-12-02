@@ -9,14 +9,15 @@
     }
   },
   "web-scan": {
-    "lastRunAt": "2026-12-02T23:29:14+07:00",
-    "lastSlot": "toi",
-    "lastStatus": "SKIP",
-    "note": "CI mocc tre bat thuong: fire luc 23:26 VN (schedule event, lich chi con 2 cron sang 03:47/04:47), ngoai khung thuc te vi KHUNG_GIO 'toi' cu (19:30-23:30) chua go sau khi bo phien toi 18/09/2026. Ban tin sang 2026-12-02 da xong tu som (lastSuccess.sang). Khong quet de tranh cam lai phien toi da bo han.",
+    "lastRunAt": "2026-12-03T04:00:45+07:00",
+    "lastSlot": "sang",
+    "lastStatus": "RUNNING",
+    "note": "dang quet",
     "lastSuccess": {
       "toi": "2026-09-12",
       "sang": "2026-12-02"
-    }
+    },
+    "heartbeat": "2026-12-03T04:00:45+07:00"
   },
   "event-scan": {
     "lastRunAt": "2026-12-02T23:29:48+07:00",
