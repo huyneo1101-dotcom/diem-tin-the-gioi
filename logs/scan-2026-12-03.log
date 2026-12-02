@@ -1,2 +1,3 @@
 [17:01Z] SKIP web-scan (CI) — exit 12 SAI GIO: 00:01 gio VN nam ngoai khung "sang" (03:00-09:00). Cron tre bat dinh, khong phai ca that. KHONG claim, KHONG quet. Khong dung --bo-cong-gio de lach.
 [21:00Z] START (CI) - phien sang som web-scan, da claim khoa thanh cong.
+[21:06Z] SKIP web-scan (local 04:05) — exit 11: phien CI dang chay (nhip tim 1' truoc, bat dau 04:00 VN). Khong quet chong.
