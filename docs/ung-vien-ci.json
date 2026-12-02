@@ -1,5 +1,5 @@
 {
-  "tao_luc": "2026-12-02T23:21:55+07:00",
+  "tao_luc": "2026-12-02T23:59:36+07:00",
   "moi_truong": "CI",
   "khung_ngay": [
     "2026-12-01",
@@ -266,6 +266,14 @@
       "lop": "RSS",
       "chu_de": "CNQS Mỹ",
       "ngay": "2026-12-02",
+      "tieu_de": "Preamble to the 2027 Great New England Air Show: Blue Angels pilots visit the Patriot Wing",
+      "nguon": "DVIDS news (tập trận)",
+      "url": "https://www.dvidshub.net/news/580551/preamble-2027-great-new-england-air-show-blue-angels-pilots-visit-patriot-wing"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-02",
       "tieu_de": "Forging the future: Space Force instructor graduates Navy Recruit Division Commander School",
       "nguon": "DVIDS news (tập trận)",
       "url": "https://www.dvidshub.net/news/580529/forging-future-space-force-instructor-graduates-navy-recruit-division-commander-school"
@@ -477,14 +485,6 @@
       "tieu_de": "Lầu Năm Góc công bố chi phí quân sự của Mỹ trong xung đột tại Iran",
       "nguon": "Báo Chính phủ",
       "url": "https://baochinhphu.vn/my-chua-noi-lai-tan-cong-iran-thuong-vien-bac-nghi-quyet-han-che-quyen-cua-tong-thong-trump-102261120092132661.htm"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-01",
-      "tieu_de": "Mỹ lạc quan về tiến trình đàm phán, Ukraine lo Patriot bị dùng làm &amp;apos;con tin&amp;apos;",
-      "nguon": "VietnamNet",
-      "url": "https://vietnamnet.vn/my-lac-quan-ve-tien-trinh-dam-phan-ukraine-lo-thieu-patriot-2580691.html"
     },
     {
       "lop": "RSS",
@@ -890,14 +890,6 @@
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-02",
-      "tieu_de": "Philippines to get final say on Pax Silica projects",
-      "nguon": "Philstar (headlines)",
-      "url": "https://www.philstar.com/headlines/2026/12/02/2574132/philippines-get-final-say-pax-silica-projects"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-02",
       "tieu_de": "Cate Blanchett joins British actors in calling for protection against AI deepfakes",
       "nguon": "Sydney Morning Herald — World",
       "url": "https://www.smh.com.au/world/europe/cate-blanchett-joins-call-to-protect-public-from-ai-deepfakes-20261202-p61iz7.html?ref=rss&utm_medium=rss&utm_source=rss_world"
@@ -1098,15 +1090,6 @@
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-02",
-      "tieu_de": "Nvidia's Jensen Huang wraps 12-hour congressional hearing, leaves lawmakers frustrated",
-      "nguon": "France 24",
-      "url": "https://www.france24.com/en/video/20261202-nvidia-s-jensen-huang-wraps-12-hour-congressional-hearing-leaves-lawmakers-frustrated",
-      "nhom": 1
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
       "ngay": "2026-12-01",
       "tieu_de": "US firms use Chinese AI, Jensen Huang’s return, new tariffs: 7 US-China relations reads",
       "nguon": "South China Morning Post",
@@ -1252,7 +1235,7 @@
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
       "ngay": "2026-12-02",
-      "tieu_de": "Watch live: Massie gives remarks after House passes second Epstein files bill",
+      "tieu_de": "Watch: Massie gives remarks after House passes second Epstein files bill",
       "nguon": "The Hill",
       "url": "https://thehill.com/homenews/house/6253350-watch-live-thomas-massie-ro-khanna-epstein-files-transparency-act-2/",
       "nhom": 1
@@ -1333,7 +1316,7 @@
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
       "ngay": "2026-12-02",
-      "tieu_de": "US tech futures fall after Huang’s testimony in Washington",
+      "tieu_de": "US tech stocks fall after Huang’s testimony in Washington",
       "nguon": "Financial Times — World",
       "url": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410?syn-25a6b1a6=1",
       "nhom": 1
@@ -1345,6 +1328,15 @@
       "tieu_de": "Nominations Sent to the Senate",
       "nguon": "Nhà Trắng — Presidential Actions",
       "url": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-f999/",
+      "nhom": 9
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-02",
+      "tieu_de": "American Farmers and Businesses Applaud President Trump’s Proposed Modifications to the Section 301 Action Regarding Brazil’s Unreasonable Acts, Polices, and Practices",
+      "nguon": "USTR",
+      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/american-farmers-and-businesses-applaud-president-trumps-proposed-modifications-section-301-action",
       "nhom": 9
     },
     {
@@ -1471,24 +1463,6 @@
       "tieu_de": "CEO Nvidia điều trần kín trước Quốc hội Mỹ",
       "nguon": "Nhân Dân",
       "url": "https://nhandan.vn/ceo-nvidia-dieu-tran-kin-truoc-quoc-hoi-my-post1006885.html",
-      "nhom": 1
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-02",
-      "tieu_de": "Những điều ít biết về việc các Bộ trưởng Mỹ sống ở căn cứ quân sự",
-      "nguon": "VietnamNet",
-      "url": "https://vietnamnet.vn/nhung-dieu-it-biet-ve-viec-cac-bo-truong-my-song-o-can-cu-quan-su-2580810.html",
-      "nhom": 9
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-01",
-      "tieu_de": "Nvidia thành lập bộ phận an ninh quốc gia trước khi CEO ra điều trần",
-      "nguon": "VietnamNet",
-      "url": "https://vietnamnet.vn/nvidia-thanh-lap-bo-phan-an-ninh-phoi-hop-voi-tinh-bao-my-2580540.html",
       "nhom": 1
     },
     {
