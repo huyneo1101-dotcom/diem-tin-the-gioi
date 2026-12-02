@@ -2,3 +2,4 @@
 [21:00Z] START (CI) - phien sang som web-scan, da claim khoa thanh cong.
 [21:06Z] SKIP web-scan (local 04:05) — exit 11: phien CI dang chay (nhip tim 1' truoc, bat dau 04:00 VN). Khong quet chong.
 [21:32Z] BO SUNG: vong duy nhat them tin cho 3 muc hut san (Australia, Bien Dong, Doi ngoai My). Da nap +2 worldNews (Australia-Canada radar JORN; Philippines-An Do hop quoc phong Bien Dong) + 1 usNews (UAE rut khoi Quad Sudan, Rubio). Loai 2 ung vien vi ngoai khung ngay 02-03/12 (Crikey luat quoc phong Uc 01/12; Sama Sama exercise khai mac 30/11).
+[21:39Z] NAP LO CHINH (4 agent A/B/C/D gop): +9 worldNews, +13 usNews sau khi loc cong ngay that + cong neo chu de 2. Da ghi logs/loai-tin.md va logs/scan-gaps.json. Van thieu san: Doi ngoai My 2/5, Australia 4/5, Bien Dong 2/5 - da dat tran 06 agent con, khong giao vong 2. Chot lo, commit va push.

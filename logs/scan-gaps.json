@@ -1,41 +1,25 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-03",
   "session": "sang",
   "topics": [
     {
       "name": "Đối ngoại Mỹ",
-      "count": 0,
+      "count": 2,
       "target": "5-10",
       "min": 5,
       "thieu": true,
-      "reason": "Về 0/5. Đã thử agent A (nhóm 2 nhánh đối ngoại) + 1 agent bổ sung riêng cho nhánh này + nhiều lượt WebSearch trực tiếp của session điều phối (Mexico-DEA, Treasury/Iran, Reuters/OPEC-Venezuela, Rubio-Venezuela, Witkoff/Ukraine Abu Dhabi). Mọi ứng viên tìm được đều có ngày sự kiện thật ngoài khung 29-30/11 (phần lớn rơi vào 23-27/11, do tuần nghỉ Thanksgiving 26/11 khiến tin đối ngoại Mỹ dồn sớm hơn). Không tìm được tin đối ngoại Mỹ nào mới trong đúng 2 ngày gần nhất."
+      "reason": "2/5. Chỉ Rubio/NATO Brussels (CNBC) và UAE rút khỏi Quad hoà bình Sudan (Al Jazeera) qua được cổng. 4 ứng viên tầng 1 khác (Treasury 100 ngày trừng phạt Iran, USTR Section 301 Brazil, USTR thuế 14 nước, SEC proxy voting) đều bị cổng NGÀY ĐĂNG THẬT chặn vì trang .gov (ustr.gov/sec.gov/home.treasury.gov) không in metadata ngày đọc được, và phiên không kịp tìm dateProofUrl đối chứng trước khi đạt trần agent."
     },
     {
       "name": "Nội bộ Mỹ",
-      "count": 3,
+      "count": 6,
       "target": "5-10",
       "min": 5,
-      "thieu": true,
-      "reason": "3/5. Agent A ban đầu nộp 11 tin nhưng 6 bị cổng ngày thật/khung ngày chặn (PBS tariff đăng thật 28/11, ABC News 2028-jockeying đăng thật 05/11 — sai lệch lớn so với báo cáo của agent; Treasury/Reuters/OPEC/toà án đều ngoài khung 23-27/11). Còn lại 3 tin hợp lệ: nội bộ Đảng Cộng hoà tranh cãi MAGA, Van Hollen chất vấn lãnh đạo Thượng viện, điều trần CEO Nvidia. Quốc hội Mỹ ít phiên điều trần lớn trong 2 ngày cuối tuần (29-30/11 là Thứ Bảy-Chủ Nhật)."
+      "thieu": false,
+      "reason": ""
     },
     {
       "name": "Địa bàn › Anh",
-      "count": 4,
-      "target": "5-10 (riêng nhánh ≥5)",
-      "min": 5,
-      "thieu": true,
-      "reason": "4/5 — thiếu 1. Một tin thứ 5 (chính sách bù trừ công nghiệp quốc phòng Anh, UK Defence Journal) hoá ra trùng sự kiện đã nạp 01/11/2026 nên phải gỡ bằng prune_news.py. Đã thử WebSearch thêm (UK MoD announcement 30/11) nhưng chỉ ra kết quả 25-28/11, ngoài khung."
-    },
-    {
-      "name": "Địa bàn › Australia",
-      "count": 3,
-      "target": "5-10 (riêng nhánh ≥5)",
-      "min": 5,
-      "thieu": true,
-      "reason": "3/5 — thiếu 2. Agent B chỉ tìm được 2 tin trong khung; agent bổ sung thêm 2 (travel Khalil Nhật-Mỹ, Paterson chỉ trích luật drone) nhưng tin Paterson bị cổng ngày thật chặn (trang cá nhân senatorpaterson.com.au không có metadata ngày, dateProofUrl aph.gov.au cũng không đọc được ngày) nên phải loại. Đã thử WebSearch trực tiếp thêm (AUKUS inquiry 'Surrendering Australia' — quá cũ 04/11; Marles AUKUS rebuttal — quá cũ 22/11) không ra kết quả mới trong khung."
-    },
-    {
-      "name": "Địa bàn › Biển Đông",
       "count": 5,
       "target": "5-10 (riêng nhánh ≥5)",
       "min": 5,
@@ -43,13 +27,29 @@
       "reason": ""
     },
     {
-      "name": "KHCN-QS",
-      "count": 3,
-      "target": "6-10",
+      "name": "Địa bàn › Australia",
+      "count": 4,
+      "target": "5-10 (riêng nhánh ≥5)",
       "min": 5,
       "thieu": true,
-      "reason": "CNQS Mỹ 3/5 + tập trận 0 = 3/5. Agent C chỉ tìm được 4 tin, 1 bị gỡ do thực tế vệ tinh Space Force BỊ HUỶ PHÓNG tối 28/11 (không như báo cáo ban đầu) và URL dạng live-blog bị guardrail chặn. Agent bổ sung thêm Rolls-Royce Osprey contract (giữ được) và CENTCOM Pacific Archer (trùng tin đã có 27/11, loại). Agent D (tập trận) báo cáo không tìm được diễn biến mới trong khung cho Exercise Narrow Waters 26.2 và HARIMAU SHAKTI-VI. Đã thử WebSearch thêm (Raytheon SM-6, Tomahawk, PAC-3 MSE contracts) nhưng đều là tin cũ (tháng 7-10/2026)."
+      "reason": "4/5 — thiếu 1. Đã thử ABC News AU, SMH politics/federal + world, ASPI Strategist, Crikey, The Conversation AU, Defence Connect, Naval News; ứng viên mới tìm được ở agent bổ sung (luật quốc phòng Úc, Crikey) đăng thật 01/12 — ngoài khung nghiêm ngặt 02-03/12 của vòng bổ sung — hoặc trùng sự kiện đã nạp."
+    },
+    {
+      "name": "Địa bàn › Biển Đông",
+      "count": 2,
+      "target": "5-10 (riêng nhánh ≥5)",
+      "min": 5,
+      "thieu": true,
+      "reason": "2/5 — thiếu 3. Ứng viên tìm được (Marcos/CSCAP qua mb.com.ph, Malaysia-Anwar diplomacy, Philippines-Trung Quốc video dispute) đều bị cổng ngày thật/khung ngày chặn (trang không in metadata ngày đọc được, hoặc ngày sự kiện thật quá cũ). Nguồn Philippines/Việt Nam/Malaysia hợp đúng 2 ngày 02-03/12 mỏng ở lượt quét này."
+    },
+    {
+      "name": "KHCN-QS",
+      "count": 6,
+      "target": "6-10",
+      "min": 5,
+      "thieu": false,
+      "reason": ""
     }
   ],
-  "note": "Phiên sáng sớm 30/11/2026: đã dùng đủ trần 06 agent con (A·B·C·D + 1 bổ sung) theo vá 05/10/2026, không giao vòng thứ hai. Session điều phối tự WebSearch thêm (không qua subagent) để cố lấp các mục dưới sàn nhưng không đủ ra kết quả hợp khung ngày — phần lớn tin nội bộ/đối ngoại Mỹ đang dồn vào tuần Thanksgiving (23-27/11) rồi im hẳn 2 ngày cuối tuần 29-30/11. Chi tiết từng tin bị loại: logs/loai-tin.md (mục 'phiên sáng sớm 30/11'). Hai tin nạp lọt rồi gỡ lại qua prune_news.py vì trùng sự kiện: chính sách offset quốc phòng Anh (trùng tin 01/11) và trì hoãn Patriot cho Ukraine (trùng tin 24-26/11)."
+  "note": "Đã dùng đủ trần 06 agent con/phiên (4 luồng gốc A·B·C·D + 1 bổ sung duy nhất), không giao vòng thứ hai cho Australia/Biển Đông/Đối ngoại Mỹ dù vẫn dưới sàn. Có một commit phụ (fe52c627, +3 tin) do agent bổ sung tự chạy add_news.py + commit/push trực tiếp thay vì chỉ trả JSON như prompt yêu cầu — đã kiểm tra nội dung hợp lệ, không trùng, giữ nguyên, tính vào tổng của các mục trên. Chi tiết tin bị loại: logs/loai-tin.md (mục 'phiên sáng sớm 03/12')."
 }
