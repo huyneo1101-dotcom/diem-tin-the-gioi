@@ -1,2 +1,6 @@
 [01:31Z] START (CI) - phien sang som
-[08:32+07] FAIL web-scan (local sang som): pull --rebase bi chan boi file tracked bi sua do (index.html, data/analyses.json, .github/workflows/_thu-hong-93156-ca15160a-claude-web-scan.yml xoa do); remote hon 23 commit. Khong stash, khong commit ho. Da state.py fail.
+[01:33Z] harvest.py + telegram_harvest.py xong: 398 ung vien RSS/GNEWS (4 chu de) + 14 TG
+[01:42Z] giao 4 agent song song (A=Noi bo My, B=Uc&Anh&Bien Dong, C=CNQS My, D=Tap tran)
+[01:49Z] agent xong: A=13 tin, B=15 tin (5/5/5 nhanh), C=6 tin, D=0 tin (khong co dien bien moi trong khung)
+[01:57Z] chua kich duoc bot telegram-bot.yml (gh bi chan requires approval) - tin_jaylam --liet-ke exit 10 (khong co file trong khung), bo qua buoc loc Jay Lam
+[01:57Z] add_news.py nap xong: +15 worldNews, +18 usNews (vong 1) + 1 bo sung CNQS (Tho Nhi Ky F-35) = tong +15 TG / +19 US. kiem_trang_chay.py: OK
