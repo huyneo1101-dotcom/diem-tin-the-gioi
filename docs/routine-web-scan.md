@@ -118,7 +118,13 @@ mình trước khi đụng git.
 ⚠️ **CHỈ áp cho commit chỉ chứa log.** Commit bản tin (`index.html` + `logs/`) ở Bước 3 vẫn đi
 đường cũ — `index.html` KHÔNG phải append-only, hai lô tin cùng chèn vào đầu mảng là xung đột
 thật, git không hợp nhất hộ được.
-Bộ test canh: `tests/test-ghi-log-push.py` (07 ca · `--tu-kiem` bắt 3/3 bản hỏng).
+Bộ test canh: `tests/test-ghi-log-push.py` (09 ca · `--tu-kiem` bắt 6/6 bản hỏng).
+⛔ **Vá 02/12/2026 — `reset --mixed` từng đầu độc repo local.** Hàm chung dời HEAD lên đỉnh
+remote nhưng để nguyên working tree; trên Mac mỗi lần HEAD đi sau remote thì `index.html`,
+`data/analyses.json`… hiện "đã sửa" dù không ai sửa ⇒ mốc 04:05 hôm sau bị `pull --rebase` chặn
+⇒ ghi log FAIL lại đi qua hàm này ⇒ vòng xoáy, quét local chết liền 27/11 → 02/12 (đo bằng
+`git reflog`). Nay hàm tự kéo theo bản remote mọi file mà working tree Y HỆT bản HEAD cũ; file
+khác bản HEAD cũ (việc dở thật) vẫn không đụng. Ca canh: `[09]` trong bộ test trên.
 ⛔ **GỌI `ghi_log_push.py` THÌ ĐỪNG PIPE VÀO `tail` — MÃ THOÁT BỊ NUỐT, SCRIPT CHẾT MÀ NHÌN NHƯ
 XONG** (đúc 03/08/2026, đo thật ở phiên local 05:18). Mã thoát của một pipeline là mã thoát của
 lệnh CUỐI, tức của `tail`, và `tail` thì gần như luôn trả 0. Hôm đó mạng chập chờn:

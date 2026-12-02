@@ -166,6 +166,23 @@ def ca_07_la_khong_commit(mod):
         return ma == 0 and 'ghi-chu.py' in out and not bc['da_commit']
 
 
+def ca_12_ban_hong_khong_commit(mod):
+    """PHẢI CHẶN · hồi quy 14/11/2026: bản hỏng sót lại của bộ tự kiểm
+    (`.github/workflows/_thu-hong-*.yml`) không được tự commit — lên main là GitHub chạy nó
+    như một workflow thật."""
+    with tempfile.TemporaryDirectory() as d:
+        _git_init(d)
+        _ghi(d, 'README.md', 'x')
+        _commit_ban_dau(d, ['README.md'])
+        _ghi(d, '.github/workflows/_thu-hong-93156-ca15160a-claude-web-scan.yml',
+             'name: x\n', cu_phut=200)
+        _ghi(d, 'scripts/_hong-abc.py', 'x = 1\n', cu_phut=200)
+        ma, bc = mod.don(repo=d, im=True)
+        rc, out, _ = _chay('git', 'status', '--porcelain', '-uall', cwd=d)
+        return (not bc['da_commit'] and '_thu-hong-93156' in out
+                and '_hong-abc.py' in out)
+
+
 def ca_08_message_khong_trung_gate(mod):
     """PHẢI ĐÚNG: message commit KHÔNG được khớp tiền tố cổng notify-email."""
     with tempfile.TemporaryDirectory() as d:
@@ -225,6 +242,7 @@ CAC_CA = [
     ('ca_09_khong_phai_git', ca_09_khong_phai_git),
     ('ca_10_nong_khong_chan_phan_khac', ca_10_nong_khong_chan_phan_khac),
     ('ca_11_bien_nguong', ca_11_bien_nguong),
+    ('ca_12_ban_hong_khong_commit', ca_12_ban_hong_khong_commit),
 ]
 
 
@@ -274,6 +292,12 @@ BAN_HONG = {
                 "            nhom = 'la'"),
         'thay': '        pass',
         'ca_do': {'ca_07_la_khong_commit'},
+    },
+    'ban_hong_thanh_ma': {
+        'mo_ta': 'Bản hỏng _thu-hong-* sót lại bị coi là mã nguội rồi tự commit (sự cố 14/11)',
+        'tim': "    if os.path.basename(d).startswith(TIEN_TO_BAN_HONG):\n        return 'la'\n",
+        'thay': '',
+        'ca_do': {'ca_12_ban_hong_khong_commit'},
     },
 }
 

@@ -91,6 +91,9 @@ TIEN_TO_CAM = ('Cap nhat ban tin', 'Cap nhat su kien', 'Dang bao cao tuan')
 
 NHAN_COMMIT = 'Don ton du truoc phien quet'
 
+# Tiền tố tên file bản hỏng của các bộ tự kiểm — không bao giờ được tự commit.
+TIEN_TO_BAN_HONG = ('_thu-hong-', '_hong-')
+
 
 def _chay(*args, cwd=None):
     """Chạy một lệnh, trả (rc, stdout, stderr). Không bao giờ ném."""
@@ -164,6 +167,11 @@ def tuoi_phut(repo, duong):
 def phan_nhom(duong, ma):
     """Trả một trong: 'sinh' · 'ma' · 'can_nguoi' · 'la'."""
     d = _nfc(duong)
+    # Bản hỏng do bộ tự kiểm dựng tạm (`_thu-hong-*`, `_hong-*`) — sự cố 14/11/2026: một
+    # bản hỏng của workflow quét sót lại trong .github/workflows/, bị coi là mã nguội rồi
+    # tự commit, chạy song song như workflow thật suốt 18 ngày. KHÔNG BAO GIỜ tự commit.
+    if os.path.basename(d).startswith(TIEN_TO_BAN_HONG):
+        return 'la'
     if d in CAN_NGUOI:
         return 'can_nguoi'
     if d in FILE_SINH or d.startswith(THU_MUC_SINH):

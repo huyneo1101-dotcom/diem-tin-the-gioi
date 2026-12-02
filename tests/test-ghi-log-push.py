@@ -25,6 +25,8 @@ import tempfile
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SCRIPT_THAT = ROOT / "scripts" / "ghi_log_push.py"
 LOG_REL = "logs/scan-2026-08-02.log"
+GSP_THAT = ROOT / ".github" / "scripts" / "ghi_so_push.py"
+_MA_GSP = None   # tự kiểm: mã ghi_so_push.py bản hỏng (None = bản thật)
 
 
 def _git(d, *a, kiem=True):
@@ -63,8 +65,9 @@ def _dung_san(t, ma_script=None):
         (d / ".github" / "scripts").mkdir(parents=True, exist_ok=True)
         noi = ma_script if ma_script is not None else SCRIPT_THAT.read_text(encoding="utf-8")
         (d / "scripts" / "ghi_log_push.py").write_text(noi, encoding="utf-8")
-        shutil.copy2(ROOT / ".github" / "scripts" / "ghi_so_push.py",
-                     d / ".github" / "scripts" / "ghi_so_push.py")
+        (d / ".github" / "scripts" / "ghi_so_push.py").write_text(
+            _MA_GSP if _MA_GSP is not None else GSP_THAT.read_text(encoding="utf-8"),
+            encoding="utf-8")
         clones.append(d)
     return bare, clones[0], clones[1]
 
@@ -232,6 +235,44 @@ def ca_08_tu_choi_file_khong_phai_log(ma=None):
     return True, "từ chối file không phải .log, remote nguyên vẹn"
 
 
+def ca_09_khong_de_file_cu_gia_ban(ma=None):
+    """PHẢI CHẶN · hồi quy 27/11→02/12/2026: repo local đi SAU remote, ghi log xong thì
+    file remote vừa đổi (index.html) KHÔNG được nằm lại dạng "đã sửa" giả.
+
+    Sự cố thật: `reset --mixed FETCH_HEAD` dời HEAD nhưng để working tree cũ ⇒ index.html
+    hiện "đã sửa" ⇒ lượt quét 04:05 hôm sau bị `pull --rebase` chặn ⇒ FAIL ⇒ ghi log FAIL
+    lại reset ⇒ vòng xoáy, quét local chết liền 04 ngày. Kèm vế đối chứng: file A đang
+    sửa dở thật (sw.js) mà remote cũng đổi thì PHẢI giữ nguyên bản của A.
+    """
+    with tempfile.TemporaryDirectory() as t:
+        bare, A, B = _dung_san(t, ma)
+        (pathlib.Path(A) / "sw.js").write_text("SW GOC", encoding="utf-8")
+        _git(A, "add", "sw.js")
+        _git(A, "commit", "-q", "-m", "sw")
+        _git(A, "push", "-q", "origin", "HEAD:main")
+        _git(B, "pull", "-q", "origin", "main")
+        (pathlib.Path(B) / "index.html").write_text("BAN TIN MOI", encoding="utf-8")
+        (pathlib.Path(B) / "sw.js").write_text("SW CUA B", encoding="utf-8")
+        _git(B, "add", "index.html", "sw.js")
+        _git(B, "commit", "-q", "-m", "Cap nhat ban tin")
+        _git(B, "push", "-q", "origin", "HEAD:main")
+        (pathlib.Path(A) / "sw.js").write_text("SW A DANG SUA", encoding="utf-8")
+        _them_dong(A, "[21:38Z] FAIL local")
+        rc, out = _chay(A, "log: A")
+        if rc != 0:
+            return False, f"rc={rc}\n{out}"
+        st = _git(A, "status", "--porcelain").stdout
+        if "index.html" in st:
+            return False, f"index.html nằm lại dạng đã sửa giả:\n{st}"
+        con = (pathlib.Path(A) / "index.html").read_text(encoding="utf-8")
+        if con != "BAN TIN MOI":
+            return False, f"index.html không theo bản remote: {con!r}"
+        sw = (pathlib.Path(A) / "sw.js").read_text(encoding="utf-8")
+        if sw != "SW A DANG SUA":
+            return False, f"đè mất việc dở của A ở sw.js: {sw!r}"
+    return True, "file cũ theo remote, việc dở còn nguyên"
+
+
 CAC_CA = [
     ("[01] CA CHÍNH · hai phiên ghi cùng log → giữ đủ cả hai dòng", ca_01_giu_du_hai_dong),
     ("[02] PHẢI CHẶN · chạy lại không nhân đôi dòng", ca_02_khong_nhan_doi),
@@ -241,6 +282,7 @@ CAC_CA = [
     ("[06] PHẢI KÊU · thiếu file log → mã ≠ 0 + ::error::", ca_06_thieu_file_phai_keu),
     ("[07] ĐỐI CHỨNG · index.html không bị đè", ca_07_khong_de_index_html),
     ("[08] PHẢI CHẶN · file không phải .log (state.json) bị từ chối", ca_08_tu_choi_file_khong_phai_log),
+    ("[09] PHẢI CHẶN · repo đi sau remote không để lại file đã-sửa giả", ca_09_khong_de_file_cu_gia_ban),
 ]
 
 
@@ -282,6 +324,19 @@ BAN_HONG = [
      ["[08] PHẢI CHẶN · file không phải .log (state.json) bị từ chối"]),
 ]
 
+# Bản hỏng của .github/scripts/ghi_so_push.py (hàm dùng chung mà script gọi vào).
+BAN_HONG_GSP = [
+    ("bỏ bước kéo file cũ theo remote sau reset --mixed (sự cố 27/11)",
+     "            _dong_bo_file_cu(cu, rel)",
+     "            pass",
+     ["[09] PHẢI CHẶN · repo đi sau remote không để lại file đã-sửa giả"]),
+
+    ("kéo theo remote CẢ file đang sửa dở (thành --hard trá hình)",
+     "                continue                       # đang sửa dở → không đụng",
+     "                pass",
+     ["[09] PHẢI CHẶN · repo đi sau remote không để lại file đã-sửa giả"]),
+]
+
 
 def tu_kiem():
     goc = SCRIPT_THAT.read_text(encoding="utf-8")
@@ -292,15 +347,26 @@ def tu_kiem():
         return 1
 
     print("\nBản HỎNG (mỗi bản gỡ đúng một lớp vá):")
+    global _MA_GSP
+    goc_gsp = GSP_THAT.read_text(encoding="utf-8")
     hong = 0
-    for ten, tim, thay, phai_do in BAN_HONG:
-        if goc.count(tim) != 1:
-            print(f"  ✗ {ten} — chuỗi neo khớp {goc.count(tim)} chỗ (phải đúng 1)")
+    tat_ca = [(x, "log") for x in BAN_HONG] + [(x, "gsp") for x in BAN_HONG_GSP]
+    for (ten, tim, thay, phai_do), dich in tat_ca:
+        nguon = goc if dich == "log" else goc_gsp
+        if nguon.count(tim) != 1:
+            print(f"  ✗ {ten} — chuỗi neo khớp {nguon.count(tim)} chỗ (phải đúng 1)")
             hong += 1
             continue
-        ma = goc.replace(tim, thay)
+        ma = nguon.replace(tim, thay)
         sha = hashlib.sha1(ma.encode("utf-8")).hexdigest()[:8]
-        do = chay(ma, im=True)
+        try:
+            if dich == "gsp":
+                _MA_GSP = ma
+                do = chay(None, im=True)
+            else:
+                do = chay(ma, im=True)
+        finally:
+            _MA_GSP = None
         if len(do) == len(CAC_CA):
             print(f"  ✗ {ten} [{sha}] — MỌI ca đều đỏ: phép thay phá hỏng nền")
             hong += 1
@@ -312,9 +378,9 @@ def tu_kiem():
         else:
             print(f"  ✓ {ten} [{sha}] — bắt được ({len(do)} ca đỏ)")
     if hong:
-        print(f"\n✗ TỰ KIỂM TRƯỢT: {hong}/{len(BAN_HONG)} bản hỏng không bị bắt")
+        print(f"\n✗ TỰ KIỂM TRƯỢT: {hong}/{len(tat_ca)} bản hỏng không bị bắt")
         return 1
-    print(f"\n✅ TỰ KIỂM ĐẠT: {len(BAN_HONG)}/{len(BAN_HONG)} bản hỏng đều bị bắt")
+    print(f"\n✅ TỰ KIỂM ĐẠT: {len(tat_ca)}/{len(tat_ca)} bản hỏng đều bị bắt")
     return 0
 
 

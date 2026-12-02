@@ -111,6 +111,44 @@ def _append_dong(dong):
     p.write_text(json.dumps(d, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
+def _blob_cua(rev, f):
+    r = _git("rev-parse", "-q", "--verify", f"{rev}:{f}")
+    return r.stdout.strip() if r.returncode == 0 else ""
+
+
+def _dong_bo_file_cu(cu, rel):
+    """Sau `reset --mixed FETCH_HEAD`: đưa file CHƯA AI SỬA về bản remote.
+
+    VÌ SAO (sự cố 27/11 → 02/12/2026, repo local trên Mac): `reset --mixed` dời HEAD lên
+    đỉnh remote nhưng để nguyên working tree. Trên CI thì vô hại (máy mới mỗi lượt), còn
+    trên Mac mỗi lần HEAD local đi sau remote thì MỌI file remote vừa đổi (index.html,
+    data/analyses.json…) hiện thành "đã sửa" dù không ai sửa. Lượt quét 04:05 hôm sau
+    thấy index.html "bẩn" ⇒ `pull --rebase` bị chặn ⇒ FAIL ⇒ ghi log FAIL lại đi qua đây
+    ⇒ lại reset ⇒ vòng xoáy: quét local chết liên tục từ 27/11, đo bằng reflog.
+
+    Luật phân biệt: file mà working tree Y HỆT bản ở HEAD CŨ (hoặc vắng mặt ở cả hai) là
+    file chưa ai đụng ⇒ lấy bản FETCH_HEAD. Khác bản HEAD cũ = việc dở của ai đó ⇒ KHÔNG
+    đụng (giữ đúng lý do chọn --mixed thay vì --hard).
+    """
+    r = _git("diff", "--name-only", "-z", "--no-renames", cu, "FETCH_HEAD")
+    for f in filter(None, r.stdout.split("\0")):
+        if f == rel:
+            continue
+        p = ROOT / f
+        blob_cu = _blob_cua(cu, f)
+        if blob_cu:
+            if not p.is_file():
+                continue                       # ai đó xoá/đổi thành thư mục → không đụng
+            if _git("hash-object", "--", f).stdout.strip() != blob_cu:
+                continue                       # đang sửa dở → không đụng
+        elif p.exists():
+            continue                           # file mới chưa track của ai đó → không đụng
+        if _blob_cua("FETCH_HEAD", f):
+            _git("checkout", "-q", "FETCH_HEAD", "--", f)
+        else:
+            p.unlink(missing_ok=True)
+
+
 def day_len_remote(rel, hop_nhat, tin_nhan, vong=VONG_MAC_DINH, ngu=time.sleep,
                    nhan="so da gui",
                    hau_qua="So TRONG se lam canary keu oan va lam phien du phong quet "
@@ -125,8 +163,12 @@ def day_len_remote(rel, hop_nhat, tin_nhan, vong=VONG_MAC_DINH, ngu=time.sleep,
     """
     for i in range(1, vong + 1):
         # (1) HEAD về đỉnh remote, GIỮ working tree (xem docstring: vì sao không --hard)
+        cu = _git("rev-parse", "-q", "--verify", "HEAD").stdout.strip()
         _git("fetch", "-q", "origin", "main", kiem=True)
         _git("reset", "-q", "--mixed", "FETCH_HEAD", kiem=True)
+        # (1b) file chỉ CŨ vì HEAD vừa nhảy (không ai sửa) → kéo theo bản remote
+        if cu:
+            _dong_bo_file_cu(cu, rel)
         # (2) riêng file đó lấy bản remote mới nhất — chỗ giữ phần của phiên kia
         if _git("checkout", "-q", "FETCH_HEAD", "--", rel).returncode != 0:
             # file chưa từng có trên remote: bỏ bản trong working tree để khỏi nhân dòng
