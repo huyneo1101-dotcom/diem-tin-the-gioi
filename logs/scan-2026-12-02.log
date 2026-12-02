@@ -1,1 +1,2 @@
 [01:31Z] START (CI) - phien sang som
+[08:32+07] FAIL web-scan (local sang som): pull --rebase bi chan boi file tracked bi sua do (index.html, data/analyses.json, .github/workflows/_thu-hong-93156-ca15160a-claude-web-scan.yml xoa do); remote hon 23 commit. Khong stash, khong commit ho. Da state.py fail.
