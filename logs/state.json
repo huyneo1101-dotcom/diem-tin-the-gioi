@@ -20,13 +20,13 @@
     "heartbeat": "2026-12-03T04:06:46+07:00"
   },
   "event-scan": {
-    "lastRunAt": "2026-12-02T23:29:48+07:00",
-    "lastSlot": "toi",
-    "lastStatus": "SKIP",
-    "note": "CI mocc tre bat thuong (xem ghi chu web-scan cung phien). event-scan cho ngay 02/12 DA XONG THAT tu 09:09 VN sang nay (lastSuccess.sang=2026-12-02, DONE: +1 tap tran, +1 dip event, +4 bai think-tank). Claim o nay tra exit 0 duoi nhan 'CHAY BU (chieu/toi)' vi slot suy tu gio tuong (23:26 VN) chu khong phai vi thieu viec thuc. Chay lai se la lam trung viec da xong, khong lam de tranh trung.",
+    "lastRunAt": "2026-12-03T04:09:44+07:00",
+    "lastSlot": "sang",
+    "lastStatus": "DONE",
+    "note": "0 su kien/tap tran; +6 bai think-tank (ASPI x2, Lowy x2, CIMSEC, RUSI), 7 khai niem",
     "lastSuccess": {
       "toi": "2026-07-24",
-      "sang": "2026-12-02"
+      "sang": "2026-12-03"
     }
   }
 }
