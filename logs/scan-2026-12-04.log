@@ -4,3 +4,5 @@
 [21:21Z] 5 agent goc (A/B/C/D/BM) + 1 agent bo sung da xong. Nap +22 tin: 9 usNews, 11 worldNews, 2 exerciseUpdates (Lapland Steel 26, Golden Dragon 2026). Hut san: Doi ngoai My 2/5, Noi bo My tong 9/12, Australia 4/5, Bien Dong 3/5 - ghi logs/scan-gaps.json + logs/loai-tin.md. Commit 1339122b da push.
 [21:21Z] event-scan: claim tra exit 10 (DA XONG boi phien local 04:06-04:09) - khong lam lai, dung Buoc 6.
 [21:21Z] DONE web-scan (CI, phien sang som)
+[21:22Z] SKIP web-scan (CI moc moi) - claim exit 10, da xong luc 04:20:54. Kiem so_da_gui --xem: co dong 2026-12-04T04:22:05+07:00 [sang] 20 tin - ban tin da toi tay thuc, SKIP em dung luat. event-scan cung da DONE luc 04:09:59. Nhay sang Buoc 6, claim event-scan.
+[21:22Z] SKIP event-scan (CI moc moi) - claim exit 10, da xong luc 04:09:59. Ket thuc phien em, khong lam gi them.
