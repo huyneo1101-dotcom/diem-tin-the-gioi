@@ -85,7 +85,8 @@ sửa cron thì chạy `--sinh` rồi soi lại mọi chỗ chép.
 
 **01 phiên mỗi ngày, 5 chủ đề.** Mốc chính chạy trên GitHub Actions `claude-web-scan.yml`
 (03:47/04:47 giờ VN) — máy Mac tắt vẫn ra bản tin; LaunchAgent local `com.huy.routine-diemtin-sang`
-là dự phòng. CI đã xong hoặc đang chạy thì local SKIP êm qua khoá `state.py`.
+là dự phòng. CI đã xong hoặc đang chạy thì local SKIP êm qua khoá `state.py`. Mac tắt thì
+đồng hồ Cloudflare `cloudflare/kich-quet/` (từ 03/12/2026) bấm CI đúng giờ 03:46·04:01·04:16·04:41.
 
 ⏰ **Hạn chót tới tay 04:45** (`scripts/state.py::HAN_CHOT`): sát hạn mà chưa xong thì chốt lô đang
 có, commit ngay, phần thiếu ghi `logs/scan-gaps.json`. Đổi lịch thì đổi mốc kích, đừng đổi hạn.

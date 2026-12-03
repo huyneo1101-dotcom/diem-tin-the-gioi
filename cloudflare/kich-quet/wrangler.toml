@@ -1,0 +1,13 @@
+name = "diemtin-kich-quet"
+main = "src/index.js"
+compatibility_date = "2026-08-01"
+
+# Giờ UTC (VN = UTC+7): 03:46 · 04:01 · 04:16 · 04:41 giờ VN. Phải khớp `LICH` trong src/index.js.
+[triggers]
+crons = ["46 20 * * *", "1 21 * * *", "16 21 * * *", "41 21 * * *"]
+
+[observability]
+enabled = true
+
+# Secret duy nhất: GITHUB_TOKEN (chìa GitHub chỉ có quyền Actions trên kho Điểm Tin).
+# Nạp bằng: python3 /Users/Huy/Claude/diem-tin-the-gioi/cloudflare/kich-quet/cam-chia.py
