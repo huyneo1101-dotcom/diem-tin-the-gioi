@@ -20,13 +20,14 @@
     "heartbeat": "2026-12-04T04:00:47+07:00"
   },
   "event-scan": {
-    "lastRunAt": "2026-12-03T04:09:44+07:00",
+    "lastRunAt": "2026-12-04T04:05:40+07:00",
     "lastSlot": "sang",
-    "lastStatus": "DONE",
-    "note": "0 su kien/tap tran; +6 bai think-tank (ASPI x2, Lowy x2, CIMSEC, RUSI), 7 khai niem",
+    "lastStatus": "RUNNING",
+    "note": "dang quet",
     "lastSuccess": {
       "toi": "2026-07-24",
       "sang": "2026-12-03"
-    }
+    },
+    "heartbeat": "2026-12-04T04:05:40+07:00"
   }
 }
