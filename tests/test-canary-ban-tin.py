@@ -162,13 +162,13 @@ def ca(ten):
 @ca('1. Ca TỐI: sổ TRỐNG mà phiên quét DONE → PHẢI KÊU, chỉ đúng khâu GỬI')
 def _():
     ma, out = chay("toi", so={"lan_gui": []}, state=state())
-    return keu(out) and "khâu GỬI" in out, out
+    return keu(out) and "khâu gửi đi bị kẹt" in out, out
 
 
 @ca('2. Ca TỐI: sổ TRỐNG và phiên quét CHƯA xong → PHẢI KÊU, chỉ đúng khâu QUÉT')
 def _():
     ma, out = chay("toi", so={"lan_gui": []}, state=state(status="RUNNING"))
-    return keu(out) and "khâu QUÉT" in out, out
+    return keu(out) and "Phiên quét chưa chạy xong" in out, out
 
 
 @ca('3. Ca TỐI: sổ CÓ bản tin tối hôm nay → phải IM (chống kêu oan)')
@@ -199,7 +199,7 @@ def _():
     # kêu thứ hai (SAI GIỜ, từ 23/09 chỉ còn là log), và nếu ca này nhận bừa tiếng nào cũng được thì bản hỏng "sổ nào
     # cũng tính là đã gửi" lọt lưới — tự kiểm đã bắt đúng chỗ đó.
     ma, out = chay("toi", so=so_gui("sang", "2026-07-29T05:20:00+07:00"), state=state())
-    return keu(out) and "CHƯA có" in out, out
+    return keu(out) and "chưa tới" in out, out
 
 
 @ca('6b. Bản tin SÁNG gửi lúc 01:25 → KHÔNG nhắn Telegram, nhưng PHẢI ghi log SAI GIỜ')
@@ -292,8 +292,64 @@ def _():
     return im(out) and ma == 0, out
 
 
+def tin_gui_di(out):
+    """Phần chữ thật sự gửi Telegram (sau vạch DRY_RUN), bỏ dòng log `[canary]`."""
+    if "--- DRY_RUN, không gửi ---" not in out:
+        return ""
+    sau = out.split("--- DRY_RUN, không gửi ---", 1)[1]
+    return "\n".join(d for d in sau.splitlines()
+                     if not d.startswith(("[canary]", "::warning::")))
+
+
+@ca('11. Huy chê 03/12: tin gửi đi KHÔNG được mang chữ kỹ thuật (lastRun, SKIP, CI, lệnh gõ tay…)')
+def _():
+    M = _nap()
+    tin = []
+    for c, st in (("sang", state("sang", status="SKIP")), ("sang", state("sang")),
+                  ("sukien", state("sukien", status="SKIP"))):
+        _, out = chay(c, so={"lan_gui": []}, state=st)
+        tin.append(tin_gui_di(out))
+    gop = "\n".join(tin)
+    lot = [t for t in M.TU_KY_THUAT_CAM if t in gop]
+    du = all(t.strip() for t in tin) and "bảo Claude" in gop and "Lần chạy gần nhất" in gop
+    return du and not lot, f"chữ kỹ thuật lọt: {lot}\n{gop}"
+
+
+@ca('12. HỒI QUY 03/12: canary SÁNG bị GitHub đẩy trễ, chạy 01:12; bản tin hôm trước đã gửi → phải IM')
+def _():
+    # Tắt lớp mục câm: ca này canh NGÀY canary đang hỏi, mục câm có bộ riêng.
+    os.environ["CANARY_BO_SOI_MUC"] = "1"
+    try:
+        ma, out = chay("sang", so=so_gui("sang", "2026-12-02T09:10:13+07:00"),
+                       state=state("sang", ngay="2026-12-02"), luc="2026-12-03 01:12")
+    finally:
+        os.environ.pop("CANARY_BO_SOI_MUC", None)
+    return im(out) and ma == 0 and "2026-12-02" in out, out
+
+
+@ca('13. Cùng mốc 01:12 nhưng bản tin HÔM TRƯỚC cũng chưa gửi → PHẢI KÊU, nói đúng ngày hôm trước')
+def _():
+    ma, out = chay("sang", so=so_gui("sang", "2026-12-01T04:30:00+07:00"),
+                   state=state("sang", ngay="2026-12-01", status="SKIP"), luc="2026-12-03 01:12")
+    return keu(out) and "02/12" in tin_gui_di(out), out
+
+
+@ca('14. HỒI QUY 03/12: canary SỰ KIỆN chạy trễ lúc 03:26, phiên hôm trước đã xong → phải IM')
+def _():
+    ma, out = chay("sukien", so={"lan_gui": []},
+                   state=state("sukien", ngay="2026-12-02"), luc="2026-12-03 03:26")
+    return im(out) and ma == 0, out
+
+
 # ═══════════════════════════ tự kiểm: bản hỏng ═══════════════════════════
 BAN_HONG = [
+    ("bỏ phép lùi ngày khi canary chạy trễ qua nửa đêm (tái sinh tin báo oan 03/12)",
+     ('    if ca in ("sang", "sukien") and bay_gio.hour < GIO_SOM_NHAT_CA_SANG:', '    if False:'),
+     ["12", "13", "14"]),
+    ("đưa lại trạng thái máy thô vào tin gửi Huy (tái sinh lời chê 03/12)",
+     ('    return xong, mo_ta_lan_chay(p.get("lastRunAt"), p.get("lastStatus"))',
+      '    return xong, f"lastRun {p.get(\'lastRunAt\')} · {p.get(\'lastStatus\')}"'),
+     ["11"]),
     ("bỏ phép quy đổi NGÀY CỦA CA (tái sinh bug kêu oan 28/07)",
      ('    if ca == "toi" and luc.hour < 12:', '    if False:'),
      ["4"]),

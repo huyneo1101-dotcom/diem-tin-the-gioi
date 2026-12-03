@@ -114,6 +114,26 @@ def ngay_cua_ca(ca: str, luc: datetime.datetime) -> str:
     return luc.strftime("%Y-%m-%d")
 
 
+# Canary ca sáng/sự kiện đặt lịch 06:15 và 07:00. Chạy TRƯỚC mốc này nghĩa là GitHub đã đẩy
+# lượt của HÔM QUA trễ qua nửa đêm, không phải lượt của hôm nay chạy sớm.
+GIO_SOM_NHAT_CA_SANG = 6
+
+
+def ngay_dang_hoi(ca: str, bay_gio: datetime.datetime) -> str:
+    """Canary lúc này đang hỏi bản tin của NGÀY nào.
+
+    VẤP THẬT 03/12/2026: GitHub đẩy hai lượt canary (06:15 và 07:00 ngày 02/12) trễ gần 19
+    tiếng, chạy lúc 01:12 và 03:26 ngày 03/12. Canary đi hỏi bản tin sáng 03/12, lúc đó còn
+    hơn 3 tiếng mới tới giờ quét, nên nhắn Huy hai tin báo động oan; bản tin 02/12 đã gửi
+    09:10, bản 03/12 tới 04:41. Cùng họ lỗi 28/07 của ca tối, nhưng `ngay_cua_ca` KHÔNG sửa
+    được ở đây: hàm đó còn quy đổi ngày cho từng dòng sổ, mà bản tin sáng gửi 04:41 phải
+    thuộc đúng ngày của nó. Nên lùi ngày chỉ áp cho ĐỒNG HỒ của canary.
+    """
+    if ca in ("sang", "sukien") and bay_gio.hour < GIO_SOM_NHAT_CA_SANG:
+        return (bay_gio - datetime.timedelta(days=1)).strftime("%Y-%m-%d")
+    return ngay_cua_ca(ca, bay_gio)
+
+
 def ngay_ca_tu_iso(ca: str, luc: str) -> str:
     """`ngay_cua_ca` cho một mốc ISO đọc từ sổ. Hỏng/thiếu giờ thì lùi về so ngày thô."""
     try:
@@ -213,9 +233,27 @@ def trang_thai_quet(pipeline: str, o: str, ngay: str) -> tuple[bool, str]:
         return False, "không đọc được logs/state.json"
     p = st[pipeline]
     xong = (p.get("lastSuccess") or {}).get(o) == ngay
-    mota = (f"lastRun {p.get('lastRunAt', '?')} · {p.get('lastStatus', '?')}"
-            f" · {(p.get('note') or '')[:160]}")
-    return xong, mota
+    # Chi tiết máy (mã trạng thái, ghi chú thô) chỉ vào LOG; tin nhắn đi bằng lời thường.
+    print(f"[canary] {pipeline}: lastRun {p.get('lastRunAt', '?')} · {p.get('lastStatus', '?')}"
+          f" · {(p.get('note') or '')[:300]}")
+    return xong, mo_ta_lan_chay(p.get("lastRunAt"), p.get("lastStatus"))
+
+
+# Tin cảnh báo đọc trên điện thoại, người nhận không rành kỹ thuật (Huy chê 03/12/2026).
+TRANG_THAI_DE_HIEU = {"DONE": "đã chạy xong", "SKIP": "máy tự bỏ qua, không quét",
+                      "RUNNING": "chạy dở rồi dừng giữa chừng", "FAIL": "bị lỗi giữa chừng"}
+# Cấm xuất hiện trong mọi tin canary gửi đi — bộ test đọc thẳng danh sách này.
+TU_KY_THUAT_CAM = ("lastRun", "lastSuccess", "SKIP", "RUNNING", "DONE", "CI ", "local ",
+                   "gh workflow", "KHUNG_GIO", "pipeline", "Pipeline", "cron", ".yml", "state.json")
+
+
+def mo_ta_lan_chay(luc, status) -> str:
+    trang_thai = TRANG_THAI_DE_HIEU.get(str(status or ""), "chưa rõ kết quả")
+    try:
+        t = datetime.datetime.fromisoformat(str(luc)).astimezone(VN)
+        return f"Lần chạy gần nhất: {t:%H:%M} ngày {t:%d/%m}, {trang_thai}."
+    except (TypeError, ValueError):
+        return "Không đọc được lần chạy gần nhất."
 
 
 def gui(text: str) -> int:
@@ -446,13 +484,13 @@ def main() -> int:
     print(f"[canary] web: {mota_web}")
     if not khop_web:
         print(f"::warning::canary web: {mota_web}")
-        loi_web = gui(f"⚠️ {bay_gio.strftime('%H:%M')} — TRANG WEB chưa dựng lại bản mới.\n\n"
-                      f"{mota_web}\n\nBản tin có thể đã nạp và gửi email đủ, nhưng người mở "
-                      f"trang vẫn thấy bản cũ.\n\nDựng lại: gh workflow run pages.yml")
+        loi_web = gui(f"⚠️ {bay_gio.strftime('%H:%M')}, trang web Điểm Tin vẫn hiện bản cũ.\n\n"
+                      f"Bản tin có thể đã gửi đủ qua email, nhưng ai mở trang web vẫn thấy bản "
+                      f"trước.\n\nCần sửa thì bảo Claude: “dựng lại trang Điểm Tin”.")
     # NGÀY CỦA CA, không phải ngày đồng hồ — xem `ngay_cua_ca`. Tin nhắn cũng hiện ngày này
     # chứ không hiện ngày hôm nay: canary chạy 00:23 mà báo "28/07 chưa có bản tin tối" thì
     # đọc vào tưởng đang nói về tối nay, trong khi nó đang nói về tối HÔM QUA.
-    ngay = ngay_cua_ca(args.ca, bay_gio)
+    ngay = ngay_dang_hoi(args.ca, bay_gio)
     ngay_vn = datetime.datetime.strptime(ngay, "%Y-%m-%d").strftime("%d/%m")
     gio_vn = bay_gio.strftime("%H:%M")
 
@@ -462,11 +500,10 @@ def main() -> int:
         if xong:
             print(f"[canary] {nhan} {ngay}: phiên event-scan DONE — im lặng.")
             return loi_web
-        text = (f"⚠️ {gio_vn} {ngay_vn} — phiên SỰ KIỆN & TẬP TRẬN chưa chạy xong.\n\n"
-                f"Pipeline này gộp vào phiên sáng sớm từ 28/07/2026 — cả 4 mốc của phiên đó "
-                f"(CI 04:00 · local 04:30 · CI 05:00 · local 05:30) đều không hoàn tất.\n"
-                f"{mota}\n\n"
-                f"Chạy tay: gh workflow run claude-web-scan.yml")
+        text = (f"⚠️ {gio_vn}, mục SỰ KIỆN & TẬP TRẬN ngày {ngay_vn} chưa được cập nhật.\n\n"
+                f"Phần quét sự kiện chạy chung với bản tin sáng nhưng chưa chạy xong. {mota}\n\n"
+                f"Máy đã thử hết các lượt trong buổi sáng, không tự chạy lại nữa. Cần cập nhật "
+                f"thì bảo Claude: “quét Điểm Tin”.")
         print(f"::warning::canary {args.ca}: {mota}")
         return gui(text) + loi_web
 
@@ -502,24 +539,22 @@ def main() -> int:
             return loi_web
         # ⛔ Huy chốt 14/11/2026: bỏ chữ «MỤC HỤT» và bỏ đoạn đuôi «Sàn Huy chốt… · Soi:
         # python3 …» — lời nhắn chỉ nói chỗ nào cần xem, không kể luật hay lệnh sửa.
-        return gui(f"⚠️ {gio_vn} {ngay_vn} — {nhan} {DA_GUI_CAN_XEM}.\n\n"
+        return gui(f"⚠️ {gio_vn}, {nhan} ngày {ngay_vn} {DA_GUI_CAN_XEM}.\n\n"
                    + "\n\n".join(canh)) + loi_web
 
     xong, mota = trang_thai_quet(pipeline, o, ngay)
     if xong:
-        khau = ("Phiên quét XONG nhưng bản tin không đi — hỏng ở khâu GỬI "
-                "(notify-email.yml), hoặc phiên quét 0 tin nên không có commit nào kích nó.")
+        khau = "Tin đã quét xong nhưng khâu gửi đi bị kẹt."
+        viec = "Cần bản tin thì bảo Claude: “gửi lại Điểm Tin sáng nay”."
     else:
-        khau = "Phiên quét CHƯA xong — hỏng ở khâu QUÉT."
+        khau = "Phiên quét chưa chạy xong nên chưa có gì để gửi."
+        viec = "Cần bản tin thì bảo Claude: “quét Điểm Tin”."
 
     # Trình tự lớp thật nằm ở docs/LICH.md — chép số ra đây là thứ đã mục một lần rồi
     # (xem đầu docs/LICH.md). Ca `toi` không còn mốc nào: phiên tối bỏ hẳn 18/09/2026.
-    moc = ("(ca tối đã bỏ 18/09/2026 — không còn mốc nào)" if args.ca == "toi"
-           else "local 04:00 · local 04:05 · CI 03:47/04:47 · local 04:35/04:40")
-    text = (f"⚠️ {gio_vn} {ngay_vn} — CHƯA có {nhan}.\n\n"
-            f"{khau}\nMọi mốc đã qua: {moc}\n\n"
-            f"{mota}\n\n"
-            f"Chạy tay: gh workflow run claude-web-scan.yml")
+    text = (f"⚠️ {gio_vn}, {nhan} ngày {ngay_vn} chưa tới.\n\n"
+            f"{khau} {mota}\n\n"
+            f"Máy đã thử hết các lượt trong buổi sáng, không tự chạy lại nữa. {viec}")
     print(f"::warning::canary {args.ca}: {khau} | {mota}")
     return gui(text) + loi_web
 
