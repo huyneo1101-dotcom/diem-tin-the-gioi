@@ -113,6 +113,15 @@ cá nhân là tách nó khỏi cả dòng chảy đó.
 `.github/scripts/canary.py` + `.github/workflows/canary.yml`. Ngày bình thường nó **im lặng**;
 chỉ nhắn Telegram khi bản tin đã hụt.
 
+⛔ **LỜI CẢNH BÁO PHẢI ĐỌC HIỂU ĐƯỢC KHI KHÔNG BIẾT KỸ THUẬT** (Huy chê 03/12/2026, ảnh chụp hai
+tin 01:12 và 03:26: *"Đừng viết từ ngữ kỹ thuật khó hiểu"*). Huy đọc trên điện thoại, không rành
+IT. Cấm đưa vào tin: `lastRun`, `SKIP`, `CI`, `local`, `cron`, `schedule event`, `KHUNG_GIO`,
+`pipeline`, `lastSuccess`, ghi chú tiếng Việt không dấu chép thô từ máy, câu bị cắt cụt giữa
+chừng, và lệnh `gh workflow run …` (Huy không gõ lệnh). Tin chỉ trả lời 03 điều bằng lời thường:
+(i) bản tin nào chưa tới · (ii) đã tự xử lý chưa, hay sẽ tự chạy lại lúc mấy giờ · (iii) Huy có
+phải làm gì không. **Cơ chế gây vấp:** tin canary soạn cho người vận hành nên đổ nguyên trạng
+thái máy vào; người nhận thật lại là Huy. Chi tiết kỹ thuật để trong nhật ký, không gửi đi.
+
 **Lỗ nó bịt:** mọi cảnh báo khác của repo đều do CHÍNH routine phát ra, nên chúng đòi routine
 phải CHẠY mới báo được. Kiểu hỏng nguy hiểm nhất lại là **không chạy phát nào** — máy Mac đóng
 nắp/caffeinate không giữ nổi · GitHub bỏ cron lúc tải cao (đã xảy ra sáng 27/07, chính vì thế
