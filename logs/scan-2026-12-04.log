@@ -1,2 +1,6 @@
 [20:44Z] START web-scan (CI, phien sang som)
 [21:05Z] SKIP web-scan (local 04:05) - claim exit 11, CI dang chay (nhip tim 5' truoc), nhuong CI
+[21:08Z] harvest.py: 388 ung vien (Noi bo My 134, Uc&BD 144, CNQS 86, Tap tran 24) + telegram_harvest 12 ung vien
+[21:21Z] 5 agent goc (A/B/C/D/BM) + 1 agent bo sung da xong. Nap +22 tin: 9 usNews, 11 worldNews, 2 exerciseUpdates (Lapland Steel 26, Golden Dragon 2026). Hut san: Doi ngoai My 2/5, Noi bo My tong 9/12, Australia 4/5, Bien Dong 3/5 - ghi logs/scan-gaps.json + logs/loai-tin.md. Commit 1339122b da push.
+[21:21Z] event-scan: claim tra exit 10 (DA XONG boi phien local 04:06-04:09) - khong lam lai, dung Buoc 6.
+[21:21Z] DONE web-scan (CI, phien sang som)
