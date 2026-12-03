@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "session": "sang",
   "topics": [
     {
@@ -8,15 +8,15 @@
       "target": "5-10",
       "min": 5,
       "thieu": true,
-      "reason": "2/5. Chỉ Rubio/NATO Brussels (CNBC) và UAE rút khỏi Quad hoà bình Sudan (Al Jazeera) qua được cổng. 4 ứng viên tầng 1 khác (Treasury 100 ngày trừng phạt Iran, USTR Section 301 Brazil, USTR thuế 14 nước, SEC proxy voting) đều bị cổng NGÀY ĐĂNG THẬT chặn vì trang .gov (ustr.gov/sec.gov/home.treasury.gov) không in metadata ngày đọc được, và phiên không kịp tìm dateProofUrl đối chứng trước khi đạt trần agent."
+      "reason": "2/5 — thiếu 3. Chỉ Treasury/FinCEN trừng phạt chi nhánh UAE của ngân hàng Pakistan (Al Jazeera) và Nhà Trắng gia hạn tình trạng khẩn cấp Magnitsky qua được cổng. 3 ứng viên của agent bổ sung (Ngoại trưởng Mỹ/Lebanon qua state.gov, cảnh báo doanh nghiệp Mỹ rủi ro tại TQ qua Reuters/CP24, Rubio cảnh báo lan rộng chiến sự Ukraine qua AP/PBS) đều có ngày sự kiện thật 01-02/12, ngoài khung 1 ngày của chủ đề Nội bộ Mỹ (chỉ nhận 03-04/12) — lỗi do prompt bổ sung mở khung quá rộng (02-04/12) trong khi chủ đề này không được hưởng khung nới 3 ngày của CNQS."
     },
     {
       "name": "Nội bộ Mỹ",
-      "count": 6,
-      "target": "5-10",
-      "min": 5,
-      "thieu": false,
-      "reason": ""
+      "count": 9,
+      "target": "12-18",
+      "min": 12,
+      "thieu": true,
+      "reason": "9/12 — thiếu 3. Cổng NGÀY ĐĂNG THẬT chặn 7 ứng viên hạng 1/hạng 2 hợp lệ về nội dung (Senate Banking Committee bỏ phiếu triệu tập Lutnick, Thượng viện thông qua Epstein Transparency Act II, Thượng viện thông qua sửa đổi BAAJA, Thune gộp NDAA/farm bill, Nhà Trắng gia hạn Magnitsky qua Federal Register/Justia, Lầu Năm Góc xác nhận TQ thử vũ khí không gian qua The Hill, Washington Post/Hegseth thay thế qua Times of Israel) vì trang nguồn (The Hill ×3, Benzinga, Federal Register/Justia, Times of Israel) không in metadata ngày đọc được — phiên không còn thời gian tìm dateProofUrl đối chứng trước hạn chót 04:45."
     },
     {
       "name": "Địa bàn › Anh",
@@ -32,24 +32,24 @@
       "target": "5-10 (riêng nhánh ≥5)",
       "min": 5,
       "thieu": true,
-      "reason": "4/5 — thiếu 1. Đã thử ABC News AU, SMH politics/federal + world, ASPI Strategist, Crikey, The Conversation AU, Defence Connect, Naval News; ứng viên mới tìm được ở agent bổ sung (luật quốc phòng Úc, Crikey) đăng thật 01/12 — ngoài khung nghiêm ngặt 02-03/12 của vòng bổ sung — hoặc trùng sự kiện đã nạp."
+      "reason": "4/5 — thiếu 1. Agent B tìm được 5 ứng viên Úc nhưng 1 (hội nghị UDT Australia tại Adelaide, qua Ocean News) bị cổng NGÀY ĐĂNG THẬT chặn hẳn: bài gốc đăng thật ngày 27/08/2026 (thông cáo cũ về việc tổ chức hội nghị), không phải tin trong khung ngày — Ocean News đăng lại/cache cũ."
     },
     {
       "name": "Địa bàn › Biển Đông",
-      "count": 2,
+      "count": 3,
       "target": "5-10 (riêng nhánh ≥5)",
       "min": 5,
       "thieu": true,
-      "reason": "2/5 — thiếu 3. Ứng viên tìm được (Marcos/CSCAP qua mb.com.ph, Malaysia-Anwar diplomacy, Philippines-Trung Quốc video dispute) đều bị cổng ngày thật/khung ngày chặn (trang không in metadata ngày đọc được, hoặc ngày sự kiện thật quá cũ). Nguồn Philippines/Việt Nam/Malaysia hợp đúng 2 ngày 02-03/12 mỏng ở lượt quét này."
+      "reason": "3/5 — thiếu 2. Agent B chỉ tìm được 1 ứng viên hợp lệ (Philippines/AFP số tàu TQ tháng 11); agent bổ sung thêm 2 ứng viên hợp lệ (TQ công bố Scarborough 'khoẻ mạnh' qua SCMP, Indonesia nhắc lại đề xuất khai thác chung qua ANTARA) nhưng 2 ứng viên khác (Bắc Kinh tiếp đoàn KMT Đài Loan, Mỹ yêu cầu TQ ngừng ép Đài Loan) có ngày sự kiện thật 01-02/12, ngoài khung 1 ngày của chủ đề này — cùng lỗi khung ngày quá rộng của prompt bổ sung nêu ở mục Đối ngoại Mỹ."
     },
     {
       "name": "KHCN-QS",
-      "count": 6,
+      "count": 9,
       "target": "6-10",
       "min": 5,
       "thieu": false,
       "reason": ""
     }
   ],
-  "note": "Đã dùng đủ trần 06 agent con/phiên (4 luồng gốc A·B·C·D + 1 bổ sung duy nhất), không giao vòng thứ hai cho Australia/Biển Đông/Đối ngoại Mỹ dù vẫn dưới sàn. Có một commit phụ (fe52c627, +3 tin) do agent bổ sung tự chạy add_news.py + commit/push trực tiếp thay vì chỉ trả JSON như prompt yêu cầu — đã kiểm tra nội dung hợp lệ, không trùng, giữ nguyên, tính vào tổng của các mục trên. Chi tiết tin bị loại: logs/loai-tin.md (mục 'phiên sáng sớm 03/12')."
+  "note": "Đã dùng đủ trần 06 agent con/phiên (5 luồng gốc A·B·C·D·BM + 1 bổ sung duy nhất), không giao vòng thứ hai cho Nội bộ Mỹ/Đối ngoại Mỹ/Australia/Biển Đông dù vẫn dưới sàn. Nguyên nhân chính của phần hụt: cổng NGÀY ĐĂNG THẬT chặn nhiều trang nguồn tiếng Anh không in metadata ngày đọc được (The Hill, Benzinga, Federal Register/Justia, Times of Israel, GovConWire, Ocean News) và khung ngày của prompt agent bổ sung mở rộng quá mức cho phép (02-04/12 trong khi chủ đề Nội bộ Mỹ/Biển Đông chỉ được 03-04/12) — 5 ứng viên nội dung tốt bị chặn oan vì lỗi khung ngày trong prompt, không phải vì thiếu nguồn. Chi tiết tin bị loại: logs/loai-tin.md (mục 'phiên sáng sớm 04/12')."
 }
