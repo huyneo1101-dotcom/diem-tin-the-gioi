@@ -20,14 +20,13 @@
     "heartbeat": "2026-12-04T04:08:21+07:00"
   },
   "event-scan": {
-    "lastRunAt": "2026-12-04T04:05:40+07:00",
+    "lastRunAt": "2026-12-04T04:09:59+07:00",
     "lastSlot": "sang",
-    "lastStatus": "RUNNING",
-    "note": "dang quet",
+    "lastStatus": "DONE",
+    "note": "1 tap tran moi (Semangat Bersatu 30), 5 bai think-tank, 0 su kien ngoai giao",
     "lastSuccess": {
       "toi": "2026-07-24",
-      "sang": "2026-12-03"
-    },
-    "heartbeat": "2026-12-04T04:06:16+07:00"
+      "sang": "2026-12-04"
+    }
   }
 }
