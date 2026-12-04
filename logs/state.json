@@ -9,13 +9,13 @@
     }
   },
   "web-scan": {
-    "lastRunAt": "2026-12-04T04:20:54+07:00",
+    "lastRunAt": "2026-12-05T04:53:40+07:00",
     "lastSlot": "sang",
     "lastStatus": "DONE",
-    "note": "22 tin: 9 usNews (Noi bo My 7 + CNQS 2 trong usNews array), 11 worldNews (Anh 5, Australia 4, Bien Dong 3 nhanh), 2 exerciseUpdates (Lapland Steel 26, Golden Dragon 2026). Hut san: Doi ngoai My 2/5, Noi bo My tong 9/12, Australia 4/5, Bien Dong 3/5 - da ghi scan-gaps.json.",
+    "note": "+26 tin: Noi bo My 11, Uc/Anh/Bien Dong 10, CNQS 5, tap tran 0",
     "lastSuccess": {
       "toi": "2026-09-12",
-      "sang": "2026-12-04"
+      "sang": "2026-12-05"
     }
   },
   "event-scan": {
