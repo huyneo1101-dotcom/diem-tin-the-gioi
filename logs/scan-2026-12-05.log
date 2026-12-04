@@ -2,3 +2,4 @@
 [21:41Z] SKIP web-scan (CI) - phat hien commit 29cf8dca "log: claim web-scan (local)" luc 04:35:27 VN (5 phut truoc), tuc phien local tren may Huy dang/vua giu khoa nay. state.py claim tra exit 0 (dua khoa: local chua push state.json) nhung da bo claim cuc bo, khong commit, de tranh quet chong. Nhay sang claim event-scan.
 [21:44Z] START event-scan (CI, gop vao sang som) - khong thay dau hieu phien local trung khoa nay
 [04:55 VN] local sang som DONE web-scan: +26 tin (Noi bo My 11, Uc/Anh/Bien Dong 10, CNQS 5, tap tran 0). Qua han chot 04:45 ~10 phut. Cat vong Bao Moi (5 ung vien chua nap). 3 muc con duoi san: Doi ngoai My 3/5, Noi bo My theo dem cong, Bien Dong 2/5 (xem scan-gaps.json). Jay Lam: khong co file. Chua kich duoc bot telegram (gh khong trong allowlist).
+[04:58 VN] local: claim event-scan tra RUN nhung CI run 47430834942 dang in_progress va da START event-scan luc 21:44Z -> local NHUONG, bo claim cuc bo (chua push), khong quet chong.
