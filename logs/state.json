@@ -20,13 +20,14 @@
     "heartbeat": "2026-12-06T04:04:35+07:00"
   },
   "event-scan": {
-    "lastRunAt": "2026-12-05T04:56:22+07:00",
+    "lastRunAt": "2026-12-06T04:05:37+07:00",
     "lastSlot": "sang",
-    "lastStatus": "DONE",
-    "note": "3 tap tran moi (Sama Sama 26, Orion-26, Cyber Coalition 2026), 5 bai think-tank (USSC, MP-IDSA x2, ORF, Egmont), khong co dip event moi, khong phai Chu nhat nen bo bao cao tuan",
+    "lastStatus": "RUNNING",
+    "note": "dang quet",
     "lastSuccess": {
       "toi": "2026-07-24",
       "sang": "2026-12-05"
-    }
+    },
+    "heartbeat": "2026-12-06T04:05:37+07:00"
   }
 }
