@@ -20,14 +20,13 @@
     "heartbeat": "2026-12-06T04:04:35+07:00"
   },
   "event-scan": {
-    "lastRunAt": "2026-12-06T04:05:37+07:00",
+    "lastRunAt": "2026-12-06T04:13:47+07:00",
     "lastSlot": "sang",
-    "lastStatus": "RUNNING",
-    "note": "dang quet",
+    "lastStatus": "DONE",
+    "note": "0 su kien/tap tran moi (dò 8 ứng viên đều nhiễu hoặc ngoài 48h), +6 bai think-tank, 10 khai niem",
     "lastSuccess": {
       "toi": "2026-07-24",
-      "sang": "2026-12-05"
-    },
-    "heartbeat": "2026-12-06T04:08:31+07:00"
+      "sang": "2026-12-06"
+    }
   }
 }
