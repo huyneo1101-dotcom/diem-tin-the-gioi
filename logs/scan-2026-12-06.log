@@ -11,3 +11,4 @@
 [21:52Z] vá lỗi la_tin_mali gan nham 2 tin Anh (cum "chau Phi") - sua truc tiep index.html, kiem_trang_chay.py OK
 [21:55Z] tin_jaylam --liet-ke: khong co file trong hang cho. gh workflow run telegram-bot.yml bi chan (requires approval) - khong kich duoc bot, ghi nhan fail-open
 [21:58Z] ghi logs/scan-gaps.json + logs/loai-tin.md: con thieu san Noi bo My(4/12-18) Doi ngoai My(2/5) Australia(2/3) Bien Dong(4/5) - da CHOT, khong giao vong agent thu hai
+[21:45Z] BUOC 6: state.py claim event-scan -> exit 10, da xong boi phien khac luc 04:13:47 VN. SKIP, khong lam lai.
