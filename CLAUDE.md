@@ -91,6 +91,13 @@ là dự phòng. CI đã xong hoặc đang chạy thì local SKIP êm qua khoá 
 ⏰ **Hạn chót tới tay 04:45** (`scripts/state.py::HAN_CHOT`): sát hạn mà chưa xong thì chốt lô đang
 có, commit ngay, phần thiếu ghi `logs/scan-gaps.json`. Đổi lịch thì đổi mốc kích, đừng đổi hạn.
 
+🔎 **Lượt quét CI đỏ: đọc annotation trước, cấm `tail` log.** `gh run view <id> --log` dán nhãn
+`UNKNOWN STEP` cho mọi dòng nên `tail`/`--log-failed` chỉ ra bước dọn dẹp. Đường đúng: `gh run view
+<id>` (annotation nằm đầu) hoặc `gh run view <id> --log | grep -E 'hit your|##\[error\]'`. Vấp 05/12/2026:
+cả 03 lượt 04:00-04:16 chết vì **khung 5 giờ của tài khoản đã cạn** (04 phiên Opus dàn ý tự động đốt
+23:41-00:38), không phải lỗi mạng; từ 06/12 bước quét in `::error title=HẾT HẠN MỨC CLAUDE` và bỏ
+vòng thử lại 60 giây. Gặp nhãn đó thì đi tìm phiên nào mở khung trùm lên 04:00 (luật mục 27).
+
 | # | Chủ đề | Nạp vào | Khung ngày |
 |---|---|---|---|
 | 1 | **Nội bộ Mỹ** — hạng 1: **toàn bộ điều trần + toàn bộ kết quả bỏ phiếu**; hạng 2 (ngang hàng nhau, chỉ lấy khi hạng 1 đã cạn): sáng kiến và chiến lược chính quyền trên kênh chính thống của các bộ · biểu tình · kinh tế Mỹ và động thái bộ sậu · bầu cử | `usNews`, cat `Chính trị` (nhóm kinh tế có thể là `Kinh tế`) | hôm nay + hôm qua |
