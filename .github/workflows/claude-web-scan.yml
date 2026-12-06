@@ -144,8 +144,34 @@ jobs:
           # ~/.claude/settings.json của máy nên trước đó lấy model mặc định của gói; quét theo
           # playbook là việc theo khuôn (mục 23). Khâu cần Opus (nhận định tuần) đã tự khai
           # model "opus" ở agent con trong $PROMPT_FILE nên không bị ảnh hưởng.
-          claude -p "$(cat $PROMPT_FILE)" --model sonnet --allowedTools "$TOOLS" --max-turns 700 \
-            || { echo "claude -p lỗi (mạng/server?) — retry sau 60s"; sleep 60; claude -p "$(cat $PROMPT_FILE)" --model sonnet --allowedTools "$TOOLS" --max-turns 700; }
+          # 🔎 HẾT HẠN MỨC PHẢI HIỆN Ở ĐẦU TRANG LƯỢT CHẠY (vá 06/12/2026). Sáng 05/12 cả 03 lượt
+          # 04:00-04:16 VN chết vì khung 5 giờ của tài khoản đã cạn (04 phiên Opus dàn ý tự động
+          # QD-391 đốt 23:41-00:38), câu báo "You've hit your session limit · resets 9:20pm (UTC)"
+          # nằm chìm giữa 290 dòng log, `gh run view --log` dán nhãn "UNKNOWN STEP" nên tail log chỉ
+          # thấy bước dọn dẹp, và vòng thử lại 60 giây vô ích vì hạn mức không hồi trong 60 giây.
+          # Nay: bắt câu báo hạn mức -> annotation ::error (hiện ngay trang tóm tắt + `gh run view`)
+          # + dòng tóm tắt bước, KHÔNG thử lại; lỗi khác vẫn thử lại 60 giây như cũ.
+          chay_quet() {
+            set -o pipefail
+            claude -p "$(cat $PROMPT_FILE)" --model sonnet --allowedTools "$TOOLS" --max-turns 700 2>&1 | tee -a /tmp/quet-ra.txt
+          }
+          het_han_muc() {
+            grep -m1 -i -E "hit your (session|usage|weekly) limit|usage limit reached|rate_limit" /tmp/quet-ra.txt
+          }
+          : > /tmp/quet-ra.txt
+          if chay_quet; then exit 0; fi
+          if DONG=$(het_han_muc); then
+            echo "::error title=HẾT HẠN MỨC CLAUDE (không phải lỗi mạng)::$DONG — khung 5 giờ của tài khoản đã cạn trước mốc quét; xem phiên nào đốt khung trước giờ reset."
+            echo "### ⛔ Hết hạn mức Claude: \`$DONG\`" >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
+          echo "claude -p lỗi (mạng/server?) — retry sau 60s"; sleep 60
+          if chay_quet; then exit 0; fi
+          if DONG=$(het_han_muc); then
+            echo "::error title=HẾT HẠN MỨC CLAUDE (không phải lỗi mạng)::$DONG"
+            echo "### ⛔ Hết hạn mức Claude: \`$DONG\`" >> "$GITHUB_STEP_SUMMARY"
+          fi
+          exit 1
 
       - name: Kích email/push/morning nếu có bản tin hoặc sự kiện mới
         if: steps.gate.outputs.run == 'true'
