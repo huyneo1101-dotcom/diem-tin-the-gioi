@@ -1,3 +1,4 @@
 [21:00Z] START (CI) phien sang som
 [21:10Z] harvest.py + telegram_harvest.py xong: 272 ung vien RSS/GNEWS (Uc&BD 120, NoiBoMy 77, CNQS 64, TapTran 11), 19 ung vien TG. Baomoi: 6 ung vien chuyen muc khop chu de.
 [21:07Z] SKIP (local 04:05 VN) claim web-scan exit 11: phien CI dang chay (nhip tim 2' truoc).
+[21:13Z] event-scan (local) DONE: newExercises 2 (SAWABI, COASTAL GRIP VI), exerciseUpdates 1 (Golden Dragon), 6 bai think-tank, 11 khai niem. Ton: item Golden Dragon ghi "ket thuc 06/12", dung la 05/12 (chua co script sua item).
