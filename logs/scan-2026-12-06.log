@@ -13,3 +13,4 @@
 [21:58Z] ghi logs/scan-gaps.json + logs/loai-tin.md: con thieu san Noi bo My(4/12-18) Doi ngoai My(2/5) Australia(2/3) Bien Dong(4/5) - da CHOT, khong giao vong agent thu hai
 [21:45Z] BUOC 6: state.py claim event-scan -> exit 10, da xong boi phien khac luc 04:13:47 VN. SKIP, khong lam lai.
 [21:46Z] phien CI moi (lan goi thu hai cung ngay): web-scan claim -> exit 10 (lastRunAt 04:45:15 VN, so_da_gui co dong [sang] 22 tin khop). event-scan claim -> exit 10 (lastRunAt 04:13:47 VN). Ca hai da xong va da gui, SKIP em, ket thuc phien.
+[01:55Z] phien CI moi (lan goi thu BA cung ngay): web-scan claim -> exit 10 (lastRunAt 04:45:15 VN). event-scan claim -> exit 10 (lastRunAt 04:13:47 VN). So da gui co dong [sang] 22 tin khop 06/12. Ca hai da xong va da gui, SKIP em, ket thuc phien.
