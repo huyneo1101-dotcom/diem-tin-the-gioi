@@ -9,14 +9,15 @@
     }
   },
   "web-scan": {
-    "lastRunAt": "2026-12-07T05:08:22+07:00",
+    "lastRunAt": "2026-12-08T04:00:37+07:00",
     "lastSlot": "sang",
-    "lastStatus": "DONE",
-    "note": "+21 tin (4 chu de): NoiBoMy 5, DoiNgoaiMy 1, Anh 4, Australia 3, BienDong 3, CNQS 5",
+    "lastStatus": "RUNNING",
+    "note": "dang quet",
     "lastSuccess": {
       "toi": "2026-09-12",
       "sang": "2026-12-07"
-    }
+    },
+    "heartbeat": "2026-12-08T04:00:37+07:00"
   },
   "event-scan": {
     "lastRunAt": "2026-12-07T04:12:29+07:00",
