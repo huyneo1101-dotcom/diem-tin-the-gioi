@@ -9,15 +9,14 @@
     }
   },
   "web-scan": {
-    "lastRunAt": "2026-12-08T04:00:37+07:00",
+    "lastRunAt": "2026-12-08T05:14:20+07:00",
     "lastSlot": "sang",
-    "lastStatus": "RUNNING",
-    "note": "dang quet",
+    "lastStatus": "DONE",
+    "note": "+26 tin (4 chu de): Doi ngoai My 5/5, Anh 5/5, Australia 5/5, Noi bo My 4/5, Bien Dong 3/5, KHCN-QS 4/5",
     "lastSuccess": {
       "toi": "2026-09-12",
-      "sang": "2026-12-07"
-    },
-    "heartbeat": "2026-12-08T04:42:17+07:00"
+      "sang": "2026-12-08"
+    }
   },
   "event-scan": {
     "lastRunAt": "2026-12-08T04:11:59+07:00",

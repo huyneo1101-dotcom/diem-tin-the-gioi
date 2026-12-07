@@ -1,2 +1,8 @@
 [21:00Z] START (CI) - phien sang som
 [21:05Z] SKIP (local 04:05) - claim exit 11: CI dang chay (nhip tim 3' truoc), nhuong
+[21:00Z] harvest.py + telegram_harvest.py xong: 391 ung vien RSS/GNEWS, 12 ung vien Telegram
+[21:30Z] 5 agent goc (A/B/C/D/BM) xong, da gom ket qua
+[21:45Z] 1 agent bo sung (Doi ngoai My) xong - du tran 6 agent con
+[22:00Z] add_news.py nap xong, phat hien va go 3 tin TRUNG su kien (45ty USD dan duoc, MMA 7 cong ty, Vance 2028) bang prune_news.py
+[22:10Z] dieu phoi vien tu WebSearch/WebFetch truc tiep bu them Noi bo My (bao cao viec lam thang 11)
+[22:13Z] DONE: +13 tin The gioi, +13 tin My (sau khi go trung). Doi ngoai My 5/5, Anh 5/5, Australia 5/5, Noi bo My 4/5, Bien Dong 3/5, KHCN-QS 4/5 - 3 muc duoi san, ghi ly do vao scan-gaps.json
