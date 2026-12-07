@@ -7,3 +7,4 @@
 [22:10Z] dieu phoi vien tu WebSearch/WebFetch truc tiep bu them Noi bo My (bao cao viec lam thang 11)
 [22:13Z] DONE: +13 tin The gioi, +13 tin My (sau khi go trung). Doi ngoai My 5/5, Anh 5/5, Australia 5/5, Noi bo My 4/5, Bien Dong 3/5, KHCN-QS 4/5 - 3 muc duoi san, ghi ly do vao scan-gaps.json
 [22:14Z] SKIP event-scan - exit 10, da xong boi phien khac luc 04:11:59 VN (commit "Cap nhat su kien 08/12: +1 tap tran, +5 bai think-tank")
+[22:16Z] SKIP web-scan (phien moi, 05:15 VN) - exit 10, da xong luc 05:14:20 VN. Kiem so_da_gui.py --xem: co dong "2026-12-08T05:15:50+07:00 [sang] 42 tin", khop voi lastRunAt (cach <2 phut) - bang tin da toi tay thuc, khong phai co noi doi. Nhay thang Buoc 6 (event-scan): cung exit 10 nhu dong truoc. Ket thuc em ca hai pipeline.
