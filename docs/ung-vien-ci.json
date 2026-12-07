@@ -1,11 +1,19 @@
 {
-  "tao_luc": "2026-12-07T03:46:34+07:00",
+  "tao_luc": "2026-12-07T09:00:08+07:00",
   "moi_truong": "CI",
   "khung_ngay": [
     "2026-12-06",
     "2026-12-07"
   ],
   "ung_vien": [
+    {
+      "lop": "RSS",
+      "chu_de": "Tập trận",
+      "ngay": "2026-12-07",
+      "tieu_de": "US military disables tanker attempting to break Iran naval blockade in Gulf of Oman",
+      "nguon": "The Hill",
+      "url": "https://thehill.com/policy/defense/6262548-u-s-military-disables-tanker-iran-naval-blockade/"
+    },
     {
       "lop": "RSS",
       "chu_de": "Tập trận",
@@ -41,10 +49,10 @@
     {
       "lop": "RSS",
       "chu_de": "Tập trận",
-      "ngay": "2026-12-06",
-      "tieu_de": "Chủ tịch Quốc hội Singapore đến Hà Nội, bắt đầu thăm chính thức Việt Nam",
-      "nguon": "VietnamPlus (TTXVN)",
-      "url": "https://www.vietnamplus.vn/chu-tich-quoc-hoi-singapore-den-ha-noi-bat-dau-tham-chinh-thuc-viet-nam-post1152647.vnp"
+      "ngay": "2026-12-07",
+      "tieu_de": "Singapore và Malaysia thúc đẩy các dự án kinh tế chung",
+      "nguon": "Nhân Dân",
+      "url": "https://nhandan.vn/singapore-va-malaysia-thuc-day-cac-du-an-kinh-te-chung-post1008093.html"
     },
     {
       "lop": "RSS",
@@ -53,6 +61,14 @@
       "tieu_de": "Thủ tướng Singapore: VSIP bước vào giai đoạn phát triển mới, hướng tới những khoản đầu tư có giá trị cao hơn",
       "nguon": "Báo Chính phủ",
       "url": "https://baochinhphu.vn/thu-tuong-singapore-vsip-buoc-vao-giai-doan-phat-trien-moi-huong-toi-nhung-khoan-dau-tu-co-gia-tri-cao-hon-102261203203531642.htm"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Tập trận",
+      "ngay": "?",
+      "tieu_de": "Chủ tịch Quốc hội Singapore và Phu nhân sẽ thăm chính thức Việt Nam",
+      "nguon": "Báo Chính phủ",
+      "url": "https://baochinhphu.vn/chu-tich-quoc-hoi-singapore-va-phu-nhan-se-tham-chinh-thuc-viet-nam-102261203095005331.htm"
     },
     {
       "lop": "RSS",
@@ -90,41 +106,9 @@
       "lop": "RSS",
       "chu_de": "CNQS Mỹ",
       "ngay": "2026-12-06",
-      "tieu_de": "HII Lays Keel of Aircraft Carrier Doris Miller (CVN 81)",
-      "nguon": "Naval News",
-      "url": "https://www.navalnews.com/naval-news/2026/12/hii-lays-keel-of-aircraft-carrier-doris-miller-cvn-81/"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-06",
-      "tieu_de": "Laser focused: Caudle urges Pentagon-wide directed energy strategy",
-      "nguon": "Breaking Defense",
-      "url": "https://breakingdefense.com/2026/12/laser-focused-caudle-urges-pentagon-wide-directed-energy-strategy/"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-05",
-      "tieu_de": "DIU picks three companies for ‘Project Hydra,’ to connect Space Force ground systems",
-      "nguon": "Defense One",
-      "url": "https://www.defenseone.com/business/2026/12/diu-picks-three-companies-project-hydra-connect-space-force-ground-systems/417584/"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-06",
       "tieu_de": "US Army executes Fort Hood shooter Nidal Hasan by firing squad",
       "nguon": "France 24",
       "url": "https://www.france24.com/en/us-army-executes-fort-hood-shooter-nidal-hasan-by-firing-squad"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-06",
-      "tieu_de": "Pentagon official puts US$45 billion price tag on munitions gap",
-      "nguon": "The Straits Times",
-      "url": "https://www.straitstimes.com/world/united-states/pentagon-official-puts-58-3-billion-price-tag-on-munitions-gap"
     },
     {
       "lop": "RSS",
@@ -233,6 +217,14 @@
     {
       "lop": "RSS",
       "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-07",
+      "tieu_de": "U.S. Space Force unveils hero workout in Guardian Arena “Guardian Strike” event",
+      "nguon": "Lực lượng Không gian Mỹ",
+      "url": "https://www.spaceforce.mil/News/Article-Display/Article/4669686/us-space-force-unveils-hero-workout-in-guardian-arena-guardian-strike-event/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
       "ngay": "2026-12-04",
       "tieu_de": "Space Force releases framework for senior master sergeants, chief master sergeants",
       "nguon": "Lực lượng Không gian Mỹ",
@@ -281,6 +273,14 @@
     {
       "lop": "RSS",
       "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-07",
+      "tieu_de": "US Fighter Jet Accidentally Shot Down F-16 Near Iran, Pentagon Says",
+      "nguon": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/us-fighter-jet-accidentally-shot-down-f-16-iran-pentagon/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
       "ngay": "2026-12-04",
       "tieu_de": "Space Force’s New Promotion System for Sergeants Starts Jan. 1",
       "nguon": "Air & Space Forces Magazine",
@@ -322,6 +322,14 @@
       "lop": "RSS",
       "chu_de": "CNQS Mỹ",
       "ngay": "2026-12-07",
+      "tieu_de": "When I say “Infamy” What Do You Think Of?",
+      "nguon": "Soldier Systems Daily",
+      "url": "https://soldiersystems.net/2026/12/07/when-i-say-infamy-what-do-you-think-of/?utm_source=rss&utm_medium=rss&utm_campaign=when-i-say-infamy-what-do-you-think-of"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-07",
       "tieu_de": "ISTEC Wins 5-year Royal Navy Weapons Mount Support Contract",
       "nguon": "Soldier Systems Daily",
       "url": "https://soldiersystems.net/2026/12/06/istec-wins-5-year-royal-navy-weapons-mount-support-contract/?utm_source=rss&utm_medium=rss&utm_campaign=istec-wins-5-year-royal-navy-weapons-mount-support-contract"
@@ -349,14 +357,6 @@
       "tieu_de": "US Army Carries Out Lawful Sentence of Condemned Prisoner Nidal Hasan",
       "nguon": "Soldier Systems Daily",
       "url": "https://soldiersystems.net/2026/12/05/us-army-carries-out-lawful-sentence-of-condemned-prisoner-nidal-hasan/?utm_source=rss&utm_medium=rss&utm_campaign=us-army-carries-out-lawful-sentence-of-condemned-prisoner-nidal-hasan"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-06",
-      "tieu_de": "Omnisys’ BRO Platform Gains Sovereign AI Capabilities Through Regna AI",
-      "nguon": "Soldier Systems Daily",
-      "url": "https://soldiersystems.net/2026/12/05/omnisys-bro-platform-gains-sovereign-ai-capabilities-through-regna-ai/?utm_source=rss&utm_medium=rss&utm_campaign=omnisys-bro-platform-gains-sovereign-ai-capabilities-through-regna-ai"
     },
     {
       "lop": "RSS",
@@ -393,6 +393,14 @@
     {
       "lop": "RSS",
       "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-07",
+      "tieu_de": "U.S. frustrates Japanese push to expand Patriot missile production",
+      "nguon": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/07/japan/patriot-production-us-japan/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
       "ngay": "2026-12-04",
       "tieu_de": "S. Korea, U.S. to hold strategic talks on N.K. nuclear deterrence next week",
       "nguon": "Yonhap (Hàn Quốc)",
@@ -418,6 +426,14 @@
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-07",
+      "tieu_de": "Traveller returning from DRC tested for possible Ebola in Australia",
+      "nguon": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/6/traveller-returning-from-drc-tested-for-possible-ebola-in-australia?traffic_source=rss"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-07",
       "tieu_de": "Flash floods tear through villages in Indonesia’s Aceh",
       "nguon": "Al Jazeera",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh?traffic_source=rss"
@@ -426,9 +442,9 @@
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-06",
-      "tieu_de": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty",
-      "nguon": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty?traffic_source=rss"
+      "tieu_de": "One year on from Bondi Beach shooting, Australia remembers",
+      "nguon": "BBC World",
+      "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss"
     },
     {
       "lop": "RSS",
@@ -437,14 +453,6 @@
       "tieu_de": "Surfer dies in shark attack in eastern Australia",
       "nguon": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-06",
-      "tieu_de": "One year on from Bondi Beach shooting, Australia remembers",
-      "nguon": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss"
     },
     {
       "lop": "RSS",
@@ -497,6 +505,14 @@
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-07",
+      "tieu_de": "T&agrave;u Trung Quốc v&agrave; t&agrave;u Philippines đụng độ ở Biển Đ&ocirc;ng",
+      "nguon": "Thanh Niên",
+      "url": "https://thanhnien.vn/tau-trung-quoc-va-tau-philippines-dung-do-o-bien-dong-185261206182009672.htm"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
       "ngay": "?",
       "tieu_de": "Tìm thấy dấu vết người lướt sóng mất tích, nghi bị cá mập cắn chết ở Úc",
       "nguon": "Tuổi Trẻ",
@@ -545,18 +561,34 @@
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
-      "ngay": "?",
-      "tieu_de": "Philippines' Sara Duterte takes stand as impeachment trial nears end",
-      "nguon": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/politics/philippines-sara-duterte-takes-stand-as-impeachment-trial-nears-end"
+      "ngay": "2026-12-07",
+      "tieu_de": "What the potential Ebola case in NSW means for Australia",
+      "nguon": "ABC News AU (world)",
+      "url": "https://www.abc.net.au/news/2026-12-07/what-is-ebola-explainer-amid-potential-case-in-nsw/107468578"
     },
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-07",
-      "tieu_de": "Pakistani government 'profoundly sad' after Australian man killed in terror attack",
+      "tieu_de": "Paul Simon announces final tour of Australia",
       "nguon": "ABC News AU (world)",
-      "url": "https://www.abc.net.au/news/2026-12-07/pakistan-government-shane-hudson-terror-attack-apology/107467832"
+      "url": "https://www.abc.net.au/news/2026-12-07/paul-simon-quiet-celebration-2027-final-australian-tour-dates/107469090"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-07",
+      "tieu_de": "NATO supply lines exposed at Suwałki Gap, think tank warns",
+      "nguon": "**UK Defence Journal**",
+      "url": "https://ukdefencejournal.org.uk/nato-supply-lines-exposed-at-suwalki-gap-think-tank-warns/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-07",
+      "tieu_de": "UK to commission new review of munitions stockpile",
+      "nguon": "**UK Defence Journal**",
+      "url": "https://ukdefencejournal.org.uk/uk-to-commission-new-review-of-munitions-stockpile/"
     },
     {
       "lop": "RSS",
@@ -569,30 +601,6 @@
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-07",
-      "tieu_de": "UK does not track how many units fly drones",
-      "nguon": "**UK Defence Journal**",
-      "url": "https://ukdefencejournal.org.uk/uk-does-not-track-how-many-units-fly-drones/"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-07",
-      "tieu_de": "No date for decision on remaining Challenger tanks",
-      "nguon": "**UK Defence Journal**",
-      "url": "https://ukdefencejournal.org.uk/no-date-for-decision-on-remaining-challenger-tanks/"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-07",
-      "tieu_de": "Ukraine's air force gets stronger with specialist UK training as Defence Secretary welcomes President Zelenskyy to RAF Brize Norton",
-      "nguon": "**GOV.UK — Bộ Quốc phòng Anh**",
-      "url": "https://www.gov.uk/government/news/ukraines-air-force-gets-stronger-with-specialist-uk-training-as-defence-secretary-welcomes-president-zelenskyy-to-raf-brize-norton"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-06",
       "tieu_de": "Two British men freed after 18 years in Dubai prison",
       "nguon": "**BBC News UK**",
@@ -601,26 +609,26 @@
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-06",
-      "tieu_de": "In his absence, hero Ahmed Al Ahmed reminds Australia he is only human",
-      "nguon": "Sydney Morning Herald",
-      "url": "https://www.smh.com.au/national/nsw/in-his-absence-hero-ahmed-al-ahmed-reminds-australia-he-is-only-human-20261206-p61k6i.html?ref=rss&utm_medium=rss&utm_source=rss_national"
+      "ngay": "2026-12-07",
+      "tieu_de": "Thousands of strike missiles can give Australia powerful maritime denial",
+      "nguon": "ASPI Strategist",
+      "url": "https://www.aspistrategist.org.au/thousands-of-strike-missiles-can-give-australia-powerful-maritime-denial/"
     },
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-07",
-      "tieu_de": "Can this rugby executive fix Australian tennis?",
+      "tieu_de": "Australian official ‘lied consistently’ in Man City cheating scandal",
       "nguon": "Australian Financial Review",
-      "url": "https://www.afr.com/companies/sport/can-this-rugby-executive-fix-australian-tennis-20261207-p61gg5?ref=rss&utm_medium=rss&utm_source=rss_feed"
+      "url": "https://www.afr.com/world/europe/australian-official-lied-consistently-in-man-city-cheating-scandal-20261207-p61kc9?ref=rss&utm_medium=rss&utm_source=rss_feed"
     },
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-06",
-      "tieu_de": "US slams China Coast Guard water cannon attack off Ilocos Norte",
-      "nguon": "Rappler",
-      "url": "https://www.rappler.com/philippines/united-states-china-coast-guard-water-cannon-ilocos-norte/"
+      "ngay": "2026-12-07",
+      "tieu_de": "Inside the Australian talent boom fuelling San Francisco’s AI race",
+      "nguon": "Australian Financial Review",
+      "url": "https://www.afr.com/technology/inside-the-australian-talent-boom-fuelling-san-francisco-s-ai-race-20261206-p6164s?ref=rss&utm_medium=rss&utm_source=rss_feed"
     },
     {
       "lop": "RSS",
@@ -690,6 +698,22 @@
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-07",
+      "tieu_de": "Orbiting the Middle Kingdom: How Australia really has become closer to China",
+      "nguon": "Crikey (Úc)",
+      "url": "https://www.crikey.com.au/2026/12/07/australia-china-xi-jinping-anthony-albanese-economic-relations/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-07",
+      "tieu_de": "Why AUKUS critics can’t land a punch on Pillar II",
+      "nguon": "Crikey (Úc)",
+      "url": "https://www.crikey.com.au/2026/12/07/aukus-pillar-2-public-opinion/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-07",
       "tieu_de": "We’re in an intense El Niño – so why has Australia been so rainy?",
       "nguon": "The Conversation (Úc)",
       "url": "https://theconversation.com/were-in-an-intense-el-nino-so-why-has-australia-been-so-rainy-298112"
@@ -698,7 +722,7 @@
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-07",
-      "tieu_de": "Australian banks are marking up the average mortgage repayment by $8,000 a year - new research",
+      "tieu_de": "Australian banks are marking up the average mortgage repayment by $8,000 a year – new research",
       "nguon": "The Conversation (Úc)",
       "url": "https://theconversation.com/australian-banks-are-marking-up-the-average-mortgage-repayment-by-8-000-a-year-new-research-296291"
     },
@@ -709,6 +733,14 @@
       "tieu_de": "Who is the group behind the terror attack in Pakistan that left an Australian dead, and what do they want?",
       "nguon": "The Conversation (Úc)",
       "url": "https://theconversation.com/who-is-the-group-behind-the-terror-attack-in-pakistan-that-left-an-australian-dead-and-what-do-they-want-298453"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-07",
+      "tieu_de": "Malaysia starts second round of repatriations to Myanmar",
+      "nguon": "Channel News Asia — Asia",
+      "url": "https://www.channelnewsasia.com/asia/malaysia-second-round-repatriations-myanmar-6608536"
     },
     {
       "lop": "RSS",
@@ -725,6 +757,30 @@
       "tieu_de": "Malaysia, Qatar seeking to expand defence cooperation",
       "nguon": "Channel News Asia — Asia",
       "url": "https://www.channelnewsasia.com/asia/malaysia-qatar-seeking-expand-defence-cooperation-6607461"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-07",
+      "tieu_de": "Bull shark weighing over 200kg found stranded in Malaysia’s Terengganu",
+      "nguon": "The Straits Times — Asia",
+      "url": "https://www.straitstimes.com/asia/se-asia/bull-shark-weighing-over-200kg-found-stranded-in-malaysias-terengganu"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-07",
+      "tieu_de": "Taiwan working with US to investigate transshipment of AI servers to China",
+      "nguon": "The Straits Times — Asia",
+      "url": "https://www.straitstimes.com/asia/east-asia/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-07",
+      "tieu_de": "Taiwan expects even greater Chinese pressure in Xi Jinping’s fourth term",
+      "nguon": "The Straits Times — Asia",
+      "url": "https://www.straitstimes.com/asia/east-asia/taiwan-expects-even-greater-chinese-pressure-in-xi-jinpings-fourth-term"
     },
     {
       "lop": "RSS",
@@ -841,14 +897,6 @@
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-06",
-      "tieu_de": "Philippines says China fired water cannon at ship in latest row",
-      "nguon": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/philippines-china-water-cannon/"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-07",
       "tieu_de": "Malaysia nối lại hoạt động tìm kiếm máy bay MH370 sau hơn 12 năm mất tích",
       "nguon": "VietnamPlus (TTXVN)",
@@ -889,11 +937,11 @@
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-06",
-      "tieu_de": "US Senator Chuck Schumer announces his retirement after 2028 election",
+      "ngay": "2026-12-07",
+      "tieu_de": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting",
       "nguon": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss",
-      "nhom": 5
+      "url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss",
+      "nhom": 4
     },
     {
       "lop": "RSS",
@@ -907,10 +955,10 @@
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-06",
-      "tieu_de": "Lawyers suing Nvidia seize ‘gold mine’ in Jensen Huang’s Senate testimony",
-      "nguon": "The Straits Times",
-      "url": "https://www.straitstimes.com/world/united-states/lawyers-suing-nvidia-seize-gold-mine-in-jensen-huangs-senate-testimony",
+      "ngay": "2026-12-07",
+      "tieu_de": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
+      "nguon": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html",
       "nhom": 1
     },
     {
@@ -979,10 +1027,37 @@
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-06",
-      "tieu_de": "[Vantage Point] What VP Sara’s own testimony confirms",
+      "ngay": "2026-12-07",
+      "tieu_de": "Trump blames Fed for ‘dead’ housing market, demands immediate major rate cut",
+      "nguon": "The Hill",
+      "url": "https://thehill.com/homenews/administration/6262598-trump-blames-fed-housing-market/",
+      "nhom": 4
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-07",
+      "tieu_de": "Top 3 Duterte ICC trial moments: Ex-president in court, Ressa testifies",
       "nguon": "Rappler",
-      "url": "https://www.rappler.com/voices/thought-leaders/vantage-point-what-sara-duterte-own-testimony-trial-confirms/",
+      "url": "https://www.rappler.com/philippines/top-moments-duterte-icc-trial-maria-ressa-testimony-december-4-2026/",
+      "nhom": 1
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-07",
+      "tieu_de": "LIST: The many times Sara Duterte said ‘I don’t know’ during her trial testimony",
+      "nguon": "Rappler",
+      "url": "https://www.rappler.com/philippines/list-instances-sara-duterte-claimed-lack-knowledge-impeachment-trial-testimony/",
+      "nhom": 1
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-07",
+      "tieu_de": "Duterte trial enters second week with new expert testimony",
+      "nguon": "Inquirer",
+      "url": "https://globalnation.inquirer.net/351562/duterte-trial-enters-second-week-with-new-expert-testimony",
       "nhom": 1
     },
     {
