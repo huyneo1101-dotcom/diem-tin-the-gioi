@@ -1,577 +1,797 @@
 {
- "generatedAt": "2026-12-07T15:38:31+0700",
- "count": 57,
+ "generatedAt": "2026-12-08T09:21:36+0700",
+ "count": 79,
  "source": "Bao Moi - quet chuyen muc the-gioi, kinh-te, khoa-hoc-cong-nghe (24h gan nhat, loc 4 chu de cua web)",
  "note": "KHO UNG VIEN — phien quet chon loc theo bo loc so thich roi moi dang, khong dang het.",
  "items": [
   {
-   "date": "2026-12-07",
-   "category": "Ngoại giao",
-   "title": "Tổng thống Ukraine chỉ trích vì không được mời dự Hội nghị thượng đỉnh G20",
-   "summary": "",
-   "sourceName": "Báo Nhà báo và Công luận",
-   "sourceUrl": "https://baomoi.com/tong-thong-ukraine-chi-trich-vi-khong-duoc-moi-du-hoi-nghi-thuong-dinh-g20-c56693340.epi",
-   "region": "Châu Âu/NATO",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Công nghệ quân sự",
-   "title": "Nhật Bản muốn tăng sản lượng tên lửa Patriot, Mỹ nói không",
-   "summary": "",
-   "sourceName": "Báo Tiền Phong",
-   "sourceUrl": "https://baomoi.com/nhat-ban-muon-tang-san-luong-ten-lua-patriot-my-noi-khong-c56693657.epi",
-   "region": "Đông Á",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Công nghệ quân sự",
-   "title": "Triều Tiên huy động người dân đóng góp tiền đóng tàu chiến qua ứng dụng di động",
+   "date": "2026-12-08",
+   "category": "Chính trị",
+   "title": "Vì sao các đặc phái viên của Tổng thống Trump khiến giới chức an ninh châu Âu sửng sốt?",
    "summary": "",
    "sourceName": "Báo Tin Tức TTXVN",
-   "sourceUrl": "https://baomoi.com/trieu-tien-huy-dong-nguoi-dan-dong-gop-tien-dong-tau-chien-qua-ung-dung-di-dong-c56694297.epi",
-   "region": "Đông Á",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Công nghệ quân sự",
-   "title": "Đô đốc Mỹ tiết lộ về vũ khí không gian của Trung Quốc",
-   "summary": "",
-   "sourceName": "Báo VietnamNet",
-   "sourceUrl": "https://baomoi.com/do-doc-my-tiet-lo-ve-vu-khi-khong-gian-cua-trung-quoc-c56693517.epi",
-   "region": "Đông Á",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Chính trị",
-   "title": "Đối thủ của Thủ tướng Netanyahu đưa ra loạt tuyên bố cứng rắn trước giờ quyết định",
-   "summary": "",
-   "sourceName": "Báo Tin Tức TTXVN",
-   "sourceUrl": "https://baomoi.com/doi-thu-cua-thu-tuong-netanyahu-dua-ra-loat-tuyen-bo-cung-ran-truoc-gio-quyet-dinh-c56693185.epi",
-   "region": "",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Công nghệ quân sự",
-   "title": "Quân đội Mỹ không kích thuyền nghi chở ma túy ở biển Caribe, hai người thiệt mạng",
-   "summary": "",
-   "sourceName": "Báo Nhà báo và Công luận",
-   "sourceUrl": "https://baomoi.com/quan-doi-my-khong-kich-thuyen-nghi-cho-ma-tuy-o-bien-caribe-hai-nguoi-thiet-mang-c56693013.epi",
-   "region": "",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Ngoại giao",
-   "title": "Tiến trình bầu Tổng thư ký mới của Liên hợp quốc gặp khó khăn",
-   "summary": "",
-   "sourceName": "Báo Quân Đội Nhân Dân",
-   "sourceUrl": "https://baomoi.com/tien-trinh-bau-tong-thu-ky-moi-cua-lien-hop-quoc-gap-kho-khan-c56693010.epi",
-   "region": "",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Kinh tế",
-   "title": "Mỹ thúc đẩy dự luật kiểm soát xuất khẩu chip trước Giáng sinh",
-   "summary": "",
-   "sourceName": "Đài Phát thanh và truyền hình Hà Nội",
-   "sourceUrl": "https://baomoi.com/my-thuc-day-du-luat-kiem-soat-xuat-khau-chip-truoc-giang-sinh-c56693031.epi",
-   "region": "Ấn Độ Dương - Thái Bình Dương",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Kinh tế",
-   "title": "Iran liên tục đưa dầu và nhiên liệu vượt qua vòng phong tỏa của Mỹ",
-   "summary": "",
-   "sourceName": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
-   "sourceUrl": "https://baomoi.com/iran-lien-tuc-dua-dau-va-nhien-lieu-vuot-qua-vong-phong-toa-cua-my-c56692936.epi",
-   "region": "Trung Đông",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Công nghệ quân sự",
-   "title": "Hàn Quốc: Tàu ngầm hạt nhân đầu tiên của Triều Tiên đang trong giai đoạn hoàn thiện cuối cùng",
-   "summary": "",
-   "sourceName": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
-   "sourceUrl": "https://baomoi.com/han-quoc-tau-ngam-hat-nhan-dau-tien-cua-trieu-tien-dang-trong-giai-doan-hoan-thien-cuoi-cung-c56692883.epi",
-   "region": "Đông Á",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Công nghệ quân sự",
-   "title": "Tổng thống Putin tuyên bố hạm đội tàu phá băng hạt nhân Nga không có đối thủ",
-   "summary": "",
-   "sourceName": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
-   "sourceUrl": "https://baomoi.com/tong-thong-putin-tuyen-bo-ham-doi-tau-pha-bang-hat-nhan-nga-khong-co-doi-thu-c56692882.epi",
+   "sourceUrl": "https://baomoi.com/vi-sao-cac-dac-phai-vien-cua-tong-thong-trump-khien-gioi-chuc-an-ninh-chau-au-sung-sot-c56698895.epi",
    "region": "Châu Âu/NATO",
    "topic": "the-gioi"
   },
   {
-   "date": "2026-12-07",
-   "category": "Công nghệ quân sự",
-   "title": "P-8A Poseidon mang tên lửa Harpoon, mở rộng năng lực chống hạm",
-   "summary": "",
-   "sourceName": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
-   "sourceUrl": "https://baomoi.com/p-8a-poseidon-mang-ten-lua-harpoon-mo-rong-nang-luc-chong-ham-c56692489.epi",
-   "region": "",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Công nghệ quân sự",
-   "title": "'Thần biển' P-8A Poseidon và khả năng phối hợp tác chiến với tàu chiến Mỹ",
-   "summary": "",
-   "sourceName": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
-   "sourceUrl": "https://baomoi.com/than-bien-p-8a-poseidon-va-kha-nang-phoi-hop-tac-chien-voi-tau-chien-my-c56692488.epi",
-   "region": "",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Ngoại giao",
-   "title": "Tiến trình bầu Tổng Thư ký mới của Liên hợp quốc gặp khó khăn",
-   "summary": "",
-   "sourceName": "Báo VietnamPlus",
-   "sourceUrl": "https://baomoi.com/tien-trinh-bau-tong-thu-ky-moi-cua-lien-hop-quoc-gap-kho-khan-c56692368.epi",
-   "region": "",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "category": "Chính trị",
-   "title": "Đảng Cộng hòa đối mặt bài toán lựa chọn ứng viên tổng thống năm 2028",
-   "summary": "",
-   "sourceName": "Báo Tin Tức TTXVN",
-   "sourceUrl": "https://baomoi.com/dang-cong-hoa-doi-mat-bai-toan-lua-chon-ung-vien-tong-thong-nam-2028-c56692443.epi",
-   "region": "",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Công nghệ quân sự",
-   "title": "Bộ trưởng Chiến tranh Mỹ muốn Nhật Bản tăng chi tiêu quốc phòng",
-   "summary": "",
-   "sourceName": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
-   "sourceUrl": "https://baomoi.com/bo-truong-chien-tranh-my-muon-nhat-ban-tang-chi-tieu-quoc-phong-c56692106.epi",
-   "region": "Đông Á",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Công nghệ quân sự",
-   "title": "Bản tin thế giới ngày 7-12: Mỹ xác nhận chiến đấu cơ F-16 bị máy bay Mỹ khác bắn hạ gần Hormuz",
-   "summary": "",
-   "sourceName": "Báo Gia Lai",
-   "sourceUrl": "https://baomoi.com/ban-tin-the-gioi-ngay-7-12-my-xac-nhan-chien-dau-co-f-16-bi-may-bay-my-khac-ban-ha-gan-hormuz-c56691920.epi",
-   "region": "Trung Đông",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Chính trị",
-   "title": "Tổng thống Ukraine bất mãn với ông Trump vì không được mời dự G20",
-   "summary": "",
-   "sourceName": "Báo VietnamNet",
-   "sourceUrl": "https://baomoi.com/tong-thong-ukraine-bat-man-voi-ong-trump-vi-khong-duoc-moi-du-g20-c56691958.epi",
-   "region": "Châu Âu/NATO",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Công nghệ quân sự",
-   "title": "NATO tổ chức diễn tập phòng thủ mạng lớn nhất từ trước đến nay",
-   "summary": "",
-   "sourceName": "Báo Thanh Hóa",
-   "sourceUrl": "https://baomoi.com/nato-to-chuc-dien-tap-phong-thu-mang-lon-nhat-tu-truoc-den-nay-c56691961.epi",
-   "region": "Châu Âu/NATO",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Công nghệ quân sự",
-   "title": "Drone Houthi đánh trúng tòa tháp biểu tượng ở Thủ đô Arập Xê-út",
-   "summary": "",
-   "sourceName": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
-   "sourceUrl": "https://baomoi.com/drone-houthi-danh-trung-toa-thap-bieu-tuong-o-thu-do-arap-xe-ut-c56691724.epi",
-   "region": "Trung Đông",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Ngoại giao",
-   "title": "Châu Âu chốt khuôn khổ đàm phán với Nga, kèm cơ chế tái trừng phạt",
-   "summary": "",
-   "sourceName": "Báo Tin Tức TTXVN",
-   "sourceUrl": "https://baomoi.com/chau-au-chot-khuon-kho-dam-phan-voi-nga-kem-co-che-tai-trung-phat-c56692243.epi",
-   "region": "Châu Âu/NATO",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Chính trị",
-   "title": "Tổng thống Zelensky bất ngờ thăm Anh, thúc đẩy những quyết định chung quan trọng",
-   "summary": "",
-   "sourceName": "Báo Tin Tức TTXVN",
-   "sourceUrl": "https://baomoi.com/tong-thong-zelensky-bat-ngo-tham-anh-thuc-day-nhung-quyet-dinh-chung-quan-trong-c56691817.epi",
-   "region": "Châu Âu/NATO",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Công nghệ quân sự",
-   "title": "Hạm đội Thái Bình Dương – địa bàn chiến lược của tàu ngầm lớp Yasen-M",
-   "summary": "",
-   "sourceName": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
-   "sourceUrl": "https://baomoi.com/ham-doi-thai-binh-duong-dia-ban-chien-luoc-cua-tau-ngam-lop-yasen-m-c56691734.epi",
-   "region": "Ấn Độ Dương - Thái Bình Dương",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Công nghệ quân sự",
-   "title": "Tên lửa bản sao Storm Shadow của Triều Tiên tái xuất trên cường kích Su-25K",
-   "summary": "",
-   "sourceName": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
-   "sourceUrl": "https://baomoi.com/ten-lua-ban-sao-storm-shadow-cua-trieu-tien-tai-xuat-tren-cuong-kich-su-25k-c56691735.epi",
-   "region": "Đông Á",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Công nghệ quân sự",
-   "title": "UAV Houthi tấn công tháp chọc trời Al Faisaliah tại Ả Rập Xê Út",
-   "summary": "",
-   "sourceName": "Báo VTC News",
-   "sourceUrl": "https://baomoi.com/uav-houthi-tan-cong-thap-choc-troi-al-faisaliah-tai-a-rap-xe-ut-c56691398.epi",
-   "region": "Trung Đông",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Công nghệ quân sự",
-   "title": "Mỹ xác nhận tiêm kích F-16 rơi gần eo biển Hormuz do bắn nhầm",
-   "summary": "",
-   "sourceName": "Báo Nhà báo và Công luận",
-   "sourceUrl": "https://baomoi.com/my-xac-nhan-tiem-kich-f-16-roi-gan-eo-bien-hormuz-do-ban-nham-c56691270.epi",
-   "region": "Trung Đông",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Chính trị",
-   "title": "EU thảo luận cơ chế dỡ bỏ trừng phạt đối với Nga",
-   "summary": "",
-   "sourceName": "Báo An Giang",
-   "sourceUrl": "https://baomoi.com/eu-thao-luan-co-che-do-bo-trung-phat-doi-voi-nga-c56691647.epi",
-   "region": "Châu Âu/NATO",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Chính trị",
-   "title": "Phó Thủ tướng yêu cầu tạo đột phá cho công nghiệp văn hóa, du lịch năm 2027",
-   "summary": "",
-   "sourceName": "Báo VTC News",
-   "sourceUrl": "https://baomoi.com/pho-thu-tuong-yeu-cau-tao-dot-pha-cho-cong-nghiep-van-hoa-du-lich-nam-2027-c56693506.epi",
-   "region": "",
-   "topic": "kinh-te"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Kinh tế",
-   "title": "Tốc độ tăng trưởng công nghiệp văn hóa 9 tháng đầu năm đạt 9,35%",
-   "summary": "",
-   "sourceName": "Báo Thể Thao & Văn Hóa - Thông tấn xã Việt Nam",
-   "sourceUrl": "https://baomoi.com/toc-do-tang-truong-cong-nghiep-van-hoa-9-thang-dau-nam-dat-9-35-c56693892.epi",
-   "region": "",
-   "topic": "kinh-te"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Kinh tế",
-   "title": "Transimex nâng tỷ lệ sở hữu tại một doanh nghiệp thủy sản",
-   "summary": "",
-   "sourceName": "Tạp chí Mekong Asean",
-   "sourceUrl": "https://baomoi.com/transimex-nang-ty-le-so-huu-tai-mot-doanh-nghiep-thuy-san-c56694021.epi",
-   "region": "",
-   "topic": "kinh-te"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Kinh tế",
-   "title": "Tuân thủ quy định pháp luật, nền tảng để kinh doanh online tăng trưởng bền vững",
-   "summary": "",
-   "sourceName": "Thời báo Tài chính",
-   "sourceUrl": "https://baomoi.com/tuan-thu-quy-dinh-phap-luat-nen-tang-de-kinh-doanh-online-tang-truong-ben-vung-c56693889.epi",
-   "region": "Châu Âu/NATO",
-   "topic": "kinh-te"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Kinh tế",
-   "title": "Hải Phòng kiên định tăng trưởng 13%/năm trở lên giai đoạn 2026 – 2030",
-   "summary": "",
-   "sourceName": "Báo Tri thức & Cuộc sống",
-   "sourceUrl": "https://baomoi.com/hai-phong-kien-dinh-tang-truong-13-nam-tro-len-giai-doan-2026-2030-c56693923.epi",
-   "region": "",
-   "topic": "kinh-te"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Kinh tế",
-   "title": "TP.HCM: Tăng trưởng kinh tế năm 2026 ước đạt 10,12%",
-   "summary": "",
-   "sourceName": "Tạp chí Kinh tế Môi trường",
-   "sourceUrl": "https://baomoi.com/tp-hcm-tang-truong-kinh-te-nam-2026-uoc-dat-10-12-c56693833.epi",
-   "region": "",
-   "topic": "kinh-te"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Chính trị",
-   "title": "Chính phủ đang rà soát bất cập về vị trí việc làm, quản lý cán bộ và biên chế",
-   "summary": "",
-   "sourceName": "Tạp chí Người Đưa Tin",
-   "sourceUrl": "https://baomoi.com/chinh-phu-dang-ra-soat-bat-cap-ve-vi-tri-viec-lam-quan-ly-can-bo-va-bien-che-c56693911.epi",
-   "region": "",
-   "topic": "kinh-te"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Kinh tế",
-   "title": "Hà Nội cần chuyển nguồn lực khoa học công nghệ thành động lực tăng trưởng thực chất",
-   "summary": "",
-   "sourceName": "Tạp chí Người Đưa Tin",
-   "sourceUrl": "https://baomoi.com/ha-noi-can-chuyen-nguon-luc-khoa-hoc-cong-nghe-thanh-dong-luc-tang-truong-thuc-chat-c56693797.epi",
-   "region": "",
-   "topic": "kinh-te"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Kinh tế",
-   "title": "Tổng thống Mỹ tiếp tục yêu cầu Fed giảm mạnh lãi suất",
-   "summary": "",
-   "sourceName": "Báo VietnamPlus",
-   "sourceUrl": "https://baomoi.com/tong-thong-my-tiep-tuc-yeu-cau-fed-giam-manh-lai-suat-c56693742.epi",
-   "region": "",
-   "topic": "kinh-te"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Chính trị",
-   "title": "Phó Thủ tướng: Tháo gỡ thể chế, tạo đà bứt phá cho công nghiệp văn hóa",
-   "summary": "",
-   "sourceName": "Báo VietnamNet",
-   "sourceUrl": "https://baomoi.com/pho-thu-tuong-thao-go-the-che-tao-da-but-pha-cho-cong-nghiep-van-hoa-c56693727.epi",
-   "region": "",
-   "topic": "kinh-te"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Kinh tế",
-   "title": "PV GAS tăng trưởng mạnh mẽ, tiếp tục khẳng định vai trò trụ cột ngành công nghiệp khí Việt Nam",
-   "summary": "",
-   "sourceName": "Báo Chính Phủ",
-   "sourceUrl": "https://baomoi.com/pv-gas-tang-truong-manh-me-tiep-tuc-khang-dinh-vai-tro-tru-cot-nganh-cong-nghiep-khi-viet-nam-c56693790.epi",
-   "region": "Ấn Độ Dương - Thái Bình Dương",
-   "topic": "kinh-te"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Kinh tế",
-   "title": "Thương mại điện tử: Tăng trưởng phải đi cùng minh bạch",
-   "summary": "",
-   "sourceName": "Báo Thời Báo Ngân Hàng",
-   "sourceUrl": "https://baomoi.com/thuong-mai-dien-tu-tang-truong-phai-di-cung-minh-bach-c56693667.epi",
-   "region": "",
-   "topic": "kinh-te"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Kinh tế",
-   "title": "Công nghiệp văn hóa đặt mục tiêu tăng trưởng từ 12% trong năm 2027",
-   "summary": "",
-   "sourceName": "Báo VTC News",
-   "sourceUrl": "https://baomoi.com/cong-nghiep-van-hoa-dat-muc-tieu-tang-truong-tu-12-trong-nam-2027-c56693673.epi",
-   "region": "",
-   "topic": "kinh-te"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Kinh tế",
-   "title": "Đầu tư công 8,22 triệu tỷ đồng: Những cổ phiếu được kỳ vọng tăng giá mạnh",
-   "summary": "",
-   "sourceName": "Tạp Chí Doanh Nhân Trẻ",
-   "sourceUrl": "https://baomoi.com/dau-tu-cong-8-22-trieu-ty-dong-nhung-co-phieu-duoc-ky-vong-tang-gia-manh-c56693652.epi",
-   "region": "",
-   "topic": "kinh-te"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Kinh tế",
-   "title": "Hà Nội đặt mục tiêu tăng trưởng GRDP 11,1% trong năm 2027",
-   "summary": "",
-   "sourceName": "Báo VietnamPlus",
-   "sourceUrl": "https://baomoi.com/ha-noi-dat-muc-tieu-tang-truong-grdp-11-1-trong-nam-2027-c56693533.epi",
-   "region": "",
-   "topic": "kinh-te"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Kinh tế",
-   "title": "Ngân hàng LPBank tiếp tục hạ lãi suất tiền gửi, cao nhất 6,7%/năm",
-   "summary": "",
-   "sourceName": "Tạp chí Thương Gia",
-   "sourceUrl": "https://baomoi.com/ngan-hang-lpbank-tiep-tuc-ha-lai-suat-tien-gui-cao-nhat-6-7-nam-c56693499.epi",
-   "region": "",
-   "topic": "kinh-te"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Kinh tế",
-   "title": "Lãi suất tiết kiệm Techcombank tháng 12/2026 giữ nguyên ở tất cả kỳ hạn",
-   "summary": "",
-   "sourceName": "Tạp chí Thương Gia",
-   "sourceUrl": "https://baomoi.com/lai-suat-tiet-kiem-techcombank-thang-12-2026-giu-nguyen-o-tat-ca-ky-han-c56693501.epi",
-   "region": "",
-   "topic": "kinh-te"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Kinh tế",
-   "title": "Lãi suất tiết kiệm VietinBank cao nhất 5,5%/năm trong tháng 12/2026",
-   "summary": "",
-   "sourceName": "Tạp chí Thương Gia",
-   "sourceUrl": "https://baomoi.com/lai-suat-tiet-kiem-vietinbank-cao-nhat-5-5-nam-trong-thang-12-2026-c56693504.epi",
-   "region": "",
-   "topic": "kinh-te"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Kinh tế",
-   "title": "Công nghiệp văn hoá phấn đấu tăng trưởng từ 12% trong năm 2027",
-   "summary": "",
-   "sourceName": "Báo Cà Mau",
-   "sourceUrl": "https://baomoi.com/cong-nghiep-van-hoa-phan-dau-tang-truong-tu-12-trong-nam-2027-c56693515.epi",
-   "region": "",
-   "topic": "kinh-te"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Kinh tế",
-   "title": "Phú Quốc được định hướng trở thành cực tăng trưởng mới về công nghiệp văn hóa và du lịch",
-   "summary": "",
-   "sourceName": "Báo An Giang",
-   "sourceUrl": "https://baomoi.com/phu-quoc-duoc-dinh-huong-tro-thanh-cuc-tang-truong-moi-ve-cong-nghiep-van-hoa-va-du-lich-c56693812.epi",
-   "region": "",
-   "topic": "kinh-te"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Ngoại giao",
-   "title": "Lào Cai tham dự Hội nghị đánh giá tình hình phát triển công nghiệp văn hóa và du lịch năm 2026",
-   "summary": "",
-   "sourceName": "Báo Lào Cai",
-   "sourceUrl": "https://baomoi.com/lao-cai-tham-du-hoi-nghi-danh-gia-tinh-hinh-phat-trien-cong-nghiep-van-hoa-va-du-lich-nam-2026-c56693432.epi",
-   "region": "",
-   "topic": "kinh-te"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Kinh tế",
-   "title": "Lực bán chiếm ưu thế trên thị trường hàng hóa nguyên liệu",
-   "summary": "",
-   "sourceName": "Báo Hà Nội Mới",
-   "sourceUrl": "https://baomoi.com/luc-ban-chiem-uu-the-tren-thi-truong-hang-hoa-nguyen-lieu-c56693402.epi",
-   "region": "",
-   "topic": "kinh-te"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Kinh tế",
-   "title": "APEC 2027: Việt Nam có điều kiện thúc đẩy hợp tác nghiên cứu công nghệ ứng dụng, hỗ trợ doanh nghiệp đổi mới sáng tạo",
+   "title": "Tổng thống Ukraine nói 'không có người bạn thực sự' trong chính trị, phàn nàn bị Mỹ gây sức ép, tuyên bố cứng với Nga",
    "summary": "",
    "sourceName": "Báo Thế Giới & Việt Nam",
-   "sourceUrl": "https://baomoi.com/apec-2027-viet-nam-co-dieu-kien-thuc-day-hop-tac-nghien-cuu-cong-nghe-ung-dung-ho-tro-doanh-nghiep-doi-moi-sang-tao-c56693687.epi",
+   "sourceUrl": "https://baomoi.com/tong-thong-ukraine-noi-khong-co-nguoi-ban-thuc-su-trong-chinh-tri-phan-nan-bi-my-gay-suc-ep-tuyen-bo-cung-voi-nga-c56698930.epi",
+   "region": "Châu Âu/NATO",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Công nghệ quân sự",
+   "title": "Hai công ty AI của Mỹ lần đầu lọt Top 100 nhà sản xuất vũ khí",
+   "summary": "",
+   "sourceName": "Báo VietnamPlus",
+   "sourceUrl": "https://baomoi.com/hai-cong-ty-ai-cua-my-lan-dau-lot-top-100-nha-san-xuat-vu-khi-c56698913.epi",
+   "region": "",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Công nghệ quân sự",
+   "title": "Hải quân Mỹ ghi nhận 14 thủy thủ tự tử, 124 người tìm cách tự tử từ khi chiến tranh Iran bùng phát",
+   "summary": "",
+   "sourceName": "VietTimes",
+   "sourceUrl": "https://baomoi.com/hai-quan-my-ghi-nhan-14-thuy-thu-tu-tu-124-nguoi-tim-cach-tu-tu-tu-khi-chien-tranh-iran-bung-phat-c56699485.epi",
+   "region": "Trung Đông",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Chính trị",
+   "title": "Tổng thống Trump cảnh báo rút quân khỏi các châu lục nếu chính phủ lâm phải tình huống này",
+   "summary": "",
+   "sourceName": "Báo Thế Giới & Việt Nam",
+   "sourceUrl": "https://baomoi.com/tong-thong-trump-canh-bao-rut-quan-khoi-cac-chau-luc-neu-chinh-phu-lam-phai-tinh-huong-nay-c56699398.epi",
+   "region": "",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Công nghệ quân sự",
+   "title": "Iran tuyên bố năng lực tên lửa và phòng không đạt tầm chiến lược",
+   "summary": "",
+   "sourceName": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
+   "sourceUrl": "https://baomoi.com/iran-tuyen-bo-nang-luc-ten-lua-va-phong-khong-dat-tam-chien-luoc-c56699342.epi",
+   "region": "Trung Đông",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Công nghệ quân sự",
+   "title": "Xem tiêm kích Su-35S, Su-30SM Nga nhào lộn giữa sương mù tại triển lãm hàng không Trung Quốc",
+   "summary": "",
+   "sourceName": "VietTimes",
+   "sourceUrl": "https://baomoi.com/xem-tiem-kich-su-35s-su-30sm-nga-nhao-lon-giua-suong-mu-tai-trien-lam-hang-khong-trung-quoc-c56699308.epi",
+   "region": "Châu Âu/NATO",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Chính trị",
+   "title": "Quốc hội Mỹ chạy đua với thời gian để ngăn chính phủ đóng cửa",
+   "summary": "",
+   "sourceName": "Báo VTC News",
+   "sourceUrl": "https://baomoi.com/quoc-hoi-my-chay-dua-voi-thoi-gian-de-ngan-chinh-phu-dong-cua-c56699201.epi",
+   "region": "",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Ngoại giao",
+   "title": "133 quốc gia ký tuyên bố chung nhằm bảo vệ luật lệ chiến tranh",
+   "summary": "",
+   "sourceName": "Báo Công An Nhân Dân",
+   "sourceUrl": "https://baomoi.com/133-quoc-gia-ky-tuyen-bo-chung-nham-bao-ve-luat-le-chien-tranh-c56699144.epi",
+   "region": "",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Chính trị",
+   "title": "Ông Trump cảnh báo ngừng viện trợ Ukraine nếu chính phủ Mỹ đóng cửa",
+   "summary": "",
+   "sourceName": "Báo VietnamNet",
+   "sourceUrl": "https://baomoi.com/ong-trump-canh-bao-ngung-vien-tro-ukraine-neu-chinh-phu-my-dong-cua-c56699000.epi",
+   "region": "Châu Âu/NATO",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Ngoại giao",
+   "title": "Nga nói còn quá sớm để kết luận đàm phán về Ukraine đình trệ",
+   "summary": "",
+   "sourceName": "Báo Tiền Phong",
+   "sourceUrl": "https://baomoi.com/nga-noi-con-qua-som-de-ket-luan-dam-phan-ve-ukraine-dinh-tre-c56698978.epi",
+   "region": "Châu Âu/NATO",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Công nghệ quân sự",
+   "title": "Ứng viên thủ tướng Israel sẵn sàng ủng hộ chiến dịch quân sự mới chống Iran",
+   "summary": "",
+   "sourceName": "Báo Tiền Phong",
+   "sourceUrl": "https://baomoi.com/ung-vien-thu-tuong-israel-san-sang-ung-ho-chien-dich-quan-su-moi-chong-iran-c56698855.epi",
+   "region": "Trung Đông",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Công nghệ quân sự",
+   "title": "Đức tái lập Lực lượng Phòng không Lục quân",
+   "summary": "",
+   "sourceName": "Báo Sài Gòn Giải Phóng",
+   "sourceUrl": "https://baomoi.com/duc-tai-lap-luc-luong-phong-khong-luc-quan-c56698876.epi",
+   "region": "Châu Âu/NATO",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Ngoại giao",
+   "title": "Giá trị duy trì đối thoại về an ninh và phát triển toàn cầu",
+   "summary": "",
+   "sourceName": "Báo Nhân Dân",
+   "sourceUrl": "https://baomoi.com/gia-tri-duy-tri-doi-thoai-ve-an-ninh-va-phat-trien-toan-cau-c56698824.epi",
+   "region": "",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Công nghệ quân sự",
+   "title": "Israel không kích thành phố Gaza, ít nhất bảy người chết",
+   "summary": "",
+   "sourceName": "Báo Nhân Dân",
+   "sourceUrl": "https://baomoi.com/israel-khong-kich-thanh-pho-gaza-it-nhat-bay-nguoi-chet-c56698766.epi",
+   "region": "Trung Đông",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Chính trị",
+   "title": "Ông Trump dọa rút quân, ngừng viện trợ Ukraine nếu chính phủ Mỹ đóng cửa",
+   "summary": "",
+   "sourceName": "Báo Lào Cai",
+   "sourceUrl": "https://baomoi.com/ong-trump-doa-rut-quan-ngung-vien-tro-ukraine-neu-chinh-phu-my-dong-cua-c56698796.epi",
+   "region": "Châu Âu/NATO",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Công nghệ quân sự",
+   "title": "Đô đốc Mỹ nói Trung Quốc thử vũ khí trong không gian, hé lộ cạnh tranh gay gắt",
+   "summary": "",
+   "sourceName": "Báo VTC News",
+   "sourceUrl": "https://baomoi.com/do-doc-my-noi-trung-quoc-thu-vu-khi-trong-khong-gian-he-lo-canh-tranh-gay-gat-c56698605.epi",
+   "region": "Đông Á",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Công nghệ quân sự",
+   "title": "Đức tái lập Lực lượng Phòng không Lục quân sau 14 năm giải thể",
+   "summary": "",
+   "sourceName": "Báo VietnamPlus",
+   "sourceUrl": "https://baomoi.com/duc-tai-lap-luc-luong-phong-khong-luc-quan-sau-14-nam-giai-the-c56698541.epi",
+   "region": "Châu Âu/NATO",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Công nghệ quân sự",
+   "title": "Những loại vũ khí đáng chú ý tại triển lãm hàng không lớn nhất Trung Quốc",
+   "summary": "",
+   "sourceName": "Báo VietnamNet",
+   "sourceUrl": "https://baomoi.com/nhung-loai-vu-khi-dang-chu-y-tai-trien-lam-hang-khong-lon-nhat-trung-quoc-c56698438.epi",
+   "region": "Đông Á",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Kinh tế",
+   "title": "Mỹ đưa 9 tàu chở dầu liên quan Iran ra khỏi danh sách trừng phạt",
+   "summary": "",
+   "sourceName": "Báo Tin Tức TTXVN",
+   "sourceUrl": "https://baomoi.com/my-dua-9-tau-cho-dau-lien-quan-iran-ra-khoi-danh-sach-trung-phat-c56698945.epi",
+   "region": "Trung Đông",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Công nghệ quân sự",
+   "title": "Mỹ đưa pháo phản lực HIMARS nổi tiếng tới triển lãm quốc phòng tại Việt Nam",
+   "summary": "",
+   "sourceName": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
+   "sourceUrl": "https://baomoi.com/my-dua-phao-phan-luc-himars-noi-tieng-toi-trien-lam-quoc-phong-tai-viet-nam-c56698504.epi",
    "region": "Ấn Độ Dương - Thái Bình Dương",
-   "topic": "khoa-hoc-cong-nghe"
+   "topic": "the-gioi"
   },
   {
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "category": "Công nghệ quân sự",
-   "title": "Trung Quốc ban hành bộ tiêu chuẩn đầu tiên cho tên lửa tái sử dụng, tăng tốc cạnh tranh với SpaceX",
+   "title": "Anh hứa cung cấp cho Ukraine thêm tên lửa tầm xa",
    "summary": "",
-   "sourceName": "VietTimes",
-   "sourceUrl": "https://baomoi.com/trung-quoc-ban-hanh-bo-tieu-chuan-dau-tien-cho-ten-lua-tai-su-dung-tang-toc-canh-tranh-voi-spacex-c56693610.epi",
+   "sourceName": "Báo Tiền Phong",
+   "sourceUrl": "https://baomoi.com/anh-hua-cung-cap-cho-ukraine-them-ten-lua-tam-xa-c56698368.epi",
+   "region": "Châu Âu/NATO",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Ngoại giao",
+   "title": "Điện Kremlin nêu những vấn đề người dân Nga quan tâm trước cuộc đối thoại với Tổng thống Putin",
+   "summary": "",
+   "sourceName": "Báo Tin Tức TTXVN",
+   "sourceUrl": "https://baomoi.com/dien-kremlin-neu-nhung-van-de-nguoi-dan-nga-quan-tam-truoc-cuoc-doi-thoai-voi-tong-thong-putin-c56698159.epi",
+   "region": "Châu Âu/NATO",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Chính trị",
+   "title": "Tổng thống Trump cảnh báo ngừng viện trợ Ukraine, đưa binh sĩ khỏi châu Âu nếu chính phủ đóng cửa",
+   "summary": "",
+   "sourceName": "Báo Tin Tức TTXVN",
+   "sourceUrl": "https://baomoi.com/tong-thong-trump-canh-bao-ngung-vien-tro-ukraine-dua-binh-si-khoi-chau-au-neu-chinh-phu-dong-cua-c56698123.epi",
+   "region": "Châu Âu/NATO",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Công nghệ quân sự",
+   "title": "Xe bọc thép 8 bánh Stryker của Mỹ xuất hiện tại Triển lãm Quốc phòng quốc tế Việt Nam 2026",
+   "summary": "",
+   "sourceName": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
+   "sourceUrl": "https://baomoi.com/xe-boc-thep-8-banh-stryker-cua-my-xuat-hien-tai-trien-lam-quoc-phong-quoc-te-viet-nam-2026-c56698093.epi",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Ngoại giao",
+   "title": "Nga sẵn sàng đàm phán an ninh song phương với từng quốc gia châu Âu",
+   "summary": "",
+   "sourceName": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
+   "sourceUrl": "https://baomoi.com/nga-san-sang-dam-phan-an-ninh-song-phuong-voi-tung-quoc-gia-chau-au-c56698014.epi",
+   "region": "Châu Âu/NATO",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Kinh tế",
+   "title": "Lấy APEC 2027 làm động lực bứt phá, đưa công nghiệp văn hóa và du lịch tăng trưởng",
+   "summary": "",
+   "sourceName": "Báo Thể Thao & Văn Hóa - Thông tấn xã Việt Nam",
+   "sourceUrl": "https://baomoi.com/lay-apec-2027-lam-dong-luc-but-pha-dua-cong-nghiep-van-hoa-va-du-lich-tang-truong-c56698666.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Kinh tế",
+   "title": "Thái Nguyên tiếp tục khẳng định vị thế xuất khẩu",
+   "summary": "",
+   "sourceName": "Báo Thái Nguyên",
+   "sourceUrl": "https://baomoi.com/thai-nguyen-tiep-tuc-khang-dinh-vi-the-xuat-khau-c56699480.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Kinh tế",
+   "title": "Chứng khoán Mỹ giảm mạnh vì cổ phiếu công nghệ tiếp tục bị bán tháo, giá dầu trượt gần 2%",
+   "summary": "",
+   "sourceName": "Tạp chí VnEconomy",
+   "sourceUrl": "https://baomoi.com/chung-khoan-my-giam-manh-vi-co-phieu-cong-nghe-tiep-tuc-bi-ban-thao-gia-dau-truot-gan-2-c56699487.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Kinh tế",
+   "title": "Xuân Dương: Phát triển kinh tế từ vịt cổ xanh",
+   "summary": "",
+   "sourceName": "Báo Lạng Sơn",
+   "sourceUrl": "https://baomoi.com/xuan-duong-phat-trien-kinh-te-tu-vit-co-xanh-c56699534.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Kinh tế",
+   "title": "Cà Mau: Gắn kết vùng nuôi với thị trường, nâng giá trị thủy sản xuất khẩu",
+   "summary": "",
+   "sourceName": "Tạp chí Công thương",
+   "sourceUrl": "https://baomoi.com/ca-mau-gan-ket-vung-nuoi-voi-thi-truong-nang-gia-tri-thuy-san-xuat-khau-c56699466.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Kinh tế",
+   "title": "VIB không điều chỉnh lãi suất huy động, gửi online sinh lời tới 7%/năm",
+   "summary": "",
+   "sourceName": "Tạp chí Thương Gia",
+   "sourceUrl": "https://baomoi.com/vib-khong-dieu-chinh-lai-suat-huy-dong-gui-online-sinh-loi-toi-7-nam-c56699371.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Kinh tế",
+   "title": "HDBank giữ nguyên lãi suất huy động, sản phẩm đặc thù lên tới 7,2%/năm",
+   "summary": "",
+   "sourceName": "Tạp chí Thương Gia",
+   "sourceUrl": "https://baomoi.com/hdbank-giu-nguyen-lai-suat-huy-dong-san-pham-dac-thu-len-toi-7-2-nam-c56699372.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Kinh tế",
+   "title": "Biểu lãi suất tiết kiệm ngân hàng ACB tháng 12/2026 có gì đáng chú ý?",
+   "summary": "",
+   "sourceName": "Tạp chí Thương Gia",
+   "sourceUrl": "https://baomoi.com/bieu-lai-suat-tiet-kiem-ngan-hang-acb-thang-12-2026-co-gi-dang-chu-y-c56699373.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Kinh tế",
+   "title": "Lãi suất huy động ngân hàng VPBank tháng 12/2026: Cao nhất 7,1%/năm",
+   "summary": "",
+   "sourceName": "Tạp chí Thương Gia",
+   "sourceUrl": "https://baomoi.com/lai-suat-huy-dong-ngan-hang-vpbank-thang-12-2026-cao-nhat-7-1-nam-c56699375.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Kinh tế",
+   "title": "Ngành rau quả: Tìm cách mở rộng thị trường xuất khẩu",
+   "summary": "",
+   "sourceName": "Báo Đại Đoàn Kết",
+   "sourceUrl": "https://baomoi.com/nganh-rau-qua-tim-cach-mo-rong-thi-truong-xuat-khau-c56699464.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Kinh tế",
+   "title": "Ninh Bình ra mắt Japan Desk, hỗ trợ doanh nghiệp Nhật Bản tháo gỡ vướng mắc",
+   "summary": "",
+   "sourceName": "Bnews",
+   "sourceUrl": "https://baomoi.com/ninh-binh-ra-mat-japan-desk-ho-tro-doanh-nghiep-nhat-ban-thao-go-vuong-mac-c56699341.epi",
    "region": "Đông Á",
-   "topic": "khoa-hoc-cong-nghe"
+   "topic": "kinh-te"
   },
   {
-   "date": "2026-12-07",
+   "date": "2026-12-08",
+   "category": "Kinh tế",
+   "title": "Hội Doanh nghiệp Hà Tĩnh phía Nam dự kiến trao tặng 1.000 vé xe dịp Tết Nguyên đán 2027",
+   "summary": "",
+   "sourceName": "Báo Hà Tĩnh",
+   "sourceUrl": "https://baomoi.com/hoi-doanh-nghiep-ha-tinh-phia-nam-du-kien-trao-tang-1-000-ve-xe-dip-tet-nguyen-dan-2027-c56699468.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Kinh tế",
+   "title": "Lãi suất huy động các ngân hàng mới nhất hôm nay (8/12/2026)",
+   "summary": "",
+   "sourceName": "Chuyên Trang Doanh nhân & Công lý - Báo Công Lý",
+   "sourceUrl": "https://baomoi.com/lai-suat-huy-dong-cac-ngan-hang-moi-nhat-hom-nay-8-12-2026-c56699414.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Kinh tế",
+   "title": "Tiếp sức kinh tế hộ, kinh tế hợp tác xã",
+   "summary": "",
+   "sourceName": "Báo Tuyên Quang",
+   "sourceUrl": "https://baomoi.com/tiep-suc-kinh-te-ho-kinh-te-hop-tac-xa-c56699423.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Kinh tế",
+   "title": "Vĩ mô tích cực, chứng khoán vẫn thiếu dòng tiền: Cơ hội phục hồi cuối năm đến từ đâu?",
+   "summary": "",
+   "sourceName": "Tạp chí Vnbusiness",
+   "sourceUrl": "https://baomoi.com/vi-mo-tich-cuc-chung-khoan-van-thieu-dong-tien-co-hoi-phuc-hoi-cuoi-nam-den-tu-dau-c56699412.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Kinh tế",
+   "title": "Chứng khoán Mỹ giảm sâu, giá dầu hạ mạnh",
+   "summary": "",
+   "sourceName": "Tạp chí Thương Gia",
+   "sourceUrl": "https://baomoi.com/chung-khoan-my-giam-sau-gia-dau-ha-manh-c56699378.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Kinh tế",
+   "title": "Hiệu quả từ đổi mới quản lý thuế thương mại điện tử",
+   "summary": "",
+   "sourceName": "Thời báo Tài chính",
+   "sourceUrl": "https://baomoi.com/hieu-qua-tu-doi-moi-quan-ly-thue-thuong-mai-dien-tu-c56699306.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Kinh tế",
+   "title": "Công nghệ mở góc nhìn mới về thị trường",
+   "summary": "",
+   "sourceName": "Báo Đại Đoàn Kết",
+   "sourceUrl": "https://baomoi.com/cong-nghe-mo-goc-nhin-moi-ve-thi-truong-c56699303.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Kinh tế",
+   "title": "Phụ thuộc nguyên liệu nhập khẩu, ngành chăn nuôi khó tự chủ giá thành",
+   "summary": "",
+   "sourceName": "Tạp chí Vnbusiness",
+   "sourceUrl": "https://baomoi.com/phu-thuoc-nguyen-lieu-nhap-khau-nganh-chan-nuoi-kho-tu-chu-gia-thanh-c56699318.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Kinh tế",
+   "title": "Giá dầu hạ nhiệt, thép và cao su phân hóa: HPG, HVN được đánh giá hấp dẫn",
+   "summary": "",
+   "sourceName": "Tạp chí Kinh tế Môi trường",
+   "sourceUrl": "https://baomoi.com/gia-dau-ha-nhiet-thep-va-cao-su-phan-hoa-hpg-hvn-duoc-danh-gia-hap-dan-c56699359.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Kinh tế",
+   "title": "Doanh nghiệp nhỏ khát vốn, ngân hàng tìm cách cho vay không cần thế chấp",
+   "summary": "",
+   "sourceName": "Tạp chí Vnbusiness",
+   "sourceUrl": "https://baomoi.com/doanh-nghiep-nho-khat-von-ngan-hang-tim-cach-cho-vay-khong-can-the-chap-c56699384.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Kinh tế",
+   "title": "Australia: Các ngân hàng tăng phòng thủ trước nguy cơ rút tiền ồ ạt vì AI",
+   "summary": "",
+   "sourceName": "Bnews",
+   "sourceUrl": "https://baomoi.com/australia-cac-ngan-hang-tang-phong-thu-truoc-nguy-co-rut-tien-o-at-vi-ai-c56699287.epi",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Kinh tế",
+   "title": "Minh bạch “room” ngoại tại doanh nghiệp niêm yết",
+   "summary": "",
+   "sourceName": "Thời báo Tài chính",
+   "sourceUrl": "https://baomoi.com/minh-bach-room-ngoai-tai-doanh-nghiep-niem-yet-c56699246.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Kinh tế",
+   "title": "Hoa cảnh Việt Nam: Không thể chỉ trông vào thị trường Tết.",
+   "summary": "",
+   "sourceName": "Tạp chí Vnbusiness",
+   "sourceUrl": "https://baomoi.com/hoa-canh-viet-nam-khong-the-chi-trong-vao-thi-truong-tet-c56699248.epi",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Kinh tế",
+   "title": "Thị trường Bitcoin xuất hiện tín hiệu chưa từng có",
+   "summary": "",
+   "sourceName": "Tạp chí Tri thức",
+   "sourceUrl": "https://baomoi.com/thi-truong-bitcoin-xuat-hien-tin-hieu-chua-tung-co-c56699324.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Kinh tế",
+   "title": "Kinh tế tuần hoàn trong HTX: Biến phụ phẩm thành nguồn thu",
+   "summary": "",
+   "sourceName": "Tạp chí Vnbusiness",
+   "sourceUrl": "https://baomoi.com/kinh-te-tuan-hoan-trong-htx-bien-phu-pham-thanh-nguon-thu-c56699247.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Kinh tế",
+   "title": "Giá vàng thế giới điều chỉnh, thị trường chờ tín hiệu chính sách từ Fed",
+   "summary": "",
+   "sourceName": "Báo Thời Báo Ngân Hàng",
+   "sourceUrl": "https://baomoi.com/gia-vang-the-gioi-dieu-chinh-thi-truong-cho-tin-hieu-chinh-sach-tu-fed-c56699223.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Kinh tế",
+   "title": "Chuyển đổi số tạo đột phá phát triển kinh tế xã hội ở Thường Tín",
+   "summary": "",
+   "sourceName": "Báo Hà Nội Mới",
+   "sourceUrl": "https://baomoi.com/chuyen-doi-so-tao-dot-pha-phat-trien-kinh-te-xa-hoi-o-thuong-tin-c56699224.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Kinh tế",
+   "title": "Tăng tính chủ động của địa phương trong giám sát thị trường trái phiếu doanh nghiệp",
+   "summary": "",
+   "sourceName": "Thời báo Tài chính",
+   "sourceUrl": "https://baomoi.com/tang-tinh-chu-dong-cua-dia-phuong-trong-giam-sat-thi-truong-trai-phieu-doanh-nghiep-c56699208.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Kinh tế",
+   "title": "TPHCM: Cần những giải pháp đặc thù để phát triển kinh tế đêm (Bài 3)",
+   "summary": "",
+   "sourceName": "Công An TP.HCM",
+   "sourceUrl": "https://baomoi.com/tphcm-can-nhung-giai-phap-dac-thu-de-phat-trien-kinh-te-dem-bai-3-c56699189.epi",
+   "region": "Châu Âu/NATO",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Kinh tế",
+   "title": "Phố Wall giảm điểm trước thềm cuộc họp Fed",
+   "summary": "",
+   "sourceName": "Báo Tin Tức TTXVN",
+   "sourceUrl": "https://baomoi.com/pho-wall-giam-diem-truoc-them-cuoc-hop-fed-c56699165.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Kinh tế",
+   "title": "Giá vàng và USD cùng suy yếu trước thềm cuộc họp Fed",
+   "summary": "",
+   "sourceName": "Tạp chí VnEconomy",
+   "sourceUrl": "https://baomoi.com/gia-vang-va-usd-cung-suy-yeu-truoc-them-cuoc-hop-fed-c56699147.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Kinh tế",
+   "title": "Thương mại điện tử: Cần hệ sinh thái đồng bộ",
+   "summary": "",
+   "sourceName": "Báo Đại Đoàn Kết",
+   "sourceUrl": "https://baomoi.com/thuong-mai-dien-tu-can-he-sinh-thai-dong-bo-c56699176.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2026-12-08",
    "category": "Công nghệ quân sự",
-   "title": "Trung Quốc công khai mẫu tiêm kích tàng hình thế hệ năm thứ ba có thể thay thế J-10C trong tương lai",
+   "title": "Tên lửa LGM-35A Sentinel của Mỹ Mach 20, tầm bắn 13.000km, vươn tới mục tiêu liên lục địa",
    "summary": "",
-   "sourceName": "VietTimes",
-   "sourceUrl": "https://baomoi.com/trung-quoc-cong-khai-mau-tiem-kich-tang-hinh-the-he-nam-thu-ba-co-the-thay-the-j-10c-trong-tuong-lai-c56693126.epi",
-   "region": "Đông Á",
-   "topic": "khoa-hoc-cong-nghe"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Kinh tế",
-   "title": "Intel Core 2000 lộ diện với tên mã Raptor Lake-S Next, chip máy bàn chưa được hãng xác nhận",
-   "summary": "",
-   "sourceName": "Báo Đà Nẵng",
-   "sourceUrl": "https://baomoi.com/intel-core-2000-lo-dien-voi-ten-ma-raptor-lake-s-next-chip-may-ban-chua-duoc-hang-xac-nhan-c56693115.epi",
+   "sourceName": "Báo VietnamNet",
+   "sourceUrl": "https://baomoi.com/ten-lua-lgm-35a-sentinel-cua-my-mach-20-tam-ban-13-000km-vuon-toi-muc-tieu-lien-luc-dia-c56698385.epi",
    "region": "",
    "topic": "khoa-hoc-cong-nghe"
   },
   {
-   "date": "2026-12-07",
-   "category": "Kinh tế",
-   "title": "Intel Core 2000 lộ diện với tên mã Raptor Lake-S Next: chip máy bàn thế hệ mới còn nhiều ẩn số",
-   "summary": "",
-   "sourceName": "Báo Lâm Đồng",
-   "sourceUrl": "https://baomoi.com/intel-core-2000-lo-dien-voi-ten-ma-raptor-lake-s-next-chip-may-ban-the-he-moi-con-nhieu-an-so-c56693119.epi",
-   "region": "",
-   "topic": "khoa-hoc-cong-nghe"
-  },
-  {
-   "date": "2026-12-07",
-   "category": "Kinh tế",
-   "title": "NST GROUP phát triển nút báo động SOS tích hợp Camera AI tăng cường an ninh cho hệ thống ngân hàng",
-   "summary": "",
-   "sourceName": "Báo Nhà báo và Công luận",
-   "sourceUrl": "https://baomoi.com/nst-group-phat-trien-nut-bao-dong-sos-tich-hop-camera-ai-tang-cuong-an-ninh-cho-he-thong-ngan-hang-c56692937.epi",
-   "region": "",
-   "topic": "khoa-hoc-cong-nghe"
-  },
-  {
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "category": "Công nghệ quân sự",
-   "title": "Triển lãm Quốc phòng quốc tế Việt Nam 2026: Tổ hợp Tên lửa Trường Sơn (VCS-01)",
+   "title": "Điểm mặt loạt tên lửa, tàu ngầm, robot quân sự tại Triển lãm Quốc phòng 2026",
+   "summary": "",
+   "sourceName": "Báo VTC News",
+   "sourceUrl": "https://baomoi.com/diem-mat-loat-ten-lua-tau-ngam-robot-quan-su-tai-trien-lam-quoc-phong-2026-c56699380.epi",
+   "region": "",
+   "topic": "khoa-hoc-cong-nghe"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Công nghệ quân sự",
+   "title": "Viettel làm chủ công nghệ sản xuất các sản phẩm công nghiệp Quốc phòng",
+   "summary": "",
+   "sourceName": "Báo Tin Tức TTXVN",
+   "sourceUrl": "https://baomoi.com/viettel-lam-chu-cong-nghe-san-xuat-cac-san-pham-cong-nghiep-quoc-phong-c56699025.epi",
+   "region": "",
+   "topic": "khoa-hoc-cong-nghe"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Chính trị",
+   "title": "Ba Lan triển khai hệ thống cảnh báo khẩn cấp qua ứng dụng của chính phủ",
+   "summary": "",
+   "sourceName": "Báo Tin Tức TTXVN",
+   "sourceUrl": "https://baomoi.com/ba-lan-trien-khai-he-thong-canh-bao-khan-cap-qua-ung-dung-cua-chinh-phu-c56699568.epi",
+   "region": "Châu Âu/NATO",
+   "topic": "khoa-hoc-cong-nghe"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Kinh tế",
+   "title": "Đưa tài chính số tới gần hơn với người dân",
+   "summary": "",
+   "sourceName": "Báo Thời Báo Ngân Hàng",
+   "sourceUrl": "https://baomoi.com/dua-tai-chinh-so-toi-gan-hon-voi-nguoi-dan-c56699124.epi",
+   "region": "",
+   "topic": "khoa-hoc-cong-nghe"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Kinh tế",
+   "title": "[VIDEO] Thu thuế thương mại điện tử đạt 241.000 tỷ đồng",
+   "summary": "",
+   "sourceName": "Báo Tri thức & Cuộc sống",
+   "sourceUrl": "https://baomoi.com/video-thu-thue-thuong-mai-dien-tu-dat-241-000-ty-dong-c56698681.epi",
+   "region": "",
+   "topic": "khoa-hoc-cong-nghe"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Công nghệ quân sự",
+   "title": "Quân sự thế giới hôm nay (8-12): Trung Quốc đưa trực thăng hải quân Z-8D vào biên chế",
    "summary": "",
    "sourceName": "Báo Quân Đội Nhân Dân",
-   "sourceUrl": "https://baomoi.com/trien-lam-quoc-phong-quoc-te-viet-nam-2026-to-hop-ten-lua-truong-son-vcs-01-c56692853.epi",
-   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "sourceUrl": "https://baomoi.com/quan-su-the-gioi-hom-nay-8-12-trung-quoc-dua-truc-thang-hai-quan-z-8d-vao-bien-che-c56698656.epi",
+   "region": "Đông Á",
+   "topic": "khoa-hoc-cong-nghe"
+  },
+  {
+   "date": "2026-12-08",
+   "category": "Kinh tế",
+   "title": "Doanh nghiệp, hộ kinh doanh trước nguy cơ tội phạm mạng",
+   "summary": "",
+   "sourceName": "Báo Lâm Đồng",
+   "sourceUrl": "https://baomoi.com/doanh-nghiep-ho-kinh-doanh-truoc-nguy-co-toi-pham-mang-c56698147.epi",
+   "region": "",
    "topic": "khoa-hoc-cong-nghe"
   },
   {
    "date": "2026-12-07",
    "category": "Kinh tế",
-   "title": "Lai Châu thúc đẩy sử dụng năng lượng tiết kiệm và hiệu quả",
+   "title": "Na Uy mở rộng vùng cấm hoạt động dầu khí ở Bắc Cực",
+   "summary": "",
+   "sourceName": "Báo Tin Tức TTXVN",
+   "sourceUrl": "https://baomoi.com/na-uy-mo-rong-vung-cam-hoat-dong-dau-khi-o-bac-cuc-c56698143.epi",
+   "region": "",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2026-12-07",
+   "category": "Công nghệ quân sự",
+   "title": "Mỹ xác nhận tiêm kích F-16 rơi gần Hormuz do bị 'nhắm mục tiêu nhầm'",
+   "summary": "",
+   "sourceName": "Báo Nhân Dân",
+   "sourceUrl": "https://baomoi.com/my-xac-nhan-tiem-kich-f-16-roi-gan-hormuz-do-bi-nham-muc-tieu-nham-c56697873.epi",
+   "region": "Trung Đông",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2026-12-07",
+   "category": "Chính trị",
+   "title": "Cố vấn của Tổng thống Trump gửi thông điệp mạnh tới Tổng thống Ukraine",
+   "summary": "",
+   "sourceName": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
+   "sourceUrl": "https://baomoi.com/co-van-cua-tong-thong-trump-gui-thong-diep-manh-toi-tong-thong-ukraine-c56697709.epi",
+   "region": "Châu Âu/NATO",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2026-12-07",
+   "category": "Ngoại giao",
+   "title": "Hội nghị R4 + E4: Kỳ vọng tháo gỡ các điểm nóng an ninh",
+   "summary": "",
+   "sourceName": "Báo Thế Giới & Việt Nam",
+   "sourceUrl": "https://baomoi.com/hoi-nghi-r4-e4-ky-vong-thao-go-cac-diem-nong-an-ninh-c56697444.epi",
+   "region": "",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2026-12-07",
+   "category": "Công nghệ quân sự",
+   "title": "Anh: Sơ tán dân cư sau khi phát hiện bưu kiện khả nghi tại căn cứ quân sự",
+   "summary": "",
+   "sourceName": "Báo VietnamPlus",
+   "sourceUrl": "https://baomoi.com/anh-so-tan-dan-cu-sau-khi-phat-hien-buu-kien-kha-nghi-tai-can-cu-quan-su-c56697171.epi",
+   "region": "",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2026-12-07",
+   "category": "Công nghệ quân sự",
+   "title": "Liệu chính sách Ukraine của Tổng thống Trump có thúc đẩy vũ khí châu Âu?",
+   "summary": "",
+   "sourceName": "Báo Tin Tức TTXVN",
+   "sourceUrl": "https://baomoi.com/lieu-chinh-sach-ukraine-cua-tong-thong-trump-co-thuc-day-vu-khi-chau-au-c56697022.epi",
+   "region": "Châu Âu/NATO",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2026-12-07",
+   "category": "Công nghệ quân sự",
+   "title": "Dàn khí tài 'khủng' của Mỹ, Nhật sẽ xuất hiện tại Triển lãm Quốc phòng 2026",
+   "summary": "",
+   "sourceName": "Báo VTC News",
+   "sourceUrl": "https://baomoi.com/dan-khi-tai-khung-cua-my-nhat-se-xuat-hien-tai-trien-lam-quoc-phong-2026-c56696869.epi",
+   "region": "",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2026-12-07",
+   "category": "Công nghệ quân sự",
+   "title": "Quân sự thế giới hôm nay, 7-12: Tái hội nhập vào cộng đồng quốc tế",
+   "summary": "",
+   "sourceName": "Báo Quân Đội Nhân Dân",
+   "sourceUrl": "https://baomoi.com/quan-su-the-gioi-hom-nay-7-12-tai-hoi-nhap-vao-cong-dong-quoc-te-c56696877.epi",
+   "region": "",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2026-12-07",
+   "category": "Kinh tế",
+   "title": "Phiên điều trần 12 giờ của Jensen Huang hé lộ cuộc thương lượng với ông Trump về chip Trung Quốc",
+   "summary": "",
+   "sourceName": "VietTimes",
+   "sourceUrl": "https://baomoi.com/phien-dieu-tran-12-gio-cua-jensen-huang-he-lo-cuoc-thuong-luong-voi-ong-trump-ve-chip-trung-quoc-c56697927.epi",
+   "region": "Đông Á",
+   "topic": "khoa-hoc-cong-nghe"
+  },
+  {
+   "date": "2026-12-07",
+   "category": "Kinh tế",
+   "title": "Từ vỏ hộp sữa đến bài toán kinh tế tuần hoàn",
+   "summary": "",
+   "sourceName": "Báo Nhân Dân",
+   "sourceUrl": "https://baomoi.com/tu-vo-hop-sua-den-bai-toan-kinh-te-tuan-hoan-c56697874.epi",
+   "region": "",
+   "topic": "khoa-hoc-cong-nghe"
+  },
+  {
+   "date": "2026-12-07",
+   "category": "Công nghệ quân sự",
+   "title": "Các bộ, ngành mang sản phẩm tiêu biểu đến Triển lãm Quốc phòng quốc tế",
    "summary": "",
    "sourceName": "Báo Công Thương",
-   "sourceUrl": "https://baomoi.com/lai-chau-thuc-day-su-dung-nang-luong-tiet-kiem-va-hieu-qua-c56692964.epi",
-   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "sourceUrl": "https://baomoi.com/cac-bo-nganh-mang-san-pham-tieu-bieu-den-trien-lam-quoc-phong-quoc-te-c56697747.epi",
+   "region": "",
+   "topic": "khoa-hoc-cong-nghe"
+  },
+  {
+   "date": "2026-12-07",
+   "category": "Công nghệ quân sự",
+   "title": "Động cơ F100 và F110 – Sức mạnh phía sau tiêm kích F-16",
+   "summary": "",
+   "sourceName": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
+   "sourceUrl": "https://baomoi.com/dong-co-f100-va-f110-suc-manh-phia-sau-tiem-kich-f-16-c56697614.epi",
+   "region": "",
    "topic": "khoa-hoc-cong-nghe"
   }
  ]
