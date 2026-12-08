@@ -2,3 +2,5 @@
 [21:05Z] SKIP (local 04:05 VN) - claim web-scan exit 11: phien CI dang chay (nhip tim 3' truoc), khong quet chong
 [21:15Z] event-scan (local bu): claim RUN, khong su kien/tap tran moi hop khung 48h, +6 bai think-tank, +7 khai niem -> done
 [21:37Z] DONE web-scan: +13 tin worldNews (Anh 3, Australia 5, Bien Dong 5) + 16 tin usNews (Noi bo My 5, Doi ngoai My 5, CNQS 6), 6/6 muc san dat chuan. Da dung het tran 6 agent con (A/B/C/D/BM + 1 bo sung). Van sua 3 tin bi gan nham region "Trung Dong" khien roi khoi muc Noi bo/Doi ngoai My.
+[21:40Z] SKIP web-scan (phien moi, CI) - claim exit 10, da xong (lastRunAt 04:37:45 VN). Kiem ngoai le: so_da_gui --xem co dong 2026-12-09T04:38:58+07:00 [sang] 29 tin -> ban tin da toi tay thuc su, SKIP hop le, khong quet de.
+[21:40Z] SKIP event-scan (phien moi, CI) - event-scan lastStatus=DONE lastRunAt=2026-12-09T04:14:53+07:00 (note: 0 su kien/tap tran moi, +6 bai think-tank, +7 khai niem) -> ca nay cung da xong, ket thuc em theo dung Buoc 1 + Buoc 6.
