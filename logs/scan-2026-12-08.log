@@ -9,3 +9,4 @@
 [22:14Z] SKIP event-scan - exit 10, da xong boi phien khac luc 04:11:59 VN (commit "Cap nhat su kien 08/12: +1 tap tran, +5 bai think-tank")
 [22:16Z] SKIP web-scan (phien moi, 05:15 VN) - exit 10, da xong luc 05:14:20 VN. Kiem so_da_gui.py --xem: co dong "2026-12-08T05:15:50+07:00 [sang] 42 tin", khop voi lastRunAt (cach <2 phut) - bang tin da toi tay thuc, khong phai co noi doi. Nhay thang Buoc 6 (event-scan): cung exit 10 nhu dong truoc. Ket thuc em ca hai pipeline.
 [06:54Z] SKIP web-scan (phien moi, 13:54 VN) - claim tra exit 12 (SAI GIO): 13:54 ngoai khung "sang" 03:00-09:00, cron GitHub tre bat dinh. KHONG dung --bo-cong-gio de lach. Ket thuc em.
+[07:16Z] SKIP web-scan (phien moi, 14:16 VN) - claim tra exit 12 (SAI GIO): 14:16 ngoai khung o "toi" (19:30-23:30), cron GitHub tre bat dinh, khong phai ca that. KHONG dung --bo-cong-gio de lach. Ket thuc em.
