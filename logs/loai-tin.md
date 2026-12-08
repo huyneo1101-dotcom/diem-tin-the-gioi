@@ -7,6 +7,22 @@
 
 ---
 
+## 2026-12-09 (phiên sáng sớm CI) — cổng Ngày Đăng Thật + trùng sự kiện + region sai khiến rơi mục
+
+- ⭐ [TG] "Tàu nghiên cứu Trung Quốc rút khỏi vùng biển Philippines sau vụ vòi rồng" (Philstar) — TRÙNG tin đã có trong DATA cùng tiêu đề/sự kiện (bắt được qua `check_duplicate_urls`), bỏ khỏi lô mới.
+- [TG] "Hải cảnh Trung Quốc và Philippines đối đầu tại eo biển Luzon" (USNI News) — link đối chứng (GMA Network) đọc ra ngày đăng thật 2026-12-07, cũ hơn 1 ngày so batch 2026-12-09, cổng ngay_that.py chặn.
+- [TG] "Mỹ hoàn tất bảo trì tàu ngầm lớp Virginia đầu tiên của Australia tại HMAS Stirling" (Naval News) — ngày đăng thật 2026-12-01, ngoài khung, chặn.
+- [TG] "Bộ Quốc phòng Anh và Na Uy cấp vốn đóng 2 tàu tấn công nhanh cho Hải quân Ukraine" (United24 Media) — ngày đăng thật 2026-12-05, ngoài khung, chặn.
+- [US] "Uỷ ban Thương mại Thượng viện Mỹ thông qua 3 đề cử FTC/CPSC/DOT" (commerce.senate.gov) — ngày đăng thật 2026-12-01 (nội dung chất vấn 1/12), không tìm kịp dateProofUrl cho đúng ngày biểu quyết 8/12, chặn.
+- [US] "Uỷ ban Tình báo Thượng viện Mỹ mở điều trần công khai tội phạm xuyên quốc gia TQ" (intelligence.senate.gov) — trang không in ngày đọc được, không tìm kịp dateProofUrl cùng ngày, chặn.
+- [US] "Đặc vụ liên bang bắt người ngoài nhà tù Quận Orange" (Daily Signal) — trang không in ngày đọc được, chặn.
+- [US] "Thượng viện Mỹ hoãn bỏ phiếu thủ tục H.R.2913" (NYT) — sourceUrl là trang live-blog, bị `check_url_quality` chặn thẳng.
+- [US/BM] "Quốc hội Mỹ chạy đua ngân sách" (Washington Post qua Báo Mới) — ngày đăng thật 2026-12-07, ngoài khung so batch, chặn (dù agent BM đã truy đúng nguồn gốc).
+- [US/BM] "Mỹ gỡ trừng phạt 8 tàu chở dầu Iran" (The National News qua Báo Mới) — trang không in ngày đọc được, không tìm kịp dateProofUrl, chặn.
+- [US/BM] "Biên bản điều trần Jensen Huang" (SCMP qua Báo Mới) — ngày đăng thật 2026-12-07, ngoài khung, chặn.
+- [exercises] "Golden Dragon 2026 bế mạc phần diễn tập trên bộ" (Khmer Times) — URL trùng tin exercise đã có trong DATA.
+- ⚠️ **Lỗi phân loại tự gây**: 3 tin usNews category "Ngoại giao" (trừng phạt Baranskyi, điện đàm Rubio-Fidan, họp báo Rubio cuối năm) ban đầu được gán `region:"Trung Đông"` theo nội dung địa lý, khiến `is_noibo_my()` không nhận diện (hàm yêu cầu `region` nằm trong `REGION_NOI_BO`), rơi khỏi CẢ HAI mục Đối ngoại/Nội bộ Mỹ dù category đã đúng. Vá bằng cách sửa `region` → "Bắc Mỹ" (đúng quy ước: region phản ánh CHỦ THỂ hành động là Mỹ, không phải nơi hành động nhắm tới) trực tiếp trong `index.html`, xác nhận lại bằng `kiem_trang_chay.py`.
+
 ## 2026-11-07 (phiên sáng sớm CI) — cổng Ngày Đăng Thật + trùng sự kiện
 
 - [US] "Hạ nghị sĩ Massie buộc Hạ viện bỏ phiếu luận tội Hegseth" (KY3) — ngày đăng thật 05/11, ngoài khung 06-07/11, cổng ngay_that.py chặn.

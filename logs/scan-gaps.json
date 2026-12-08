@@ -1,16 +1,15 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-09",
   "session": "sang",
   "topics": [
-    {"name": "Đối ngoại Mỹ", "count": 5, "target": "5", "min": 5, "thieu": false, "reason": ""},
-    {"name": "Nội bộ Mỹ", "count": 4, "target": "5", "min": 5, "thieu": true,
-     "reason": "Đã nới hết khung ngày (07-08/12) và tự tìm thêm (biểu tình, bầu cử, kinh tế) sau khi hết trần agent con. Tìm được 2 ứng viên mới (ứng viên 2028 của Cộng hoà sau bầu cử giữa kỳ; báo cáo việc làm tháng 11) nhưng phải gỡ 1 vì trùng sự kiện đã đăng 22/11 (Phó Tổng thống Vance và cuộc đua 2028). Các ứng viên khác (phiên họp Uỷ ban Thương mại/Tư pháp Thượng viện, SEC truy tố, Trump chọn Waltz làm Thư ký báo chí, sắc lệnh đổi tên rừng John Wayne) đều bị cổng NGÀY ĐĂNG THẬT chặn: trang không in ngày đọc được, hoặc ngày thật (04-05/12) ngoài khung."},
-    {"name": "Địa bàn › Anh", "count": 5, "target": "3", "min": 3, "thieu": false, "reason": ""},
-    {"name": "Địa bàn › Australia", "count": 5, "target": "3", "min": 3, "thieu": false, "reason": ""},
-    {"name": "Địa bàn › Biển Đông", "count": 3, "target": "5", "min": 5, "thieu": true,
-     "reason": "Đã nới hết khung ngày. Ứng viên mạnh nhất (Trung Quốc bắn vòi rồng tàu Philippines ngoài khơi Luzon) bị cổng ngày đăng thật chặn vì ngày sự kiện thật là 05/12, ngoài khung, dù báo đăng lại ngày 07/12. Một ứng viên khác về đàm phán COC Biển Đông (Rappler) có ngày đăng thật là 16/11, không phải tin mới. Đã thử tìm thêm qua Việt Nam-Trường Sa, Đài Loan-ADIZ, bãi cạn Scarborough nhưng không ra tin nào có ngày xác minh trong khung 07-08/12."},
-    {"name": "KHCN-QS", "count": 4, "target": "5", "min": 5, "thieu": true,
-     "reason": "CNQS Mỹ 4 tin (tên lửa siêu vượt âm Blackbeard, Bộ trưởng Không quân xác nhận thử vũ khí không gian, phóng vệ tinh NROL-132, Mỹ từ chối tăng sản lượng Patriot cho Nhật) + tập trận 0 cập nhật — chỉ Exercise SAWABI đang chạy thật (xác nhận qua agent riêng), không tìm được diễn biến mới trong 07-08/12. Hai ứng viên khác (Lầu Năm Góc cần 45 tỷ USD bù đạn dược; Không quân chọn 7 công ty chương trình MMA) hoá ra TRÙNG sự kiện đã đăng trước đó (07/12 và 02/10) — phát hiện qua kiểm tra chéo sau khi nạp, đã gỡ bằng scripts/prune_news.py."}
+    {"name":"Nội bộ Mỹ (điều trần + bỏ phiếu + đối ngoại)","count":10,"target":"12-18","min":5,"thieu":false,
+     "reason":"Đủ sàn từng tiểu mục (Đối ngoại Mỹ 5/5, Nội bộ Mỹ 5/5) nhưng tổng 10 tin, dưới mốc 12. Nhiều ứng viên tốt (SEC, BEA, các uỷ ban Thượng viện, State.gov) bị cổng NGÀY ĐĂNG THẬT chặn vì trang .gov không in metadata ngày và không kịp tìm đủ link đối chứng trong phiên; đã dùng hết trần 06 lượt giao agent con."},
+    {"name":"Úc & Biển Đông (gồm Anh)","count":13,"target":"15-20","min":5,"thieu":false,
+     "reason":"Đủ sàn cả 3 tiểu mục (Anh 3/3, Australia 5/3, Biển Đông 5/5) nhưng tổng 13, dưới mốc 15. Một ứng viên Biển Đông (USNI News) và 2 ứng viên khác (Naval News AUKUS, United24 UK-Norway) bị cổng ngày thật chặn vì bài đăng thật cũ hơn khung cho phép; một ứng viên (Philstar) trùng tin đã có trong DATA."},
+    {"name":"CNQS Mỹ","count":6,"target":"6-10","min":5,"thieu":false,"reason":""},
+    {"name":"Tập trận đang diễn ra","count":0,"target":"1-2","min":0,"thieu":false,
+     "reason":"Agent D chỉ tìm được diễn biến Golden Dragon 2026 nhưng URL trùng tin đã nạp trong DATA (bản cũ). Các cuộc [ongoing] khác (SAWABI, Lapland Steel 26, HARIMAU SHAKTI-VI, Brave Hussar-26, Surya Kiran 2026, Grungy Zion 6) không có diễn biến MỚI trong khung 08-09/12 theo xác minh của agent."},
+    {"name":"Mỹ – Mali","count":0,"target":"-","min":0,"thieu":false,"reason":"Chủ đề đã BỎ HẲN 14/11/2026, không quét."}
   ],
-  "note": "Phiên sáng sớm CI 08/12/2026 (giờ VN). Giao đủ 6 agent con theo trần (A=Nội bộ Mỹ, B=Úc&Anh&Biển Đông, C=CNQS, D=Tập trận, BM=Báo Mới, +1 bổ sung Đối ngoại Mỹ) — đã dùng hết trần. Sau đó điều phối viên tự dùng WebSearch/WebFetch trực tiếp (không giao thêm agent) để bù thêm cho Nội bộ Mỹ. Phát hiện và gỡ 3 tin TRÙNG SỰ KIỆN đã nạp nhầm trong chính lô hôm nay (Lầu Năm Góc 45 tỷ USD đạn dược, MMA 7 công ty, Phó Tổng thống Vance/2028) — xem logs/loai-tin.md. `date` ở trên khớp DATA.generatedAt = ngày tin mới nhất của lô CHẠY CUỐI (phần lớn tin Mỹ của phiên này mang ngày sự kiện 07/12 theo giờ Mỹ, một số tin châu Á mang ngày 08/12 theo giờ VN — bình thường do lệch múi giờ)."
+  "note": "Đã dùng đủ trần 06 lần giao agent con (05 luồng gốc A/B/C/D/BM + 01 agent bổ sung Biển Đông); phần thiếu còn lại do cổng NGÀY ĐĂNG THẬT chặn các nguồn .gov không có metadata, xem logs/loai-tin.md. Điều phối viên tự dùng WebSearch/WebFetch trực tiếp (không giao thêm agent con) để tìm 4 tin bù cho Nội bộ/Đối ngoại Mỹ sau khi hết trần agent. Đã sửa oan 03 tin usNews Ngoại giao (Baranskyi, Rubio-Turkey, Rubio press conf) bị gán nhầm region 'Trung Đông' khiến rơi khỏi mục Nội bộ/Đối ngoại Mỹ hoàn toàn — vá trực tiếp trong index.html, xác nhận lại bằng kiem_trang_chay.py."
 }

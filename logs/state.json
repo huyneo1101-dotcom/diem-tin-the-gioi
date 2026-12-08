@@ -9,15 +9,14 @@
     }
   },
   "web-scan": {
-    "lastRunAt": "2026-12-09T04:00:46+07:00",
+    "lastRunAt": "2026-12-09T04:37:45+07:00",
     "lastSlot": "sang",
-    "lastStatus": "RUNNING",
-    "note": "dang quet",
+    "lastStatus": "DONE",
+    "note": "+13 tin worldNews, +16 tin usNews (phien sang som)",
     "lastSuccess": {
       "toi": "2026-09-12",
-      "sang": "2026-12-08"
-    },
-    "heartbeat": "2026-12-09T04:26:15+07:00"
+      "sang": "2026-12-09"
+    }
   },
   "event-scan": {
     "lastRunAt": "2026-12-09T04:14:53+07:00",
