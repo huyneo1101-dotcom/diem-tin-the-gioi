@@ -5,3 +5,4 @@
 [22:00Z] prune_news.py go 2 tin CNQS trung voi tin cu (Reagan Forum $45B missile + Air Force space weapon da dang truoc do). kiem_trang_chay.py: OK.
 [22:02Z] Kiem san 7 don vi (dem tay vi thieu python-docx/pip bi chan trong CI): Doi ngoai My 9, Noi bo My 7, Anh 6, Australia 5, Bien Dong 6, KHCN-QS 10 - DU SAN ca 6/6 don vi (Tap tran khong mang san, agent D tra rong - khong co dien bien moi).
 [22:02Z] tin_jaylam.py --liet-ke: exit 10, khong co file Jay Lam cho. gh workflow run telegram-bot.yml bi chan can approval, ghi fail-open, bo qua.
+[22:04Z] state.py done web-scan. Commit "Cap nhat ban tin 10/12: +28 tin (5 chu de)" push thanh cong (415f33f4). Nhay sang Buoc 6 (event-scan).
