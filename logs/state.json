@@ -9,15 +9,14 @@
     }
   },
   "web-scan": {
-    "lastRunAt": "2026-12-10T04:00:41+07:00",
+    "lastRunAt": "2026-12-10T05:04:07+07:00",
     "lastSlot": "sang",
-    "lastStatus": "RUNNING",
-    "note": "dang quet",
+    "lastStatus": "DONE",
+    "note": "+28 tin (Noi bo My 7, Doi ngoai My 10, CNQS 10, Uc/Anh/BD 17 - sang som CI)",
     "lastSuccess": {
       "toi": "2026-09-12",
-      "sang": "2026-12-09"
-    },
-    "heartbeat": "2026-12-10T05:03:54+07:00"
+      "sang": "2026-12-10"
+    }
   },
   "event-scan": {
     "lastRunAt": "2026-12-10T04:13:13+07:00",

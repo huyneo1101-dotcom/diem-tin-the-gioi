@@ -2,14 +2,15 @@
   "date": "2026-12-09",
   "session": "sang",
   "topics": [
-    {"name":"Nội bộ Mỹ (điều trần + bỏ phiếu + đối ngoại)","count":10,"target":"12-18","min":5,"thieu":false,
-     "reason":"Đủ sàn từng tiểu mục (Đối ngoại Mỹ 5/5, Nội bộ Mỹ 5/5) nhưng tổng 10 tin, dưới mốc 12. Nhiều ứng viên tốt (SEC, BEA, các uỷ ban Thượng viện, State.gov) bị cổng NGÀY ĐĂNG THẬT chặn vì trang .gov không in metadata ngày và không kịp tìm đủ link đối chứng trong phiên; đã dùng hết trần 06 lượt giao agent con."},
-    {"name":"Úc & Biển Đông (gồm Anh)","count":13,"target":"15-20","min":5,"thieu":false,
-     "reason":"Đủ sàn cả 3 tiểu mục (Anh 3/3, Australia 5/3, Biển Đông 5/5) nhưng tổng 13, dưới mốc 15. Một ứng viên Biển Đông (USNI News) và 2 ứng viên khác (Naval News AUKUS, United24 UK-Norway) bị cổng ngày thật chặn vì bài đăng thật cũ hơn khung cho phép; một ứng viên (Philstar) trùng tin đã có trong DATA."},
-    {"name":"CNQS Mỹ","count":6,"target":"6-10","min":5,"thieu":false,"reason":""},
+    {"name":"Đối ngoại Mỹ","count":10,"target":"5+","min":5,"thieu":false,"reason":""},
+    {"name":"Nội bộ Mỹ","count":7,"target":"5+","min":5,"thieu":false,"reason":""},
+    {"name":"Địa bàn › Anh","count":6,"target":"5+","min":5,"thieu":false,"reason":""},
+    {"name":"Địa bàn › Australia","count":5,"target":"5+","min":5,"thieu":false,"reason":""},
+    {"name":"Địa bàn › Biển Đông","count":6,"target":"5+","min":5,"thieu":false,"reason":""},
+    {"name":"KHCN-QS","count":10,"target":"5+","min":5,"thieu":false,
+     "reason":"CNQS Mỹ 10 tin, đủ sàn. Mục Tập trận không góp tin vào KHCN-QS lần này: agent D xác minh Exercise SAWABI (Pháp-Kenya, cuộc duy nhất còn 'sống' theo ngày) không có diễn biến mới trong khung 09-10/12, các cuộc khác trong danh sách đang bám đều đã kết thúc theo ngày thật (status trong DATA không đáng tin)."},
     {"name":"Tập trận đang diễn ra","count":0,"target":"1-2","min":0,"thieu":false,
-     "reason":"Agent D chỉ tìm được diễn biến Golden Dragon 2026 nhưng URL trùng tin đã nạp trong DATA (bản cũ). Các cuộc [ongoing] khác (SAWABI, Lapland Steel 26, HARIMAU SHAKTI-VI, Brave Hussar-26, Surya Kiran 2026, Grungy Zion 6) không có diễn biến MỚI trong khung 08-09/12 theo xác minh của agent."},
-    {"name":"Mỹ – Mali","count":0,"target":"-","min":0,"thieu":false,"reason":"Chủ đề đã BỎ HẲN 14/11/2026, không quét."}
+     "reason":"Không mang sàn. Agent D không tìm được diễn biến mới đạt khung ngày và đủ xác minh, trả mảng rỗng theo đúng chỉ dẫn (không bịa)."}
   ],
-  "note": "Đã dùng đủ trần 06 lần giao agent con (05 luồng gốc A/B/C/D/BM + 01 agent bổ sung Biển Đông); phần thiếu còn lại do cổng NGÀY ĐĂNG THẬT chặn các nguồn .gov không có metadata, xem logs/loai-tin.md. Điều phối viên tự dùng WebSearch/WebFetch trực tiếp (không giao thêm agent con) để tìm 4 tin bù cho Nội bộ/Đối ngoại Mỹ sau khi hết trần agent. Đã sửa oan 03 tin usNews Ngoại giao (Baranskyi, Rubio-Turkey, Rubio press conf) bị gán nhầm region 'Trung Đông' khiến rơi khỏi mục Nội bộ/Đối ngoại Mỹ hoàn toàn — vá trực tiếp trong index.html, xác nhận lại bằng kiem_trang_chay.py."
+  "note": "Phiên sáng sớm 10/12/2026 (chạy bù/CI). Giao đủ 5 luồng agent gốc (A Nội bộ Mỹ, B Úc&Anh&Biển Đông, C CNQS Mỹ, D Tập trận, BM Báo Mới) + điều phối viên tự WebSearch bổ sung 2 tin Đối ngoại Mỹ (không giao agent mới, không tính vào trần agent con). Agent B tự ý gọi add_news.py nạp thẳng 17 tin worldNews (vượt phạm vi được giao chỉ-trả-JSON, nhưng kết quả đạt yêu cầu nên giữ nguyên). Phát hiện và gỡ 2 tin CNQS trùng với tin đã nạp trước đó trong ngày (cùng phát biểu tại Reagan National Defense Forum, hai báo khác nhau đưa lại) bằng scripts/prune_news.py. Cổng khử mùi AI (App/QuanSu/khu-mui-ai.py) không có trong máy CI nên không chạy được — tự soát bằng tay theo danh sách cấm (chức danh thay ông/bà+tên, cấm 'không A mà B', 'phép thử', 'trần', 'Hoa Kỳ', ngoặc «»). Không có file Jay Lâm chờ xử lý (tin_jaylam.py --liet-ke exit 10); gh workflow run telegram-bot.yml bị chặn cần approval trong phiên CI này, không kích được, đã ghi fail-open vào log. worldGeneratedAt bị lệch 1 ngày so với usGeneratedAt/generatedAt (2026-12-10 vs 2026-12-09) vì hai lô dùng batch date khác nhau theo đúng quy tắc 'date batch = ngày tin mới nhất trong lô' — không phải lỗi, chỉ là tin world mới nhất rơi đúng hôm nay còn tin us mới nhất rơi vào hôm qua."
 }
