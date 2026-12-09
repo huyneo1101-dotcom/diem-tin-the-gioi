@@ -5,3 +5,4 @@
 [21:40Z] SKIP web-scan (phien moi, CI) - claim exit 10, da xong (lastRunAt 04:37:45 VN). Kiem ngoai le: so_da_gui --xem co dong 2026-12-09T04:38:58+07:00 [sang] 29 tin -> ban tin da toi tay thuc su, SKIP hop le, khong quet de.
 [21:40Z] SKIP event-scan (phien moi, CI) - event-scan lastStatus=DONE lastRunAt=2026-12-09T04:14:53+07:00 (note: 0 su kien/tap tran moi, +6 bai think-tank, +7 khai niem) -> ca nay cung da xong, ket thuc em theo dung Buoc 1 + Buoc 6.
 [05:06Z] SKIP web-scan (phien moi, CI) - claim web-scan exit 12 (SAI GIO): 12:06 VN ngoai khung "sang" 03:00-09:00, cron GitHub tre bat dinh. KHONG dung --bo-cong-gio de lach, ket thuc em dung Buoc 1.
+[06:08Z] SKIP web-scan (phien moi, CI) - claim web-scan exit 12 (SAI GIO): 13:08 VN ngoai khung "sang" 03:00-09:00, cron GitHub tre bat dinh. KHONG dung --bo-cong-gio de lach, ket thuc em dung Buoc 1.
