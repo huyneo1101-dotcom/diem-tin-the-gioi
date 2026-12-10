@@ -1,4 +1,5 @@
 [21:00Z] START (CI) phien sang som
 [21:12Z] add_news OK: +11 world +17 us (4 agent + 1 bo sung); thieu san Noi bo My 4, Bien Dong 2 (ghi scan-gaps.json); Bao Moi 7 ung vien loai (trung/khong truy duoc goc)
+[21:25Z] event-scan (CI) bo sung len tren ban local: +1 tap tran (Steel Knight 26, DVIDS), +5 bai think-tank (loai 1 bai trung URL); commit tu do de khong gui email lap
 [21:05Z] SKIP (local 04:05 VN) claim web-scan exit 11: phien CI dang chay (nhip tim 2' truoc), khong quet chong
 [21:16Z] event-scan (local) DONE: +2 tap tran moi (Lien Dung M1A2T, Justice/Tien Ma Dai Loan) co background; +4 bai think-tank (ASPI x3, ORF); 0 su kien ngoai giao; Shakti/Steel Knight/Canada khong xac minh duoc nen bo; Lowy Colombo trung nen loai
