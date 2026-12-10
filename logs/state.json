@@ -9,15 +9,14 @@
     }
   },
   "web-scan": {
-    "lastRunAt": "2026-12-11T04:00:37+07:00",
+    "lastRunAt": "2026-12-11T04:12:39+07:00",
     "lastSlot": "sang",
-    "lastStatus": "RUNNING",
-    "note": "dang quet",
+    "lastStatus": "DONE",
+    "note": "phien sang som 11/12: +28 tin (11 the gioi, 17 My); thieu san Noi bo My 4/5, Bien Dong 2/5",
     "lastSuccess": {
       "toi": "2026-09-12",
-      "sang": "2026-12-10"
-    },
-    "heartbeat": "2026-12-11T04:06:09+07:00"
+      "sang": "2026-12-11"
+    }
   },
   "event-scan": {
     "lastRunAt": "2026-12-10T04:13:13+07:00",

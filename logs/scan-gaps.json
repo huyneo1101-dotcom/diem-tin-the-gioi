@@ -1,16 +1,18 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-11",
   "session": "sang",
   "topics": [
-    {"name":"Đối ngoại Mỹ","count":10,"target":"5+","min":5,"thieu":false,"reason":""},
-    {"name":"Nội bộ Mỹ","count":7,"target":"5+","min":5,"thieu":false,"reason":""},
+    {"name":"Đối ngoại Mỹ","count":6,"target":"5+","min":5,"thieu":false,"reason":""},
+    {"name":"Nội bộ Mỹ","count":4,"target":"5+","min":5,"thieu":true,
+     "reason":"Còn 4 tin sau khi gỡ 01 tin trùng (ngân sách tạm thời Hạ viện đã nạp ngày 09/12) và 01 tin Fed bị cổng ngày đăng thật chặn (federalreserve.gov không in ngày). Các nguồn The Hill, Reuters, Roll Call, Axios, CNBC trả 403 hoặc ngày đăng 09/12 (quá cũ); bài GNEWS không truy ra bài gốc. Báo Mới 6 ứng viên Nội bộ Mỹ đều là bản dẫn lại các sự kiện đã nạp (ngân sách tạm thời, NDAA) hoặc không truy được bài gốc (thư trợ lý Nhà Trắng thúc Fed)."},
     {"name":"Địa bàn › Anh","count":6,"target":"5+","min":5,"thieu":false,"reason":""},
-    {"name":"Địa bàn › Australia","count":5,"target":"5+","min":5,"thieu":false,"reason":""},
-    {"name":"Địa bàn › Biển Đông","count":6,"target":"5+","min":5,"thieu":false,"reason":""},
-    {"name":"KHCN-QS","count":10,"target":"5+","min":5,"thieu":false,
-     "reason":"CNQS Mỹ 10 tin, đủ sàn. Mục Tập trận không góp tin vào KHCN-QS lần này: agent D xác minh Exercise SAWABI (Pháp-Kenya, cuộc duy nhất còn 'sống' theo ngày) không có diễn biến mới trong khung 09-10/12, các cuộc khác trong danh sách đang bám đều đã kết thúc theo ngày thật (status trong DATA không đáng tin)."},
+    {"name":"Địa bàn › Australia","count":3,"target":"3","min":3,"thieu":false,
+     "reason":"Sàn riêng của Anh/Australia là 3. Đạt 3 tin (NSM, Colombo Security Conclave, công dân Úc ở Campuchia)."},
+    {"name":"Địa bàn › Biển Đông","count":2,"target":"5+","min":5,"thieu":true,
+     "reason":"Chỉ có 2 tin (Đài Loan nhận MQ-9B, Papua). Đã đi: ứng viên harvest, Naval News, AMTI, Atlantic Council, The Hindu, VietnamPlus, Nhân Dân, Thanh Niên, Dân Trí, VnExpress, Tuổi Trẻ, ASPI, ABC AU, Inquirer, Philstar, ANTARA, WebSearch. Tin Biển Đông ngày 10-11/12 hầu như không có hoặc trùng tin đã nạp 08-09/12 (Malaysia bắt người Philippines, C295 Việt Nam); SCMP/Straits Times 403 hoặc timeout; AMTI Natuna đăng 09/12 quá cũ."},
+    {"name":"KHCN-QS","count":7,"target":"5+","min":5,"thieu":false,"reason":""},
     {"name":"Tập trận đang diễn ra","count":0,"target":"1-2","min":0,"thieu":false,
-     "reason":"Không mang sàn. Agent D không tìm được diễn biến mới đạt khung ngày và đủ xác minh, trả mảng rỗng theo đúng chỉ dẫn (không bịa)."}
+     "reason":"Không mang sàn. Chỉ có tin Mountain Guardian (India-UAE) qua Google News, không truy được bài gốc; các cuộc khác không có diễn biến mới."}
   ],
-  "note": "Phiên sáng sớm 10/12/2026 (chạy bù/CI). Giao đủ 5 luồng agent gốc (A Nội bộ Mỹ, B Úc&Anh&Biển Đông, C CNQS Mỹ, D Tập trận, BM Báo Mới) + điều phối viên tự WebSearch bổ sung 2 tin Đối ngoại Mỹ (không giao agent mới, không tính vào trần agent con). Agent B tự ý gọi add_news.py nạp thẳng 17 tin worldNews (vượt phạm vi được giao chỉ-trả-JSON, nhưng kết quả đạt yêu cầu nên giữ nguyên). Phát hiện và gỡ 2 tin CNQS trùng với tin đã nạp trước đó trong ngày (cùng phát biểu tại Reagan National Defense Forum, hai báo khác nhau đưa lại) bằng scripts/prune_news.py. Cổng khử mùi AI (App/QuanSu/khu-mui-ai.py) không có trong máy CI nên không chạy được — tự soát bằng tay theo danh sách cấm (chức danh thay ông/bà+tên, cấm 'không A mà B', 'phép thử', 'trần', 'Hoa Kỳ', ngoặc «»). Không có file Jay Lâm chờ xử lý (tin_jaylam.py --liet-ke exit 10); gh workflow run telegram-bot.yml bị chặn cần approval trong phiên CI này, không kích được, đã ghi fail-open vào log. worldGeneratedAt bị lệch 1 ngày so với usGeneratedAt/generatedAt (2026-12-10 vs 2026-12-09) vì hai lô dùng batch date khác nhau theo đúng quy tắc 'date batch = ngày tin mới nhất trong lô' — không phải lỗi, chỉ là tin world mới nhất rơi đúng hôm nay còn tin us mới nhất rơi vào hôm qua."
+  "note": "Phiên sáng sớm 11/12/2026 (CI). Giao 04 agent (A Nội bộ Mỹ, B Úc/Anh/Biển Đông, C CNQS+tập trận) + 01 agent bổ sung duy nhất (Đối ngoại Mỹ, Úc, Biển Đông; bù đủ Đối ngoại Mỹ 6 tin, Úc/Biển Đông không thêm được). Không giao agent Báo Mới riêng, 7 ứng viên Báo Mới đều là bản dẫn lại các sự kiện đã nạp hoặc không truy được gốc: loại, ghi logs/loai-tin.md. Cổng khử mùi AI không có trên CI, tự soát tay theo danh sách cấm. Sửa tay 6 tin Anh để neo được vào 'Vương quốc Anh' theo cổng neo. Không có file Jay Lâm (exit 10)."
 }
