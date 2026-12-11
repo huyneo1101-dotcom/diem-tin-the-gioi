@@ -2,17 +2,16 @@
   "date": "2026-12-11",
   "session": "sang",
   "topics": [
-    {"name":"Đối ngoại Mỹ","count":6,"target":"5+","min":5,"thieu":false,"reason":""},
-    {"name":"Nội bộ Mỹ","count":4,"target":"5+","min":5,"thieu":true,
-     "reason":"Còn 4 tin sau khi gỡ 01 tin trùng (ngân sách tạm thời Hạ viện đã nạp ngày 09/12) và 01 tin Fed bị cổng ngày đăng thật chặn (federalreserve.gov không in ngày). Các nguồn The Hill, Reuters, Roll Call, Axios, CNBC trả 403 hoặc ngày đăng 09/12 (quá cũ); bài GNEWS không truy ra bài gốc. Báo Mới 6 ứng viên Nội bộ Mỹ đều là bản dẫn lại các sự kiện đã nạp (ngân sách tạm thời, NDAA) hoặc không truy được bài gốc (thư trợ lý Nhà Trắng thúc Fed)."},
-    {"name":"Địa bàn › Anh","count":6,"target":"5+","min":5,"thieu":false,"reason":""},
-    {"name":"Địa bàn › Australia","count":3,"target":"3","min":3,"thieu":false,
-     "reason":"Sàn riêng của Anh/Australia là 3. Đạt 3 tin (NSM, Colombo Security Conclave, công dân Úc ở Campuchia)."},
-    {"name":"Địa bàn › Biển Đông","count":2,"target":"5+","min":5,"thieu":true,
-     "reason":"Chỉ có 2 tin (Đài Loan nhận MQ-9B, Papua). Đã đi: ứng viên harvest, Naval News, AMTI, Atlantic Council, The Hindu, VietnamPlus, Nhân Dân, Thanh Niên, Dân Trí, VnExpress, Tuổi Trẻ, ASPI, ABC AU, Inquirer, Philstar, ANTARA, WebSearch. Tin Biển Đông ngày 10-11/12 hầu như không có hoặc trùng tin đã nạp 08-09/12 (Malaysia bắt người Philippines, C295 Việt Nam); SCMP/Straits Times 403 hoặc timeout; AMTI Natuna đăng 09/12 quá cũ."},
+    {"name":"Đối ngoại Mỹ","count":3,"target":"5+","min":5,"thieu":true,
+     "reason":"Còn 3 tin (phong toả hải quân Iran, phong toả nhiên liệu Cuba, thuế quan Mục 301 loại Philippines). 2 thông cáo USTR (Greer, USMCA lao động Mexico) bị cổng ngày đăng thật chặn vì ustr.gov không in ngày, không có link đối chứng. The Hill, Axios, Sky trả 403; WebSearch yếu với tin trong ngày; bài Google News không truy ra bài gốc."},
+    {"name":"Nội bộ Mỹ","count":5,"target":"5+","min":5,"thieu":false,"reason":""},
+    {"name":"Địa bàn › Anh","count":5,"target":"3","min":3,"thieu":false,"reason":""},
+    {"name":"Địa bàn › Australia","count":6,"target":"3","min":3,"thieu":false,"reason":""},
+    {"name":"Địa bàn › Biển Đông","count":3,"target":"5+","min":5,"thieu":true,
+     "reason":"Chỉ 3 tin, trong đó niken Indonesia và đặc nhiệm cảnh báo Đài Loan chỉ neo gián tiếp. Đã đi: ứng viên harvest, WebSearch (Scarborough, Second Thomas, hải cảnh Philippines, Natuna), Jakarta Post, DVIDS, Yonhap, Straits Times, SCMP. Tin Biển Đông 11-12/12 hầu như không có; các bài Jakarta Post, Diplomat, USNI đăng 07-09/12 nên quá cũ; Straits Times/CNA/SCMP 403 hoặc timeout."},
     {"name":"KHCN-QS","count":7,"target":"5+","min":5,"thieu":false,"reason":""},
     {"name":"Tập trận đang diễn ra","count":0,"target":"1-2","min":0,"thieu":false,
-     "reason":"Không mang sàn. Chỉ có tin Mountain Guardian (India-UAE) qua Google News, không truy được bài gốc; các cuộc khác không có diễn biến mới."}
+     "reason":"Không mang sàn. Chỉ một ứng viên (Veer Guardian, tin cũ tháng 9 gắn ngày mới qua Google News), Exercise SAWABI không có diễn biến mới."}
   ],
-  "note": "Phiên sáng sớm 11/12/2026 (CI). Giao 04 agent (A Nội bộ Mỹ, B Úc/Anh/Biển Đông, C CNQS+tập trận) + 01 agent bổ sung duy nhất (Đối ngoại Mỹ, Úc, Biển Đông; bù đủ Đối ngoại Mỹ 6 tin, Úc/Biển Đông không thêm được). Không giao agent Báo Mới riêng, 7 ứng viên Báo Mới đều là bản dẫn lại các sự kiện đã nạp hoặc không truy được gốc: loại, ghi logs/loai-tin.md. Cổng khử mùi AI không có trên CI, tự soát tay theo danh sách cấm. Sửa tay 6 tin Anh để neo được vào 'Vương quốc Anh' theo cổng neo. Không có file Jay Lâm (exit 10)."
+  "note": "Phiên sáng sớm 12/12/2026 (CI). Giao 04 agent (A Nội bộ Mỹ, B Úc/Anh/Biển Đông, C CNQS, D Tập trận) + 01 agent bổ sung duy nhất (Đối ngoại Mỹ, Nội bộ Mỹ, Anh, Úc, Biển Đông). Không giao agent Báo Mới riêng: 4 ứng viên Báo Mới là bản dẫn lại sự kiện đã nạp (nghị quyết quyền chiến tranh Iran, NDAA) hoặc ngoài chủ đề (chiến hạm Nga thăm Đà Nẵng), loại và ghi logs/loai-tin.md. Chưa chạy telegram_harvest.py (bỏ để tiết kiệm hạn mức). Cổng khử mùi AI không có trên CI, tự soát tay. Sửa 03 tin Anh để neo được vào 'Anh' theo cổng neo. Gỡ tin NDAA/FISA (The Hill không in ngày, vòng bỏ phiếu 10/12), tin live-blog NBC. Không có file Jay Lâm (exit 10)."
 }

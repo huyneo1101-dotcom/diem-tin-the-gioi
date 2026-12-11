@@ -1916,3 +1916,8 @@ Sau vòng bổ sung + nhiều lượt WebSearch trực tiếp của phiên đi�
 [CNQS Mỹ] Báo Mới: HIMARS trưng bày kèm 2 chậu nhựa (An Ninh Thủ Đô, 10/12) — chuyện vặt triển lãm, không có khí tài/hợp đồng cụ thể (2026-12-11)
 [Nội bộ Mỹ] Ba cơ quan ngân hàng Mỹ hoàn tất quy tắc vốn (federalreserve.gov, 10/12) — cổng ngày đăng thật chặn, trang không in ngày (2026-12-11)
 [Nội bộ Mỹ] Hạ viện thông qua ngân sách tạm thời 344-74 (VietnamPlus, 10/12) — trùng tin đã nạp 09/12, đã gỡ (2026-12-11)
+[Nội bộ Mỹ] Báo Mới: 3 tin Hạ viện Mỹ về nghị quyết quyền chiến tranh Iran / bác NDAA (Người Đưa Tin, Thanh Hóa, Tiền Phong, 11/12) — bản dẫn lại sự kiện đã nạp (2026-12-12)
+[CNQS Mỹ] Báo Mới: Chiến hạm Nga thăm Đà Nẵng mang Zircon (An Ninh Thủ Đô, 11/12) — khí tài Nga, ngoài chủ đề CNQS Mỹ (2026-12-12)
+[Nội bộ Mỹ] House GOP rebels block NDAA, FISA (The Hill, 11/12) — trang không in ngày, vòng bỏ phiếu thực tế 10/12 (2026-12-12)
+[Đối ngoại Mỹ] Greer bảo vệ thuế quan; USMCA lao động Hansuh (USTR, 11/12) — cổng ngày đăng thật chặn, ustr.gov không in ngày (2026-12-12)
+[CNQS Mỹ] F-35 thả vũ khí trong khoang siêu thanh (The Aviationist, 08/12) — ngoài khung 3 ngày (2026-12-12)
