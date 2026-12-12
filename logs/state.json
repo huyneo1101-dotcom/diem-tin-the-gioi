@@ -9,14 +9,15 @@
     }
   },
   "web-scan": {
-    "lastRunAt": "2026-12-12T04:09:59+07:00",
+    "lastRunAt": "2026-12-13T04:00:35+07:00",
     "lastSlot": "sang",
-    "lastStatus": "DONE",
-    "note": "+28 tin (14 world, 14 us); hut san Doi ngoai My 3/5, Bien Dong 3/5",
+    "lastStatus": "RUNNING",
+    "note": "dang quet",
     "lastSuccess": {
       "toi": "2026-09-12",
       "sang": "2026-12-12"
-    }
+    },
+    "heartbeat": "2026-12-13T04:00:35+07:00"
   },
   "event-scan": {
     "lastRunAt": "2026-12-12T04:12:34+07:00",
