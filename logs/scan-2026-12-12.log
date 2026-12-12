@@ -1,6 +1,7 @@
 [21:00Z] START (CI) phien sang som
 [21:09Z] harvest + 4 agent + 1 agent bo sung xong; add_news OK +14 world +14 us. Hut san: Doi ngoai My 3/5, Bien Dong 3/5 (ghi scan-gaps). Khong chay telegram_harvest. Khong co file Jay Lam.
 [21:10Z] Bao tin commit+push xong (Cap nhat ban tin 12/12).
+[11:30Z] phien CI 18:30 VN: claim web-scan exit 12 (SAI GIO, ngoai khung ca toi 19:30-23:30) -> SKIP em, khong dung --bo-cong-gio. Ban tin sang 12/12 da gui, khong lam lai.
 [21:20Z] event-scan (CI, gop vao sang som): do_tap_tran_thieu 8 ung vien co ten nhung toan link GNEWS, khong truy duoc bai goc, bo; khong nap tap tran. Think-tank +5 bai (CSIS, SWJ, ASPI, Lowy, 38 North) + 4 khai niem. Khong phai Chu nhat nen khong co bao cao tuan.
 [21:40Z] phien sang som (CI 04:40 VN): claim web-scan exit 10, so da gui co dong 2026-12-12 [sang] 28 tin -> SKIP em. event-scan cung da xong 04:12 -> khong lam lai.
 [10:45Z] phien CI 17:45 VN: claim web-scan exit 12 (SAI GIO, ngoai khung ca toi 19:30-23:30) -> SKIP em, khong dung --bo-cong-gio. Bay gio bu tay khong can: ban tin sang da gui.
