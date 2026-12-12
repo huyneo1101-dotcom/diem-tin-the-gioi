@@ -1,4 +1,11 @@
 # Nhật ký TIN BỊ LOẠI trong quy trình quét
+[Úc] RFI máy bay huấn luyện Hawk (FlightGlobal, 12/12) — cổng ngày đăng thật chặn, trang không in ngày (2026-12-13)
+[Đối ngoại Mỹ] Readout đối thoại quốc phòng Mỹ–Trung (war.gov, 12/12) — cổng ngày đăng thật chặn (2026-12-13)
+[CNQS Mỹ] Tư lệnh Space Force kêu gọi vũ trang; CCA đa miền (spaceforce.mil, af.mil, 12/12) — cổng ngày đăng thật chặn (2026-12-13)
+[Nội bộ Mỹ] Phán quyết Mark Kelly (Axios, 11/12) — cổng ngày đăng thật chặn (2026-12-13)
+[Biển Đông] WeaveLotus gián điệp mạng (SOCRadar, 13/12) — không lấy được ngày thật, blog hãng an ninh mạng (2026-12-13)
+[Biển Đông] Khảo sát Mỹ bảo vệ Hàn Quốc khi có xung đột Đài Loan (Yonhap, 12/12) — không neo được Biển Đông (2026-12-13)
+[Anh/Úc] Phân tích BBC về Burnham · Hội đồng Tăng trưởng Quốc phòng · ABC dữ liệu Hàn Quốc · The Diplomat Úc dẫn dắt khu vực — chỉ có tiêu đề, không đọc được nội dung (2026-12-13)
 
 **Mục đích:** để người dùng thỉnh thoảng rà xem có tin **mình THÍCH** bị loại nhầm không (loại do lọc sở thích, do ngày, do nghi trùng, do nguồn...). Mỗi lần quét, agent điều phối ghi các tin bị loại vào đây kèm **lý do**.
 

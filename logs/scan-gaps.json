@@ -1,17 +1,22 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "session": "sang",
+  "note": "Phien CI sang som. Quet de len co da-xong KHONG xay ra; claim exit 0 binh thuong. WebFetch cua agent con bi 403 gan nhu moi nguon (BBC, The Hill, SCMP, Straits Times, Navy Lookout, war.gov, af.mil); cong ngay dang that chan 05 tin (FlightGlobal, war.gov, Axios, spaceforce.mil, af.mil) vi trang khong in ngay, khong co link doi chung.",
   "topics": [
-    {"name":"Đối ngoại Mỹ","count":3,"target":"5+","min":5,"thieu":true,
-     "reason":"Còn 3 tin (phong toả hải quân Iran, phong toả nhiên liệu Cuba, thuế quan Mục 301 loại Philippines). 2 thông cáo USTR (Greer, USMCA lao động Mexico) bị cổng ngày đăng thật chặn vì ustr.gov không in ngày, không có link đối chứng. The Hill, Axios, Sky trả 403; WebSearch yếu với tin trong ngày; bài Google News không truy ra bài gốc."},
-    {"name":"Nội bộ Mỹ","count":5,"target":"5+","min":5,"thieu":false,"reason":""},
-    {"name":"Địa bàn › Anh","count":5,"target":"3","min":3,"thieu":false,"reason":""},
-    {"name":"Địa bàn › Australia","count":6,"target":"3","min":3,"thieu":false,"reason":""},
-    {"name":"Địa bàn › Biển Đông","count":3,"target":"5+","min":5,"thieu":true,
-     "reason":"Chỉ 3 tin, trong đó niken Indonesia và đặc nhiệm cảnh báo Đài Loan chỉ neo gián tiếp. Đã đi: ứng viên harvest, WebSearch (Scarborough, Second Thomas, hải cảnh Philippines, Natuna), Jakarta Post, DVIDS, Yonhap, Straits Times, SCMP. Tin Biển Đông 11-12/12 hầu như không có; các bài Jakarta Post, Diplomat, USNI đăng 07-09/12 nên quá cũ; Straits Times/CNA/SCMP 403 hoặc timeout."},
-    {"name":"KHCN-QS","count":7,"target":"5+","min":5,"thieu":false,"reason":""},
-    {"name":"Tập trận đang diễn ra","count":0,"target":"1-2","min":0,"thieu":false,
-     "reason":"Không mang sàn. Chỉ một ứng viên (Veer Guardian, tin cũ tháng 9 gắn ngày mới qua Google News), Exercise SAWABI không có diễn biến mới."}
-  ],
-  "note": "Phiên sáng sớm 12/12/2026 (CI). Giao 04 agent (A Nội bộ Mỹ, B Úc/Anh/Biển Đông, C CNQS, D Tập trận) + 01 agent bổ sung duy nhất (Đối ngoại Mỹ, Nội bộ Mỹ, Anh, Úc, Biển Đông). Không giao agent Báo Mới riêng: 4 ứng viên Báo Mới là bản dẫn lại sự kiện đã nạp (nghị quyết quyền chiến tranh Iran, NDAA) hoặc ngoài chủ đề (chiến hạm Nga thăm Đà Nẵng), loại và ghi logs/loai-tin.md. Chưa chạy telegram_harvest.py (bỏ để tiết kiệm hạn mức). Cổng khử mùi AI không có trên CI, tự soát tay. Sửa 03 tin Anh để neo được vào 'Anh' theo cổng neo. Gỡ tin NDAA/FISA (The Hill không in ngày, vòng bỏ phiếu 10/12), tin live-blog NBC. Không có file Jay Lâm (exit 10)."
+    {"name":"Đối ngoại Mỹ","count":0,"target":"5+","min":5,"thieu":true,
+     "reason":"0 tin. Thong cao readout doi thoai quoc phong My-Trung (war.gov) bi cong ngay dang that chan; agent khong tim duoc bai State/USTR/Treasury co ngay doc duoc. Da di: WebSearch, war.gov, VietnamPlus/Dan Tri. Het vong bo sung (tran 06 agent)."},
+    {"name":"Nội bộ Mỹ","count":3,"target":"5+","min":5,"thieu":true,
+     "reason":"3 tin (Thuong vien thong qua du luat tam chi 82-14; tuan hanh Jacky Liang; chung khoan My). Bai goc The Hill/BBC/SCMP/The Hindu 403; goi cuu binh Thuong vien chi co ban RealClearDefense khong truy duoc goc; du luat nong nghiep Ha vien da co tin hom truoc."},
+    {"name":"Địa bàn › Anh","count":3,"target":"3","min":3,"thieu":false,"reason":""},
+    {"name":"Địa bàn › Australia","count":1,"target":"3","min":3,"thieu":true,
+     "reason":"1 tin (ADF/an ninh mang AI: ABC). RFI Hawk cua FlightGlobal bi cong ngay that chan; bai bao tri tau ngam Tay Uc (navy.mil) va The Diplomat tra 403 khong xac minh duoc."},
+    {"name":"Địa bàn › Biển Đông","count":0,"target":"5+","min":5,"thieu":true,
+     "reason":"0 tin. Cac tin Scarborough/COC/Philippines chi co dang radar GNEWS khong truy duoc bai goc ngay 12-13/12; Straits Times/CNA/Yonhap 403; bai WeaveLotus (SOCRadar) khong lay duoc ngay that nen khong nap."},
+    {"name":"KHCN-QS","count":4,"target":"5+","min":5,"thieu":true,
+     "reason":"4 tin (MMA 7 hang, MQ-9 trong NDAA, SiAW, chien luoc mang Lau Nam Goc). Cac tin Space Force/CCA (spaceforce.mil, af.mil) bi cong ngay that chan; tin hop dong Hai quan 164 trieu USD khong tim duoc goc."},
+    {"name":"Tập trận","count":0,"target":"1-2","min":0,"thieu":false,
+     "reason":"Khong co dien bien moi trong khung ngay: Malabar/Veer Guardian la bai cu duoc day ngay, SAWABI chi co tin khai mac 4-5/12."},
+    {"name":"Báo Mới","count":0,"target":"","min":0,"thieu":false,
+     "reason":"6 ung vien khop nhung chua nap: 3 tin Thuong vien thong qua ngan sach tam thoi (da co tin goc VietnamPlus), HIMARS tai Viet Nam, thao do tau san bay hat nhan (khong truy duoc goc, het ngan sach agent), Anh dieu tra ro ri ho chieu (khong thuoc pham vi ro)."}
+  ]
 }
