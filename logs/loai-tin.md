@@ -1928,3 +1928,7 @@ Sau vòng bổ sung + nhiều lượt WebSearch trực tiếp của phiên đi�
 [Nội bộ Mỹ] House GOP rebels block NDAA, FISA (The Hill, 11/12) — trang không in ngày, vòng bỏ phiếu thực tế 10/12 (2026-12-12)
 [Đối ngoại Mỹ] Greer bảo vệ thuế quan; USMCA lao động Hansuh (USTR, 11/12) — cổng ngày đăng thật chặn, ustr.gov không in ngày (2026-12-12)
 [CNQS Mỹ] F-35 thả vũ khí trong khoang siêu thanh (The Aviationist, 08/12) — ngoài khung 3 ngày (2026-12-12)
+[Anh] RC-135W Mỹ bị Pháp từ chối cho bay qua (UK Defence Journal, 13/12) — không neo được vào nước Anh (2026-12-14)
+[CNQS Mỹ] USS Zumwalt nâng cấp mang tên lửa siêu vượt âm (The Defense Post, 10/12) — ngoài khung 3 ngày (2026-12-14)
+[CNQS Mỹ] Ứng viên chỉ huy Bộ Tư lệnh Vũ trụ nói về SpaceX (Defense One, 10/12) — ngoài khung 3 ngày (2026-12-14)
+[Báo Mới] Trung Quốc phóng tiêm kích từ máy phóng điện từ thứ ba tàu Phúc Kiến (VietTimes, 13/12) — tin Trung Quốc, không thuộc CNQS Mỹ (2026-12-14)

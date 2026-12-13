@@ -1,22 +1,19 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "session": "sang",
-  "note": "Phien CI sang som. Quet de len co da-xong KHONG xay ra; claim exit 0 binh thuong. WebFetch cua agent con bi 403 gan nhu moi nguon (BBC, The Hill, SCMP, Straits Times, Navy Lookout, war.gov, af.mil); cong ngay dang that chan 05 tin (FlightGlobal, war.gov, Axios, spaceforce.mil, af.mil) vi trang khong in ngay, khong co link doi chung.",
+  "note": "Phien CI sang som, Chu nhat nen Quoc hoi va gioi chinh tri My gan nhu nghi. WebFetch cua agent con bi 403 o BBC, The Hill, Straits Times, CNA, Guardian, war.gov, af.mil, navalnews. Da dung du 06 lan agent con (03 luong + 01 bo sung); chot lo. Tap tran: khong co cuoc nao dang dien ra. Bao Moi: bo 01 ung vien Phuc Kien (tin Trung Quoc, khong thuoc CNQS My). Tin bi loai xem logs/loai-tin.md.",
   "topics": [
-    {"name":"Đối ngoại Mỹ","count":0,"target":"5+","min":5,"thieu":true,
-     "reason":"0 tin. Thong cao readout doi thoai quoc phong My-Trung (war.gov) bi cong ngay dang that chan; agent khong tim duoc bai State/USTR/Treasury co ngay doc duoc. Da di: WebSearch, war.gov, VietnamPlus/Dan Tri. Het vong bo sung (tran 06 agent)."},
+    {"name":"Đối ngoại Mỹ","count":5,"target":"5+","min":5,"thieu":false,"reason":""},
     {"name":"Nội bộ Mỹ","count":3,"target":"5+","min":5,"thieu":true,
-     "reason":"3 tin (Thuong vien thong qua du luat tam chi 82-14; tuan hanh Jacky Liang; chung khoan My). Bai goc The Hill/BBC/SCMP/The Hindu 403; goi cuu binh Thuong vien chi co ban RealClearDefense khong truy duoc goc; du luat nong nghiep Ha vien da co tin hom truoc."},
-    {"name":"Địa bàn › Anh","count":3,"target":"3","min":3,"thieu":false,"reason":""},
-    {"name":"Địa bàn › Australia","count":1,"target":"3","min":3,"thieu":true,
-     "reason":"1 tin (ADF/an ninh mang AI: ABC). RFI Hawk cua FlightGlobal bi cong ngay that chan; bai bao tri tau ngam Tay Uc (navy.mil) va The Diplomat tra 403 khong xac minh duoc."},
-    {"name":"Địa bàn › Biển Đông","count":0,"target":"5+","min":5,"thieu":true,
-     "reason":"0 tin. Cac tin Scarborough/COC/Philippines chi co dang radar GNEWS khong truy duoc bai goc ngay 12-13/12; Straits Times/CNA/Yonhap 403; bai WeaveLotus (SOCRadar) khong lay duoc ngay that nen khong nap."},
-    {"name":"KHCN-QS","count":4,"target":"5+","min":5,"thieu":true,
-     "reason":"4 tin (MMA 7 hang, MQ-9 trong NDAA, SiAW, chien luoc mang Lau Nam Goc). Cac tin Space Force/CCA (spaceforce.mil, af.mil) bi cong ngay that chan; tin hop dong Hai quan 164 trieu USD khong tim duoc goc."},
-    {"name":"Tập trận","count":0,"target":"1-2","min":0,"thieu":false,
-     "reason":"Khong co dien bien moi trong khung ngay: Malabar/Veer Guardian la bai cu duoc day ngay, SAWABI chi co tin khai mac 4-5/12."},
-    {"name":"Báo Mới","count":0,"target":"","min":0,"thieu":false,
-     "reason":"6 ung vien khop nhung chua nap: 3 tin Thuong vien thong qua ngan sach tam thoi (da co tin goc VietnamPlus), HIMARS tai Viet Nam, thao do tau san bay hat nhan (khong truy duoc goc, het ngan sach agent), Anh dieu tra ro ri ho chieu (khong thuoc pham vi ro)."}
+     "reason":"Chu nhat nen Quoc hoi nghi, khong co phien dieu tran. Thuong vien qua mot du luat cuu chien binh, bau cu Louisiana khep lai, khao sat CNBC. Tin NDAA hoan sang thang 1, thue quan Mexico, gia han mien tru dau Serbia khong truy duoc bai goc ngay 13-14/12 (The Hill 403)."},
+    {"name":"Địa bàn › Anh","count":4,"target":"5+","min":5,"thieu":true,
+     "reason":"Con thieu 01 tin. UK Defence Journal, gov.uk da dung het; BBC, Guardian, Sky, Bank of England khong mo duoc hoac khong co bai ngay 13-14/12. Tin RC-135W bi Phap tu choi bay qua khong gan Anh nen loai."},
+    {"name":"Địa bàn › Australia","count":4,"target":"5+","min":5,"thieu":true,
+     "reason":"Con thieu 01 tin. ABC, The Conversation da dung; SMH, The Hindu khong mo duoc; defence.gov.au 403. Chu nhat nen quoc phong Uc it tin, hai bai Bondi cung chu de."},
+    {"name":"Địa bàn › Biển Đông","count":1,"target":"5+","min":5,"thieu":true,
+     "reason":"Chi nap duoc 01 tin (Philippines kiem tra Kalayaan). Feed Philstar, Inquirer, ANTARA khong co tin Bien Dong ngay 13-14/12; cac tin GNEWS (Scarborough, WeaveLotus, P-8A roi Malaysia) khong ra bai goc dung ngay hoac da 11/12 tro ve truoc."},
+    {"name":"KHCN-QS (Công nghệ quân sự Mỹ)","count":2,"target":"5+","min":5,"thieu":true,
+     "reason":"Khung lui 3 ngay (11-14/12). war.gov, af.mil, navalnews 403; cong ngay dang that chan Axios, spaceforce.mil. Tin Zumwalt va Space Command (10/12) ngoai khung. Cac tin tren GNEWS (ten lua san be phong, hop dong 164 trieu USD Columbia) khong ra bai goc."},
+    {"name":"Tập trận đang diễn ra","count":0,"target":"1-2","min":0,"thieu":false,"reason":"Khong co cuoc tap tran nao dang dien ra trong DATA.exercises."}
   ]
 }

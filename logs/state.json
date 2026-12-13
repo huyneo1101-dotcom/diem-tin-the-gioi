@@ -9,15 +9,14 @@
     }
   },
   "web-scan": {
-    "lastRunAt": "2026-12-14T04:01:40+07:00",
+    "lastRunAt": "2026-12-14T04:12:57+07:00",
     "lastSlot": "sang",
-    "lastStatus": "RUNNING",
-    "note": "dang quet",
+    "lastStatus": "DONE",
+    "note": "phien sang som: +9 world +10 us; Doi ngoai My 5, Noi bo My 3, Anh 4, Uc 4, Bien Dong 1, KHCN 2; hut san do Chu nhat + 403",
     "lastSuccess": {
       "toi": "2026-09-12",
-      "sang": "2026-12-13"
-    },
-    "heartbeat": "2026-12-14T04:12:34+07:00"
+      "sang": "2026-12-14"
+    }
   },
   "event-scan": {
     "lastRunAt": "2026-12-13T04:10:44+07:00",
