@@ -9,14 +9,15 @@
     }
   },
   "web-scan": {
-    "lastRunAt": "2026-12-13T04:07:52+07:00",
+    "lastRunAt": "2026-12-14T04:01:40+07:00",
     "lastSlot": "sang",
-    "lastStatus": "DONE",
-    "note": "12 tin (7 us, 5 world); hut san doi ngoai My, Bien Dong, Uc; WebFetch 403 + cong ngay that",
+    "lastStatus": "RUNNING",
+    "note": "dang quet",
     "lastSuccess": {
       "toi": "2026-09-12",
       "sang": "2026-12-13"
-    }
+    },
+    "heartbeat": "2026-12-14T04:01:40+07:00"
   },
   "event-scan": {
     "lastRunAt": "2026-12-13T04:10:44+07:00",
