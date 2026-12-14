@@ -5,3 +5,4 @@
 [01:00Z] local sang: claim web-scan RUN (chay bu, 08:00 VN)
 [01:03Z] local sang: SKIP - claim chay tren state.json cu, CI da DONE 04:12 VN (web-scan + event-scan); khong quet lai, da nha khoa cuc bo
 [09:10Z] SKIP web-scan CI (exit 12 SAI GIO): 16:10 VN nam ngoai khung o toi (19:30-23:30), cron GitHub tre; khong claim, khong quet, khong dung --bo-cong-gio. Bo qua BUOC 6 (khong phai phien sang som).
+[09:41Z] SKIP web-scan CI (exit 12 SAI GIO): 16:41 VN nam ngoai khung o toi (19:30-23:30), cron GitHub tre; khong claim, khong quet, khong dung --bo-cong-gio. Bo qua BUOC 6.
