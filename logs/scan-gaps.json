@@ -1,19 +1,14 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "session": "sang",
-  "note": "Phien CI sang som, Chu nhat nen Quoc hoi va gioi chinh tri My gan nhu nghi. WebFetch cua agent con bi 403 o BBC, The Hill, Straits Times, CNA, Guardian, war.gov, af.mil, navalnews. Da dung du 06 lan agent con (03 luong + 01 bo sung); chot lo. Tap tran: khong co cuoc nao dang dien ra. Bao Moi: bo 01 ung vien Phuc Kien (tin Trung Quoc, khong thuoc CNQS My). Tin bi loai xem logs/loai-tin.md.",
   "topics": [
-    {"name":"Đối ngoại Mỹ","count":5,"target":"5+","min":5,"thieu":false,"reason":""},
-    {"name":"Nội bộ Mỹ","count":3,"target":"5+","min":5,"thieu":true,
-     "reason":"Chu nhat nen Quoc hoi nghi, khong co phien dieu tran. Thuong vien qua mot du luat cuu chien binh, bau cu Louisiana khep lai, khao sat CNBC. Tin NDAA hoan sang thang 1, thue quan Mexico, gia han mien tru dau Serbia khong truy duoc bai goc ngay 13-14/12 (The Hill 403)."},
-    {"name":"Địa bàn › Anh","count":4,"target":"5+","min":5,"thieu":true,
-     "reason":"Con thieu 01 tin. UK Defence Journal, gov.uk da dung het; BBC, Guardian, Sky, Bank of England khong mo duoc hoac khong co bai ngay 13-14/12. Tin RC-135W bi Phap tu choi bay qua khong gan Anh nen loai."},
-    {"name":"Địa bàn › Australia","count":4,"target":"5+","min":5,"thieu":true,
-     "reason":"Con thieu 01 tin. ABC, The Conversation da dung; SMH, The Hindu khong mo duoc; defence.gov.au 403. Chu nhat nen quoc phong Uc it tin, hai bai Bondi cung chu de."},
-    {"name":"Địa bàn › Biển Đông","count":1,"target":"5+","min":5,"thieu":true,
-     "reason":"Chi nap duoc 01 tin (Philippines kiem tra Kalayaan). Feed Philstar, Inquirer, ANTARA khong co tin Bien Dong ngay 13-14/12; cac tin GNEWS (Scarborough, WeaveLotus, P-8A roi Malaysia) khong ra bai goc dung ngay hoac da 11/12 tro ve truoc."},
-    {"name":"KHCN-QS (Công nghệ quân sự Mỹ)","count":2,"target":"5+","min":5,"thieu":true,
-     "reason":"Khung lui 3 ngay (11-14/12). war.gov, af.mil, navalnews 403; cong ngay dang that chan Axios, spaceforce.mil. Tin Zumwalt va Space Command (10/12) ngoai khung. Cac tin tren GNEWS (ten lua san be phong, hop dong 164 trieu USD Columbia) khong ra bai goc."},
-    {"name":"Tập trận đang diễn ra","count":0,"target":"1-2","min":0,"thieu":false,"reason":"Khong co cuoc tap tran nao dang dien ra trong DATA.exercises."}
-  ]
+    {"name":"Nội bộ Mỹ + Đối ngoại Mỹ","count":11,"target":"12-18","min":5,"thieu":true,
+     "reason":"Các bài The Hill, USTR cùng 02 bài khác bị cổng ngày đăng thật chặn vì trang không in ngày (6 bài bị bỏ); The Hill, Axios, Reuters, AP trả 403 với công cụ mở bài. Bài Quốc hội tuần cuối khoá 119 chỉ có bản tổng hợp từ đài địa phương nên bỏ. Dự luật nông nghiệp, tạm chi, cựu chiến binh đã nạp từ hôm trước."},
+    {"name":"Úc, Anh & Biển Đông","count":11,"target":"15-20","min":5,"thieu":true,
+     "reason":"Anh đủ 5 bài. Úc chỉ có 3 bài vì phần lớn bài Úc trong ngày đã nạp hôm trước hoặc không thuộc chủ đề; ASPI cáp quang đăng 13/12 nên ngoài khung. Biển Đông hụt (3 bài, thiên về Đài Loan): WebSearch không ra tin Philippines–Trung Quốc ngày 14-15/12; bài Inquirer không in ngày nên bị cổng chặn; SMH, Straits Times, CNA, SCMP không mở được."},
+    {"name":"Công nghệ quân sự Mỹ","count":7,"target":"6-10","min":5,"thieu":false,"reason":""},
+    {"name":"Tập trận đang diễn ra","count":0,"target":"1-2","min":0,"thieu":true,
+     "reason":"Không tìm được diễn biến mới ngày 14-15/12 cho các cuộc đang có; Steel Knight 26 đã kết thúc 11/12; tin Liên Dũng chỉ là tin báo trước."}
+  ],
+  "note": "Đã dùng đủ 05 agent gốc + 01 agent bổ sung, chốt theo trần. Báo Mới còn 6 ứng viên chưa nạp: 03 bài trực thăng Indonesia rơi (không thuộc Biển Đông), Thủ tướng Anh đối chất Putin tại G20 (trùng tin G20 đã có), Rubio/Bessent điều trần chip Nvidia (bài gốc The Hill bị cổng ngày chặn), Tomahawk thứ 10 nghìn (chưa truy được bài gốc do hết lượt agent)."
 }
