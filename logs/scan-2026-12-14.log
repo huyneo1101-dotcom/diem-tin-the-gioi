@@ -2,3 +2,4 @@
 [21:12Z] phien sang som: add_news OK +9 world +10 us, scan-gaps ghi, state done
 [21:16Z] event-scan (gop vao sang som): +4 bai think-tank, 0 tap tran moi, state done
 [01:00Z] local sang: claim web-scan RUN (chay bu, 08:00 VN)
+[01:03Z] local sang: SKIP - claim chay tren state.json cu, CI da DONE 04:12 VN (web-scan + event-scan); khong quet lai, da nha khoa cuc bo
