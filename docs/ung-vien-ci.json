@@ -1,5 +1,5 @@
 {
-  "tao_luc": "2026-12-14T03:48:08+07:00",
+  "tao_luc": "2026-12-14T16:05:28+07:00",
   "moi_truong": "CI",
   "khung_ngay": [
     "2026-12-13",
@@ -9,18 +9,26 @@
     {
       "lop": "RSS",
       "chu_de": "Tập trận",
-      "ngay": "?",
-      "tieu_de": "Itochu-led Japan group to buy Singapore shipper, eyeing ammonia",
-      "nguon": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/business-deals/itochu-led-japan-group-to-buy-singapore-shipper-eyeing-ammonia"
+      "ngay": "2026-12-14",
+      "tieu_de": "Elephant deaths raise alarm over Kenya’s shrinking wildlife habitats",
+      "nguon": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/14/elephant-deaths-raise-alarm-over-kenyas-shrinking-wildlife-habitats?traffic_source=rss"
     },
     {
       "lop": "RSS",
       "chu_de": "Tập trận",
-      "ngay": "?",
-      "tieu_de": "Kazakhstan's plan for a 'new Singapore' slowly takes shape",
-      "nguon": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/economy/kazakhstan-s-plan-for-a-new-singapore-slowly-takes-shape2"
+      "ngay": "2026-12-14",
+      "tieu_de": "Thị trường căn hộ qua các giai đoạn phát triển",
+      "nguon": "VnEconomy",
+      "url": "https://vneconomy.vn/thi-truong-can-ho-qua-cac-giai-doan-phat-trien.htm"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Tập trận",
+      "ngay": "2026-12-14",
+      "tieu_de": "Tokyo keeps second place as Seoul surpasses Singapore in global city ranking",
+      "nguon": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/14/japan/society/global-city-rankings-mori-foundation/"
     },
     {
       "lop": "RSS",
@@ -96,6 +104,14 @@
     },
     {
       "lop": "RSS",
+      "chu_de": "Tập trận",
+      "ngay": "2026-12-14",
+      "tieu_de": "Cộng đồng người Việt tại Singapore tích cực hỗ trợ lao động nhập cư",
+      "nguon": "Báo Thế giới & Việt Nam",
+      "url": "https://baoquocte.vn/cong-dong-nguoi-viet-tai-singapore-tich-cuc-ho-tro-lao-dong-nhap-cu-481309.html"
+    },
+    {
+      "lop": "RSS",
       "chu_de": "CNQS Mỹ",
       "ngay": "2026-12-11",
       "tieu_de": "U.S. Navy Establishes 9th Fleet to Command Strategic Nuclear Deterrence Forces",
@@ -157,22 +173,6 @@
       "tieu_de": "'Hỏa thần' HIMARS lần đầu xuất hiện tại Việt Nam",
       "nguon": "VnExpress",
       "url": "https://vnexpress.net/hoa-than-himars-lan-dau-xuat-hien-tai-viet-nam-5154375.html"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-11",
-      "tieu_de": "Mỹ lập hạm đội chuyên răn đe hạt nhân",
-      "nguon": "VnExpress",
-      "url": "https://vnexpress.net/my-lap-ham-doi-chuyen-ran-de-hat-nhan-5154949.html"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "CNQS Mỹ",
-      "ngay": "?",
-      "tieu_de": "Mỹ mất 5 năm, tốn hơn 1,4 tỉ USD để lần đầu tháo dỡ một tàu sân bay hạt nhân",
-      "nguon": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/my-mat-5-nam-ton-hon-14-ti-usd-de-lan-dau-thao-do-mot-tau-san-bay-hat-nhan-100261212182256427.htm"
     },
     {
       "lop": "RSS",
@@ -338,17 +338,17 @@
       "lop": "RSS",
       "chu_de": "CNQS Mỹ",
       "ngay": "2026-12-12",
-      "tieu_de": "Space Domain Awareness of Maneuvering Targets Challenge Ahead for Space Force",
-      "nguon": "Defense Daily",
-      "url": "https://www.defensedaily.com/space-domain-awareness-of-maneuvering-targets-challenge-ahead-for-space-force/space/"
+      "tieu_de": "Just 41 Airmen Relocated After Pentagon-Ordered Barracks Inspections",
+      "nguon": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/41-airmen-relocated-pentagon-barracks-inspections/"
     },
     {
       "lop": "RSS",
       "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-12",
-      "tieu_de": "Just 41 Airmen Relocated After Pentagon-Ordered Barracks Inspections",
-      "nguon": "Air & Space Forces Magazine",
-      "url": "https://www.airandspaceforces.com/41-airmen-relocated-pentagon-barracks-inspections/"
+      "ngay": "2026-12-14",
+      "tieu_de": "Blount Island Plans to Nearly Double JLTV Output for Global Positioning",
+      "nguon": "Soldier Systems Daily",
+      "url": "https://soldiersystems.net/2026/12/14/blount-island-plans-to-nearly-double-jltv-output-for-global-positioning/?utm_source=rss&utm_medium=rss&utm_campaign=blount-island-plans-to-nearly-double-jltv-output-for-global-positioning"
     },
     {
       "lop": "RSS",
@@ -393,10 +393,10 @@
     {
       "lop": "RSS",
       "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-12",
-      "tieu_de": "ASI and SpaceX Combine Efforts to Enable a New Era of Space Transportation",
-      "nguon": "Soldier Systems Daily",
-      "url": "https://soldiersystems.net/2026/12/12/asi-and-spacex-combine-efforts-to-enable-a-new-era-of-space-transportation/?utm_source=rss&utm_medium=rss&utm_campaign=asi-and-spacex-combine-efforts-to-enable-a-new-era-of-space-transportation"
+      "ngay": "2026-12-14",
+      "tieu_de": "Destroyer Squadron 7 holds an all hands call",
+      "nguon": "DVIDS (toàn bộ)",
+      "url": "https://www.dvidshub.net/image/10156222/destroyer-squadron-7-holds-all-hands-call"
     },
     {
       "lop": "RSS",
@@ -442,25 +442,9 @@
       "lop": "RSS",
       "chu_de": "CNQS Mỹ",
       "ngay": "2026-12-11",
-      "tieu_de": "Naval Academy Pentagon Pep Rally",
-      "nguon": "DVIDS (toàn bộ)",
-      "url": "https://www.dvidshub.net/image/10149436/naval-academy-pentagon-pep-rally"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-11",
       "tieu_de": "CNRH personnel donate toys for U.S. Marine Corps Reserve Toys for Tots",
       "nguon": "DVIDS (toàn bộ)",
       "url": "https://www.dvidshub.net/image/10150748/cnrh-personnel-donate-toys-us-marine-corps-reserve-toys-tots"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-11",
-      "tieu_de": "USAF aeromedical evacuation teams train alongside US Navy and Marines",
-      "nguon": "DVIDS (toàn bộ)",
-      "url": "https://www.dvidshub.net/image/10150435/usaf-aeromedical-evacuation-teams-train-alongside-us-navy-and-marines"
     },
     {
       "lop": "RSS",
@@ -498,25 +482,73 @@
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-14",
+      "tieu_de": "Australia’s Albanese calls for human oversight as AI cyberattacks escalate",
+      "nguon": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-14",
+      "tieu_de": "Australia remembers Bondi Beach mass shooting a year after tragedy",
+      "nguon": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/14/australia-remembers-bondi-beach-mass-shooting-a-year-after-tragedy?traffic_source=rss"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-14",
+      "tieu_de": "A year on from Bondi shooting, a divided Australia looks for hope",
+      "nguon": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-14",
+      "tieu_de": "UK accuses Russia of June cyberattack on British energy sector",
+      "nguon": "France 24",
+      "url": "https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-14",
+      "tieu_de": "Australia vows to ‘stamp out’ antisemitism a year after deadly Bondi Beach shooting",
+      "nguon": "France 24",
+      "url": "https://www.france24.com/en/asia-pacific/20261213-australia-antisemitism-deadly-bondi-beach-shooting"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-14",
+      "tieu_de": "Britain ‘almost certain’ Russia behind energy cyberattack, PM Burnham says",
+      "nguon": "The Straits Times",
+      "url": "https://www.straitstimes.com/world/europe/uk-almost-certain-russia-behind-energy-cyberattack-burnham-says"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-14",
+      "tieu_de": "British PM Burnham rules out funding BBC with licence fee top-up for on-demand TV users",
+      "nguon": "The Straits Times",
+      "url": "https://www.straitstimes.com/world/europe/british-pm-burnham-rules-out-funding-bbc-with-licence-fee-top-up-for-on-demand-tv-users"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-14",
+      "tieu_de": "British PM Burnham vows to call out Putin over Ukraine at G20",
+      "nguon": "The Straits Times",
+      "url": "https://www.straitstimes.com/world/europe/uks-burnham-vows-to-call-out-putin-over-ukraine-at-g20"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-14",
       "tieu_de": "Britain lobbies NATO to broaden definition of defence spending, FT reports",
       "nguon": "The Straits Times",
       "url": "https://www.straitstimes.com/world/europe/britain-lobbies-nato-to-broaden-definition-of-defence-spending-ft-reports"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-13",
-      "tieu_de": "Prince William, new asset for Britain’s diplomacy",
-      "nguon": "The Straits Times",
-      "url": "https://www.straitstimes.com/world/europe/prince-william-new-asset-for-britains-diplomacy"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-13",
-      "tieu_de": "Britain’s Burnham heads to G20 with ambitious AI aims",
-      "nguon": "The Straits Times",
-      "url": "https://www.straitstimes.com/world/europe/britains-burnham-heads-to-g20-with-ambitious-ai-aims"
     },
     {
       "lop": "RSS",
@@ -546,6 +578,22 @@
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "?",
+      "tieu_de": "China-built railway in Malaysia highlights deepening ties, debt concerns",
+      "nguon": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/transportation/china-built-railway-in-malaysia-highlights-deepening-ties-debt-concerns"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "?",
+      "tieu_de": "Islamic conservatism shakes Malaysia's politics",
+      "nguon": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/spotlight/comment/islamic-conservatism-shakes-malaysia-s-politics"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "?",
       "tieu_de": "South Korea's SK Hynix to build chip-packaging plant in Malaysia",
       "nguon": "Nikkei Asia",
       "url": "https://asia.nikkei.com/business/tech/semiconductors/south-korea-s-sk-hynix-to-build-chip-packaging-plant-in-malaysia"
@@ -561,6 +609,14 @@
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-14",
+      "tieu_de": "Những nguyên nhân khiến giá nhà ở Australia giảm mạnh",
+      "nguon": "VnEconomy",
+      "url": "https://vneconomy.vn/nhung-nguyen-nhan-khien-gia-nha-o-australia-giam-manh.htm"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-13",
       "tieu_de": "Rơi trực thăng quân sự Indonesia, 6 người thiệt mạng",
       "nguon": "Dân Trí",
@@ -570,25 +626,57 @@
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-14",
-      "tieu_de": "Live: Bondi 'shattered some innocence' Minns says as Australia marks terror anniversary",
+      "tieu_de": "Parents of overseas worker killed in crash regret letting her come to Australia",
       "nguon": "ABC News AU (world)",
-      "url": "https://www.abc.net.au/news/2026-12-14/bondi-beach-anniversary-one-year-live-coverage/107495084"
+      "url": "https://www.abc.net.au/news/2026-12-14/strathmerton-crash-inquest-held-victoria-coroners-court/107497158"
     },
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-14",
-      "tieu_de": "US special forces call in air strike on Scottish island",
-      "nguon": "**UK Defence Journal**",
-      "url": "https://ukdefencejournal.org.uk/us-special-forces-call-in-air-strike-on-scottish-island/"
+      "tieu_de": "Canberra man caught drink driving eight times over legal limit",
+      "nguon": "ABC News AU (world)",
+      "url": "https://www.abc.net.au/news/2026-12-14/act-man-caught-drink-driving-8-times-limit-no-current-licence/107498288"
     },
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-13",
-      "tieu_de": "Military aid tasks top a hundred since start of last year",
+      "ngay": "2026-12-14",
+      "tieu_de": "Australian man died in Bali after drug-fuelled party, inquest hears",
+      "nguon": "ABC News AU (world)",
+      "url": "https://www.abc.net.au/news/2026-12-14/qld-inquest-into-death-of-australian-in-bali/107497724"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-14",
+      "tieu_de": "New UK factory can build a hundred thousand drone engines",
       "nguon": "**UK Defence Journal**",
-      "url": "https://ukdefencejournal.org.uk/military-aid-tasks-top-a-hundred-since-start-of-last-year/"
+      "url": "https://ukdefencejournal.org.uk/new-uk-factory-can-build-a-hundred-thousand-drone-engines/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-14",
+      "tieu_de": "Lithuania takes stalled Hunt minehunter refit home",
+      "nguon": "**UK Defence Journal**",
+      "url": "https://ukdefencejournal.org.uk/lithuania-takes-stalled-hunt-minehunter-refit-home/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-14",
+      "tieu_de": "Defence chief warns AI could help enemies build bioweapons",
+      "nguon": "**UK Defence Journal**",
+      "url": "https://ukdefencejournal.org.uk/defence-chief-warns-ai-could-help-enemies-build-bioweapons/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-14",
+      "tieu_de": "Russia set to step up hybrid attacks on NATO, UK spies say",
+      "nguon": "**UK Defence Journal**",
+      "url": "https://ukdefencejournal.org.uk/russia-set-to-step-up-hybrid-attacks-on-nato-uk-spies-say/"
     },
     {
       "lop": "RSS",
@@ -601,10 +689,10 @@
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-13",
-      "tieu_de": "Senior women target met four years early, says minister",
-      "nguon": "**UK Defence Journal**",
-      "url": "https://ukdefencejournal.org.uk/senior-women-target-met-four-years-early-says-minister/"
+      "ngay": "2026-12-14",
+      "tieu_de": "How the Royal Navy could build and fund new offshore patrol vessels",
+      "nguon": "**Navy Lookout (Hải quân Anh)**",
+      "url": "https://www.navylookout.com/how-the-royal-navy-could-build-and-fund-new-offshore-patrol-vessels/"
     },
     {
       "lop": "RSS",
@@ -626,17 +714,33 @@
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-14",
-      "tieu_de": "Temperatures rise across Australia's east coast",
-      "nguon": "Sydney Morning Herald",
-      "url": "https://www.smh.com.au/national/temperatures-rise-across-australias-east-coast-20261214-p61m4w.html?ref=rss&utm_medium=rss&utm_source=rss_national"
+      "tieu_de": "Preparing Australia for regional cable security incidents",
+      "nguon": "ASPI Strategist",
+      "url": "https://www.aspistrategist.org.au/preparing-australia-for-regional-cable-security-incidents/"
     },
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-13",
-      "tieu_de": "Man accused of trying to kill partner by ramming her car",
+      "ngay": "2026-12-14",
+      "tieu_de": "Australia should become the Pacific’s AI partner of choice",
+      "nguon": "ASPI Strategist",
+      "url": "https://www.aspistrategist.org.au/australia-should-become-the-pacifics-ai-partner-of-choice/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-14",
+      "tieu_de": "Bondi shooting anniversary as it happened: Australia remembers 16 lives lost at Hanukkah celebration with memorials and commemorations",
       "nguon": "Sydney Morning Herald",
-      "url": "https://www.smh.com.au/national/man-accused-of-trying-to-kill-partner-by-ramming-her-car-20261213-p61m44.html?ref=rss&utm_medium=rss&utm_source=rss_national"
+      "url": "https://www.smh.com.au/national/nsw/bondi-shooting-anniversary-live-updates-australia-remembers-16-lives-lost-at-hanukkah-celebration-with-memorials-and-commemorations-20261214-p61lp7.html?ref=rss&utm_medium=rss&utm_source=rss_national"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-14",
+      "tieu_de": "Australia Post data advertised for sale on dark web for $US15,000",
+      "nguon": "ABC News Australia",
+      "url": "https://www.abc.net.au/news/2026-12-14/australia-post-data-for-sale-on-dark-web/107490980"
     },
     {
       "lop": "RSS",
@@ -657,34 +761,74 @@
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-13",
-      "tieu_de": "Team Australia must mobilise quickly against malicious cyber threats",
+      "ngay": "2026-12-14",
+      "tieu_de": "Australia looks in the wrong direction on AI hacks",
       "nguon": "Australian Financial Review",
-      "url": "https://www.afr.com/chanticleer/team-australia-must-mobilise-quickly-against-malicious-cyber-threats-20261213-p61lpu?ref=rss&utm_medium=rss&utm_source=rss_feed"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-13",
-      "tieu_de": "Baguio’s Iñigo Anton makes history, wins Formula 4 championship in Malaysia",
-      "nguon": "Rappler",
-      "url": "https://www.rappler.com/people/athletes/inigo-anton-history-formula-4-championship-malaysia-2026/"
+      "url": "https://www.afr.com/policy/foreign-affairs/australia-looks-in-the-wrong-direction-on-ai-hacks-20261214-p61m71?ref=rss&utm_medium=rss&utm_source=rss_feed"
     },
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-14",
-      "tieu_de": "Metro Manila condo demand holds up amid uncertainty",
+      "tieu_de": "Australia pauses to remember the victims of the Bondi terror attack",
+      "nguon": "Australian Financial Review",
+      "url": "https://www.afr.com/politics/federal/death-toll-from-serbian-blasts-rises-to-13-government-seeks-cause-20261214-p61m4c?ref=rss&utm_medium=rss&utm_source=rss_feed"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-14",
+      "tieu_de": "Philippine Coast Guard prime target of China-linked cyberespionage ops",
+      "nguon": "Philstar (headlines)",
+      "url": "https://www.philstar.com/headlines/2026/12/14/2576788/philippine-coast-guard-prime-target-china-linked-cyberespionage-ops"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-14",
+      "tieu_de": "Pope Leo names Philippines papal nuncio as envoy to Australia",
+      "nguon": "Philstar (headlines)",
+      "url": "https://www.philstar.com/headlines/2026/12/14/2576782/pope-leo-names-philippines-papal-nuncio-envoy-australia"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-14",
+      "tieu_de": "LUNG HIN: Cantonese dining and celebrations at Marco Polo Ortigas Manila",
       "nguon": "Inquirer",
-      "url": "https://business.inquirer.net/626296/metro-manila-condo-demand-holds-up-amid-uncertainty"
+      "url": "https://lifestyle.inquirer.net/588455/lung-hin-cantonese-dining-and-celebrations-at-marco-polo-ortigas-manila/"
     },
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-14",
-      "tieu_de": "Why North Korea is now a more dangerous threat on Australia’s doorstep",
+      "tieu_de": "Former Israeli national security minister sprayed by water cannon during protest",
+      "nguon": "Sydney Morning Herald — World",
+      "url": "https://www.smh.com.au/world/former-israeli-national-security-minister-sprayed-by-water-cannon-during-protest-20261214-p61m9x.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-14",
+      "tieu_de": "Israeli police blast water cannon at protesters blocking Tel Aviv highway",
+      "nguon": "Sydney Morning Herald — World",
+      "url": "https://www.smh.com.au/world/israeli-police-blast-water-cannon-at-protesters-blocking-tel-aviv-highway-20261214-p61m9v.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-14",
+      "tieu_de": "‘We’re not so far away’: The North Korean threat on Australia’s doorstep",
       "nguon": "Sydney Morning Herald — World",
       "url": "https://www.smh.com.au/world/asia/why-north-korea-is-now-a-more-dangerous-threat-on-australia-s-doorstep-20261214-p61kif.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-14",
+      "tieu_de": "Australia’s worst company: Glamorous new faces step up for the Alan Bond Award, Crikey’s gong for corporate misconduct",
+      "nguon": "Crikey (Úc)",
+      "url": "https://www.crikey.com.au/2026/12/14/crikey-alan-bond-award-australia-worst-company-2026/"
     },
     {
       "lop": "RSS",
@@ -698,17 +842,33 @@
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-14",
-      "tieu_de": "AI is making cyber crime cheaper. Can Australian businesses catch up?",
+      "tieu_de": "Canberra police are crowdsourcing dashcam footage to catch dangerous driving. Should more states do the same?",
       "nguon": "The Conversation (Úc)",
-      "url": "https://theconversation.com/ai-is-making-cyber-crime-cheaper-can-australian-businesses-catch-up-298720"
+      "url": "https://theconversation.com/canberra-police-are-crowdsourcing-dashcam-footage-to-catch-dangerous-driving-should-more-states-do-the-same-298603"
     },
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-14",
-      "tieu_de": "A year on from the Bondi terror attack, Australia remains divided in grief",
+      "tieu_de": "Has bird flu fizzled out in Australia? No – but the virus hasn’t yet spread as we expected",
       "nguon": "The Conversation (Úc)",
-      "url": "https://theconversation.com/a-year-on-from-the-bondi-terror-attack-australia-remains-divided-in-grief-298345"
+      "url": "https://theconversation.com/has-bird-flu-fizzled-out-in-australia-no-but-the-virus-hasnt-yet-spread-as-we-expected-298873"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-14",
+      "tieu_de": "Britain looks to India, China to boost tourism beyond London",
+      "nguon": "Channel News Asia — Asia",
+      "url": "https://www.channelnewsasia.com/world/britain-chinese-indian-travellers-uk-tourism-london-visitors-6714621"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-14",
+      "tieu_de": "All aboard Malaysia's East Coast Rail Link: Smooth ride, but pack lunch and download movies",
+      "nguon": "Channel News Asia — Asia",
+      "url": "https://www.channelnewsasia.com/asia/malaysia-ecrl-east-coast-rail-link-ticket-price-seats-review-6713251"
     },
     {
       "lop": "RSS",
@@ -722,9 +882,49 @@
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-14",
-      "tieu_de": "Flags to fly at half-mast one year since Australia’s Bondi shootings",
+      "tieu_de": "Taiwan says US military exchanges form ‘cornerstone’ of regional peace",
       "nguon": "The Straits Times — Asia",
-      "url": "https://www.straitstimes.com/asia/australianz/flags-to-fly-at-half-mast-one-year-since-australias-bondi-shootings"
+      "url": "https://www.straitstimes.com/asia/east-asia/taiwan-says-us-military-exchanges-form-cornerstone-of-regional-peace"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-14",
+      "tieu_de": "China to open new Xiamen airport just across from Taiwan in January",
+      "nguon": "The Straits Times — Asia",
+      "url": "https://www.straitstimes.com/asia/east-asia/china-to-open-new-xiamen-airport-just-across-from-taiwan-in-january"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-14",
+      "tieu_de": "Australia marks anniversary of deadly Bondi shooting with tributes, calls for unity",
+      "nguon": "The Straits Times — Asia",
+      "url": "https://www.straitstimes.com/asia/australia-marks-anniversary-of-deadly-bondi-shooting-with-tributes-calls-for-unity"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-14",
+      "tieu_de": "Australia’s Woolworths says cyberattack costs millions in sales",
+      "nguon": "The Straits Times — Asia",
+      "url": "https://www.straitstimes.com/asia/australianz/australias-woolworths-says-took-152-million-sales-hit-since-cyberattack"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-14",
+      "tieu_de": "Australian PM Albanese urges human control of AI amid wave of cyberattacks",
+      "nguon": "The Straits Times — Asia",
+      "url": "https://www.straitstimes.com/asia/australianz/australian-prime-minister-urges-human-control-of-ai-amid-wave-of-cyberattacks"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-14",
+      "tieu_de": "Australia remembers Bondi shooting, vows to curb anti-Semitism",
+      "nguon": "The Straits Times — Asia",
+      "url": "https://www.straitstimes.com/asia/australianz/australia-vows-to-stamp-out-anti-semitism-one-year-after-bondi-shootings"
     },
     {
       "lop": "RSS",
@@ -745,10 +945,26 @@
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-13",
-      "tieu_de": "Malaysia’s 2026 SPM leak isn’t the first: A look back at major exam security breaches since 1974",
-      "nguon": "The Straits Times — Asia",
-      "url": "https://www.straitstimes.com/asia/se-asia/malaysias-2026-spm-leak-isnt-the-first-a-look-back-at-major-exam-security-breaches-since-1974"
+      "ngay": "2026-12-14",
+      "tieu_de": "Australia’s biggest retailer takes $117mn sales hit from cyber attacks",
+      "nguon": "Financial Times — World",
+      "url": "https://www.ft.com/content/82fca8ee-ecdf-4170-a78f-896cda73e5d0?syn-25a6b1a6=1"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-14",
+      "tieu_de": "MPR preview: Bank of England’s December meeting",
+      "nguon": "Financial Times — World",
+      "url": "https://www.ft.com/content/443471d8-9e37-4698-b730-93f6fd577ddc"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-14",
+      "tieu_de": "Australia cyberattacks leave store shelves bare and expose patient details",
+      "nguon": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/14/tech/australia-cyberassault-origin-hack-leaks/"
     },
     {
       "lop": "RSS",
@@ -761,10 +977,10 @@
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-13",
-      "tieu_de": "Hành trình 12 năm vòng quanh thế giới không cần máy bay của người đàn ông Australia",
-      "nguon": "Báo Thế giới & Việt Nam",
-      "url": "https://baoquocte.vn/hanh-trinh-12-nam-vong-quanh-the-gioi-khong-can-may-bay-cua-nguoi-dan-ong-australia-480945.html"
+      "ngay": "2026-12-14",
+      "tieu_de": "Thủ tướng Anh dự định đối chất với Tổng thống Nga tại hội nghị G20",
+      "nguon": "VietnamNet",
+      "url": "https://vietnamnet.vn/thu-tuong-anh-dinh-doi-chat-voi-tong-thong-nga-tai-hoi-nghi-g20-2584894.html"
     },
     {
       "lop": "HTML",
@@ -787,19 +1003,19 @@
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
       "ngay": "2026-12-14",
-      "tieu_de": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-      "nguon": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-      "nhom": 3
+      "tieu_de": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says",
+      "nguon": "The Straits Times",
+      "url": "https://www.straitstimes.com/world/united-states/vietnam-to-cut-tariffs-on-us-industrial-goods-to-zero-us-trade-chief-says",
+      "nhom": 4
     },
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-13",
-      "tieu_de": "Thousands rally in US for slain Chinese chef Jacky Liang, but fears of anti-Asian violence remain",
-      "nguon": "The Straits Times",
-      "url": "https://www.straitstimes.com/world/jacky-liangs-death-prompts-reckoning-as-many-search-for-who-to-hold-accountable-for-the-crime",
-      "nhom": 3
+      "ngay": "2026-12-14",
+      "tieu_de": "Republicans win final 2 US House midterm races in Louisiana",
+      "nguon": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3377917/republicans-win-louisiana-run-offs-settle-final-balance-us-house",
+      "nhom": 5
     },
     {
       "lop": "RSS",
@@ -822,24 +1038,6 @@
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-14",
-      "tieu_de": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
-      "nguon": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
-      "nhom": 5
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-13",
-      "tieu_de": "Đảng Cộng hòa thắng thêm hai ghế Hạ viện, khép lại bầu cử giữa kỳ ở Mỹ",
-      "nguon": "VnExpress",
-      "url": "https://vnexpress.net/dang-cong-hoa-thang-them-hai-ghe-ha-vien-khep-lai-bau-cu-giua-ky-o-my-5155643.html",
-      "nhom": 5
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
       "ngay": "?",
       "tieu_de": "Tổng thống Trump ký sắc lệnh siết visa, thêm tiêu chí xét duyệt gây chú ý",
       "nguon": "Tuổi Trẻ",
@@ -858,15 +1056,6 @@
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-14",
-      "tieu_de": "GOP rep says he doesn’t care what Vance says on Iran war effect on midterms, backs Trump",
-      "nguon": "The Hill",
-      "url": "https://thehill.com/homenews/house/6277633-crenshaw-backs-trump-iran-policy/",
-      "nhom": 5
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
       "ngay": "2026-12-13",
       "tieu_de": "As NDAA hits roadblocks, Democrats eye punting to January​‌",
       "nguon": "The Hill",
@@ -876,11 +1065,11 @@
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-13",
-      "tieu_de": "US rallies honour Chinese chef killed in NYC subway attack",
-      "nguon": "ABC News AU (world)",
-      "url": "https://www.abc.net.au/news/2026-12-13/us-rallies-honour-immigrant-jie-cai-liang-nyc-subway-attack/107494450",
-      "nhom": 3
+      "ngay": "2026-12-14",
+      "tieu_de": "Confirmation hearing report adopted for culture minister nominee",
+      "nguon": "Yonhap (Hàn Quốc)",
+      "url": "https://en.yna.co.kr/view/AEN20261214003100315",
+      "nhom": 1
     },
     {
       "lop": "HTML",
