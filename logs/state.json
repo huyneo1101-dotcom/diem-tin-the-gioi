@@ -20,14 +20,13 @@
     "heartbeat": "2026-12-15T04:06:03+07:00"
   },
   "event-scan": {
-    "lastRunAt": "2026-12-15T04:05:41+07:00",
+    "lastRunAt": "2026-12-15T04:09:52+07:00",
     "lastSlot": "sang",
-    "lastStatus": "RUNNING",
-    "note": "dang quet",
+    "lastStatus": "DONE",
+    "note": "+6 bai think-tank; 0 su kien/tap tran moi (agent khong tim du bang chung trong khung 48h)",
     "lastSuccess": {
       "toi": "2026-07-24",
-      "sang": "2026-12-14"
-    },
-    "heartbeat": "2026-12-15T04:06:31+07:00"
+      "sang": "2026-12-15"
+    }
   }
 }
