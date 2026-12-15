@@ -3,3 +3,4 @@
 [21:12Z] DONE event-scan (local): +1 su kien ngoai giao (G20 My-Viet Nam), 0 tap tran moi, +5 bai think-tank, 8 khai niem
 [21:20Z] add_news OK (nap lai sau rebase xung dot index.html voi event-scan local): +33 tin (11 worldNews, 22 usNews); Bien Dong 3/5 hut san; tap tran 0; chua kich duoc bot Telegram, khong co file Jay Lam; bo vong Bao Moi
 [21:20Z] DONE phien sang som
+[21:22Z] SKIP event-scan (CI): claim exit 10, da DONE luc 04:11 VN boi phien local
