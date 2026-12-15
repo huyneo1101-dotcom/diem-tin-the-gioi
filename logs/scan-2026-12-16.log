@@ -4,3 +4,4 @@
 [21:20Z] add_news OK (nap lai sau rebase xung dot index.html voi event-scan local): +33 tin (11 worldNews, 22 usNews); Bien Dong 3/5 hut san; tap tran 0; chua kich duoc bot Telegram, khong co file Jay Lam; bo vong Bao Moi
 [21:20Z] DONE phien sang som
 [21:22Z] SKIP event-scan (CI): claim exit 10, da DONE luc 04:11 VN boi phien local
+[21:40Z] SKIP web-scan (CI 04:40 VN): claim exit 10, so da gui co dong 2026-12-16 [sang] 33 tin; event-scan claim exit 10 (da DONE 04:11 VN)
