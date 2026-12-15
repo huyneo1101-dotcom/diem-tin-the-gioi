@@ -4,3 +4,4 @@
 [15:08Z] SKIP (CI) 22:07 VN sai gio: phien toi bo hang 18/09/2026, claim khong tra exit 12 nhung khong quet; ban tin sang 15/12 da gui (22 tin). Khong event-scan.
 [21:11Z] DONE web-scan (CI): +22 tin (11 world, 11 us), duoi san Uc/Bien Dong/noi bo My (xem scan-gaps.json). event-scan: exit 10, phien local da xong - SKIP.
 [21:41Z] SKIP (CI phien sang som mốc 04:40 VN) web-scan exit 10 + event-scan exit 10: so da gui co dong 2026-12-15 [sang] 22 tin - khong quet lai
+[15:44Z] SKIP (CI) 22:42 VN sai gio: phien toi bo hang 18/09/2026, claim tra exit 0 (o toi) nhung khong quet; ban tin sang 15/12 da gui. Da nha khoa bang state.py skip. Khong event-scan.
