@@ -9,10 +9,10 @@
     }
   },
   "web-scan": {
-    "lastRunAt": "2026-12-15T04:11:30+07:00",
-    "lastSlot": "sang",
-    "lastStatus": "DONE",
-    "note": "15/12 sang som: +22 tin (11 world, 11 us), duoi san Uc/Bien Dong/noi bo My, tran agent",
+    "lastRunAt": "2026-12-15T22:08:00+07:00",
+    "lastSlot": "toi",
+    "lastStatus": "SKIP",
+    "note": "SAI GIO: 22:07 VN, phien tối đã bỏ hẳn 18/09/2026, claim không trả exit 12 nhưng không quét",
     "lastSuccess": {
       "toi": "2026-09-12",
       "sang": "2026-12-15"
