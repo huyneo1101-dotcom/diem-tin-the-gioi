@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "session": "sang",
   "topics": [
-    {"name":"Nội bộ Mỹ + Đối ngoại Mỹ","count":11,"target":"12-18","min":5,"thieu":true,
-     "reason":"Các bài The Hill, USTR cùng 02 bài khác bị cổng ngày đăng thật chặn vì trang không in ngày (6 bài bị bỏ); The Hill, Axios, Reuters, AP trả 403 với công cụ mở bài. Bài Quốc hội tuần cuối khoá 119 chỉ có bản tổng hợp từ đài địa phương nên bỏ. Dự luật nông nghiệp, tạm chi, cựu chiến binh đã nạp từ hôm trước."},
-    {"name":"Úc, Anh & Biển Đông","count":11,"target":"15-20","min":5,"thieu":true,
-     "reason":"Anh đủ 5 bài. Úc chỉ có 3 bài vì phần lớn bài Úc trong ngày đã nạp hôm trước hoặc không thuộc chủ đề; ASPI cáp quang đăng 13/12 nên ngoài khung. Biển Đông hụt (3 bài, thiên về Đài Loan): WebSearch không ra tin Philippines–Trung Quốc ngày 14-15/12; bài Inquirer không in ngày nên bị cổng chặn; SMH, Straits Times, CNA, SCMP không mở được."},
-    {"name":"Công nghệ quân sự Mỹ","count":7,"target":"6-10","min":5,"thieu":false,"reason":""},
-    {"name":"Tập trận đang diễn ra","count":0,"target":"1-2","min":0,"thieu":true,
-     "reason":"Không tìm được diễn biến mới ngày 14-15/12 cho các cuộc đang có; Steel Knight 26 đã kết thúc 11/12; tin Liên Dũng chỉ là tin báo trước."}
+    {"name": "Nội bộ Mỹ (điều trần + bỏ phiếu dự luật, đối ngoại Mỹ)", "count": 14, "target": "12-18", "min": 5, "thieu": false,
+     "reason": ""},
+    {"name": "Úc, Anh & Biển Đông", "count": 11, "target": "15-20", "min": 3, "thieu": true,
+     "reason": "Nhánh Biển Đông chỉ có 03 tin (sàn 05): đã quét Rappler, Philstar, ANTARA, CNA, SCMP, Japan Times, Inquirer qua RSS và WebSearch — không có diễn biến Philippines/Việt Nam/Malaysia/Indonesia mới đăng 15–16/12; các vụ vòi rồng 5–7/12 và hiệp định hậu cần Philippines–Việt Nam 9/12 quá cũ. Straits Times/BBC/Sky/CNA nhiều bài không mở được để xác nhận ngày. Anh 05 tin, Australia 03 tin (đủ sàn riêng 03)."},
+    {"name": "Công nghệ quân sự Mỹ", "count": 9, "target": "6-10", "min": 5, "thieu": false, "reason": ""},
+    {"name": "Tập trận đang diễn ra", "count": 0, "target": "1-2", "min": 0, "thieu": true,
+     "reason": "Các cuộc đang bám (Exercise SAWABI, SEACAT 2026) không có diễn biến mới trong 15–16/12; các cuộc còn lại đã kết thúc từ đầu tháng 12 trở về trước."}
   ],
-  "note": "Đã dùng đủ 05 agent gốc + 01 agent bổ sung, chốt theo trần. Báo Mới còn 6 ứng viên chưa nạp: 03 bài trực thăng Indonesia rơi (không thuộc Biển Đông), Thủ tướng Anh đối chất Putin tại G20 (trùng tin G20 đã có), Rubio/Bessent điều trần chip Nvidia (bài gốc The Hill bị cổng ngày chặn), Tomahawk thứ 10 nghìn (chưa truy được bài gốc do hết lượt agent)."
+  "note": "Điều trần/bỏ phiếu: phần lớn bỏ phiếu Quốc hội hôm 15/12 đã nạp từ 14/12; tin The Hill bị chặn 403 không xác minh được. Chưa kích được bot Telegram (không có file Jay Lâm trong hàng chờ). Không giao agent Báo Mới (06 ứng viên chuyên mục chưa nạp; vòng Báo Mới bị cắt để giữ trần 06 agent con)."
 }
