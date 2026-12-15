@@ -9,14 +9,15 @@
     }
   },
   "web-scan": {
-    "lastRunAt": "2026-12-15T22:43:06+07:00",
-    "lastSlot": "toi",
-    "lastStatus": "SKIP",
-    "note": "sai gio 22:42 VN - phien toi da bo, ca sang 15/12 da xong; khong quet",
+    "lastRunAt": "2026-12-16T04:00:44+07:00",
+    "lastSlot": "sang",
+    "lastStatus": "RUNNING",
+    "note": "dang quet",
     "lastSuccess": {
       "toi": "2026-09-12",
       "sang": "2026-12-15"
-    }
+    },
+    "heartbeat": "2026-12-16T04:00:44+07:00"
   },
   "event-scan": {
     "lastRunAt": "2026-12-15T04:09:52+07:00",
