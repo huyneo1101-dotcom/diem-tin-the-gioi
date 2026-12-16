@@ -9,14 +9,15 @@
     }
   },
   "web-scan": {
-    "lastRunAt": "2026-12-16T04:13:51+07:00",
+    "lastRunAt": "2026-12-17T04:00:35+07:00",
     "lastSlot": "sang",
-    "lastStatus": "DONE",
-    "note": "+33 tin (Noi bo My 14, Uc-Anh-Bien Dong 11, CNQS 9, tap tran 0); Bien Dong hut san",
+    "lastStatus": "RUNNING",
+    "note": "dang quet",
     "lastSuccess": {
       "toi": "2026-09-12",
       "sang": "2026-12-16"
-    }
+    },
+    "heartbeat": "2026-12-17T04:00:35+07:00"
   },
   "event-scan": {
     "lastRunAt": "2026-12-16T04:11:14+07:00",
