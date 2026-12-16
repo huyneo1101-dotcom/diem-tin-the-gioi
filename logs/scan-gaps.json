@@ -1,14 +1,19 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "session": "sang",
   "topics": [
-    {"name": "Nội bộ Mỹ (điều trần + bỏ phiếu dự luật, đối ngoại Mỹ)", "count": 14, "target": "12-18", "min": 5, "thieu": false,
-     "reason": ""},
-    {"name": "Úc, Anh & Biển Đông", "count": 11, "target": "15-20", "min": 3, "thieu": true,
-     "reason": "Nhánh Biển Đông chỉ có 03 tin (sàn 05): đã quét Rappler, Philstar, ANTARA, CNA, SCMP, Japan Times, Inquirer qua RSS và WebSearch — không có diễn biến Philippines/Việt Nam/Malaysia/Indonesia mới đăng 15–16/12; các vụ vòi rồng 5–7/12 và hiệp định hậu cần Philippines–Việt Nam 9/12 quá cũ. Straits Times/BBC/Sky/CNA nhiều bài không mở được để xác nhận ngày. Anh 05 tin, Australia 03 tin (đủ sàn riêng 03)."},
-    {"name": "Công nghệ quân sự Mỹ", "count": 9, "target": "6-10", "min": 5, "thieu": false, "reason": ""},
-    {"name": "Tập trận đang diễn ra", "count": 0, "target": "1-2", "min": 0, "thieu": true,
-     "reason": "Các cuộc đang bám (Exercise SAWABI, SEACAT 2026) không có diễn biến mới trong 15–16/12; các cuộc còn lại đã kết thúc từ đầu tháng 12 trở về trước."}
+    {"name": "Đối ngoại Mỹ", "count": 2, "target": "5+", "min": 5, "thieu": true,
+     "reason": "Hụt sàn. The Hill (nguồn chính của nhánh này) trả 403 nên cổng ngày đăng thật không đọc được ngày của 8 tin 16/12 và không có link đối chứng; USTR không in ngày; Nikkei Asia (Mỹ–Nhật yen) đăng 15/12 ngoài khung. Đã đi: The Hill, USTR, Nikkei, ABC, State/Nhà Trắng qua WebSearch; đã dùng đủ 01 vòng bổ sung nên chốt."},
+    {"name": "Nội bộ Mỹ", "count": 3, "target": "5-12", "min": 5, "thieu": true,
+     "reason": "Hụt sàn. Cùng nguyên nhân: các tin điều trần/bỏ phiếu 16/12 (NDAA/FISA fast-track, Protect College Sports Act, Patrick Frank, Cuellar, McCarthy) đều từ The Hill, bị cổng ngày thật chặn vì trang trả 403. Roll Call NDAA đăng 15/12 ngoài khung."},
+    {"name": "Địa bàn — Anh", "count": 8, "target": "5+", "min": 3, "thieu": false, "reason": ""},
+    {"name": "Địa bàn — Australia", "count": 2, "target": "3+", "min": 3, "thieu": true,
+     "reason": "Hụt sàn. SMH, ABC (nhiều bài), navy.mil trả 403/không mở được; chỉ kiểm được ASPI Strategist và ABC (Santos). Bài Lowy/ASPI khác ngoài trọng tâm hoặc chỉ có URL trang chủ."},
+    {"name": "Địa bàn — Biển Đông", "count": 0, "target": "5+", "min": 5, "thieu": true,
+     "reason": "Hụt sàn, 0 tin. The Diplomat, Straits Times, CNA, SCMP chặn 403; Philstar, Inquirer, Rappler, ANTARA, gCaptain, USNI không có bài ngày 16-17/12 (bài tìm được đều từ 15/12 trở về trước). Đã đi 2 vòng nguồn nên chốt."},
+    {"name": "Công nghệ quân sự Mỹ", "count": 6, "target": "6-10", "min": 5, "thieu": false, "reason": ""},
+    {"name": "Tập trận đang diễn ra", "count": 0, "target": "1-2", "min": 0, "thieu": false,
+     "reason": "Không có diễn biến hợp lệ ngày 16-17/12; Steel Knight 26 kết thúc 11/12."}
   ],
-  "note": "Điều trần/bỏ phiếu: phần lớn bỏ phiếu Quốc hội hôm 15/12 đã nạp từ 14/12; tin The Hill bị chặn 403 không xác minh được. Chưa kích được bot Telegram (không có file Jay Lâm trong hàng chờ). Không giao agent Báo Mới (06 ứng viên chuyên mục chưa nạp; vòng Báo Mới bị cắt để giữ trần 06 agent con)."
+  "note": "Phiên CI sáng 17/12: nhiều nguồn lớn trả 403 (The Hill, The Diplomat, SMH, ABC, war.gov) và cổng ngày đăng thật chặn tin The Hill. Chi tiết tin bị loại: logs/loai-tin.md. Chưa kích được bot Telegram hút file Jay Lâm (gh cần phê duyệt) nên chưa đối chiếu file Jay Lâm. Cổng Báo Mới: 4 ứng viên đều loại (trùng hoặc ngoài chủ đề), ghi ở loai-tin.md."
 }

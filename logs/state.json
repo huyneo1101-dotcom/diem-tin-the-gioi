@@ -9,15 +9,14 @@
     }
   },
   "web-scan": {
-    "lastRunAt": "2026-12-17T04:00:35+07:00",
+    "lastRunAt": "2026-12-17T04:09:25+07:00",
     "lastSlot": "sang",
-    "lastStatus": "RUNNING",
-    "note": "dang quet",
+    "lastStatus": "DONE",
+    "note": "+21 tin (Noi bo My 5, Anh 8, Uc 2, CNQS 6; Bien Dong 0, hut san do The Hill 403 + cong ngay that)",
     "lastSuccess": {
       "toi": "2026-09-12",
-      "sang": "2026-12-16"
-    },
-    "heartbeat": "2026-12-17T04:08:47+07:00"
+      "sang": "2026-12-17"
+    }
   },
   "event-scan": {
     "lastRunAt": "2026-12-16T04:11:14+07:00",
