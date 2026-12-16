@@ -6,3 +6,4 @@
 [21:20Z] DONE phien sang som
 [21:22Z] SKIP event-scan (CI): claim exit 10, da DONE luc 04:11 VN boi phien local
 [21:40Z] SKIP web-scan (CI 04:40 VN): claim exit 10, so da gui co dong 2026-12-16 [sang] 33 tin; event-scan claim exit 10 (da DONE 04:11 VN)
+[09:37Z] SKIP web-scan (CI): claim exit 12 SAI GIO (16:37 VN, ngoai khung ca toi), khong dung --bo-cong-gio; ban tin sang da gui, khong claim event-scan
