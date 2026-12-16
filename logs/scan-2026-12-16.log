@@ -1,4 +1,5 @@
 [21:00Z] START (CI) phien sang som
+[09:21Z] SKIP web-scan (CI): claim exit 12 SAI GIO (16:21 VN, ngoai khung ca toi), khong dung --bo-cong-gio; khong claim event-scan (phien sang som da xong 04:11 VN)
 [21:05Z] SKIP (local 04:05) claim web-scan exit 11: phien CI dang chay, khong quet chong
 [21:12Z] DONE event-scan (local): +1 su kien ngoai giao (G20 My-Viet Nam), 0 tap tran moi, +5 bai think-tank, 8 khai niem
 [21:20Z] add_news OK (nap lai sau rebase xung dot index.html voi event-scan local): +33 tin (11 worldNews, 22 usNews); Bien Dong 3/5 hut san; tap tran 0; chua kich duoc bot Telegram, khong co file Jay Lam; bo vong Bao Moi
