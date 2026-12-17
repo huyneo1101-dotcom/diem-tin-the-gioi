@@ -2,3 +2,4 @@
 [21:09Z] add_news OK +21 tin (khung ngay that chan 9 tin The Hill/USTR/Sky/Nikkei); chua kich duoc bot Telegram Jay Lam (gh can phe duyet); DONE web-scan
 [21:06Z] SKIP (local 04:05 VN) claim web-scan exit 11: phien CI dang chay (nhip tim 1' truoc), nhuong CI
 [21:40Z] SKIP (CI phien sang som 04:40 VN) claim web-scan exit 10: da DONE 04:09 VN, so da gui co dong [sang] va [sukien] ngay 2026-12-17 (21 tin / 0 tin). Event-scan cung da DONE 04:12. Khong lam lai.
+[01:38Z] SKIP (CI phien sang som 08:37 VN, cron tre) claim web-scan exit 10 + event-scan exit 10: ca hai da DONE 04:09/04:12 VN, so da gui co dong [sang] 21 tin va [sukien] ngay 2026-12-17. Khong lam lai.
