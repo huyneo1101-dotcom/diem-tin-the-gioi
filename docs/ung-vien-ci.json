@@ -1,11 +1,19 @@
 {
-  "tao_luc": "2026-12-17T03:46:54+07:00",
+  "tao_luc": "2026-12-17T08:33:06+07:00",
   "moi_truong": "CI",
   "khung_ngay": [
     "2026-12-16",
     "2026-12-17"
   ],
   "ung_vien": [
+    {
+      "lop": "RSS",
+      "chu_de": "Tập trận",
+      "ngay": "2026-12-17",
+      "tieu_de": "Oil tanker sunk, four crew missing after attack off Djibouti",
+      "nguon": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss"
+    },
     {
       "lop": "RSS",
       "chu_de": "Tập trận",
@@ -81,6 +89,14 @@
     {
       "lop": "RSS",
       "chu_de": "Tập trận",
+      "ngay": "2026-12-17",
+      "tieu_de": "Tàu chở dầu bị tấn công ngoài khơi Djibouti, 4 thủy thủ mất tích",
+      "nguon": "VietnamPlus (TTXVN)",
+      "url": "https://www.vietnamplus.vn/tau-cho-dau-bi-tan-cong-ngoai-khoi-djibouti-4-thuy-thu-mat-tich-post1155054.vnp"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Tập trận",
       "ngay": "2026-12-16",
       "tieu_de": "Hội nghị thượng đỉnh G20: Nga và Singapore kêu gọi gỡ bỏ rào cản, thúc đẩy hợp tác kinh tế",
       "nguon": "Nhân Dân",
@@ -136,14 +152,6 @@
     },
     {
       "lop": "RSS",
-      "chu_de": "Tập trận",
-      "ngay": "2026-12-16",
-      "tieu_de": "Giá vàng hôm nay 17 12 2026 suy yếu mất mốc 3 700 USD ounce thị trường đang trong giai đoạn tích lũy triển vọng năm 2027 thế nào",
-      "nguon": "Báo Thế giới & Việt Nam",
-      "url": "https://baoquocte.vn/gia-vang-hom-nay-17-12-2026-suy-yeu-mat-moc-3-700-usd-ounce-thi-truong-dang-trong-giai-doan-tich-luy-trien-vong-nam-2027-the-nao-482177.html"
-    },
-    {
-      "lop": "RSS",
       "chu_de": "CNQS Mỹ",
       "ngay": "2026-12-15",
       "tieu_de": "Four European nations order Patriot interceptors worth $2.6 billion made in Bavaria",
@@ -173,14 +181,6 @@
       "tieu_de": "New Sentinel ICBM costs rise again in newest estimate, up to $185 billion",
       "nguon": "Breaking Defense",
       "url": "https://breakingdefense.com/2026/12/new-us-icbm-costs-rise-again-in-newest-estimate-up-to-185-billion/"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-17",
-      "tieu_de": "Pentagon sees decade-long slip in aircraft readiness rates: GAO",
-      "nguon": "Breaking Defense",
-      "url": "https://breakingdefense.com/2026/12/pentagon-sees-decade-long-slip-in-aircraft-readiness-rates-gao/"
     },
     {
       "lop": "RSS",
@@ -242,9 +242,25 @@
       "lop": "RSS",
       "chu_de": "CNQS Mỹ",
       "ngay": "2026-12-17",
+      "tieu_de": "Pentagon approves first conscientious objector discharge of the Iran war",
+      "nguon": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-17",
       "tieu_de": "Pentagon declines to deny reports of troop buildup at Guantanamo Bay",
       "nguon": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-17",
+      "tieu_de": "US Air Force puts Sentinel nuclear missile cost at up to US$185 billion",
+      "nguon": "The Straits Times",
+      "url": "https://www.straitstimes.com/world/united-states/us-air-force-puts-sentinel-nuclear-missile-cost-at-up-to-185-billion"
     },
     {
       "lop": "RSS",
@@ -253,14 +269,6 @@
       "tieu_de": "Trump says Turkey will receive F-35 warplanes ‘quickly’",
       "nguon": "The Hindu",
       "url": "https://www.thehindu.com/news/international/trump-says-turkey-will-receive-f-35-warplanes-quickly/article71819899.ece"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-14",
-      "tieu_de": "Triều Tiên dọa tấn công tổ hợp tên lửa siêu vượt âm Nhật Bản",
-      "nguon": "VnExpress",
-      "url": "https://vnexpress.net/trieu-tien-doa-tan-cong-to-hop-ten-lua-sieu-vuot-am-nhat-ban-5155809.html"
     },
     {
       "lop": "RSS",
@@ -277,14 +285,6 @@
       "tieu_de": "Tham mưu trưởng không quân Mỹ lái F-15 thử vũ khí, chỉ đạo UAV khai hỏa",
       "nguon": "Dân Trí",
       "url": "https://dantri.com.vn/the-gioi/tham-muu-truong-khong-quan-my-lai-f-15-thu-vu-khi-chi-dao-uav-khai-hoa-20261215160414556.htm"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-15",
-      "tieu_de": "Trump says Turkey agreed to remove S-400s in exchange for F-35 jets",
-      "nguon": "The Hill — Defense",
-      "url": "https://thehill.com/policy/defense/6280143-trump-turkey-s400-us-f-35-jets/"
     },
     {
       "lop": "RSS",
@@ -306,17 +306,9 @@
       "lop": "RSS",
       "chu_de": "CNQS Mỹ",
       "ngay": "2026-12-17",
-      "tieu_de": "Ursa Major’s Bid For A $3 Million Hypersonic Missile Gets Another Flight Test",
+      "tieu_de": "Air Force Gives Sobering Details On Sentinel ICBM Program’s Dramatically Ballooning Cost",
       "nguon": "The War Zone (TWZ)",
-      "url": "https://www.twz.com/land/ursa-majors-bid-for-a-3-million-hypersonic-missile-gets-another-flight-test"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-16",
-      "tieu_de": "We Get Our Best Look At Lockheed’s Ramjet-Powered PrSM Increment 4 After Its First HIMARS Launch",
-      "nguon": "The War Zone (TWZ)",
-      "url": "https://www.twz.com/land/we-get-our-best-look-at-lockheeds-ramjet-powered-prsm-increment-4-after-its-first-himars-flight"
+      "url": "https://www.twz.com/nuclear/air-force-gives-sobering-details-on-sentinel-icbm-programs-dramatically-ballooning-cost"
     },
     {
       "lop": "RSS",
@@ -325,6 +317,22 @@
       "tieu_de": "MQ-9 Reaper Back In Production After Heavy Losses, New Variant In Development",
       "nguon": "The War Zone (TWZ)",
       "url": "https://www.twz.com/news-features/mq-9-reaper-is-back-into-production-after-heavy-losses-new-variant-in-development"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-17",
+      "tieu_de": "Restructured Sentinel program yields $185B expected cost, Minuteman extension",
+      "nguon": "DefenseScoop",
+      "url": "https://defensescoop.com/2026/12/16/restructured-sentinel-program-expected-cost-minuteman-extension/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-17",
+      "tieu_de": "Space Force growth plan prioritizes selective talent and resilient infrastructure",
+      "nguon": "Lực lượng Không gian Mỹ",
+      "url": "https://www.spaceforce.mil/News/Article-Display/Article/4679705/space-force-growth-plan-prioritizes-selective-talent-and-resilient-infrastructu/"
     },
     {
       "lop": "RSS",
@@ -353,6 +361,14 @@
     {
       "lop": "RSS",
       "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-17",
+      "tieu_de": "Sentinel restructure complete, program enters next phase of development",
+      "nguon": "Không quân Mỹ — Air Force Link News",
+      "url": "https://www.af.mil/News/Article-Display/Article/4679719/sentinel-restructure-complete-program-enters-next-phase-of-development/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
       "ngay": "2026-12-16",
       "tieu_de": "Pentagon Policy Bill Goes Down in Flames",
       "nguon": "RealClearDefense",
@@ -361,10 +377,34 @@
     {
       "lop": "RSS",
       "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-15",
-      "tieu_de": "Contracts for Dec. 14, 2026",
+      "ngay": "2026-12-17",
+      "tieu_de": "Contracts for Dec. 16, 2026",
       "nguon": "DoD Contracts",
-      "url": "https://www.war.gov/News/Contracts/Contract/Article/4677487/contracts-for-dec-14-2026/"
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4679649/contracts-for-dec-16-2026/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-17",
+      "tieu_de": "The Office of Religious Affairs Convenes Inaugural Summit With the Chiefs of Chaplains",
+      "nguon": "DoD News Releases",
+      "url": "https://www.war.gov/News/Releases/Release/Article/4679837/the-office-of-religious-affairs-convenes-inaugural-summit-with-the-chiefs-of-ch/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-16",
+      "tieu_de": "Joint Statement Between Secretary of War Pete Hegseth and Republic of Korea Minister of National Defense Kang Shin-chul",
+      "nguon": "DoD News Releases",
+      "url": "https://www.war.gov/News/Releases/Release/Article/4679776/joint-statement-between-secretary-of-war-pete-hegseth-and-republic-of-korea-min/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-16",
+      "tieu_de": "Department of War's Office of Strategic Capital Signs Conditional Loan Commitment of up to $1.125 Billion With Atomic Industries, Inc.",
+      "nguon": "DoD News Releases",
+      "url": "https://www.war.gov/News/Releases/Release/Article/4679701/department-of-wars-office-of-strategic-capital-signs-conditional-loan-commitmen/"
     },
     {
       "lop": "RSS",
@@ -373,6 +413,30 @@
       "tieu_de": "Department of War Releases New Mypay Mobile App for all Military,  Retirees, Annuitants and Civilian Personnel",
       "nguon": "DoD News Releases",
       "url": "https://www.war.gov/News/Releases/Release/Article/4678371/department-of-war-releases-new-mypay-mobile-app-for-all-military-retirees-annui/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-17",
+      "tieu_de": "RTX And MBDA Joint Venture Win $2.7 Billion For NATO Patriot Interceptors",
+      "nguon": "Defense Daily",
+      "url": "https://www.defensedaily.com/rtx-and-mbda-joint-venture-win-2-7-billion-for-nato-patriot-interceptors/international/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-17",
+      "tieu_de": "Army Certifies First Patriot Battery On IBCS",
+      "nguon": "Defense Daily",
+      "url": "https://www.defensedaily.com/army-certifies-first-patriot-battery-on-ibcs/army/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-17",
+      "tieu_de": "LGM-35A Re-Baseline Is $185 Billion; Minuteman III Could Last Through 2040s, USAF Says",
+      "nguon": "Defense Daily",
+      "url": "https://www.defensedaily.com/lgm-35a-re-baseline-is-185-billion-minuteman-iii-could-last-through-2040s-usaf-says/air-force/"
     },
     {
       "lop": "RSS",
@@ -393,26 +457,26 @@
     {
       "lop": "RSS",
       "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-16",
-      "tieu_de": "Hegseth Announces Sweeping Expansion of Pentagon’s Drone Dominance Effort",
-      "nguon": "Air & Space Forces Magazine",
-      "url": "https://www.airandspaceforces.com/hegseth-announces-sweeping-expansion-pentagons-drone-dominance-effort/"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-15",
-      "tieu_de": "Here’s What Collaborative Combat Aircraft Did at Emerald Flag Exercise",
-      "nguon": "Air & Space Forces Magazine",
-      "url": "https://www.airandspaceforces.com/heres-what-collaborative-combat-aircraft-did-at-emerald-flag-exercise-and-how-air-force-chief-wilsbach-played-a-part/"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "CNQS Mỹ",
       "ngay": "2026-12-15",
       "tieu_de": "Integrated F-35 and IBCS Capability Demonstrated by Northrop Grumman and Lockheed Martin",
       "nguon": "The Aviationist",
       "url": "https://theaviationist.com/2026/12/14/integrated-f-35-and-ibcs-capability-demonstrated/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-17",
+      "tieu_de": "Operation Toy Drop: Spreading Cheer While Building Readiness",
+      "nguon": "Soldier Systems Daily",
+      "url": "https://soldiersystems.net/2026/12/17/operation-toy-drop-spreading-cheer-while-building-readiness/?utm_source=rss&utm_medium=rss&utm_campaign=operation-toy-drop-spreading-cheer-while-building-readiness"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-17",
+      "tieu_de": "BCT Returns as Official Gun Cleaning Sponsor of Industry Day at the Range 2027",
+      "nguon": "Soldier Systems Daily",
+      "url": "https://soldiersystems.net/2026/12/16/bct-returns-as-official-gun-cleaning-sponsor-of-industry-day-at-the-range-2027/?utm_source=rss&utm_medium=rss&utm_campaign=bct-returns-as-official-gun-cleaning-sponsor-of-industry-day-at-the-range-2027"
     },
     {
       "lop": "RSS",
@@ -450,22 +514,6 @@
       "lop": "RSS",
       "chu_de": "CNQS Mỹ",
       "ngay": "2026-12-16",
-      "tieu_de": "Alpine Armoring Launches Condor T, Its Exclusive Luxury Tactical Pickup Truck, as Demand from High-Net-Worth Individuals for Protected Vehicles Accelerates",
-      "nguon": "Soldier Systems Daily",
-      "url": "https://soldiersystems.net/2026/12/16/alpine-armoring-launches-condor-t-its-exclusive-luxury-tactical-pickup-truck-as-demand-from-high-net-worth-individuals-for-protected-vehicles-accelerates/?utm_source=rss&utm_medium=rss&utm_campaign=alpine-armoring-launches-condor-t-its-exclusive-luxury-tactical-pickup-truck-as-demand-from-high-net-worth-individuals-for-protected-vehicles-accelerates"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-16",
-      "tieu_de": "2nd Infantry Division Advances Warfighting Capabilities with Next-Generation Drones",
-      "nguon": "Soldier Systems Daily",
-      "url": "https://soldiersystems.net/2026/12/16/2nd-infantry-division-advances-warfighting-capabilities-with-next-generation-drones/?utm_source=rss&utm_medium=rss&utm_campaign=2nd-infantry-division-advances-warfighting-capabilities-with-next-generation-drones"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-16",
       "tieu_de": "Interview: U.S. Army Sgt. Maj. David Shadmani Speaks on Port Operations and Returning Home",
       "nguon": "DVIDS (toàn bộ)",
       "url": "https://www.dvidshub.net/video/1033305/interview-us-army-sgt-maj-david-shadmani-speaks-port-operations-and-returning-home"
@@ -493,6 +541,14 @@
       "tieu_de": "U.S. Army Launches Autonomous Surface Vessel - Lt. Gen. Helwig Interview",
       "nguon": "DVIDS (toàn bộ)",
       "url": "https://www.dvidshub.net/video/1033306/us-army-launches-autonomous-surface-vessel-lt-gen-helwig-interview"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-15",
+      "tieu_de": "AFN Bavaria - Interview: Sgt. Allison Winsor - 2026 U.S. Army Europe and Africa (USAREUR-AF) Band & Chorus Holiday Tour",
+      "nguon": "DVIDS (toàn bộ)",
+      "url": "https://www.dvidshub.net/video/1033192/afn-bavaria-interview-sgt-allison-winsor-2026-us-army-europe-and-africa-usareur-af-band-chorus-holiday-tour"
     },
     {
       "lop": "RSS",
@@ -617,10 +673,10 @@
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-16",
-      "tieu_de": "Why has Australia sold half of its gold reserves?",
+      "ngay": "2026-12-17",
+      "tieu_de": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
       "nguon": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/16/why-has-australia-sold-half-of-its-gold-reserves?traffic_source=rss"
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss"
     },
     {
       "lop": "RSS",
@@ -681,6 +737,14 @@
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-17",
+      "tieu_de": "Tin tức quốc tế ng&agrave;y 17.12: Ph&aacute;n quyết Ph&oacute; tổng thống Philippines, LHQ kh&oacute; t&igrave;m l&atilde;nh đạo",
+      "nguon": "Thanh Niên",
+      "url": "https://thanhnien.vn/tin-tuc-quoc-te-ngay-1712-phan-quyet-pho-tong-thong-philippines-lhq-kho-tim-lanh-dao-185261217063543125.htm"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
       "ngay": "?",
       "tieu_de": "Phó Tổng thống Philippines Sara Duterte hy vọng được tuyên trắng án",
       "nguon": "Tuổi Trẻ",
@@ -693,14 +757,6 @@
       "tieu_de": "Thủ tướng Anh công bố 'thuế BBC', nhà không có TV cũng phải đóng",
       "nguon": "Tuổi Trẻ",
       "url": "https://tuoitre.vn/thu-tuong-anh-cong-bo-thue-bbc-nha-khong-co-tv-cung-phai-dong-100261216165303929.htm"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "?",
-      "tieu_de": "Phái đoàn cấp thành phố của Trung Quốc có chuyến thăm hiếm hoi tới Đài Loan",
-      "nguon": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/phai-doan-cap-thanh-pho-cua-trung-quoc-co-chuyen-tham-hiem-hoi-toi-dai-loan-100261215184320281.htm"
     },
     {
       "lop": "RSS",
@@ -745,26 +801,10 @@
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
-      "ngay": "?",
-      "tieu_de": "Australian lithium miners feel chill as China battery glut looms",
-      "nguon": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/spotlight/supply-chain/australian-lithium-miners-feel-chill-as-china-battery-glut-looms"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-17",
-      "tieu_de": "US, Saudi interests circling major Australian gas producer sparks concern",
-      "nguon": "ABC News AU (world)",
-      "url": "https://www.abc.net.au/news/2026-12-17/domestic-gas-fear-amid-santos-takeover-speculation/107498218"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-17",
-      "tieu_de": "We have to change how we think about elections in Australia",
-      "nguon": "ABC News AU (world)",
-      "url": "https://www.abc.net.au/news/2026-12-17/vic-election-major-party-marginal-seat-casey-briggs-analysis/107502632"
+      "tieu_de": "Thổ Nhĩ Kỳ nói đang thảo luận với Indonesia về tổ hợp S-400 mua từ Nga",
+      "nguon": "Dân Trí",
+      "url": "https://dantri.com.vn/the-gioi/tho-nhi-ky-noi-dang-thao-luan-voi-indonesia-ve-to-hop-s-400-mua-tu-nga-20261217074616653.htm"
     },
     {
       "lop": "RSS",
@@ -778,41 +818,9 @@
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-17",
-      "tieu_de": "Britain must spell out how it would hit back, MPs say",
-      "nguon": "**UK Defence Journal**",
-      "url": "https://ukdefencejournal.org.uk/britain-must-spell-out-how-it-would-hit-back-mps-say/"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-17",
       "tieu_de": "Small firms did not survive plan delay, arms chief says",
       "nguon": "**UK Defence Journal**",
       "url": "https://ukdefencejournal.org.uk/small-firms-did-not-survive-plan-delay-arms-chief-says-2/"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-17",
-      "tieu_de": "No crewed replacement for Army Wildcat, minister says",
-      "nguon": "**UK Defence Journal**",
-      "url": "https://ukdefencejournal.org.uk/no-crewed-replacement-for-army-wildcat-minister-says/"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-17",
-      "tieu_de": "GCAP test aircraft will be crewed, minister says",
-      "nguon": "**UK Defence Journal**",
-      "url": "https://ukdefencejournal.org.uk/gcap-test-aircraft-will-be-crewed-minister-says/"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-16",
-      "tieu_de": "Only US and China have more carriers than UK, says Knighton",
-      "nguon": "**UK Defence Journal**",
-      "url": "https://ukdefencejournal.org.uk/only-us-and-china-have-more-carriers-than-uk-says-knighton/"
     },
     {
       "lop": "RSS",
@@ -837,22 +845,6 @@
       "tieu_de": "Russia almost certainly does not want NATO war, CDS says",
       "nguon": "**UK Defence Journal**",
       "url": "https://ukdefencejournal.org.uk/russia-almost-certainly-does-not-want-nato-war-cds-says/"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-16",
-      "tieu_de": "RAF to fly drone wingman demonstrator next year, CDS says",
-      "nguon": "**UK Defence Journal**",
-      "url": "https://ukdefencejournal.org.uk/raf-to-fly-drone-wingman-demonstrator-next-year-cds-says/"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-16",
-      "tieu_de": "Autonomous minehunters ready to enter Hormuz, says CDS",
-      "nguon": "**UK Defence Journal**",
-      "url": "https://ukdefencejournal.org.uk/autonomous-minehunters-ready-to-enter-hormuz-says-cds/"
     },
     {
       "lop": "RSS",
@@ -890,14 +882,6 @@
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-16",
-      "tieu_de": "An Australian targeting network for a missile-based maritime denial force",
-      "nguon": "ASPI Strategist",
-      "url": "https://www.aspistrategist.org.au/an-australian-targeting-network-for-a-missile-based-maritime-denial-force/"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-16",
       "tieu_de": "Why Taiwan’s local elections matter beyond the Taiwan Strait",
       "nguon": "ASPI Strategist",
       "url": "https://www.aspistrategist.org.au/why-taiwans-local-elections-matter-beyond-the-taiwan-strait/"
@@ -921,26 +905,18 @@
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-16",
-      "tieu_de": "FlixBus plugs into ChatGPT to overtake Australian rivals",
+      "ngay": "2026-12-17",
+      "tieu_de": "Britain’s beloved BBC embroiled in culture war funding row",
       "nguon": "Australian Financial Review",
-      "url": "https://www.afr.com/companies/transport/flixbus-plugs-into-chatgpt-to-overtake-australian-rivals-20261216-p61mk8?ref=rss&utm_medium=rss&utm_source=rss_feed"
+      "url": "https://www.afr.com/world/europe/britain-s-beloved-bbc-embroiled-in-culture-war-funding-row-20261217-p61n5g?ref=rss&utm_medium=rss&utm_source=rss_feed"
     },
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-17",
-      "tieu_de": "Helena Ristevski from Australia is Miss Earth 2026",
-      "nguon": "Inquirer",
-      "url": "https://cebudailynews.inquirer.net/794864/helena-ristevski-from-australia-is-miss-earth-2026"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-16",
-      "tieu_de": "HMS Bulwark transferred to Brazil as UK amphibious gap widens",
-      "nguon": "Naval Technology",
-      "url": "https://www.naval-technology.com/news/hms-bulwark-uk-brazil/"
+      "tieu_de": "Australia’s growing super funds face global demands",
+      "nguon": "Australian Financial Review",
+      "url": "https://www.afr.com/wealth/superannuation/australia-s-growing-super-funds-face-global-demands-20261217-p61mxu?ref=rss&utm_medium=rss&utm_source=rss_feed"
     },
     {
       "lop": "RSS",
@@ -985,6 +961,14 @@
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-17",
+      "tieu_de": "Rise of the clankers: Australia’s movers and shakers on the challenges ahead — and how to serve readers",
+      "nguon": "Crikey (Úc)",
+      "url": "https://www.crikey.com.au/2026/12/17/media-movers-and-shakers-news-challenges-ai-artificial-intelligence/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-16",
       "tieu_de": "The stories that stuck: Australia’s movers and shakers on the year’s best journalism — and who to watch",
       "nguon": "Crikey (Úc)",
@@ -1017,10 +1001,42 @@
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-17",
+      "tieu_de": "Commentary: ASEAN fanfare over, Philippines’ Marcos Jr needs to deliver economic gains at home",
+      "nguon": "Channel News Asia — Asia",
+      "url": "https://www.channelnewsasia.com/commentary/philippines-marcos-jr-asean-investment-fdi-6719991"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-17",
+      "tieu_de": "$27.2 million worth of drugs seized overseas in 61 cases linked to Malaysia, says Home Ministry",
+      "nguon": "The Straits Times — Asia",
+      "url": "https://www.straitstimes.com/asia/se-asia/27-2-million-worth-of-drugs-seized-overseas-in-61-cases-linked-to-malaysia-says-home-ministry"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-17",
+      "tieu_de": "Philippines VP Duterte faces make-or-break ruling in impeachment trial",
+      "nguon": "The Straits Times — Asia",
+      "url": "https://www.straitstimes.com/asia/philippines-vp-duterte-faces-make-or-break-ruling-in-impeachment-trial"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-16",
       "tieu_de": "Australia probes criminal links to cyberattacks, Albanese urges AI safeguards",
       "nguon": "The Straits Times — Asia",
       "url": "https://www.straitstimes.com/asia/australianz/australia-probes-criminal-links-to-cyberattacks-albanese-urges-ai-safeguards"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-17",
+      "tieu_de": "Burnham to put welfare reform at heart of his 10-year plan for Britain",
+      "nguon": "Financial Times — World",
+      "url": "https://www.ft.com/content/37cfb266-5e55-4d70-aed8-5aa3b8fd40fa?syn-25a6b1a6=1"
     },
     {
       "lop": "RSS",
@@ -1037,14 +1053,6 @@
       "tieu_de": "Việt Nam-Australia mở rộng hợp tác trong quản trị đô thị và chuyển đổi số",
       "nguon": "VietnamPlus (TTXVN)",
       "url": "https://www.vietnamplus.vn/viet-nam-australia-mo-rong-hop-tac-trong-quan-tri-do-thi-va-chuyen-doi-so-post1154932.vnp"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-16",
-      "tieu_de": "Australia: Phông chữ mới giúp bảo vệ bản quyền trước làn sóng AI",
-      "nguon": "VietnamPlus (TTXVN)",
-      "url": "https://www.vietnamplus.vn/australia-phong-chu-moi-giup-bao-ve-ban-quyen-truoc-lan-song-ai-post1154821.vnp"
     },
     {
       "lop": "RSS",
@@ -1069,6 +1077,42 @@
       "tieu_de": "Allied Maintenance Team Successfully Completes Fourth Submarine Maintenance Period in Western Australia",
       "nguon": "Hải quân Mỹ",
       "url": "https://www.navy.mil/Press-Office/Press-Releases/display-pressreleases/Article/4661708/allied-maintenance-team-successfully-completes-fourth-submarine-maintenance-per/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-17",
+      "tieu_de": "Alaska says no criminality in same-name US Senate race investigation",
+      "nguon": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/16/alaska-says-no-criminality-in-same-name-us-senate-race-investigation?traffic_source=rss",
+      "nhom": 5
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-17",
+      "tieu_de": "US sanctions 17 people, six firms, alleging ties to Bahamas drug ring",
+      "nguon": "The Straits Times",
+      "url": "https://www.straitstimes.com/world/us-sanctions-17-people-six-firms-alleging-ties-to-bahamas-drug-ring",
+      "nhom": 4
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-17",
+      "tieu_de": "Argentina's Congress scraps presidential primaries in win for Milei",
+      "nguon": "The Straits Times",
+      "url": "https://www.straitstimes.com/world/argentinas-congress-scraps-presidential-primaries-in-win-for-milei",
+      "nhom": 5
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-17",
+      "tieu_de": "EU leaders rally behind Zelensky in Brussels after Trump’s G20 snub",
+      "nguon": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/europe/article/3378390/eu-leaders-rally-behind-zelensky-brussels-after-trumps-g20-snub",
+      "nhom": 3
     },
     {
       "lop": "RSS",
@@ -1101,9 +1145,9 @@
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
       "ngay": "2026-12-17",
-      "tieu_de": "Mối bất hòa cản trở dự luật quốc phòng nghìn tỷ đô của Mỹ",
-      "nguon": "VnExpress",
-      "url": "https://vnexpress.net/moi-bat-hoa-can-tro-du-luat-quoc-phong-nghin-ty-do-cua-my-5156632.html",
+      "tieu_de": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+      "nguon": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
       "nhom": 1
     },
     {
@@ -1119,15 +1163,6 @@
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
       "ngay": "?",
-      "tieu_de": "Tổng thống Trump trách cứ Tổng thống Ukraine, kêu gọi tổ chức bầu cử",
-      "nguon": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/tong-thong-trump-trach-cu-tong-thong-ukraine-keu-goi-to-chuc-bau-cu-100261216072443488.htm",
-      "nhom": 5
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "?",
       "tieu_de": "Fed tightening dims outlook for another US-Japan yen intervention",
       "nguon": "Nikkei Asia",
       "url": "https://asia.nikkei.com/business/markets/currencies/fed-tightening-dims-outlook-for-another-us-japan-yen-intervention",
@@ -1136,11 +1171,20 @@
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-16",
-      "tieu_de": "Dòng vốn ETF đổ mạnh vào cổ phiếu Mỹ ngay khi Fed tăng lãi suất",
-      "nguon": "VnEconomy",
-      "url": "https://vneconomy.vn/dong-von-etf-do-manh-vao-co-phieu-my-ngay-khi-fed-tang-lai-suat.htm",
-      "nhom": 4
+      "ngay": "2026-12-17",
+      "tieu_de": "A last-ditch attempt for the NDAA in the House",
+      "nguon": "The Hill",
+      "url": "https://thehill.com/homenews/6286530-house-plans-ndaa-vote/",
+      "nhom": 1
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-17",
+      "tieu_de": "Tafoya claims she rejected Trump’s offer to campaign with her during midterms",
+      "nguon": "The Hill",
+      "url": "https://thehill.com/homenews/campaign/6286495-tafoya-declined-trump-vance-appearances/",
+      "nhom": 5
     },
     {
       "lop": "RSS",
@@ -1183,7 +1227,7 @@
       "chu_de": "Nội bộ Mỹ",
       "ngay": "2026-12-16",
       "tieu_de": "Soldier accused of making bets on Maduro capture testifies he thought it was legal",
-      "nguon": "The Hill",
+      "nguon": "The Hill — Defense",
       "url": "https://thehill.com/policy/defense/6283013-us-soldier-polymarket-maduro-bets/",
       "nhom": 1
     },
@@ -1192,7 +1236,7 @@
       "chu_de": "Nội bộ Mỹ",
       "ngay": "2026-12-16",
       "tieu_de": "New York Federal Reserve president forecasts more rate hikes in 2027",
-      "nguon": "The Hill",
+      "nguon": "The Hill — Defense",
       "url": "https://thehill.com/business/6282868-federal-reserve-john-williams-rate-hikes/",
       "nhom": 4
     },
@@ -1244,6 +1288,33 @@
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-17",
+      "tieu_de": "President Trump Delivers Lasting Wins for American Farmers, Workers, and Businesses at the G20 Leaders’ Summit",
+      "nguon": "USTR",
+      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/president-trump-delivers-lasting-wins-american-farmers-workers-and-businesses-g20-leaders-summit",
+      "nhom": 9
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-17",
+      "tieu_de": "Ambassador Greer Issues a Statement on Framework for Agreement on Reciprocal Trade with Colombia",
+      "nguon": "USTR",
+      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-framework-agreement-reciprocal-trade-colombia",
+      "nhom": 9
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-17",
+      "tieu_de": "Fact Sheet: The United States and Colombia Reach a Framework for an Agreement on Reciprocal Trade",
+      "nguon": "USTR",
+      "url": "https://ustr.gov/about/policy-offices/press-office/fact-sheets/2026/december/fact-sheet-united-states-and-colombia-reach-framework-agreement-reciprocal-trade",
+      "nhom": 2
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
       "ngay": "2026-12-16",
       "tieu_de": "The United States Calls for a More Member-Driven World Trade Organization to Achieve Meaningful Reform and Secure Lasting Benefits for American Workers",
       "nguon": "USTR",
@@ -1253,11 +1324,29 @@
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-17",
+      "tieu_de": "Senators prepared to work through weekend as NDAA remains unresolved",
+      "nguon": "Military Times",
+      "url": "https://www.militarytimes.com/news/pentagon-congress/2026/12/16/senators-prepared-to-work-through-weekend-as-ndaa-remains-unresolved/",
+      "nhom": 1
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
       "ngay": "2026-12-16",
       "tieu_de": "Lee asks parliament to send confirmation hearing reports for FM, unification minister nominees",
       "nguon": "Yonhap (Hàn Quốc)",
       "url": "https://en.yna.co.kr/view/AEN20261216006000315",
       "nhom": 1
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-16",
+      "tieu_de": "Ông Trump kêu gọi Tổng thống Ukraine tổ chức bầu cử, dừng nói suông",
+      "nguon": "VietnamNet",
+      "url": "https://vietnamnet.vn/ong-trump-khuyen-tt-ukraine-to-chuc-bau-cu-dung-noi-suong-2585688.html",
+      "nhom": 5
     },
     {
       "lop": "HTML",
