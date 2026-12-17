@@ -1,19 +1,14 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "session": "sang",
   "topics": [
-    {"name": "Đối ngoại Mỹ", "count": 2, "target": "5+", "min": 5, "thieu": true,
-     "reason": "Hụt sàn. The Hill (nguồn chính của nhánh này) trả 403 nên cổng ngày đăng thật không đọc được ngày của 8 tin 16/12 và không có link đối chứng; USTR không in ngày; Nikkei Asia (Mỹ–Nhật yen) đăng 15/12 ngoài khung. Đã đi: The Hill, USTR, Nikkei, ABC, State/Nhà Trắng qua WebSearch; đã dùng đủ 01 vòng bổ sung nên chốt."},
-    {"name": "Nội bộ Mỹ", "count": 3, "target": "5-12", "min": 5, "thieu": true,
-     "reason": "Hụt sàn. Cùng nguyên nhân: các tin điều trần/bỏ phiếu 16/12 (NDAA/FISA fast-track, Protect College Sports Act, Patrick Frank, Cuellar, McCarthy) đều từ The Hill, bị cổng ngày thật chặn vì trang trả 403. Roll Call NDAA đăng 15/12 ngoài khung."},
-    {"name": "Địa bàn — Anh", "count": 8, "target": "5+", "min": 3, "thieu": false, "reason": ""},
-    {"name": "Địa bàn — Australia", "count": 2, "target": "3+", "min": 3, "thieu": true,
-     "reason": "Hụt sàn. SMH, ABC (nhiều bài), navy.mil trả 403/không mở được; chỉ kiểm được ASPI Strategist và ABC (Santos). Bài Lowy/ASPI khác ngoài trọng tâm hoặc chỉ có URL trang chủ."},
-    {"name": "Địa bàn — Biển Đông", "count": 0, "target": "5+", "min": 5, "thieu": true,
-     "reason": "Hụt sàn, 0 tin. The Diplomat, Straits Times, CNA, SCMP chặn 403; Philstar, Inquirer, Rappler, ANTARA, gCaptain, USNI không có bài ngày 16-17/12 (bài tìm được đều từ 15/12 trở về trước). Đã đi 2 vòng nguồn nên chốt."},
-    {"name": "Công nghệ quân sự Mỹ", "count": 6, "target": "6-10", "min": 5, "thieu": false, "reason": ""},
-    {"name": "Tập trận đang diễn ra", "count": 0, "target": "1-2", "min": 0, "thieu": false,
-     "reason": "Không có diễn biến hợp lệ ngày 16-17/12; Steel Knight 26 kết thúc 11/12."}
+    {"name":"Nội bộ Mỹ (điều trần + bỏ phiếu dự luật)","count":12,"target":"12-18","min":5,"thieu":false,"reason":""},
+    {"name":"Đối ngoại Mỹ","count":5,"target":"5","min":5,"thieu":false,"reason":"Vừa chạm sàn; trang Axios, State Dept và Reuters đọc không được hoặc không in ngày đăng nên nhiều tin đối ngoại bị loại."},
+    {"name":"Úc","count":6,"target":"5","min":3,"thieu":false,"reason":""},
+    {"name":"Anh","count":5,"target":"5","min":3,"thieu":false,"reason":"Tin Bank of England giữ lãi suất bị loại vì trang Financial Times không in ngày đăng."},
+    {"name":"Biển Đông","count":6,"target":"5","min":5,"thieu":false,"reason":"Phần lớn neo vào Đài Loan, Philippines, Indonesia, Malaysia; tin đụng độ trực tiếp ở Biển Đông không có bài mới trong khung ngày."},
+    {"name":"Công nghệ quân sự Mỹ","count":7,"target":"6-10","min":5,"thieu":false,"reason":""},
+    {"name":"Tập trận","count":0,"target":"1-2","min":0,"thieu":true,"reason":"Không có diễn biến mới trong khung ngày khớp tên cuộc tập trận đã có trong kho."}
   ],
-  "note": "Phiên CI sáng 17/12: nhiều nguồn lớn trả 403 (The Hill, The Diplomat, SMH, ABC, war.gov) và cổng ngày đăng thật chặn tin The Hill. Chi tiết tin bị loại: logs/loai-tin.md. Chưa kích được bot Telegram hút file Jay Lâm (gh cần phê duyệt) nên chưa đối chiếu file Jay Lâm. Cổng Báo Mới: 4 ứng viên đều loại (trùng hoặc ngoài chủ đề), ghi ở loai-tin.md."
+  "note": "Phiên sáng sớm CI. Báo Mới: 02 ứng viên (Hạ viện bác NDAA, Thượng viện Philippines xử Sara Duterte) trùng sự kiện đã nạp từ nguồn gốc nên không nạp lại. Lớp Jay Lâm: không có file. Chưa chạy được soi_muc_cam --san vì máy CI thiếu module docx. Xem logs/loai-tin.md."
 }
