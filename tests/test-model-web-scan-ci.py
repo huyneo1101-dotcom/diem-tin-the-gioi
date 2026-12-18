@@ -19,7 +19,10 @@ import tempfile
 HERE = pathlib.Path(__file__).resolve().parent
 YML_THAT = HERE.parent / ".github" / "workflows" / "claude-web-scan.yml"
 
-LENH_CLAUDE = re.compile(r'claude -p "\$\(cat \$PROMPT_FILE\)"[^\n]*')
+# Mọi dòng LỆNH bắt đầu bằng `claude -p` (bỏ dòng chú thích và dòng echo). Không ghim số lượng:
+# từ vá 06/12/2026 (a26d55b) lệnh nằm trong hàm chay_quet() gọi hai lần (chính + thử lại khi lỗi
+# mạng, không thử lại khi hết hạn mức), nên chỉ còn 01 dòng lệnh dù vẫn chạy tối đa hai lượt.
+LENH_CLAUDE = re.compile(r'^[ \t]*claude -p\b[^\n]*', re.MULTILINE)
 
 
 def kiem_tra(duong_yml: pathlib.Path) -> list[str]:
@@ -30,9 +33,7 @@ def kiem_tra(duong_yml: pathlib.Path) -> list[str]:
     if not lenh:
         return ["không tìm thấy lệnh `claude -p \"$(cat $PROMPT_FILE)\"` nào, test cần sửa theo mã nguồn mới"]
     loi = []
-    # Hai lệnh: lần chạy chính và lần retry. Thiếu cờ ở một trong hai là hỏng.
-    if len(lenh) < 2:
-        loi.append(f"chỉ thấy {len(lenh)} lệnh claude -p, đáng lẽ phải có 02 (chính + retry)")
+    # Thiếu cờ ở BẤT KỲ lệnh nào là hỏng, bất kể có bao nhiêu lệnh.
     for i, l in enumerate(lenh, 1):
         if "--model sonnet" not in l:
             loi.append(f"lệnh claude -p thứ {i} thiếu `--model sonnet`")
@@ -44,7 +45,9 @@ def tu_kiem() -> int:
     goc = YML_THAT.read_text(encoding="utf-8")
     ca = {
         "gỡ cờ ở MỌI lệnh": goc.replace(" --model sonnet", ""),
-        "gỡ cờ ở riêng lệnh retry": goc[::-1].replace(" --model sonnet"[::-1], "", 1)[::-1],
+        "gỡ cờ ở riêng lệnh cuối": goc[::-1].replace(" --model sonnet"[::-1], "", 1)[::-1],
+        "thêm lệnh claude -p mới thiếu cờ": goc + "\n          claude -p \"$(cat $PROMPT_FILE)\" --max-turns 5\n",
+        "thêm lệnh claude -p mới sai model": goc + "\n          claude -p \"x\" --model opus\n",
     }
     ket = 0
     for ten, hong in ca.items():
