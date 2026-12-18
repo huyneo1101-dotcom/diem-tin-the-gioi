@@ -87,18 +87,35 @@ def _dung_san(t, ma_beat_push=None):
     return bare, clones[0], clones[1]
 
 
+def _o_cua_gio(gio):
+    """Ô (sang/toi) KHỚP với giờ giả. Vá 18/12/2026: `STATE_GIO_GIA` chỉ ghim giờ cho cổng khung
+    giờ, còn ô thì `state.py` suy từ ĐỒNG HỒ THẬT (`current_slot`). Khám đêm chạy 21:30-23:00
+    nên ô thật là `toi` mà giờ giả 04:00 nằm ngoài khung ô ấy ⇒ claim SKIP mã 12, không có khoá
+    nào để nhịp ⇒ 4/6 ca đỏ mỗi đêm, sáng chạy tay lại xanh (sổ giờ: xanh 01-08h, đỏ 21-23h).
+    Mốc chia ô đọc từ chính `state.py` (mục 18: một bản gốc), đọc trượt thì NÉM."""
+    import ast
+    cay = ast.parse(STATE_THAT.read_text(encoding="utf-8"))
+    moc = [ast.literal_eval(n.value) for n in cay.body if isinstance(n, ast.Assign)
+           and any(isinstance(t, ast.Name) and t.id == "SLOT_SPLIT_HOUR" for t in n.targets)]
+    if len(moc) != 1 or not isinstance(moc[0], int):
+        raise RuntimeError("không đọc được SLOT_SPLIT_HOUR trong %s" % STATE_THAT)
+    return "sang" if int(gio.split(":")[0]) < moc[0] else "toi"
+
+
 def _claim(d, pipeline, gio="04:00"):
     env = dict(os.environ, STATE_GIO_GIA=gio)
     env.pop("DIEMTIN_PHIEN_TEST", None)
     r = subprocess.run([sys.executable, str(pathlib.Path(d) / "scripts" / "state.py"),
-                        "claim", pipeline], cwd=str(d), capture_output=True, text=True, env=env)
+                        "claim", pipeline, "--slot", _o_cua_gio(gio)],
+                       cwd=str(d), capture_output=True, text=True, env=env)
     return r.returncode, (r.stdout or "") + (r.stderr or "")
 
 
 def _state_cmd(d, *args, gio="04:00"):
     env = dict(os.environ, STATE_GIO_GIA=gio)
     env.pop("DIEMTIN_PHIEN_TEST", None)
-    r = subprocess.run([sys.executable, str(pathlib.Path(d) / "scripts" / "state.py"), *args],
+    r = subprocess.run([sys.executable, str(pathlib.Path(d) / "scripts" / "state.py"), *args,
+                        "--slot", _o_cua_gio(gio)],
                        cwd=str(d), capture_output=True, text=True, env=env)
     return r.returncode, (r.stdout or "") + (r.stderr or "")
 
