@@ -142,6 +142,25 @@ DA_DUYET = {
         "200 · 10 item · bài mới 25/06/2026). Mục `field-reports` CÓ feed hợp lệ nhưng bài mới "
         "nhất là 03/10/2016 nên cố ý KHÔNG khai. Kho vẫn 6/6 bài `analytical-articles` vì lô "
         "bài mục mới chưa nạp; nạp xong thì tự rời danh sách, lúc đó GỠ dòng này đi.",
+    # 03 dòng dưới: soi 18/12/2026 khi ca vàng đỏ trên kho 1406 bài. Cả ba KHÔNG phải lỗ.
+    "cfr.org":
+        "SOI 18/12/2026, KHÔNG phải lỗ. Fetch thật `https://www.cfr.org/feed/`: 200 · 24 item · "
+        "bài mới 17/12/2026, item rải 04 mục (`articles` 18 · `podcasts` 3 · `reports` 2 · "
+        "`backgrounders` 1) — feed đã mở mọi cửa. Kho dồn `articles` (12 bài, 02/07-03/12/2026) "
+        "vì mục ấy chiếm phần lớn đầu ra của viện. Soi lại khi kho có ≥30 bài cfr.org mà vẫn "
+        "không có bài `reports`.",
+    "stimson.org":
+        "SOI 18/12/2026, KHÔNG phải lỗ — phép đo không áp được cho lối đặt URL của Stimson. "
+        "URL dạng `/<năm>/<slug>/`, mảnh đầu là NĂM chứ không phải mục (kho 11/11 bài `2026`). "
+        "Fetch thật `https://www.stimson.org/feed/`: 200 · 12 item · bài mới 14/12/2026, 12/12 "
+        "item cũng dưới `/2026/`. Cùng diện với nhóm ▫ bài ở gốc.",
+    "iseas.edu.sg":
+        "SOI 18/12/2026, KHÔNG phải lỗ — cùng lối đặt URL của RUSI. `articles-commentaries` là "
+        "container, mục thật ở mảnh thứ hai. Fetch thật feed đang khai "
+        "`/category/articles-commentaries/feed/`: 200 · 10 item · bài mới 17/12/2026, chuyên mục "
+        "`ISEAS Perspective` 7 + `Trends in Southeast Asia` 3 — tức feed đã chở mảng NGHIÊN CỨU "
+        "của viện. Kho 7/7 bài `articles-commentaries/iseas-perspective` (01/10-02/12/2026). "
+        "⚠ Feed trả XML bọc thẻ <script> chèn đầu trang; phép bóc của kho vẫn ra bài.",
 }
 
 
