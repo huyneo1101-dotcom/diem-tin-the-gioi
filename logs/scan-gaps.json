@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "session": "sang",
   "topics": [
-    {"name":"Nội bộ Mỹ (điều trần + bỏ phiếu dự luật)","count":12,"target":"12-18","min":5,"thieu":false,"reason":""},
-    {"name":"Đối ngoại Mỹ","count":5,"target":"5","min":5,"thieu":false,"reason":"Vừa chạm sàn; trang Axios, State Dept và Reuters đọc không được hoặc không in ngày đăng nên nhiều tin đối ngoại bị loại."},
-    {"name":"Úc","count":6,"target":"5","min":3,"thieu":false,"reason":""},
-    {"name":"Anh","count":5,"target":"5","min":3,"thieu":false,"reason":"Tin Bank of England giữ lãi suất bị loại vì trang Financial Times không in ngày đăng."},
-    {"name":"Biển Đông","count":6,"target":"5","min":5,"thieu":false,"reason":"Phần lớn neo vào Đài Loan, Philippines, Indonesia, Malaysia; tin đụng độ trực tiếp ở Biển Đông không có bài mới trong khung ngày."},
-    {"name":"Công nghệ quân sự Mỹ","count":7,"target":"6-10","min":5,"thieu":false,"reason":""},
-    {"name":"Tập trận","count":0,"target":"1-2","min":0,"thieu":true,"reason":"Không có diễn biến mới trong khung ngày khớp tên cuộc tập trận đã có trong kho."}
+    {"name":"Nội bộ Mỹ (điều trần + bỏ phiếu dự luật)","count":10,"target":"12-18","min":5,"thieu":false,"reason":"Nhóm điều trần và bỏ phiếu gần cạn: phần lớn sự kiện lớn của 17/12 đã nằm trong kho từ hôm qua. Tin Bộ Ngoại giao đưa hệ thống ngoại tuyến vì nghi sự cố mạng bị loại do trang The Hill không in ngày đăng."},
+    {"name":"Đối ngoại Mỹ","count":5,"target":"5","min":5,"thieu":false,"reason":"Vừa chạm sàn; thông cáo trừng phạt Cuba của Bộ Ngoại giao (state.gov) không in ngày đăng nên bị cổng ngày đăng thật chặn."},
+    {"name":"Úc","count":3,"target":"5","min":3,"thieu":false,"reason":"Hụt so với sàn 5 của ngày: tin quân sự Úc trong khung ngày rất khan (defence.gov.au, navy.mil không đọc được; SMH và Guardian bị chặn). Hai bài ASPI và Crikey bị cổng ngày đăng thật chặn vì đăng 17/12; vòng bổ sung chỉ ra lại các bài đã nạp."},
+    {"name":"Anh","count":8,"target":"5","min":3,"thieu":false,"reason":"Ba tin là hồ sơ giải mật năm 2006 do UK Defence Journal đưa ngày 18/12; tin Bank of England không xác nhận được."},
+    {"name":"Biển Đông","count":5,"target":"5","min":5,"thieu":false,"reason":"Vừa chạm sàn; phần lớn thiên về chính trị Philippines và ngoại giao quốc phòng, không có tin đụng độ trên biển trong khung ngày."},
+    {"name":"Công nghệ quân sự Mỹ","count":7,"target":"6-10","min":5,"thieu":false,"reason":"navalnews.com và navy.mil trả 403; tin tàu ngầm Arkansas nạp nhờ link đối chứng."},
+    {"name":"Tập trận","count":0,"target":"1-2","min":0,"thieu":true,"reason":"Không có diễn biến mới trong khung ngày khớp tên cuộc tập trận trong kho; Malabar và Naseem Al Bahr đã kết thúc từ giữa tháng 11."}
   ],
-  "note": "Phiên sáng sớm CI. Báo Mới: 02 ứng viên (Hạ viện bác NDAA, Thượng viện Philippines xử Sara Duterte) trùng sự kiện đã nạp từ nguồn gốc nên không nạp lại. Lớp Jay Lâm: không có file. Chưa chạy được soi_muc_cam --san vì máy CI thiếu module docx. Xem logs/loai-tin.md."
+  "note": "Phiên sáng sớm CI. Báo Mới: 3 ứng viên (cấm nhập ô tô Trung Quốc, Thủ tướng Anh cải tổ Thượng viện, Sara Duterte phản ứng) trùng sự kiện đã nạp từ nguồn gốc nên không nạp lại. Lớp Jay Lâm: không có file trong hàng chờ; chưa kích bot Telegram do runner không gọi gh. Chi tiết tin bị loại: logs/loai-tin.md."
 }

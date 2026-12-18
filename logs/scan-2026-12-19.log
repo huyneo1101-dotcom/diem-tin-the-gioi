@@ -1,2 +1,5 @@
 [21:01Z] START (CI) phien sang som
 [21:05Z] SKIP (local 04:05 VN) claim web-scan exit 11: phien CI dang chay (nhip tim 3 phut truoc), nhuong
+[21:05Z] harvest + telegram_harvest xong (352 ung vien, 11 TG); beat da push
+[21:09Z] 4 agent chu de (A/B/C/D) xong + 01 agent bo sung nhanh Uc (khong them duoc tin: bai trung/ngoai khung 17/12); da dat tran 06 agent
+[21:09Z] add_news OK: +16 world +17 us (cong ngay that chan 2 bai 17/12 + 2 bai khong in ngay; 2 bai dung dateProofUrl). Uc 3 tin hut san 5 -> ghi scan-gaps. Tap tran 0. Jay Lam: khong co file, chua kich duoc bot (khong goi gh). Bao Moi: 3 ung vien trung su kien, loai.
