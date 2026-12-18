@@ -120,10 +120,7 @@ vòng thử lại 60 giây. Gặp nhãn đó thì đi tìm phiên nào mở khun
   phạm vi, nhóm ưu tiên nội bộ Mỹ, bảng neo Úc & Biển Đông và nhật ký vá: `docs/luat/pham-vi-quet.md`.
 
 ## ✅ THANG XÁC MINH — bao nhiêu nguồn là ĐỦ để nạp một tin (chốt 27/07/2026)
-Trước đây chỉ có luật cụt "không chắc link thì bỏ", nên thực tế xử lý lệch nhau: cùng ngày 27/07 tao
-**bỏ** tin hợp đồng Space Force 400,4 triệu USD (vì search 6 trang chuyên ngành không ra) nhưng lại
-**nạp** tin tàu 015-Trần Hưng Đạo (link gốc qdnd.vn trả 302 với mọi công cụ). Huy hỏi đúng chỗ: vấn đề
-không phải "thiếu nguồn xác nhận" mà là **thiếu thang**. Thang chuẩn:
+📓 *Bối cảnh dựng thang 27/07/2026 (hai tin xử lý lệch nhau): `DIEMTIN-nhat-ky-va.md` khối 01.* Thang chuẩn:
 
 | Nguồn của tin | Cần xác nhận thêm? |
 |---|---|
@@ -165,12 +162,7 @@ nào bắt được, nên Huy chốt 06/08/2026: bảng mới gọi là **độ 
 | 3 | trang tổng hợp / dẫn lại |
 | 4 | kênh tuyên truyền |
 
-**VÌ SAO CÓ BẢNG NÀY.** Mục THANG XÁC MINH phía trên đã có sẵn dòng luật *"truyền thông nhà
-nước độc tài: chỉ dùng cho phát ngôn của chính họ; sự kiện tranh chấp/thương vong phải có
-nguồn thứ hai"* từ 27/07/2026. Luật đúng và đủ — thứ thiếu là **chỗ tra**: nó gọi tên LOẠI
-nguồn chứ không gọi tên HÃNG, nên mỗi lượt quét lại phải xếp loại bằng phán đoán (*"Zona
-Militar thuộc loại nào?"*, *"The Epoch Times thì sao?"*), phán đoán đó không được ghi lại ở
-đâu, và không cổng nào đo được nó đã xảy ra hay chưa. Bảng biến phán đoán ấy thành phép tra.
+📓 *Vì sao có bảng độ gần (06/08/2026): `DIEMTIN-nhat-ky-va.md` khối 02.*
 
 **Cắm ở đâu:** `scripts/do_gan.py` (một hàm kiểm tra duy nhất, `add_news.py` GỌI — cấm chép
 logic sang nơi khác) · bảng `data/do-gan-nguon.json`.
@@ -215,11 +207,7 @@ bản trong repo (`--kiem` tính lại dấu vân tay từ chính nội dung nê
 | `tests/test-cong-do-gan.py --tu-kiem` | bản chép ↔ hành vi cổng (16 ca · 10 bản hỏng) | `khoe.py` mỗi sáng |
 | `HeThong/dong-bo-luat.py --kiem` | bản chép ↔ dòng khai hiện hành ở đầu mục này | `khoe.py` lớp 8 |
 
-**Số đo lúc dựng (06/08/2026):** bảng khớp 61% số tin đang sống (388/638) — tin thế giới 65%,
-tin Mỹ 66%, tin bị loại 34%, mạng xã hội 54%; kho bài think-tank khớp 87% (443/506). Phần hụt
-lớn nhất là mục Bị loại: 56/86 tin đến từ báo trong nước qua Báo Mới, chưa có tên nào trong
-bảng. Độ gần 4 xuất hiện 07 lần trong dữ liệu sống (Global Times ×2, The Epoch Times ×1, cộng
-04 tài khoản mạng xã hội) — tức cổng có việc thật để làm.
+📓 *Số đo lúc dựng bảng độ gần (06/08/2026): `DIEMTIN-nhat-ky-va.md` khối 03.*
 
 ## Nguồn theo 3 tầng (chuẩn báo cáo/INTREP — áp dụng từ 11/07/2026)
 **Nguyên tắc:** dữ kiện/sự kiện neo vào nguồn CHÍNH THỨC (tầng 1); số liệu kinh tế/quân sự neo vào nguồn DỮ LIỆU (tầng 2); kết luận/nhận định chiến lược (field `significance` + phần Phân tích) neo vào VIỆN NGHIÊN CỨU (tầng 3). Báo chí/hãng tin (dưới cùng) dùng để PHÁT HIỆN sự kiện sớm, KHÔNG tự mình làm chỗ dựa cho kết luận — luôn đối chiếu. Tin quân sự chỉ có 1 nguồn (Army Recognition/Naval News/blog) → kiểm chứng thêm bằng thông cáo bộ quốc phòng/ảnh chính thức/Janes/SIPRI. Khi tin bắt nguồn từ thông báo chính thức, link THẲNG tới nguồn gốc tầng 1 thay vì báo dẫn lại.
@@ -272,9 +260,7 @@ bảng. Độ gần 4 xuất hiện 07 lần trong dữ liệu sống (Global Ti
 **Bộ nguồn rút gọn nên ưu tiên hằng ngày (20 nguồn):** Reuters, AP, AFP, Financial Times, Bloomberg, Nikkei Asia, NATO, ASEAN, UN Meetings Coverage, IMF, World Bank, OECD, SIPRI, IISS, Janes, CSIS, RAND, RUSI, Chatham House, CSET — đủ 4 lớp: tin nhanh · dữ liệu kinh tế · dữ liệu quân sự · phân tích chiến lược.
 
 ## URL RSS — ĐÃ VERIFY BẰNG FETCH THẬT ngày 22/07/2026
-Trước đây bảng này chỉ tổng hợp qua WebSearch và tự ghi "CHƯA VERIFY" (môi trường cũ chặn `curl`).
-Máy hiện tại mạng thông nên đã mở thử **từng URL**: kiểm HTTP code, parse XML, đếm `<item>`, đo bài
-mới nhất cách bao lâu. Kết quả: **23 nguồn chạy tốt · 3 sửa được URL · 5 bỏ hẳn · 1 gần như chết**.
+📓 *Kết quả lượt verify 22/07/2026: `DIEMTIN-nhat-ky-va.md` khối 04.*
 
 ⚠️ **Nếu tự kiểm lại, nhớ `curl --compressed`.** Lần chạy đầu UN News bị chấm "hỏng" chỉ vì thiếu cờ
 này (server trả gzip, parse ra nhị phân). Đừng gạch một nguồn khi chưa loại trừ lỗi giải nén.
@@ -483,17 +469,10 @@ thương hiệu.
   Politico Europe (403) · Sky News Politics (sống nhưng thuần chính trường nội địa Anh,
   trùng vùng phủ với Guardian Politics đã có).
 
-Tên khớp `du-lieu/nguon.json`: SMH đã có sẵn (chỉ thêm URL feed, không phải hãng mới); Sky
-News đã có sẵn cho `uk.xml` (chỉ thêm URL feed World). 04 tên hãng THẬT SỰ mới — Crikey, The
-Conversation, Channel News Asia, The Straits Times, Financial Times (05 tên) — CHƯA đồng bộ
-vào `data/do-gan-nguon.json` đợt này: file đó sinh tự động từ app Rèn Phân Tích
-(`scripts/dong_bo_do_gan.py --sinh`), ngoài phạm vi sửa của việc này.
+📓 *Đối chiếu tên với `du-lieu/nguon.json` lượt 21/09/2026 (05 tên hãng mới chưa đồng bộ vào `data/do-gan-nguon.json`): `DIEMTIN-nhat-ky-va.md` khối 05.*
 
 ### Trang CHÍNH THỨC Mỹ có RSS — verify fetch thật 27/07/2026 (đưa `docs/nguon-chinh-thuc-my.md` vào đường quét)
-Huy gửi file `trang chính thống của Mỹ.doc` (199 URL / 85 domain) và bảo kiểm xem đã có chưa. Kết quả
-đối chiếu: **199/199 URL ĐÃ có** trong `docs/nguon-chinh-thuc-my.md` từ 22/07 — nhưng đó chỉ là **danh
-sách tra cứu**, không nằm trong đường quét: **0/85 domain có trong bảng RSS**, và **76/85 chưa bao giờ
-đóng góp một tin nào**. Đúng bệnh "có mục mà không có đường nạp thì mục chết".
+📓 *Bối cảnh lượt đối chiếu file nguồn chính thức Mỹ Huy gửi 27/07/2026: `DIEMTIN-nhat-ky-va.md` khối 06.*
 Đã dò RSS cho 30 domain hợp 5 chủ đề, **9 cái chạy** → đưa vào bảng để `harvest.py` tự quét:
 | Nguồn | RSS URL | Kiểm 27/07 | Hợp nhóm/chủ đề |
 |---|---|---|---|
@@ -537,13 +516,7 @@ dung ba lần. Phải kiểm tiêu đề thật trước khi tin một feed `Des
 `marines.mil`, `centcom.mil`, `pacom.mil`, `jcs.mil`, `news.uscg.mil`. Phần này vẫn đúng — **nhưng câu
 kế tiếp thì SAI và đã bỏ.**
 
-🔄 **ĐẢO LẠI 30/07/2026 — câu cũ *"trang HTML của chúng 403 với cả CI lẫn local (WAF chặn IP
-datacenter)"* là kết luận của một CÔNG CỤ ĐO SAI, không phải của các trang đó.** Cả 06 tên miền đều
-trả **200 và thân sạch** khi đi bằng vân tay TLS Chrome, nên cả 06 nay nằm trong bảng
-**"🕸️ TRANG HTML QUÉT TRỰC TIẾP"** và `harvest.py` quét chúng qua lớp `[HTML]`. Số đo CI 30/07
-(run 30516868251): PACOM **228.361B** · Navy 114.720B · JCS 74.037B · USCG 68.712B · Marines 65.170B ·
-CENTCOM 46.728B. Ở local, Navy (114.451B) và Marines (65.170B) cũng lấy được; 04 cái còn lại vướng
-**DNS**, không vướng WAF — chi tiết và cách phân nhãn `cả hai`/`CI` ghi ở chính bảng đó.
+📓 *Đảo lại 30/07/2026: 06 trang quân chủng chuyển sang bảng «🕸️ TRANG HTML QUÉT TRỰC TIẾP», số đo CI ở `DIEMTIN-nhat-ky-va.md` khối 07.*
 - **Hai lỗi CÂM của `probe_sources.py`** (curl trần bị cắt theo vân tay TLS nên chấm nhầm 403 ·
   nhãn `DNS` không bao giờ khớp vì `curl -s` nuốt stderr) — nguyên văn đo đạc và cách vá:
   [`docs/luat/probe-sources-loi-cam.md`](docs/luat/probe-sources-loi-cam.md). Đã vá thành `-sS`.
@@ -575,18 +548,7 @@ vào bình thường. **Không phải chặn địa lý, nên VPN Mỹ không gi
 curl_cffi" trước đó.** Dùng CHUNG một hàm với `App/QuanSu/kho-nen/kiem-url.py` (import
 `congcu/lay_trang.py` bằng đường tuyệt đối, đừng dựng lại logic riêng ở từng repo — mục 14 CLAUDE.md
 toàn cục cấm hai bản của cùng một thứ).
-- **Đo thật lúc cắm** (đợt quét 108 nguồn RSS+HTML hôm đó, 6 nguồn hoàn toàn hỏng với "1 lượt
-  curl_cffi"): thang cứu thêm **`spaceforce.mil`** (RSS, qua `wayback` — bản lưu còn trong khung nới
-  CNQS 3 ngày) và **`navy.mil`** (HTML, qua `wayback` — 4 candidate mới, trước đó 0). Chạy lại đầy đủ
-  cùng ngày còn cứu thêm `thediplomat.com` và `af.mil` (RSS, cả hai qua `wayback`). Vẫn KHÔNG cứu được
-  `army.mil`/`marines.mil` hôm đó vì DNS zone `.mil` sập thật trong phiên đo (đúng bệnh "chập chờn") và
-  bản lưu Wayback của chúng quá cũ (vài tháng, ngoài mọi khung ngày) — thang không phải phép màu, chỉ
-  là thêm một lượt thử theo đúng cấu hình đã đo cho từng tên miền.
-- **Nhân đợt đo này bắt được một lỗi thật trong CHÍNH `congcu/lay_trang.py`:** `duong_wayback()` thiếu
-  modifier `id_` nên nội dung RSS/XML có lúc trả về đúng trang phát lại của Wayback (giao diện JS, 0
-  mục) thay vì byte gốc đã lưu — đã vá tại nguồn (thêm `id_` vào URL), nghiệm thu chéo trên 8 domain
-  khác đang dùng wayback trong `bang-tra-web.json`: không domain nào mất rescue, chỉ nhẹ hơn (không
-  dính banner Wayback). Ca test `ca_26` trong `congcu/test-lay-trang.py` canh đúng chỗ này.
+- 📓 *Đo thật lúc cắm thang (30/07/2026) và lỗi `id_` của `duong_wayback()` (canh bằng `ca_26` của `congcu/test-lay-trang.py`): `DIEMTIN-nhat-ky-va.md` khối 08.*
 - **CHỈ CẮM ĐƯỢC KHI MÁY CÓ `~/Claude/congcu`.** CI (GitHub Actions) checkout đúng repo này, không có
   thư mục dùng chung đó, nên `curl()` TỰ LÙI VỀ đúng logic cũ (1 lượt curl_cffi, hàm
   `_lay_bang_van_tay_chrome` giữ nguyên) — fail-open CÓ TIẾNG, in ra ở cuối `bao_nguon_hong()`
