@@ -9,14 +9,15 @@
     }
   },
   "web-scan": {
-    "lastRunAt": "2026-12-19T04:09:19+07:00",
+    "lastRunAt": "2026-12-20T04:00:38+07:00",
     "lastSlot": "sang",
-    "lastStatus": "DONE",
-    "note": "+33 tin (16 world, 17 us); Uc 3/5 hut san, tap tran 0",
+    "lastStatus": "RUNNING",
+    "note": "dang quet",
     "lastSuccess": {
       "toi": "2026-09-12",
       "sang": "2026-12-19"
-    }
+    },
+    "heartbeat": "2026-12-20T04:00:38+07:00"
   },
   "event-scan": {
     "lastRunAt": "2026-12-19T04:10:49+07:00",
