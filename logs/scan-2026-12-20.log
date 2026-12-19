@@ -1,5 +1,4 @@
-[21:01Z] START (CI) phien sang som
-[21:05Z] SKIP (local 04:05) claim web-scan exit 11: CI dang chay, nhuong
 [21:05Z] harvest 312 ung vien; 4 agent chu de xong (CN cuoi tuan, tin thua); nap lo 1: 14 tin (world 9, us 5 sau khi go 2 tin trung Saronic/PrSM); loai: GA MQ-9 (16/12), Lehman (15/12) qua cu CNQS; PAC-3 Edge (Lockheed khong in ngay). Jay Lam: khong co file. Dang cho agent bo sung (Uc/Bien Dong/Doi ngoai My).
 [21:12Z] agent bo sung xong: 0 tin moi (nguon 403, cuoi tuan) -> CHOT, ghi scan-gaps.json. DONE: +14 tin, Uc 2 / Bien Dong 1 / Doi ngoai My 2 hut san (ly do trong scan-gaps).
 [21:30Z] event-scan: phien local da nap truoc (+2 su kien, +6 think-tank, bao cao tuan, commit 633d29c6) nen bo ban CI (+4 think-tank) de tranh chong. Xong.
+[21:41Z] phien sang som (CI): SKIP web-scan (exit 10, so da gui co dong 2026-12-20 [sang] 14 tin) + SKIP event-scan (exit 10, da xong 04:08). Khong quet lai.
