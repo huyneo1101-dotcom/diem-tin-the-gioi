@@ -1953,3 +1953,7 @@ Sau vòng bổ sung + nhiều lượt WebSearch trực tiếp của phiên đi�
 [Nội bộ Mỹ] Bộ Ngoại giao ngoại tuyến hệ thống (The Hill) — trang không in ngày, không có link đối chứng (2026-12-19)
 [Đối ngoại Mỹ] Trừng phạt Cuba fact sheet (state.gov) — trang không in ngày, không có link đối chứng (2026-12-19)
 [CNQS] PrSM Increment 4 (Soldier Systems, 15/12) — ngoài khung 3 ngày (2026-12-19)
+[CNQS] General Atomics MQ-9 khoi dong day chuyen (C4ISRNet, 16/12) — ngoai khung 3 ngay (2026-12-20)
+[CNQS] USS John F. Lehman dat ky (Army Recognition, 15/12) — ngoai khung 3 ngay (2026-12-20)
+[CNQS] PAC-3 Edge thu dau do (Lockheed Martin, 17/12) — trang khong in ngay, cong ngay that chan (2026-12-20)
+[CNQS] Saronic Marauder (Naval Technology) va PrSM Inc 4 (Soldier Systems) — trung su kien da nap 15-16/12 (2026-12-20)

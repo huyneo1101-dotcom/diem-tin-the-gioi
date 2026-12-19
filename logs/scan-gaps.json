@@ -1,14 +1,15 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "session": "sang",
   "topics": [
-    {"name":"Nội bộ Mỹ (điều trần + bỏ phiếu dự luật)","count":10,"target":"12-18","min":5,"thieu":false,"reason":"Nhóm điều trần và bỏ phiếu gần cạn: phần lớn sự kiện lớn của 17/12 đã nằm trong kho từ hôm qua. Tin Bộ Ngoại giao đưa hệ thống ngoại tuyến vì nghi sự cố mạng bị loại do trang The Hill không in ngày đăng."},
-    {"name":"Đối ngoại Mỹ","count":5,"target":"5","min":5,"thieu":false,"reason":"Vừa chạm sàn; thông cáo trừng phạt Cuba của Bộ Ngoại giao (state.gov) không in ngày đăng nên bị cổng ngày đăng thật chặn."},
-    {"name":"Úc","count":3,"target":"5","min":3,"thieu":false,"reason":"Hụt so với sàn 5 của ngày: tin quân sự Úc trong khung ngày rất khan (defence.gov.au, navy.mil không đọc được; SMH và Guardian bị chặn). Hai bài ASPI và Crikey bị cổng ngày đăng thật chặn vì đăng 17/12; vòng bổ sung chỉ ra lại các bài đã nạp."},
-    {"name":"Anh","count":8,"target":"5","min":3,"thieu":false,"reason":"Ba tin là hồ sơ giải mật năm 2006 do UK Defence Journal đưa ngày 18/12; tin Bank of England không xác nhận được."},
-    {"name":"Biển Đông","count":5,"target":"5","min":5,"thieu":false,"reason":"Vừa chạm sàn; phần lớn thiên về chính trị Philippines và ngoại giao quốc phòng, không có tin đụng độ trên biển trong khung ngày."},
-    {"name":"Công nghệ quân sự Mỹ","count":7,"target":"6-10","min":5,"thieu":false,"reason":"navalnews.com và navy.mil trả 403; tin tàu ngầm Arkansas nạp nhờ link đối chứng."},
-    {"name":"Tập trận","count":0,"target":"1-2","min":0,"thieu":true,"reason":"Không có diễn biến mới trong khung ngày khớp tên cuộc tập trận trong kho; Malabar và Naseem Al Bahr đã kết thúc từ giữa tháng 11."}
+    {"name": "Nội bộ Mỹ (điều trần + bỏ phiếu dự luật, đối ngoại)", "count": 4, "target": "12-18", "min": 5, "thieu": true,
+     "reason": "Sáng Chủ nhật 20/12 Quốc hội nghỉ cuối tuần nên gần như không có điều trần hay bỏ phiếu mới; phần lớn bài hợp khung ngày (NDAA, luật nông nghiệp, hoàn thuế quan, Carney) đã nạp ngày 17-19/12. Các nguồn gốc The Hill, Axios, The Hindu, Straits Times trả 403 nên không xác minh được tin trừng phạt Ấn Độ liên quan Iran, Megaspeed, Cuba, UNRWA. Mục Đối ngoại Mỹ chỉ có 2 tin (điều trần Iran của Thượng nghị sĩ Coons, luật cấm xe Trung Quốc)."},
+    {"name": "Úc – Anh – Biển Đông", "count": 9, "target": "15-20", "min": 5, "thieu": true,
+     "reason": "Anh đủ (6 tin UK Defence Journal ngày 19/12). Australia chỉ có 2 tin và Biển Đông 1 tin: cuối tuần ít tin; ABC, Philstar có bài, còn SMH, Straits Times, CNA, Navy Lookout, Naval News, Japan Times, FT bị chặn 403/402 nên không xác minh được ngày và nội dung; bài ngày 17-18/12 (Bộ Quốc phòng Úc, Nikkei) ngoài khung hôm nay + hôm qua. Đã chạy thêm một agent bổ sung, không thêm được tin mới."},
+    {"name": "Công nghệ quân sự Mỹ", "count": 1, "target": "6-10", "min": 5, "thieu": true,
+     "reason": "Khung lùi 3 ngày (17-20/12). Loại: General Atomics MQ-9 (16/12) và USS John F. Lehman (15/12) quá khung; PAC-3 Edge (trang Lockheed không in ngày, bị cổng ngày thật chặn); Saronic Marauder và PrSM Increment 4 trùng sự kiện đã nạp 15-16/12; trang Contracts war.gov 18/12 trả 403. Các tin lớn 17-19/12 (Arkansas, Fincantieri, GM-Tomahawk, Sentinel, Patriot Đức, Rheinmetall) đã nạp."},
+    {"name": "Tập trận đang diễn ra", "count": 0, "target": "1-2", "min": 0, "thieu": true,
+     "reason": "Không có diễn biến mới ngày 19-20/12: Steel Knight 26 kết thúc 11/12, Surya Kiran bế mạc 08/12, Lien Yung tin mới nhất 16/12."}
   ],
-  "note": "Phiên sáng sớm CI. Báo Mới: 3 ứng viên (cấm nhập ô tô Trung Quốc, Thủ tướng Anh cải tổ Thượng viện, Sara Duterte phản ứng) trùng sự kiện đã nạp từ nguồn gốc nên không nạp lại. Lớp Jay Lâm: không có file trong hàng chờ; chưa kích bot Telegram do runner không gọi gh. Chi tiết tin bị loại: logs/loai-tin.md."
+  "note": "Phiên sáng sớm CI Chủ nhật 20/12: nguồn cuối tuần thưa, nhiều nguồn chặn 403. Tin bị loại ghi ở logs/loai-tin.md. Cổng Báo Mới còn 4 ứng viên chưa nạp (Hàn Quốc tàu ngầm hạt nhân, Thủ tướng Anh cải tổ Thượng viện đã có tin cùng sự kiện, Việt Nam nhập ô tô, Nvidia CEO) — không truy được bài gốc trong phiên; hai tin đầu ngoài chủ đề/đã trùng."
 }
