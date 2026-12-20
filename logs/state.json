@@ -9,14 +9,15 @@
     }
   },
   "web-scan": {
-    "lastRunAt": "2026-12-20T04:07:49+07:00",
+    "lastRunAt": "2026-12-21T04:00:39+07:00",
     "lastSlot": "sang",
-    "lastStatus": "DONE",
-    "note": "+14 tin (cuoi tuan thua, Uc/Bien Dong/CNQS hut san)",
+    "lastStatus": "RUNNING",
+    "note": "dang quet",
     "lastSuccess": {
       "toi": "2026-09-12",
       "sang": "2026-12-20"
-    }
+    },
+    "heartbeat": "2026-12-21T04:00:39+07:00"
   },
   "event-scan": {
     "lastRunAt": "2026-12-20T04:08:51+07:00",
