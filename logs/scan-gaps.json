@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "session": "sang",
   "topics": [
-    {"name": "Nội bộ Mỹ (điều trần + bỏ phiếu dự luật, đối ngoại)", "count": 4, "target": "12-18", "min": 5, "thieu": true,
-     "reason": "Sáng Chủ nhật 20/12 Quốc hội nghỉ cuối tuần nên gần như không có điều trần hay bỏ phiếu mới; phần lớn bài hợp khung ngày (NDAA, luật nông nghiệp, hoàn thuế quan, Carney) đã nạp ngày 17-19/12. Các nguồn gốc The Hill, Axios, The Hindu, Straits Times trả 403 nên không xác minh được tin trừng phạt Ấn Độ liên quan Iran, Megaspeed, Cuba, UNRWA. Mục Đối ngoại Mỹ chỉ có 2 tin (điều trần Iran của Thượng nghị sĩ Coons, luật cấm xe Trung Quốc)."},
-    {"name": "Úc – Anh – Biển Đông", "count": 9, "target": "15-20", "min": 5, "thieu": true,
-     "reason": "Anh đủ (6 tin UK Defence Journal ngày 19/12). Australia chỉ có 2 tin và Biển Đông 1 tin: cuối tuần ít tin; ABC, Philstar có bài, còn SMH, Straits Times, CNA, Navy Lookout, Naval News, Japan Times, FT bị chặn 403/402 nên không xác minh được ngày và nội dung; bài ngày 17-18/12 (Bộ Quốc phòng Úc, Nikkei) ngoài khung hôm nay + hôm qua. Đã chạy thêm một agent bổ sung, không thêm được tin mới."},
-    {"name": "Công nghệ quân sự Mỹ", "count": 1, "target": "6-10", "min": 5, "thieu": true,
-     "reason": "Khung lùi 3 ngày (17-20/12). Loại: General Atomics MQ-9 (16/12) và USS John F. Lehman (15/12) quá khung; PAC-3 Edge (trang Lockheed không in ngày, bị cổng ngày thật chặn); Saronic Marauder và PrSM Increment 4 trùng sự kiện đã nạp 15-16/12; trang Contracts war.gov 18/12 trả 403. Các tin lớn 17-19/12 (Arkansas, Fincantieri, GM-Tomahawk, Sentinel, Patriot Đức, Rheinmetall) đã nạp."},
+    {"name": "Nội bộ Mỹ (điều trần + bỏ phiếu dự luật, đối ngoại)", "count": 6, "target": "12-18", "min": 5, "thieu": true,
+     "reason": "Mục Đối ngoại Mỹ chỉ có 1 tin (gói dự luật siết xuất khẩu chip sang Trung Quốc), dưới sàn 5; mục Nội bộ Mỹ đủ 5. Thượng viện nghỉ cuối tuần sau đợt bỏ phiếu đêm 19-20/12 nên gần như không có điều trần mới. The Hill và Straits Times chặn WebFetch (403). Hai tin Thượng viện thông qua luật FISA 702 và luật thể thao đại học bị cổng NGÀY ĐĂNG THẬT chặn vì The Hill và trang Thượng nghị sĩ Cramer không in ngày, không có link đối chứng cùng sự việc; thông cáo Nhà Trắng, trừng phạt Cuba/Iran và hiệp định Mỹ-Việt đều ngoài khung hoặc đã có. Đã chạy một agent bổ sung, không thêm được tin Đối ngoại Mỹ."},
+    {"name": "Úc – Anh – Biển Đông", "count": 7, "target": "15-20", "min": 5, "thieu": true,
+     "reason": "Anh đủ 5 tin (UK Defence Journal và gov.uk, 2 trong số đó là hồ sơ giải mật). Australia chỉ 1 tin (ABC về tấn công mạng) và Biển Đông 1 tin (Philstar/Inquirer về Tarriela–Padilla): vụ Bộ Nội vụ Úc bị tấn công mạng đưa qua BBC, Sky, Straits Times đều chặn WebFetch; SMH, The Australian không mở được; bài ASPI 21/12 là bài đăng lại từ tháng 3; tài trợ công nghiệp quốc phòng Úc 18/12 và các bài Philippines–Trung Quốc 17-18/12 ngoài khung. Ứng viên GNEWS về Tòa trọng tài và Bank of England không tìm ra bài gốc. Đã chạy một agent bổ sung, không thêm được tin."},
+    {"name": "Công nghệ quân sự Mỹ", "count": 6, "target": "6-10", "min": 5, "thieu": false,
+     "reason": ""},
     {"name": "Tập trận đang diễn ra", "count": 0, "target": "1-2", "min": 0, "thieu": true,
-     "reason": "Không có diễn biến mới ngày 19-20/12: Steel Knight 26 kết thúc 11/12, Surya Kiran bế mạc 08/12, Lien Yung tin mới nhất 16/12."}
+     "reason": "Không giao agent riêng: ứng viên chủ đề này toàn tin Singapore–Việt Nam không phải tập trận, các cuộc trong danh sách đã kết thúc từ tháng 11 trở về trước."}
   ],
-  "note": "Phiên sáng sớm CI Chủ nhật 20/12: nguồn cuối tuần thưa, nhiều nguồn chặn 403. Tin bị loại ghi ở logs/loai-tin.md. Cổng Báo Mới còn 4 ứng viên chưa nạp (Hàn Quốc tàu ngầm hạt nhân, Thủ tướng Anh cải tổ Thượng viện đã có tin cùng sự kiện, Việt Nam nhập ô tô, Nvidia CEO) — không truy được bài gốc trong phiên; hai tin đầu ngoài chủ đề/đã trùng."
+  "note": "Phiên sáng sớm CI 21/12. Cổng Báo Mới còn 6 ứng viên chưa nạp: Sara Duterte bị luận tội (2 bài, chưa neo được Biển Đông), Dự luật quốc phòng tắc Thượng viện (đã có tin cùng sự kiện), tàu chiến Hải quân Anh chưa sẵn sàng, dự luật cấm xe Trung Quốc (chưa xác minh), Singapore F-35 (bản Thanh Hóa, đã nạp qua Dân Trí). Khử mùi A.I không chạy được vì CI thiếu máy chấm, đã tự soát theo danh sách. Tin loại ghi ở logs/loai-tin.md."
 }
