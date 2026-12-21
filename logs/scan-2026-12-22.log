@@ -1,2 +1,4 @@
 [21:00Z] START (CI) phien sang som 22/12
 [21:08Z] add_news OK: +18 the gioi, +17 My, +1 tap tran (4 agent). Khong kich duoc telegram-bot (gh can phe duyet); hang cho khong co file Jay Lam. Khu mui: khong co may cham, tu soat.
+[21:09Z] START event-scan (CI, gop vao sang som)
+[21:14Z] event-scan DONE: +5 think-tank; 0 su kien/tap tran (khong co dien bien moi trong khung 48h). do_tap_tran_thieu 10 ung vien, khong cai nao du chuan.
