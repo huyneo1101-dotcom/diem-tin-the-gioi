@@ -1,15 +1,14 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "session": "sang",
   "topics": [
-    {"name": "Nội bộ Mỹ (điều trần + bỏ phiếu dự luật, đối ngoại)", "count": 6, "target": "12-18", "min": 5, "thieu": true,
-     "reason": "Mục Đối ngoại Mỹ chỉ có 1 tin (gói dự luật siết xuất khẩu chip sang Trung Quốc), dưới sàn 5; mục Nội bộ Mỹ đủ 5. Thượng viện nghỉ cuối tuần sau đợt bỏ phiếu đêm 19-20/12 nên gần như không có điều trần mới. The Hill và Straits Times chặn WebFetch (403). Hai tin Thượng viện thông qua luật FISA 702 và luật thể thao đại học bị cổng NGÀY ĐĂNG THẬT chặn vì The Hill và trang Thượng nghị sĩ Cramer không in ngày, không có link đối chứng cùng sự việc; thông cáo Nhà Trắng, trừng phạt Cuba/Iran và hiệp định Mỹ-Việt đều ngoài khung hoặc đã có. Đã chạy một agent bổ sung, không thêm được tin Đối ngoại Mỹ."},
-    {"name": "Úc – Anh – Biển Đông", "count": 7, "target": "15-20", "min": 5, "thieu": true,
-     "reason": "Anh đủ 5 tin (UK Defence Journal và gov.uk, 2 trong số đó là hồ sơ giải mật). Australia chỉ 1 tin (ABC về tấn công mạng) và Biển Đông 1 tin (Philstar/Inquirer về Tarriela–Padilla): vụ Bộ Nội vụ Úc bị tấn công mạng đưa qua BBC, Sky, Straits Times đều chặn WebFetch; SMH, The Australian không mở được; bài ASPI 21/12 là bài đăng lại từ tháng 3; tài trợ công nghiệp quốc phòng Úc 18/12 và các bài Philippines–Trung Quốc 17-18/12 ngoài khung. Ứng viên GNEWS về Tòa trọng tài và Bank of England không tìm ra bài gốc. Đã chạy một agent bổ sung, không thêm được tin."},
-    {"name": "Công nghệ quân sự Mỹ", "count": 6, "target": "6-10", "min": 5, "thieu": false,
-     "reason": ""},
-    {"name": "Tập trận đang diễn ra", "count": 0, "target": "1-2", "min": 0, "thieu": true,
-     "reason": "Không giao agent riêng: ứng viên chủ đề này toàn tin Singapore–Việt Nam không phải tập trận, các cuộc trong danh sách đã kết thúc từ tháng 11 trở về trước."}
+    {"name":"Đối ngoại Mỹ","count":5,"target":"5-8","min":5,"thieu":false,"reason":""},
+    {"name":"Nội bộ Mỹ","count":7,"target":"5-10","min":5,"thieu":false,"reason":""},
+    {"name":"Anh","count":6,"target":"5-8","min":5,"thieu":false,"reason":""},
+    {"name":"Australia","count":5,"target":"5-8","min":5,"thieu":false,"reason":""},
+    {"name":"Biển Đông","count":7,"target":"5-8","min":5,"thieu":false,"reason":""},
+    {"name":"Công nghệ quân sự Mỹ","count":5,"target":"5-10","min":5,"thieu":false,"reason":""},
+    {"name":"Tập trận đang diễn ra","count":1,"target":"1-2","min":0,"thieu":false,"reason":""}
   ],
-  "note": "Phiên sáng sớm CI 21/12. Cổng Báo Mới còn 6 ứng viên chưa nạp: Sara Duterte bị luận tội (2 bài, chưa neo được Biển Đông), Dự luật quốc phòng tắc Thượng viện (đã có tin cùng sự kiện), tàu chiến Hải quân Anh chưa sẵn sàng, dự luật cấm xe Trung Quốc (chưa xác minh), Singapore F-35 (bản Thanh Hóa, đã nạp qua Dân Trí). Khử mùi A.I không chạy được vì CI thiếu máy chấm, đã tự soát theo danh sách. Tin loại ghi ở logs/loai-tin.md."
+  "note": "Cổng ngày đăng thật loại 9 tin (trang không in ngày đọc được hoặc đăng 20/12), xem logs/loai-tin.md."
 }

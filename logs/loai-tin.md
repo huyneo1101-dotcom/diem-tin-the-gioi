@@ -1957,3 +1957,18 @@ Sau vòng bổ sung + nhiều lượt WebSearch trực tiếp của phiên đi�
 [CNQS] USS John F. Lehman dat ky (Army Recognition, 15/12) — ngoai khung 3 ngay (2026-12-20)
 [CNQS] PAC-3 Edge thu dau do (Lockheed Martin, 17/12) — trang khong in ngay, cong ngay that chan (2026-12-20)
 [CNQS] Saronic Marauder (Naval Technology) va PrSM Inc 4 (Soldier Systems) — trung su kien da nap 15-16/12 (2026-12-20)
+
+## 22/12/2026 phiên sáng sớm
+- [worldNews] Khuyến nghị của Ủy ban Hoàng gia về bài Do Thái ở Úc bị phe bảo thủ và thân nhân nạn nhân phản đối (The Sydney Morning Herald, 2026-12-21) — cổng ngày đăng thật chặn: bài đăng 20/12
+- [worldNews] Tàu sân bay Liêu Ninh về Thanh Đảo sau hơn hai tháng hoạt động ở Biển Đông và Tây Thái Bình Dương (USNI News, 2026-12-21) — cổng ngày đăng thật chặn: trang không in ngày đọc được
+- [usNews] Gói y tế 12,5 tỷ USD chờ Tổng thống Trump ký, siết quản lý trung gian dược và buộc công khai giá (Healthcare Dive, 2026-12-21) — cổng ngày đăng thật chặn: trang không in ngày đọc được
+- [usNews] Fed giữ phụ phí vốn với các ngân hàng lớn nhất ở mức 2026 cho đến hết năm 2027 (Federal Reserve, 2026-12-21) — cổng ngày đăng thật chặn: trang không in ngày đọc được
+- [usNews] SEC kiện vụ gian lận hơn 68 triệu USD nhằm vào ba quỹ ETF (SEC, 2026-12-21) — cổng ngày đăng thật chặn: trang không in ngày đọc được
+- [usNews] Trung Quốc yêu cầu Mỹ ngừng đe dọa Cuba sau đợt trừng phạt mới (UPI, 2026-12-21) — cổng ngày đăng thật chặn: trang không in ngày đọc được
+- [usNews] Lực lượng chống drone liên quân Mỹ ra cẩm nang đối phó máy bay không người lái cỡ nhỏ (Bộ Chiến tranh Mỹ, 2026-12-21) — cổng ngày đăng thật chặn: trang không in ngày đọc được
+- [usNews] Lầu Năm Góc mở kênh cho doanh nghiệp báo rủi ro đối với công nghiệp quốc phòng (Bộ Chiến tranh Mỹ, 2026-12-21) — cổng ngày đăng thật chặn: trang không in ngày đọc được
+- [usNews] Hải quân Mỹ tính mua huấn luyện và sản phẩm robot hình người (Inside Defense, 2026-12-21) — cổng ngày đăng thật chặn: trang không in ngày đọc được
+- [Báo Mới] 8 bài về ba dự luật chip và NDAA thất bại tại Thượng viện (21/12) — trùng sự kiện đã đăng 20/12 và tin Hạ viện đưa gói chip ra bỏ phiếu
+- [Báo Mới] Singapore ra mắt F-35 đầu tiên (An Ninh Thủ Đô, 21/12) — đã đăng 19/12
+- [Báo Mới] Tên lửa Kamerton của Nga — ngoài 4 chủ đề
+- [Báo Mới] JD Vance chuẩn bị tranh cử tổng thống (Tiền Phong, 21/12) — phiên chưa truy được bài gốc đúng khung ngày nên không nạp
