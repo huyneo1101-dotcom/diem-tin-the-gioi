@@ -325,6 +325,37 @@ def ca_tom_tat_tap_tran_bi_rut(html, sw, pages, canary):
     return None
 
 
+def ca_cuoc_da_ket_thuc_sang_tai_sau(html, sw, pages, canary):
+    """Cuộc tập trận ĐÃ KẾT THÚC chỉ nằm ở kho.json (22/12/2026, lát đầu vượt trần 125.000 byte nén).
+    Cuộc đang/sắp diễn ra hoặc không rõ ngày kết thúc PHẢI ở lại lát đầu; không cuộc nào được mất."""
+    import datetime  # noqa: PLC0415
+    import cat_nhe_trang as m  # noqa: PLC0415
+    hom_nay = datetime.date(2026, 12, 22)
+    mau = [
+        {"name": "XONG-1", "dates": "01/11/2026 - 05/11/2026", "status": "ongoing", "items": []},
+        {"name": "DANG", "dates": "20/12/2026 - 25/12/2026", "status": "recent", "items": []},
+        {"name": "KHONG-RO", "dates": "Khai mạc 06/10/2026, chưa công bố ngày bế mạc", "items": []},
+        {"name": "XONG-2", "dates": "19-24/07/2026", "items": []},
+        {"name": "SAP", "dates": "14/01/2027 - 20/01/2027", "items": []},
+        {"name": "MOT-NGAY-XONG", "dates": "05/12/2026", "items": []},
+    ]
+    s, e = m.find_data_span(html)
+    d = json.loads(html[s:e])
+    d["exercises"] = mau
+    gia = html[:s] + json.dumps(d, ensure_ascii=False, separators=(",", ":")) + html[e:]
+    nhe, kho = _CAT(gia, hom_nay)
+    dau = json.loads(nhe[slice(*m.find_data_span(nhe))])["exercises"]
+    ten_dau = sorted(x["name"] for x in dau)
+    if ten_dau != sorted(["DANG", "KHONG-RO", "SAP"]):
+        return f"lát đầu giữ {ten_dau}, phải đúng [DANG, KHONG-RO, SAP] (cuộc đã xong ở lát đầu, hoặc cuộc chưa xong bị đẩy đi)"
+    ten_kho = sorted(x["name"] for x in json.loads(kho)["exercises"])
+    if ten_kho != sorted(x["name"] for x in mau):
+        return f"kho.json có {ten_kho} — làm rơi cuộc tập trận (phải đủ {len(mau)})"
+    if _CAT(gia, hom_nay) != (nhe, kho):
+        return "dựng hai lần ra hai kết quả khác nhau — không bền với lượt quét kế"
+    return None
+
+
 CA = [
     ("index.html trong repo vẫn là bản ĐỦ kho", ca_repo_con_du_kho),
     ("index.html có loadKho() fetch đúng data/kho.json", ca_co_ham_nap),
@@ -344,6 +375,7 @@ CA = [
     ("bản dựng ra thật sự nhẹ và kho không mang analyses", ca_cat_that_su_nhe),
     ("lát đầu đủ tin cho trang chủ (và ngưỡng không bị nới)", ca_lat_dau_du_cho_trang_chu),
     ("lát đầu rút tóm tắt tập trận, kho.json giữ nguyên văn", ca_tom_tat_tap_tran_bi_rut),
+    ("cuộc tập trận đã kết thúc chỉ ở kho.json, không cuộc nào mất", ca_cuoc_da_ket_thuc_sang_tai_sau),
 ]
 
 
@@ -452,6 +484,15 @@ BAN_HONG = [
     ("rút chữ lan sang kho.json (mất chữ vĩnh viễn)", "script",
      lambda t: t.replace('kho["exercises"] = data["exercises"]', 'kho["exercises"] = lat_tap_tran(data["exercises"])', 1),
      "lát đầu rút tóm tắt tập trận, kho.json giữ nguyên văn"),
+    ("để cuộc đã kết thúc nằm ở lát đầu (trang phình quá trần)", "script",
+     lambda t: t.replace("        if da_ket_thuc(e, hom_nay):\n            continue", "        if False:\n            continue", 1),
+     "cuộc tập trận đã kết thúc chỉ ở kho.json, không cuộc nào mất"),
+    ("làm rơi cuộc đã kết thúc khỏi kho.json (mất cuộc vĩnh viễn)", "script",
+     lambda t: t.replace('kho["exercises"] = data["exercises"]', 'kho["exercises"] = lat_tap_tran(data["exercises"], hom_nay)', 1),
+     "cuộc tập trận đã kết thúc chỉ ở kho.json, không cuộc nào mất"),
+    ("đẩy nhầm cả cuộc đang diễn ra sang tải sau (trang chủ trống hero)", "script",
+     lambda t: t.replace("DEM_NGAY_KET_THUC = 2", "DEM_NGAY_KET_THUC = -4000", 1),
+     "cuộc tập trận đã kết thúc chỉ ở kho.json, không cuộc nào mất"),
 ]
 
 

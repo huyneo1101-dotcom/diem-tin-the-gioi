@@ -31,9 +31,11 @@ Dùng:
 ⚠️ `--tai-cho` làm hỏng bản làm việc (index.html mất kho). Đừng chạy trên máy Mac rồi
 commit — CI checkout bản sạch mỗi lần nên chỉ CI mới được dùng cờ này.
 """
+import datetime
 import gzip
 import json
 import pathlib
+import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -59,6 +61,56 @@ EX_TOM_TAT_TOI_DA = 200       # `summary` của cuộc tập trận
 ITEM_TOM_TAT_TOI_DA = 140     # `summary` của tin con trong cuộc tập trận
 
 
+# Cuộc tập trận ĐÃ KẾT THÚC chuyển hẳn sang kho.json (22/12/2026, lát đầu 125.894 byte nén vượt trần
+# 125.000; 99 cuộc chiếm 32.678 byte). Trang chủ chỉ cần cuộc đang/sắp diễn ra; mục Tập trận về
+# đủ cuộc khi loadKho() chạy (boot khi rảnh, hoặc bấm tab). Chỉ chuyển khi CHẮC chắn đã xong: JS
+# (evRange/effStatus) và phép đọc ngày dưới đây đều kết luận kết thúc, và cách hôm nay ≥ 2 ngày
+# (chênh múi giờ). Không rõ ngày kết thúc, ngày chưa công bố, không đọc được → GIỮ ở lát đầu.
+DEM_NGAY_KET_THUC = 2
+
+
+def _ev_range(dates):
+    """Bản dịch NGUYÊN XI của evRange() trong index.html → (ngày bắt đầu, ngày kết thúc) hoặc None."""
+    if not isinstance(dates, str):
+        return None
+    s = dates.replace("–", "-").replace("—", "-")
+    for mau, ix in ((r"(\d{1,2})/(\d{1,2})\s*-\s*(\d{1,2})/(\d{1,2})/(\d{4})", (1, 2, 3, 4, 5)),
+                    (r"(\d{1,2})\s*-\s*(\d{1,2})/(\d{1,2})/(\d{4})", None),
+                    (r"(\d{1,2})/(\d{1,2})/(\d{4})", None)):
+        m = re.search(mau, s)
+        if not m:
+            continue
+        g = [int(x) for x in m.groups()]
+        try:
+            if ix:
+                return (datetime.date(g[4], g[1], g[0]), datetime.date(g[4], g[3], g[2]))
+            if len(g) == 4:
+                return (datetime.date(g[3], g[2], g[0]), datetime.date(g[3], g[2], g[1]))
+            d = datetime.date(g[2], g[1], g[0])
+            return (d, d)
+        except ValueError:
+            return None
+    return None
+
+
+def da_ket_thuc(e: dict, hom_nay: datetime.date) -> bool:
+    """True chỉ khi CHẮC cuộc đã xong. Mọi nghi ngờ trả False (giữ ở lát đầu)."""
+    dates = e.get("dates")
+    r = _ev_range(dates)
+    if not r or r[1] > hom_nay - datetime.timedelta(days=DEM_NGAY_KET_THUC):
+        return False
+    if re.search(r"chưa|dự kiến|tbd", dates.lower()):
+        return False
+    # phép đọc thứ hai, độc lập: ngày ĐẦY ĐỦ muộn nhất trong chuỗi cũng đã qua
+    day_du = []
+    for d, mo, y in re.findall(r"(\d{1,2})/(\d{1,2})/(\d{4})", dates):
+        try:
+            day_du.append(datetime.date(int(y), int(mo), int(d)))
+        except ValueError:
+            return False
+    return bool(day_du) and max(day_du) <= hom_nay - datetime.timedelta(days=DEM_NGAY_KET_THUC)
+
+
 def _rut(s, toi_da: int):
     if not isinstance(s, str) or len(s) <= toi_da:
         return s
@@ -77,9 +129,12 @@ def lat_tin(arr: list, so_ngay: int, so_bai: int) -> list:
     return [arr[i] for i in sorted(giu)]   # giữ nguyên thứ tự gốc, web tự sortD
 
 
-def lat_tap_tran(exs: list) -> list:
+def lat_tap_tran(exs: list, hom_nay=None) -> list:
+    hom_nay = hom_nay or datetime.date.today()
     ra = []
     for e in exs:
+        if da_ket_thuc(e, hom_nay):
+            continue   # đã xong: chỉ nằm trong kho.json
         e2 = {k: v for k, v in e.items() if k not in EX_BO_TRUONG}
         if "summary" in e2:
             e2["summary"] = _rut(e2["summary"], EX_TOM_TAT_TOI_DA)
@@ -92,7 +147,7 @@ def lat_tap_tran(exs: list) -> list:
     return ra
 
 
-def tach(data: dict) -> tuple[dict, dict]:
+def tach(data: dict, hom_nay=None) -> tuple[dict, dict]:
     """(lát đầu nhúng trong index.html, kho đầy đủ ra data/kho.json)."""
     if data.get("_nhe"):
         raise SystemExit("LỖI: DATA đã mang cờ _nhe — bản này CẮT RỒI, cắt lần hai là mất kho.")
@@ -103,7 +158,7 @@ def tach(data: dict) -> tuple[dict, dict]:
             dau[key] = lat_tin(data[key], so_ngay, so_bai)
     if isinstance(data.get("exercises"), list):
         kho["exercises"] = data["exercises"]
-        dau["exercises"] = lat_tap_tran(data["exercises"])
+        dau["exercises"] = lat_tap_tran(data["exercises"], hom_nay)
     for key in BO_HAN:
         if key in data:
             kho[key] = data[key]
@@ -114,10 +169,10 @@ def tach(data: dict) -> tuple[dict, dict]:
     return dau, kho
 
 
-def cat_nhe(html: str) -> tuple[str, str]:
+def cat_nhe(html: str, hom_nay=None) -> tuple[str, str]:
     """(html bản nhẹ, nội dung data/kho.json). Thuần tuý — không đụng đĩa, để canary gọi lại."""
     s, e = find_data_span(html)
-    dau, kho = tach(json.loads(html[s:e]))
+    dau, kho = tach(json.loads(html[s:e]), hom_nay)
     nen = json.dumps(dau, ensure_ascii=False, separators=(",", ":"))
     return html[:s] + nen + html[e:], json.dumps(kho, ensure_ascii=False, separators=(",", ":"))
 
@@ -146,6 +201,8 @@ def main() -> int:
             print(f"⛔ '{k}' LỌT vào {TEN_KHO} — sẽ ghi đè kho đã tách riêng. Dừng.")
             return 2
     d_dau = json.loads(nhe[slice(*find_data_span(nhe))])
+    n_ex_kho, n_ex_dau = len(d_kho.get("exercises", [])), len(d_dau.get("exercises", []))
+    print(f"tập trận   : kho {n_ex_kho} cuộc · lát đầu giữ {n_ex_dau} · chuyển sang tải sau {n_ex_kho - n_ex_dau}")
     for k, v in d_kho.items():
         if isinstance(v, list) and isinstance(d_dau.get(k), list) and len(d_dau[k]) > len(v):
             print(f"⛔ lát đầu '{k}' ({len(d_dau[k])}) nhiều hơn kho ({len(v)}) — sai. Dừng.")
