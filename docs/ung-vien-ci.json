@@ -1,5 +1,5 @@
 {
-  "tao_luc": "2026-12-22T09:21:32+07:00",
+  "tao_luc": "2026-12-22T09:50:59+07:00",
   "moi_truong": "CI",
   "khung_ngay": [
     "2026-12-21",
@@ -141,14 +141,6 @@
       "tieu_de": "Singapore mở rộng điều tra Megaspeed, có thể sửa luật để bảo vệ chip Mỹ",
       "nguon": "VietnamNet",
       "url": "https://vietnamnet.vn/singapore-dieu-tra-megaspeed-co-the-sua-luat-de-bao-ve-chip-my-2587216.html"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Tập trận",
-      "ngay": "2026-12-22",
-      "tieu_de": "Strengthening Vietnam Singapore ties through cultural and artistic exchanges Spouse Ngo Phuong Ly s activities in Singapore",
-      "nguon": "Báo Thế giới & Việt Nam",
-      "url": "https://en.baoquocte.vn/strengthening-vietnam-singapore-ties-through-cultural-and-artistic-exchanges-spouse-ngo-phuong-lys-activities-in-singapore-484273.html"
     },
     {
       "lop": "RSS",
@@ -417,6 +409,14 @@
     {
       "lop": "RSS",
       "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-21",
+      "tieu_de": "NAMRU San Antonio awards Navy and Marine Corps Achievement Medal to Spc. Agape Theophilopoulos",
+      "nguon": "DVIDS (toàn bộ)",
+      "url": "https://www.dvidshub.net/image/10170856/namru-san-antonio-awards-navy-and-marine-corps-achievement-medal-spc-agape-theophilopoulos"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
       "ngay": "2026-12-20",
       "tieu_de": "Delivering Christmas: U.S. Navy Connects Deployed Sailors To Home Through Special Assignment Airlift Mission (vertical)",
       "nguon": "DVIDS (toàn bộ)",
@@ -533,6 +533,14 @@
       "tieu_de": "Four arrested after police chase through Canberra's north ends in flames",
       "nguon": "ABC News AU (world)",
       "url": "https://www.abc.net.au/news/2026-12-22/public-captures-police-car-chase-though-canberra/107526890"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-22",
+      "tieu_de": "India and Afghanistan linked to mine attack in Pakistan that killed Australian",
+      "nguon": "ABC News AU (world)",
+      "url": "https://www.abc.net.au/news/2026-12-22/pakistan-mine-attack-investigation-india-afghanistan/107527212"
     },
     {
       "lop": "RSS",
@@ -753,10 +761,10 @@
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-21",
-      "tieu_de": "Malaysia’s Khaled Nordin to replace Zahid as deputy PM; Anwar says government retains comfortable majority",
-      "nguon": "Channel News Asia — Asia",
-      "url": "https://www.channelnewsasia.com/asia/malaysia-barisan-nasional-umno-quits-pm-anwar-unity-government-6728701"
+      "ngay": "2026-12-22",
+      "tieu_de": "UMNO’s Khaled Nordin absent from swearing-in ceremony in Malaysia",
+      "nguon": "The Straits Times — Asia",
+      "url": "https://www.straitstimes.com/asia/se-asia/umnos-mohamed-khaled-absent-from-swearing-in-ceremony-in-malaysia"
     },
     {
       "lop": "RSS",
@@ -909,6 +917,15 @@
       "tieu_de": "Allied Maintenance Team Successfully Completes Fourth Submarine Maintenance Period in Western Australia",
       "nguon": "Hải quân Mỹ",
       "url": "https://www.navy.mil/Press-Office/Press-Releases/display-pressreleases/Article/4661708/allied-maintenance-team-successfully-completes-fourth-submarine-maintenance-per/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-22",
+      "tieu_de": "Trump announces 100% tariff on US anthracite coal imports on national security grounds",
+      "nguon": "The Straits Times",
+      "url": "https://www.straitstimes.com/world/united-states/trump-announces-100-tariff-on-us-anthracite-coal-imports-on-national-security-grounds",
+      "nhom": 4
     },
     {
       "lop": "RSS",
