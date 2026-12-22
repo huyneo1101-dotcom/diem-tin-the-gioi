@@ -4,3 +4,4 @@
 [21:12Z] event-scan DONE: +5 think-tank; 0 su kien/tap tran (khong co dien bien moi trong khung 48h). do_tap_tran_thieu 10 ung vien, khong cai nao du chuan.
 [21:40Z] SKIP (CI, moc 04:41 VN): web-scan exit 10 (xong 04:08, so da gui co dong [sang] 22/12 35 tin); event-scan exit 10 (xong 04:12). Khong quet lai.
 [02:25Z] SKIP (CI) web-scan exit 12: "09:25 nam NGOAI khung cua o "sang" (03:00-09:00 gio VN). Cron GitHub tre bat dinh 2-4h nen phien nay khong phai ca that; KHONG claim, KHONG quet." Ban tin 22/12 da gui 04:12 (35 tin).
+[02:52Z] SKIP (CI) web-scan exit 12: "SKIP — 09:51 nam NGOAI khung cua o "sang" (03:00-09:00 gio VN). Cron GitHub tre bat dinh 2-4h nen phien nay khong phai ca that; KHONG claim, KHONG quet. Moc dung gio se lam. Chay bu tay: them --bo-cong-gio "<ly do>"." state.py show: web-scan DONE 04:08, event-scan DONE 04:12.
