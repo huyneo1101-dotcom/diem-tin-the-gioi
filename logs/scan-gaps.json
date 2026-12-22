@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "session": "sang",
   "topics": [
     {"name":"Đối ngoại Mỹ","count":5,"target":"5-8","min":5,"thieu":false,"reason":""},
-    {"name":"Nội bộ Mỹ","count":7,"target":"5-10","min":5,"thieu":false,"reason":""},
-    {"name":"Anh","count":6,"target":"5-8","min":5,"thieu":false,"reason":""},
+    {"name":"Nội bộ Mỹ","count":5,"target":"5-10","min":5,"thieu":false,"reason":""},
+    {"name":"Anh","count":7,"target":"5-8","min":5,"thieu":false,"reason":""},
     {"name":"Australia","count":5,"target":"5-8","min":5,"thieu":false,"reason":""},
-    {"name":"Biển Đông","count":7,"target":"5-8","min":5,"thieu":false,"reason":""},
-    {"name":"Công nghệ quân sự Mỹ","count":5,"target":"5-10","min":5,"thieu":false,"reason":""},
+    {"name":"Biển Đông","count":6,"target":"5-8","min":5,"thieu":false,"reason":""},
+    {"name":"Công nghệ quân sự Mỹ","count":8,"target":"5-10","min":5,"thieu":false,"reason":""},
     {"name":"Tập trận đang diễn ra","count":1,"target":"1-2","min":0,"thieu":false,"reason":""}
   ],
-  "note": "Cổng ngày đăng thật loại 9 tin (trang không in ngày đọc được hoặc đăng 20/12), xem logs/loai-tin.md."
+  "note": "Mục Biển Đông hôm nay chủ yếu là chính trị, kinh tế các nước ven biển, không có tin tuần tra hay đụng độ trên biển trong khung ngày. Phiên này không tải được file đối chiếu mới: không kích được bot Telegram và hàng chờ không có file Jay Lâm."
 }

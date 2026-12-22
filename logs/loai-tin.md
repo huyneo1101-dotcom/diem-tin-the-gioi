@@ -1972,3 +1972,15 @@ Sau vòng bổ sung + nhiều lượt WebSearch trực tiếp của phiên đi�
 - [Báo Mới] Singapore ra mắt F-35 đầu tiên (An Ninh Thủ Đô, 21/12) — đã đăng 19/12
 - [Báo Mới] Tên lửa Kamerton của Nga — ngoài 4 chủ đề
 - [Báo Mới] JD Vance chuẩn bị tranh cử tổng thống (Tiền Phong, 21/12) — phiên chưa truy được bài gốc đúng khung ngày nên không nạp
+
+## 23/12/2026 phiên sáng sớm
+- [worldNews] Ngân hàng Dự trữ Úc bán gần một nửa lượng vàng dự trữ (VietnamPlus, 22/12): trùng tin đã gửi ngày 15/12, đã gỡ sau khi nạp
+- [usNews] Tòa bác tiêu chí cấp vốn Title X (Antigua News, 22/12): trang dẫn lại, không tìm được bài gốc
+- [usNews] Cổ phiếu chip giảm sau dự luật siết xuất khẩu (Nacionale, 22/12): nguồn yếu, sự kiện đã đăng 21/12
+- [usNews] Fed giữ phụ phí vốn ngân hàng lớn (21/12): trang không in ngày đăng đọc được
+- [worldNews] Cựu Bộ trưởng Tôn giáo Indonesia lãnh án vụ hạn ngạch Hajj (ANTARA, 22/12): chuyện nội bộ, không liên quan Biển Đông
+- [Báo Mới] Thủ tướng Anh điều tra vụ rò rỉ chỉ trích Nhà vua: trùng tin 21/12
+- [Báo Mới] Thương mại Việt Nam - Philippines 8,3 tỉ USD: kinh tế song phương, ngoài chủ đề
+- [Báo Mới] UAV MQ-25A Stingray bay 1.400 km: trùng tin đã đăng
+- [Báo Mới] Lưỡng viện Mỹ thông qua đạo luật kiểm soát xuất khẩu, Trung Quốc phản ứng: trùng tin đã đăng 20-21/12
+- [Báo Mới] Hải quân Mỹ đưa vào biên chế tàu ngầm Block IV cuối cùng: tra cứu chỉ thấy lễ bàn giao tàu Arkansas ngày 18/12 (ngoài khung), biên chế dự kiến 2027
