@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "session": "sang",
   "topics": [
-    {"name":"Đối ngoại Mỹ","count":5,"target":"5-8","min":5,"thieu":false,"reason":""},
-    {"name":"Nội bộ Mỹ","count":5,"target":"5-10","min":5,"thieu":false,"reason":""},
-    {"name":"Anh","count":7,"target":"5-8","min":5,"thieu":false,"reason":""},
-    {"name":"Australia","count":5,"target":"5-8","min":5,"thieu":false,"reason":""},
-    {"name":"Biển Đông","count":6,"target":"5-8","min":5,"thieu":false,"reason":""},
+    {"name":"Đối ngoại Mỹ","count":7,"target":"5-8","min":5,"thieu":false,"reason":""},
+    {"name":"Nội bộ Mỹ","count":8,"target":"5-10","min":5,"thieu":false,"reason":""},
+    {"name":"Anh","count":8,"target":"5-8","min":3,"thieu":false,"reason":""},
+    {"name":"Australia","count":6,"target":"5-8","min":3,"thieu":false,"reason":""},
+    {"name":"Biển Đông","count":7,"target":"5-8","min":5,"thieu":false,"reason":""},
     {"name":"Công nghệ quân sự Mỹ","count":8,"target":"5-10","min":5,"thieu":false,"reason":""},
-    {"name":"Tập trận đang diễn ra","count":1,"target":"1-2","min":0,"thieu":false,"reason":""}
+    {"name":"Tập trận đang diễn ra","count":0,"target":"1-2","min":0,"thieu":false,"reason":""}
   ],
-  "note": "Mục Biển Đông hôm nay chủ yếu là chính trị, kinh tế các nước ven biển, không có tin tuần tra hay đụng độ trên biển trong khung ngày. Phiên này không tải được file đối chiếu mới: không kích được bot Telegram và hàng chờ không có file Jay Lâm."
+  "note": "Mục Biển Đông hôm nay chủ yếu là chính trị và ngoại giao các nước ven biển, không có tin tuần tra hay đụng độ mới trong khung ngày. Không có tin tập trận mới. Không có file Jay Lâm để đối chiếu."
 }

@@ -1984,3 +1984,8 @@ Sau vòng bổ sung + nhiều lượt WebSearch trực tiếp của phiên đi�
 - [Báo Mới] UAV MQ-25A Stingray bay 1.400 km: trùng tin đã đăng
 - [Báo Mới] Lưỡng viện Mỹ thông qua đạo luật kiểm soát xuất khẩu, Trung Quốc phản ứng: trùng tin đã đăng 20-21/12
 - [Báo Mới] Hải quân Mỹ đưa vào biên chế tàu ngầm Block IV cuối cùng: tra cứu chỉ thấy lễ bàn giao tàu Arkansas ngày 18/12 (ngoài khung), biên chế dự kiến 2027
+
+## 2026-12-24 phien sang som
+- [Báo Mới] Philippines phê chuẩn Phó Tổng thống mới / Sotto III trở thành Phó Tổng thống: trùng tin Rappler đã nạp
+- [Báo Mới] Nga tập kích Kiev bằng tên lửa siêu thanh; Ukraine phê duyệt ngân sách quốc phòng 2027: chiến sự và ngân sách Ukraine, ngoài 5 chủ đề
+- [Báo Mới] Lầu Năm Góc tăng phi đội F-15EX; Tên lửa Sarmat: bài tổng hợp, không truy được sự kiện gốc mới trong khung ngày
