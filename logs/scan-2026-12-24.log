@@ -2,3 +2,4 @@
 [21:05Z] SKIP (local) web-scan exit 11: CI dang chay, nhip tim 2' truoc
 [21:08Z] DONE phien sang som: harvest + 3 agent, add_news +21 worldNews +23 usNews. Chua kich duoc bot Telegram (gh workflow run bi chan); tin_jaylam --liet-ke ma 10 (khong co file). soi_muc_cam khong chay duoc (thieu module docx), dem san bang tay: du. Khu mui: may cham khong co, tu soat.
 [21:11Z] event-scan DONE: 0 su kien/tap tran moi, 1 briefing, 6 bai think-tank + 10 khai niem. do_tap_tran_thieu: 10 ung vien, khong cai nao dat.
+[21:40Z] SKIP (CI) web-scan exit 10 (da xong 04:07, so da gui co [sang] 44 tin); event-scan exit 10 (da xong 04:11). Khong quet lai.
