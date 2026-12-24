@@ -9,14 +9,15 @@
     }
   },
   "web-scan": {
-    "lastRunAt": "2026-12-24T04:07:57+07:00",
+    "lastRunAt": "2026-12-25T04:00:49+07:00",
     "lastSlot": "sang",
-    "lastStatus": "DONE",
-    "note": "+44 tin: doi ngoai 7, noi bo 8, Anh 8, Uc 6, Bien Dong 7, CNQS 8, tap tran 0",
+    "lastStatus": "RUNNING",
+    "note": "dang quet",
     "lastSuccess": {
       "toi": "2026-09-12",
       "sang": "2026-12-24"
-    }
+    },
+    "heartbeat": "2026-12-25T04:00:49+07:00"
   },
   "event-scan": {
     "lastRunAt": "2026-12-24T04:11:12+07:00",
