@@ -1,5 +1,5 @@
 {
-  "tao_luc": "2026-12-24T03:46:52+07:00",
+  "tao_luc": "2026-12-24T07:41:04+07:00",
   "moi_truong": "CI",
   "khung_ngay": [
     "2026-12-23",
@@ -10,9 +10,9 @@
       "lop": "RSS",
       "chu_de": "Tập trận",
       "ngay": "2026-12-23",
-      "tieu_de": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
-      "nguon": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss"
+      "tieu_de": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "nguon": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss"
     },
     {
       "lop": "RSS",
@@ -154,14 +154,6 @@
       "lop": "RSS",
       "chu_de": "CNQS Mỹ",
       "ngay": "2026-12-23",
-      "tieu_de": "First U.S. Navy MQ-25A Stingray Arrives at NAS Patuxent River",
-      "nguon": "Naval News",
-      "url": "https://www.navalnews.com/naval-news/2026/12/first-mq-25a-stingray-arrives-nas-patuxent-river/"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-23",
       "tieu_de": "Türkiye’s DESAN and US Firm ECR Sign MoU to Pursue US Navy Frigate Contract",
       "nguon": "Naval News",
       "url": "https://www.navalnews.com/naval-news/2026/12/desan-ecr-us-navy-frigate-contract/"
@@ -289,6 +281,14 @@
     {
       "lop": "RSS",
       "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-24",
+      "tieu_de": "Pentagon deliberates Cuba military options as signs of action multiply",
+      "nguon": "The Hill",
+      "url": "https://thehill.com/policy/defense/6300698-pentagon-deliberates-cuba-military-options/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
       "ngay": "2026-12-22",
       "tieu_de": "Desan and East Coast Repair team up for US Navy frigate bid",
       "nguon": "Naval Technology",
@@ -317,14 +317,6 @@
       "tieu_de": "Registration Now Open for 2027 U.S. Army Small Arms Championships",
       "nguon": "DVIDS news (tập trận)",
       "url": "https://www.dvidshub.net/news/582114/registration-now-open-2027-us-army-small-arms-championships"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-24",
-      "tieu_de": "394th Bomb Squadron reactivates to support B-21 onboarding",
-      "nguon": "DVIDS news (tập trận)",
-      "url": "https://www.dvidshub.net/news/582112/394th-bomb-squadron-reactivates-support-b-21-onboarding"
     },
     {
       "lop": "RSS",
@@ -361,10 +353,18 @@
     {
       "lop": "RSS",
       "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-23",
-      "tieu_de": "Contracts for Dec. 22, 2026",
+      "ngay": "2026-12-24",
+      "tieu_de": "Contracts for Dec. 23, 2026",
       "nguon": "DoD Contracts",
-      "url": "https://www.war.gov/News/Contracts/Contract/Article/4684469/contracts-for-dec-22-2026/"
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4685694/contracts-for-dec-23-2026/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-24",
+      "tieu_de": "Department of War Awards $115.2M Grant to State of Hawaii Department of Education for Major General William R. Shafter Elementary",
+      "nguon": "DoD News Releases",
+      "url": "https://www.war.gov/News/Releases/Release/Article/4685743/department-of-war-awards-1152m-grant-to-state-of-hawaii-department-of-education/"
     },
     {
       "lop": "RSS",
@@ -401,14 +401,6 @@
     {
       "lop": "RSS",
       "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-24",
-      "tieu_de": "Zumwalt Returns to San Diego After Modernization To Field Hypersonic Missiles",
-      "nguon": "Defense Daily",
-      "url": "https://www.defensedaily.com/zumwalt-returns-to-san-diego-after-modernization-to-field-hypersonic-missiles/navy-usmc/"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "CNQS Mỹ",
       "ngay": "2026-12-22",
       "tieu_de": "MatrixSpace Selected as Finalist in U.S. Army’s xTech C-UAS Fly Away Kit Competition",
       "nguon": "Defense Daily",
@@ -417,10 +409,34 @@
     {
       "lop": "RSS",
       "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-24",
+      "tieu_de": "Space Force Debuts New Badge Every Officer Will Earn After Training Course",
+      "nguon": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/space-force-new-badge-officer-training-course-grads/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
       "ngay": "2026-12-22",
       "tieu_de": "Space Force unveils ‘Sword and Bolt Cross’ Officer Occupational Badge",
       "nguon": "Military Times",
       "url": "https://www.militarytimes.com/news/your-military/2026/12/22/space-force-unveils-sword-and-bolt-cross-officer-occupational-badge/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-24",
+      "tieu_de": "Quantum Systems Reaches $11 Billion Valuation in Series D Extension",
+      "nguon": "Soldier Systems Daily",
+      "url": "https://soldiersystems.net/2026/12/23/quantum-systems-reaches-11-billion-valuation-in-series-d-extension/?utm_source=rss&utm_medium=rss&utm_campaign=quantum-systems-reaches-11-billion-valuation-in-series-d-extension"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-24",
+      "tieu_de": "MQ-9B Completes First Flight With Block 30 Ground Control Station",
+      "nguon": "Soldier Systems Daily",
+      "url": "https://soldiersystems.net/2026/12/23/mq-9b-completes-first-flight-with-block-30-ground-control-station/?utm_source=rss&utm_medium=rss&utm_campaign=mq-9b-completes-first-flight-with-block-30-ground-control-station"
     },
     {
       "lop": "RSS",
@@ -445,22 +461,6 @@
       "tieu_de": "Republic Systems – P26 Patrol Pack",
       "nguon": "Soldier Systems Daily",
       "url": "https://soldiersystems.net/2026/12/23/republic-systems-p26-patrol-pack/?utm_source=rss&utm_medium=rss&utm_campaign=republic-systems-p26-patrol-pack"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-23",
-      "tieu_de": "Marines Evaluate Shooter’s Belt to Inform Future Load-Bearing Requirements",
-      "nguon": "Soldier Systems Daily",
-      "url": "https://soldiersystems.net/2026/12/23/marines-evaluate-shooters-belt-to-inform-future-load-bearing-requirements/?utm_source=rss&utm_medium=rss&utm_campaign=marines-evaluate-shooters-belt-to-inform-future-load-bearing-requirements"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-23",
-      "tieu_de": "Nokia Defense Advances Finnish Border Guard Counter-Drone Capabilities with Intelligent Connectivity and Tactical 5G",
-      "nguon": "Soldier Systems Daily",
-      "url": "https://soldiersystems.net/2026/12/22/nokia-defense-advances-finnish-border-guard-counter-drone-capabilities-with-intelligent-connectivity-and-tactical-5g/?utm_source=rss&utm_medium=rss&utm_campaign=nokia-defense-advances-finnish-border-guard-counter-drone-capabilities-with-intelligent-connectivity-and-tactical-5g"
     },
     {
       "lop": "RSS",
@@ -537,14 +537,6 @@
     {
       "lop": "RSS",
       "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-23",
-      "tieu_de": "December drone digest: Reaper returns as Drone Dominance broadens its ambitions",
-      "nguon": "Shephard Media",
-      "url": "https://www.shephardmedia.com/news/air-warfare/december-drone-digest-reaper-returns-drone-dominance-broadens-ambitions/"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "CNQS Mỹ",
       "ngay": "2026-12-22",
       "tieu_de": "Red Cat’s drone recharging system heads for February US Army trial",
       "nguon": "Shephard Media",
@@ -577,10 +569,10 @@
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-23",
-      "tieu_de": "Britain formally accuses Iran of arbitrary detention of British couple",
-      "nguon": "The Straits Times",
-      "url": "https://www.straitstimes.com/world/europe/britain-formally-accuses-iran-of-arbitrary-detention-of-british-couple"
+      "ngay": "2026-12-24",
+      "tieu_de": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
+      "nguon": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss"
     },
     {
       "lop": "RSS",
@@ -666,7 +658,15 @@
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-24",
-      "tieu_de": "Letters from Australia's first convicts reunite families with their past",
+      "tieu_de": "Australia's new lobster rival in China is growing fast",
+      "nguon": "ABC News AU (world)",
+      "url": "https://www.abc.net.au/news/2026-12-24/vietnam-lobster-growth-australian-fishers-investigating/107529638"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-24",
+      "tieu_de": "Letters seized at sea reveal the voices of Australia's early convicts",
       "nguon": "ABC News AU (world)",
       "url": "https://www.abc.net.au/news/2026-12-24/tasmania-prize-papers-project-convict-letters/107500832"
     },
@@ -674,9 +674,9 @@
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-24",
-      "tieu_de": "A leaked G20 note shows China's true position on Taiwan",
-      "nguon": "ABC News AU (world)",
-      "url": "https://www.abc.net.au/news/2026-12-24/china-rewrite-the-rules-on-taiwan-for-reunification-strategy/107523702"
+      "tieu_de": "Anti-drone zones cover over a hundred more defence sites",
+      "nguon": "**UK Defence Journal**",
+      "url": "https://ukdefencejournal.org.uk/?p=75922"
     },
     {
       "lop": "RSS",
@@ -698,33 +698,9 @@
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-24",
-      "tieu_de": "Britain’s new support ship work ramping up in Belfast",
-      "nguon": "**UK Defence Journal**",
-      "url": "https://ukdefencejournal.org.uk/britains-new-support-ship-work-ramping-up-in-belfast/"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-24",
       "tieu_de": "Al Carns has gallantry medals stolen",
       "nguon": "**UK Defence Journal**",
       "url": "https://ukdefencejournal.org.uk/al-carns-has-gallantry-medals-stolen/"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-24",
-      "tieu_de": "Thales welcomes end of UK and French bribery investigation",
-      "nguon": "**UK Defence Journal**",
-      "url": "https://ukdefencejournal.org.uk/thales-welcomes-end-of-uk-and-french-bribery-investigation/"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-24",
-      "tieu_de": "NATO jets identify Russian fighters over the Baltic",
-      "nguon": "**UK Defence Journal**",
-      "url": "https://ukdefencejournal.org.uk/nato-jets-identify-russian-fighters-over-the-baltic/"
     },
     {
       "lop": "RSS",
@@ -733,22 +709,6 @@
       "tieu_de": "Ministers were told China sought satellite killers in 2002",
       "nguon": "**UK Defence Journal**",
       "url": "https://ukdefencejournal.org.uk/ministers-were-told-china-sought-satellite-killers-in-2002/"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-23",
-      "tieu_de": "Britain stages largest cyber exercise around port attack",
-      "nguon": "**UK Defence Journal**",
-      "url": "https://ukdefencejournal.org.uk/britain-stages-largest-cyber-exercise-around-port-attack/"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-23",
-      "tieu_de": "Hyper-velocity shells weighed for British air defence",
-      "nguon": "**UK Defence Journal**",
-      "url": "https://ukdefencejournal.org.uk/hyper-velocity-shells-weighed-for-british-air-defence/"
     },
     {
       "lop": "RSS",
@@ -770,17 +730,25 @@
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-23",
-      "tieu_de": "UK recycles nuclear submarine for first time",
-      "nguon": "**GOV.UK — Bộ Quốc phòng Anh**",
-      "url": "https://www.gov.uk/government/news/uk-recycles-nuclear-submarine-for-first-time"
+      "tieu_de": "Royal Navy nuclear sub is first to be dismantled at Scottish yard",
+      "nguon": "**BBC News UK**",
+      "url": "https://www.bbc.co.uk/news/articles/c8vgglv6n2v1o?at_medium=RSS&at_campaign=rss"
     },
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-23",
-      "tieu_de": "Royal Navy nuclear sub is first to be dismantled at Scottish yard",
-      "nguon": "**BBC News UK**",
-      "url": "https://www.bbc.co.uk/news/articles/c8vgglv6n2v1o?at_medium=RSS&at_campaign=rss"
+      "ngay": "2026-12-24",
+      "tieu_de": "Editors’ picks for 2026: ‘Australia, too, is in the shadow of the Shahed’",
+      "nguon": "ASPI Strategist",
+      "url": "https://www.aspistrategist.org.au/editors-picks-for-2026-australia-too-is-in-the-shadow-of-the-shahed/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-24",
+      "tieu_de": "Trump trade watchdog urges new tariff hit to Australian lamb",
+      "nguon": "Australian Financial Review",
+      "url": "https://www.afr.com/world/north-america/trump-trade-watchdog-urges-new-tariff-hit-to-australian-lamb-20261224-p61ol2?ref=rss&utm_medium=rss&utm_source=rss_feed"
     },
     {
       "lop": "RSS",
@@ -789,6 +757,14 @@
       "tieu_de": "Metro Manila turns glass waste into flood-ready pavements",
       "nguon": "Rappler",
       "url": "https://www.rappler.com/environment/metro-manila-permeable-pavement-flood-garbage-solution/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-24",
+      "tieu_de": "Home prices in Philippines climb 6.9% as Filipinos' appetite for buying weakens",
+      "nguon": "Philstar (headlines)",
+      "url": "https://www.philstar.com/headlines/2026/12/24/2578729/home-prices-philippines-climb-69-filipinos-appetite-buying-weakens"
     },
     {
       "lop": "RSS",
@@ -874,14 +850,6 @@
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-23",
-      "tieu_de": "El Nino drought deepens in Pacific islands, prompting Australia, NZ to send aid",
-      "nguon": "The Straits Times — Asia",
-      "url": "https://www.straitstimes.com/asia/australianz/el-nino-drought-deepens-in-pacific-islands-prompting-australia-nz-to-send-aid"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-23",
       "tieu_de": "Australia’s securities regulator to suspend online services until Jan 4",
       "nguon": "The Straits Times — Asia",
       "url": "https://www.straitstimes.com/asia/australianz/australias-securities-regulator-to-suspend-online-services-until-jan-4"
@@ -901,14 +869,6 @@
       "tieu_de": "Bank of England to raise rates in February and then pause in a central scenario",
       "nguon": "Financial Times — World",
       "url": "https://www.ft.com/content/18c39e5f-577e-4636-b65a-4c583ba0436a"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-23",
-      "tieu_de": "Britain’s most powerful woman: Louise Haigh",
-      "nguon": "Financial Times — World",
-      "url": "https://www.ft.com/content/78481c11-e29e-4105-9258-9808deeb6d15?syn-25a6b1a6=1"
     },
     {
       "lop": "RSS",
@@ -937,14 +897,6 @@
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-23",
-      "tieu_de": "Thủ tướng Anh điều tra vụ rò rỉ thông tin chỉ trích Nhà vua",
-      "nguon": "VietnamPlus (TTXVN)",
-      "url": "https://www.vietnamplus.vn/thu-tuong-anh-dieu-tra-vu-ro-ri-thong-tin-chi-trich-nha-vua-post1156245.vnp"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
       "ngay": "?",
       "tieu_de": "Australia quản lý giá thuốc như thế nào? (Bài 2)",
       "nguon": "Báo Chính phủ",
@@ -957,6 +909,33 @@
       "tieu_de": "Allied Maintenance Team Successfully Completes Fourth Submarine Maintenance Period in Western Australia",
       "nguon": "Hải quân Mỹ",
       "url": "https://www.navy.mil/Press-Office/Press-Releases/display-pressreleases/Article/4661708/allied-maintenance-team-successfully-completes-fourth-submarine-maintenance-per/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "?",
+      "tieu_de": "Tin tức thế giới 24-12: Mỹ, Trung giữ nguyên thuế quan thêm 6 tháng; Liên hợp quốc chọn lãnh đạo tạm quyền",
+      "nguon": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/tin-tuc-the-gioi-24-12-my-trung-giu-nguyen-thue-quan-them-6-thang-lien-hop-quoc-chon-lanh-dao-tam-quyen-100261224060355849.htm",
+      "nhom": 4
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-24",
+      "tieu_de": "Trump signs farm bill, food stamp fraud executive order",
+      "nguon": "The Hill",
+      "url": "https://thehill.com/homenews/administration/6300512-trump-farm-bill-executive-order-fraud/",
+      "nhom": 2
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-24",
+      "tieu_de": "Corruption is top complaint among majority of voters frustrated with US politics: Poll",
+      "nguon": "The Hill",
+      "url": "https://thehill.com/blogs/ballot-box/polls/6300351-american-voters-frustrated-corruption-poll/",
+      "nhom": 5
     },
     {
       "lop": "RSS",
@@ -984,6 +963,24 @@
       "nguon": "Roll Call",
       "url": "https://rollcall.com/2026/12/23/dems-plan-2027-war-hearings-as-republicans-want-2026-ndaa-vote",
       "nhom": 1
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-24",
+      "tieu_de": "PROTECTING THE INTEGRITY OF THE SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM",
+      "nguon": "Nhà Trắng — Presidential Actions",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/",
+      "nhom": 9
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-24",
+      "tieu_de": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Jugomex",
+      "nguon": "USTR",
+      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-seeks-mexicos-review-alleged-denial-workers-rights-jugomex",
+      "nhom": 9
     },
     {
       "lop": "RSS",
@@ -1034,6 +1031,24 @@
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
       "ngay": "2026-12-24",
+      "tieu_de": "An unfinished NDAA faces a political reset in 2027",
+      "nguon": "Federal News Network — Defense",
+      "url": "https://federalnewsnetwork.com/congress/2026/12/an-unfinished-ndaa-faces-a-political-reset-in-2027/",
+      "nhom": 1
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-24",
+      "tieu_de": "Hot US inflation reading bolsters case for Fed hike",
+      "nguon": "Semafor",
+      "url": "https://www.semafor.com/article/12/23/2026/hot-us-inflation-reading-bolsters-case-for-fed-hike",
+      "nhom": 4
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-24",
       "tieu_de": "Tổng thống Ukraine phê duyệt ngân sách quốc phòng kỷ lục cho năm 2027",
       "nguon": "VietnamPlus (TTXVN)",
       "url": "https://www.vietnamplus.vn/tong-thong-ukraine-phe-duyet-ngan-sach-quoc-phong-ky-luc-cho-nam-2027-post1156438.vnp",
@@ -1058,6 +1073,15 @@
       "nhom": 1
     },
     {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-24",
+      "tieu_de": "Mỹ và Trung Quốc gật đầu gia hạn thỏa thuận đình chiến thương mại ông Trump tuyên bố tránh leo thang thuế quan",
+      "nguon": "Báo Thế giới & Việt Nam",
+      "url": "https://baoquocte.vn/my-va-trung-quoc-gat-dau-gia-han-thoa-thuan-dinh-chien-thuong-mai-ong-trump-tuyen-bo-tranh-leo-thang-thue-quan-485201.html",
+      "nhom": 4
+    },
+    {
       "lop": "HTML",
       "chu_de": "Nội bộ Mỹ",
       "ngay": "?",
@@ -1065,33 +1089,6 @@
       "nguon": "Uỷ ban Chuẩn chi Hạ viện",
       "url": "https://appropriations.house.gov/appropriations.house.gov/news/press-releases/house-passes-bill-keep-government-open-enact-milcon-va-and-leg-branch",
       "nhom": 1
-    },
-    {
-      "lop": "HTML",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "?",
-      "tieu_de": "Senate Appropriations Committee Releases Continuing Resolution, Two Full-Year Funding Bills",
-      "nguon": "Uỷ ban Chuẩn chi Thượng viện",
-      "url": "https://www.appropriations.senate.gov/news/majority/senate-appropriations-committee-releases-continuing-resolution-two-full-year-funding-bills/",
-      "nhom": 9
-    },
-    {
-      "lop": "HTML",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "?",
-      "tieu_de": "Senate Appropriations Committee Releases Final Five FY 2027 Funding Bills",
-      "nguon": "Uỷ ban Chuẩn chi Thượng viện",
-      "url": "https://www.appropriations.senate.gov/news/majority/senate-appropriations-committee-releases-final-five-fy-2027-funding-bills/",
-      "nhom": 9
-    },
-    {
-      "lop": "HTML",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "?",
-      "tieu_de": "Senate Appropriations Committee Releases Two FY 2027 Funding Bills: Agriculture; Military Construction and Veterans Affairs",
-      "nguon": "Uỷ ban Chuẩn chi Thượng viện",
-      "url": "https://www.appropriations.senate.gov/news/majority/senate-appropriations-committee-releases-two-fy-2027-funding-bills-agriculture-military-construction-and-veterans-affairs/",
-      "nhom": 9
     }
   ]
 }
