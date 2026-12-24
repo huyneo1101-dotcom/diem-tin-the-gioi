@@ -1989,3 +1989,10 @@ Sau vòng bổ sung + nhiều lượt WebSearch trực tiếp của phiên đi�
 - [Báo Mới] Philippines phê chuẩn Phó Tổng thống mới / Sotto III trở thành Phó Tổng thống: trùng tin Rappler đã nạp
 - [Báo Mới] Nga tập kích Kiev bằng tên lửa siêu thanh; Ukraine phê duyệt ngân sách quốc phòng 2027: chiến sự và ngân sách Ukraine, ngoài 5 chủ đề
 - [Báo Mới] Lầu Năm Góc tăng phi đội F-15EX; Tên lửa Sarmat: bài tổng hợp, không truy được sự kiện gốc mới trong khung ngày
+
+## 2026-12-25 phien sang som
+- [Báo Mới] Philippines có Phó Tổng thống mới: trùng tin Sotto đã đăng 23/12
+- [Báo Mới] Thương mại Việt Nam - Indonesia đạt 18,26 tỉ USD: kinh tế song phương, ngoài chủ đề
+- [worldNews] Hải cảnh Trung Quốc cứu bốn thủy thủ Malaysia gần Scarborough (Xinhua, 24/12): trang không in ngày đăng
+- [usNews] Lực lượng Không gian tính xây mạng dữ liệu (DefenseScoop, 22/12): URL đã có trong kho
+- [usNews] Tàu ngầm lớp Virginia chậm tiến độ (Defense News, 22/12): trùng tin đã đăng, đã gỡ sau khi nạp
