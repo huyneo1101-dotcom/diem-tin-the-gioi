@@ -267,6 +267,29 @@ def ca_pages_dung_ban_nhe(html, sw, pages, canary):
     return None
 
 
+def ca_goi_chi_mang_file_app(html, sw, pages, canary):
+    """Vá 25/12/2026: gói cũ là cả kho, ai có link cũng đọc được ghi chú nội bộ."""
+    m = re.search(r"upload-pages-artifact@\S+\s+with:\s+path:\s*['\"]?([^'\"\s]+)", pages)
+    if not m or m.group(1) != "_site":
+        return "gói đưa lên Pages không phải `_site` — cả kho mã sẽ mở được qua link"
+    goi = set()
+    for dong in re.findall(r"^\s*cp (.+?) _site/\S*$", pages, re.M):
+        goi |= set(dong.split())
+    if not goi:
+        return "không thấy bước gom file vào _site"
+    la = [f for f in goi if "*" in f or f in (".", "./") or f.startswith("-")
+          or re.search(r"\.(md|py|yml|js)$", f) and f != "sw.js"]
+    if la:
+        return f"gói mang file ngoài app: {la}"
+    can = set(re.findall(r"fetch\('([\w./-]+\.json)\?", html)) | {"index.html", "sw.js"}
+    can |= {u[2:] for u in re.findall(r"'(\./[\w./-]+\.\w+)'", sw)}
+    can |= set(re.findall(r'<link[^>]+href="([\w./-]+\.\w+)"', html))
+    thieu = sorted(can - goi)
+    if thieu:
+        return f"trang cần mà gói thiếu (sẽ trả 404): {thieu}"
+    return None
+
+
 def ca_canary_so_ban_da_dung(html, sw, pages, canary):
     if "ban_mong_doi" not in canary:
         return "canary.py không dựng lại bản nhẹ trước khi so — sẽ kêu lệch ở MỌI ca"
@@ -371,6 +394,7 @@ CA = [
     ("sw.js precache data/kho.json cho bản offline", ca_sw_precache),
     ("mở offline lấy được kho dù URL gắn ?t= mới", ca_offline_lay_duoc_kho),
     ("pages.yml dựng bản nhẹ TRƯỚC khi đóng gói artifact", ca_pages_dung_ban_nhe),
+    ("gói Pages chỉ mang file app", ca_goi_chi_mang_file_app),
     ("canary so bản web với bản ĐÃ DỰNG, không so bản thô", ca_canary_so_ban_da_dung),
     ("bản dựng ra thật sự nhẹ và kho không mang analyses", ca_cat_that_su_nhe),
     ("lát đầu đủ tin cho trang chủ (và ngưỡng không bị nới)", ca_lat_dau_du_cho_trang_chu),
@@ -472,6 +496,15 @@ BAN_HONG = [
     ("gỡ bước dựng khỏi pages.yml", "pages",
      lambda s: s.replace("        run: python3 scripts/cat_nhe_trang.py --tai-cho\n", ""),
      "pages.yml dựng bản nhẹ TRƯỚC khi đóng gói artifact"),
+    ("đóng gói lại cả kho mã lên mạng", "pages",
+     lambda s: s.replace("path: '_site'", "path: '.'"),
+     "gói Pages chỉ mang file app"),
+    ("gói mang cả ghi chú nội bộ", "pages",
+     lambda s: s.replace("cp index.html sw.js", "cp CLAUDE.md index.html sw.js"),
+     "gói Pages chỉ mang file app"),
+    ("gói thiếu kho tin tách riêng", "pages",
+     lambda s: s.replace("cp data/analyses.json data/kho.json", "cp data/analyses.json"),
+     "gói Pages chỉ mang file app"),
     ("canary quay lại so bản thô", "canary",
      lambda s: s.replace("tren_main = bam_blob(mong_doi)", "tren_main = bam_blob(raw_cu)"),
      "canary so bản web với bản ĐÃ DỰNG, không so bản thô"),

@@ -55,6 +55,15 @@ jobs:
         run: python3 scripts/cat_nhe_trang.py --tai-cho
       - name: Cong trang chay duoc (ban nhe)
         run: python3 scripts/kiem_trang_chay.py index.html
+      # ⛔ 25/12/2026 — CHỈ ĐƯA LÊN MẠNG FILE APP CẦN. Trước đó gói là cả kho (`path: '.'`) nên ai có
+      # link cũng đọc được ghi chú nội bộ, nhật ký, mã máy quét. Thêm file tĩnh cho trang thì khai
+      # vào đây, thiếu là file ấy trả 404. Canh: ca «gói Pages chỉ mang file app» của
+      # tests/test-cat-nhe-trang.py.
+      - name: Gom file app vao _site
+        run: |
+          mkdir -p _site/data
+          cp index.html sw.js manifest.webmanifest icon.svg .nojekyll baomoi-saved.json luyen-so-thich.html _site/
+          cp data/analyses.json data/kho.json _site/data/
       # ⛔ 22/11/2026 — MỞ TRANG BẰNG TRÌNH DUYỆT THẬT. Cổng trên chỉ DỊCH mã; lỗi chỉ lộ lúc chạy
       # (ô `dates` dạng {start,end} làm `.replace` ném TypeError, trang trắng dù cú pháp lành)
       # phải mở thật mới thấy. Dùng Chrome cài sẵn của máy GitHub, không tải trình duyệt.
@@ -65,14 +74,14 @@ jobs:
       - name: Cong mo trang that (ban nhe)
         run: |
           python -m pip install --quiet playwright==1.62.0
-          python scripts/kiem_trang_mo_that.py .
+          python scripts/kiem_trang_mo_that.py _site
 
       - name: Setup Pages
         uses: actions/configure-pages@v6
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
         with:
-          path: '.'
+          path: '_site'
       # Vá 02/12/2026: GitHub liệt kê gói trang CHẬM hơn lúc tải lên vài giây — deploy-pages
       # báo "Found 0 artifact(s)" dù bước trên vừa tải xong (đo: 03 lượt liền trượt 02/12,
       # API liệt kê lại thấy gói ngay sau đó). Trượt lần đầu thì chờ 45 giây rồi phát hành lại;
