@@ -376,13 +376,11 @@ news.com.au, ADBR, 9News, UK Parliament: 403/404/domain chết.
 | Naval Technology | https://www.naval-technology.com/feed/ | 10 item |
 | The War Zone (TWZ) | https://www.twz.com/feed | 44 item |
 | DefenseScoop | https://defensescoop.com/feed/ | 10 item |
-| Aviation Week | https://aviationweek.com/rss.xml | 10 item |
 | DVIDS news (tập trận) | https://www.dvidshub.net/rss/news | 20 item |
 
 ⚠️ **Feed fetch được nhưng ĐỨNG — đừng trông vào cho tin trong ngày** (kiểm 25/07): **AMTI/CSIS** bài
-mới nhất ~81 ngày trước (nguồn phân tích tầng 3, đăng thưa — dùng làm nền/bối cảnh Biển Đông thôi);
-**Aviation Week** (`rss.xml`) ~115 ngày trước (gần như chết như Fortune → WebSearch cho tin CNQS trong
-ngày). Lowy Interpreter ~32h (blog phân tích, chấp nhận được).
+mới nhất ~81 ngày trước (nguồn phân tích tầng 3, đăng thưa — dùng làm nền/bối cảnh Biển Đông thôi).
+Lowy Interpreter ~32h (blog phân tích, chấp nhận được).
 
 **WebSearch-only (không RSS dùng được — kiểm 25/07, ĐỪNG đưa vào bảng trên):** NOTUS · Punchbowl (trả
 phí) · C-SPAN · Defence Connect · ADBR · Philippine News Agency (pna.gov.ph 403) · Manila Bulletin (403)
@@ -418,15 +416,7 @@ cùng ngày, giờ VN ~20h30:
 | Channel News Asia — Asia | https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6511 | 20 item, mới 16 phút |
 | The Straits Times — Asia | https://www.straitstimes.com/news/asia/rss.xml | 50 item, mới 2 phút |
 
-⚠️ SMH đã có sẵn trong bảng 18/09 dùng `/rss/national.xml` — đối chiếu nội dung thật 21/09
-thì đó gần như toàn tin trong nước (tai nạn xe buýt, cá mập cắn người), 0% chạm chủ đề. Hai
-dòng mới KHÔNG thay dòng cũ mà bù hai lát cắt đang thiếu: `politics/federal.xml` (chính
-trường liên bang, bắt trúng loại tin hợp chủ đề — ví dụ thật 21/09: *"Albanese takes AI
-fight to UN as Australia launches Security Council bid"*) và `world.xml` (đối ngoại/địa
-chính trị qua lăng kính Úc, ví dụ cùng ngày: *"The UN is an abject failure at stopping war.
-Could Australia help it escape Trump's America?"*). Ba masthead cùng mạng Nine — The Age,
-Brisbane Times, WAtoday — dùng `world.xml` **trùng 100% nội dung** với SMH (đã đối chiếu
-tiêu đề từng bài) nên KHÔNG thêm, tránh nạp trùng vô ích.
+⚠️ Ba feed SMH là ba lát cắt khác nhau, đừng gộp; The Age, Brisbane Times, WAtoday trùng 100% với SMH nên KHÔNG thêm.
 Crikey và The Conversation (Úc) là hai nguồn phân tích/bình luận chính trường Úc, mật độ
 tin AUKUS/quốc phòng/đối ngoại cao hơn báo phổ thông — ví dụ thật 21/09: Crikey *"Kevin
 Rudd on AUKUS, his past remarks and how to avoid war"*, Conversation *"As war in the Middle
@@ -473,18 +463,30 @@ thương hiệu.
 
 ### Trang CHÍNH THỨC Mỹ có RSS — verify fetch thật 27/07/2026 (đưa `docs/nguon-chinh-thuc-my.md` vào đường quét)
 📓 *Bối cảnh lượt đối chiếu file nguồn chính thức Mỹ Huy gửi 27/07/2026: `DIEMTIN-nhat-ky-va.md` khối 06.*
-Đã dò RSS cho 30 domain hợp 5 chủ đề, **9 cái chạy** → đưa vào bảng để `harvest.py` tự quét:
+Đã dò RSS cho 30 domain hợp 5 chủ đề, cái nào chạy thì đưa vào bảng để `harvest.py` tự quét:
 | Nguồn | RSS URL | Kiểm 27/07 | Hợp nhóm/chủ đề |
 |---|---|---|---|
 | Nhà Trắng — Presidential Actions | https://www.whitehouse.gov/presidential-actions/feed/ | 30 item | **Nội bộ Mỹ nhóm 2** (sắc lệnh, memorandum) |
-| Uỷ ban Đối ngoại Hạ viện | https://foreignaffairs.house.gov/rss.xml | 10 item | **Nội bộ Mỹ nhóm 1** (điều trần/thông cáo uỷ ban) |
 | Cục Dự trữ Liên bang | https://www.federalreserve.gov/feeds/press_all.xml | 20 item | Nội bộ Mỹ nhóm 4 |
 | SEC | https://www.sec.gov/news/pressreleases.rss | 25 item | Nội bộ Mỹ nhóm 4 |
 | FTC | https://www.ftc.gov/feeds/press-release.xml | 10 item | Nội bộ Mỹ nhóm 4 |
 | USTR | https://www.ustr.gov/rss.xml | 10 item | Nội bộ Mỹ nhóm 4 (thuế quan) |
 | BEA | https://www.bea.gov/news/rss | 12 item | Nội bộ Mỹ nhóm 4 (số liệu vĩ mô) |
-| Bộ Năng lượng | https://www.energy.gov/rss.xml | 10 item | nhóm 2/4 + hạt nhân |
 | Lực lượng Không gian Mỹ | https://www.spaceforce.mil/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=1060&max=20 | 20 item | **CNQS Mỹ** |
+
+**Sửa bảng 25/12/2026** (đo lại từng nguồn, lý do và số đo: `docs/luat/van-hanh.md` mục cuối):
+| Nguồn | RSS URL | Kiểm 25/12 | Hợp chủ đề |
+|---|---|---|---|
+| Uỷ ban Tình báo Hạ viện | https://intelligence.house.gov/feed/ | 10 bài | Nội bộ Mỹ nhóm 1 |
+| Uỷ ban An ninh Nội địa Hạ viện | https://homeland.house.gov/feed/ | 10 bài | Nội bộ Mỹ nhóm 1 |
+| Uỷ ban Thuế vụ Hạ viện | https://waysandmeans.house.gov/feed/ | 10 bài | Nội bộ Mỹ nhóm 1 |
+| Breaking Defense — Quốc hội | https://breakingdefense.com/category/congress/feed/ | 15 bài | Nội bộ Mỹ nhóm 1 |
+| The Hill — Thượng viện | https://thehill.com/homenews/senate/feed/ | 15 bài |
+| The Hill — Hạ viện | https://thehill.com/homenews/house/feed/ | 15 bài |
+| Lầu Năm Góc — tin bài | https://www.war.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=945&max=20 | 20 bài |
+| Euractiv | https://www.euractiv.com/feed/ | 100 bài, ngoài 5 chủ đề |
+| Al-Monitor | https://www.al-monitor.com/rss | 20 bài, ngoài 5 chủ đề |
+| Kyiv Independent | https://kyivindependent.com/news-archive/rss/ | 15 bài, ngoài 5 chủ đề |
 
 ⚠️ **KHÔNG có RSS dùng được — đừng thử lại, dùng WebSearch `site:domain`** (kiểm 27/07): các uỷ ban
 Thượng viện (armed-services, foreign, appropriations, intelligence — đều 403) · armedservices.house.gov
@@ -607,12 +609,10 @@ chứ không phải `dig`. Chi tiết đầy đủ (số đo run CI, IP, byte t�
 |---|---|---|---|
 | Uỷ ban Quân vụ Hạ viện | https://armedservices.house.gov/news/press-releases | cả hai | **Nội bộ Mỹ nhóm 1** |
 | Uỷ ban Chuẩn chi Hạ viện | https://appropriations.house.gov/news/press-releases | cả hai | **Nội bộ Mỹ nhóm 1** |
-| Uỷ ban Tình báo Hạ viện | https://intelligence.house.gov/news/ | cả hai | Nội bộ Mỹ nhóm 1 |
+| Uỷ ban Đối ngoại Hạ viện | https://foreignaffairs.house.gov/news/press-releases | cả hai | **Nội bộ Mỹ nhóm 1** |
 | Uỷ ban Tư pháp Hạ viện | https://judiciary.house.gov/media/press-releases | cả hai | Nội bộ Mỹ nhóm 1 |
-| Uỷ ban An ninh Nội địa Hạ viện | https://homeland.house.gov/news/ | cả hai | Nội bộ Mỹ nhóm 1 |
 | Uỷ ban Giám sát Hạ viện | https://oversight.house.gov/news/ | cả hai | Nội bộ Mỹ nhóm 1 |
 | Uỷ ban Tài chính Hạ viện | https://financialservices.house.gov/news/ | cả hai | nhóm 1 + 4 |
-| Uỷ ban Thuế vụ Hạ viện | https://waysandmeans.house.gov/news/ | cả hai | nhóm 1 + 4 |
 | Uỷ ban Ngân sách Hạ viện | https://budget.house.gov/news | cả hai | nhóm 1 + 4 |
 | Uỷ ban Khoa học Hạ viện | https://science.house.gov/news | cả hai | nhóm 1 |
 | **Uỷ ban Quân vụ THƯỢNG VIỆN** | https://www.armed-services.senate.gov/press-releases | cả hai | **Nội bộ Mỹ nhóm 1** |

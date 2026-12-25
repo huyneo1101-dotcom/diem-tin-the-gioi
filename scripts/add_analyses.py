@@ -327,10 +327,14 @@ THINKTANK_FEEDS = [
     ("Riddle Russia", "https://ridl.io/feed/", "Nga (nội tình)"),
     ("Jamestown Foundation", "https://jamestown.org/feed/", "Nga · Trung Á · TQ"),
     ("GMF", "https://www.gmfus.org/rss.xml", "Xuyên Đại Tây Dương ⚠️ lẫn tin tổ chức"),
-    ("Bruegel", "https://www.bruegel.org/rss.xml", "Kinh tế châu Âu"),
+    # ⛔ Bruegel (`/rss.xml`) BỎ 25/12/2026: luồng đứng từ 19/08, 10 mục đều là lịch hội thảo
+    # («Lunch», «Coffee break»), chưa bài nào vào kho. Đã chuyển xuống WEBSEARCH_ONLY.
     # — Trung Đông · châu Phi · Sahel
     ("Long War Journal", "https://www.longwarjournal.org/feed", "Sahel · khủng bố"),
-    ("SAIIA", "https://saiia.org.za/research/feed/", "Châu Phi"),
+    # SAIIA đổi địa chỉ 25/12/2026: `/research/feed/` nay trả trang HTML, 0 bài. `/feed/` ra 30
+    # bài, mới nhất 18/12, 19 bài trong 60 ngày. ⚠️ Luồng này lẫn tin nội bộ ở `/news/`
+    # («Farewell to SAJIA Editor-in-Chief…»), người chọn bài chỉ lấy bài dưới `/research/`.
+    ("SAIIA", "https://saiia.org.za/feed/", "Châu Phi"),
     # — Nam Á · Bắc Cực (thêm 06/08/2026 — Huy hỏi "sao mục think-tank ít bài Nam Á/châu Phi/
     # Trung Á/Bắc Cực thế"). Đo trên kho 616 bài hôm đó: Nam Á 01 · Trung Á 01 · Bắc Cực 04 ·
     # Châu Phi 07, trong khi Châu Âu/NATO 188 · Đông Á 174. Nguyên nhân đo được là bảng feed
@@ -406,17 +410,9 @@ THINKTANK_FEEDS = [
     # ⚠️ Elcano: dùng bản `/en/feed/` (tiếng Anh). Feed gốc `/feed/` cũng sống nhưng ra bài tiếng
     # Tây Ban Nha.
     ("Real Instituto Elcano", "https://www.realinstitutoelcano.org/en/feed/", "Nam Âu · Tây Ban Nha"),
-    # ⚠️ SPF USA: phải là `/publications/feed/`, KHÔNG dùng `/feed/` gốc — sửa 21/08/2026 sau
-    # khi `do_nguon_mot_muc.py` tố tên miền này. Câu ghi hôm 20/08 ("viện đăng RẤT thưa, bài mới
-    # nhất đã 5 tháng tuổi") là kết luận SAI rút từ nhánh sai: feed gốc trả 12 item toàn
-    # `/spfusa-news/` và `/congressional-outreach/`, tức tin nội bộ và chương trình quốc hội,
-    # bài mới nhất 21/03/2026; còn `/publications/feed/` trả 12/12 item dưới `/publications/`
-    # với bài mới nhất 01/08/2026. Viện ra bài đều, chỉ là đường vào khai nhầm nhánh — đúng
-    # hình dạng Lowy và ASPI.
-    # ⛔ Cố ý KHÔNG giữ thêm feed gốc: khác ca ASPI (ở đó cả blog lẫn báo cáo đều là nghiên cứu
-    # của viện nên giữ cả hai), nhánh gốc ở đây là tin hoạt động chứ không phải nghiên cứu —
-    # cùng loại với các feed điểm báo đã bỏ ngay phía dưới.
-    ("SPF USA", "https://www.spfusa.org/publications/feed/", "Nhật - Mỹ"),
+    # ⛔ SPF USA BỎ 25/12/2026: cả `/publications/feed/` lẫn `/feed/` đều trả trang chủ, 0 bài; với
+    # curl thường thì thân rỗng. Trang `/publications/` chỉ mở được bằng vân tay Chrome. Đã chuyển
+    # xuống WEBSEARCH_ONLY. Lịch sử hai nhánh luồng: `docs/luat/think-tank.md`, mục (2) SPF USA.
     # ══ Bổ sung 21/08/2026 — 02 feed DANH MỤC CON, đường mà vòng dò 20/08 không đi tới ══
     # CƠ CHẾ GÂY VẤP: vòng dò hôm trước hỏi `<link rel=alternate>` + `/feed/` + `/rss.xml`, tức
     # chỉ hỏi feed GỐC. Với WordPress, feed gốc trả kiểu bài `post`, còn ấn phẩm chính của viện
@@ -579,7 +575,7 @@ WEBSEARCH_ONLY = {
     "Châu Phi · Sahel": ["africacenter.org", "issafrica.org"],
     "Mỹ Latin": ["wola.org", "dialogo-americas.com"],
     "Nam Á": ["orfonline.org", "idsa.in", "takshashila.org.in"],
-    "Đông Bắc Á": ["38north.org", "jiia.or.jp", "spf.org", "eastasiaforum.org"],
+    "Đông Bắc Á": ["38north.org", "jiia.or.jp", "spf.org", "spfusa.org", "eastasiaforum.org"],
     # cacianalyst.org đã RỜI danh sách này 30/07/2026 — có feed thật ở
     # `/publications/analytical-articles.feed`, xem THINKTANK_FEEDS.
     "Trung Á · Caucasus": [],
@@ -593,7 +589,7 @@ WEBSEARCH_ONLY = {
     # RUSI đã RỜI danh sách này 30/07/2026 — feed thật `/rss/latest-commentary.xml` chạy tốt,
     # xem THINKTANK_FEEDS ở trên.
     "Châu Âu": ["ecfr.eu", "chathamhouse.org", "globsec.org", "ifri.org",
-                "swp-berlin.org", "clingendael.org"],
+                "swp-berlin.org", "clingendael.org", "bruegel.org"],
     # usip.org đã RỜI danh sách này 30/07/2026 — feed `/feed/` chạy thật (10 item), xem
     # THINKTANK_FEEDS. Số còn lại vẫn không có feed; phần nào quét được HTML thì dòng in ra ở
     # cuối `--candidates` tự trừ đi.
@@ -850,6 +846,8 @@ THINKTANK_HTML = [
     # India Programme", "Monday Morning Meeting on…" — tin hoạt động của viện, không phải
     # nghiên cứu. `^/publisher/…` ra ít hơn nhưng đúng thứ cần (`/publisher/issuebrief/…`).
     # Bài học: số bài nhiều hơn KHÔNG có nghĩa biểu thức tốt hơn, phải đọc mẫu.
+    # ⚠️ ĐO LẠI 25/12/2026, GIỮ LẠI: từ máy Mac tên miền vẫn không phân giải, nhưng Wayback lưu
+    # được trang chủ (mã 200) ngày 20/12 và 30 ngày qua viện vẫn có 05 bài vào kho qua CI.
     ("MP-IDSA (Ấn Độ)", "https://www.idsa.in/",
      r"^/publisher/[^/]+/[^/]{15,}", "Nam Á · Ấn Độ"),
 ]
@@ -1139,6 +1137,10 @@ def curl(url: str) -> bytes:
         return b""
 
 
+_RAC_CHEN_DAU = re.compile(
+    rb"\A(?:<(script|style)\b[^>]*>.*?</\1>\s*)+(?=<\?xml|<rss\b|<feed\b)", re.S | re.I)
+
+
 def parse_feed(xml_bytes: bytes):
     """Parse XML, có FALLBACK cắt tới thẻ đóng cuối cùng.
 
@@ -1153,10 +1155,14 @@ def parse_feed(xml_bytes: bytes):
     "Feed không ra bài nào trong khung ngày". Nhìn dòng đó không phân biệt được với viện đăng
     thưa thật, nên nguồn có thể nằm chết trong bảng nhiều tháng. Đo 21/08/2026: feed ấy trả
     113 KB và 10 item hợp lệ, chỉ vướng đúng một ký tự thừa.
-    ⚠️ Chỉ cắt KHOẢNG TRẮNG và BOM, không cắt gì khác: rác đầu file mà không phải khoảng trắng
-    thì đó là trang lỗi hoặc trang challenge, và đọc nó thành feed mới là hỏng thật.
+    ⚠️ Chỉ cắt KHOẢNG TRẮNG, BOM và khối `<script>`/`<style>` ĐÓNG ĐỦ đứng sát trước `<?xml`,
+    không cắt gì khác: rác đầu file loại khác là trang lỗi hoặc trang challenge, và đọc nó thành
+    feed mới là hỏng thật. Vì sao có khối script/style (25/12/2026): một tiện ích tăng tốc của
+    trang ISEAS chèn hai khối đó vào MỌI phản hồi, kể cả luồng tin. Luồng vẫn đủ 10 bài, bài mới
+    nhất 23/12, mà đọc ra 0 bài nên bị xếp nhầm vào nhóm nguồn chết.
     """
     xml_bytes = xml_bytes.lstrip(b"\xef\xbb\xbf").lstrip()
+    xml_bytes = _RAC_CHEN_DAU.sub(b"", xml_bytes, count=1)
     try:
         return ET.fromstring(xml_bytes)
     except Exception:

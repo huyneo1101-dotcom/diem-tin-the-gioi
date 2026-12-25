@@ -532,8 +532,34 @@ def ca_rac_dau_file_khong_phai_khoang_trang_van_bi_loai(mod):
     return None
 
 
+_CHEN_ISEAS = (b'<script nonce="nOw6a7L==">(function(n){if(window.trustedTypes){}})();</script> '
+               b'<style nonce="34Pumh==" id="patroids">[data-ps="ps-1"]{width:127px}</style>\n')
+
+
+def ca_feed_bi_chen_script_style(mod):
+    """PHẢI ĐỌC ĐƯỢC: trang chèn khối script và style đóng đủ ngay trước `<?xml`.
+
+    Ca thật ISEAS 25/12/2026: thân 220 KB có đủ 10 `<item>`, bài mới nhất hai ngày trước, mà bộ
+    bóc trả 0 bài nên viện bị xếp vào nhóm nguồn chết, suýt gỡ khỏi bảng.
+    """
+    if len(mod.feed_items(_CHEN_ISEAS + _FEED_MAU)) != 1:
+        return "feed có khối script/style chèn đầu bị đọc thành 0 item"
+    return None
+
+
+def ca_chen_script_kem_trang_loi_van_bi_loai(mod):
+    """ĐỐI CHỨNG chống nới: sau khối script mà không phải XML ngay thì vẫn là trang lỗi."""
+    for rac in (_CHEN_ISEAS + b"<html><body>403", _CHEN_ISEAS + b"Attention Required! ",
+                b"<script>chua dong the "):
+        if mod.feed_items(rac + _FEED_MAU):
+            return f"trang lỗi {rac[-24:]!r} vẫn được đọc thành feed"
+    return None
+
+
 CA = [
     ("lấy được bài mới trong khung 7 ngày", ca_lay_duoc_bai_moi),
+    ("feed bị chèn khối script/style trước <?xml vẫn đọc được item", ca_feed_bi_chen_script_style),
+    ("khối script rồi tới trang lỗi vẫn bị loại (đối chứng)", ca_chen_script_kem_trang_loi_van_bi_loai),
     ("feed mở đầu bằng dòng trống/BOM vẫn đọc được item", ca_feed_co_dong_trong_dau_file),
     ("rác đầu file KHÔNG phải khoảng trắng vẫn bị loại (đối chứng)",
      ca_rac_dau_file_khong_phai_khoang_trang_van_bi_loai),
@@ -652,6 +678,13 @@ BAN_HONG = [
                          '    k = xml_bytes.find(b"<?xml")\n'
                          '    xml_bytes = xml_bytes[k:] if k > 0 else xml_bytes', 1),
      "rác đầu file KHÔNG phải khoảng trắng vẫn bị loại (đối chứng)"),
+    ("bỏ bước gỡ khối script/style chèn trước <?xml",
+     lambda s: s.replace('    xml_bytes = _RAC_CHEN_DAU.sub(b"", xml_bytes, count=1)\n', "", 1),
+     "feed bị chèn khối script/style trước <?xml vẫn đọc được item"),
+    ("nới bước gỡ khối chèn: gỡ mọi thứ đứng trước <?xml",
+     lambda s: s.replace('    xml_bytes = _RAC_CHEN_DAU.sub(b"", xml_bytes, count=1)\n',
+                         '    xml_bytes = xml_bytes[max(xml_bytes.find(b"<?xml"), 0):]\n', 1),
+     "khối script rồi tới trang lỗi vẫn bị loại (đối chứng)"),
     # ── 04 bản hỏng cho các viện cắm 21/08/2026. Chúng thay DÒNG BẢNG chứ không thay mã chung:
     # lỗi loại này không làm hỏng lớp quét, chỉ làm một viện hụt nhánh — nên phải có ca riêng.
     ("bỏ cờ (?i) khỏi biểu thức SIPRI",

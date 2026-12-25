@@ -135,7 +135,8 @@ DA_DUYET = {
         "nhất 21/03/2026) — nên chú thích lúc ấy kết luận nhầm là 'viện đăng rất thưa'. Đã đổi "
         "sang `/publications/feed/` (fetch thật: 278 KB · 12/12 item dưới `/publications/` · bài "
         "mới nhất 01/08/2026). Kho vẫn 9/9 bài `publications` vì lô bài mục mới chưa nạp; nạp "
-        "xong thì tên miền này tự rời danh sách, lúc đó GỠ dòng này đi.",
+        "xong thì tên miền này tự rời danh sách, lúc đó GỠ dòng này đi. ⚠ 25/12/2026: cả hai luồng "
+        "đều ngừng trả bài, viện đã rời THINKTANK_FEEDS xuống WEBSEARCH_ONLY.",
     "cacianalyst.org":
         "ĐÃ VÁ 07/08/2026 — LỖ THẬT. Viện có 04 mục, mới khai feed `analytical-articles`; đã "
         "khai thêm `CACI Analyst [FA]` = `/publications/feature-articles.feed` (fetch thật: "

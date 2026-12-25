@@ -208,6 +208,15 @@ FORCE_TOPIC_URL = {
     # khí tài bộ binh (giống Defense Daily/Air & Space Forces), tiêu đề không tự nhắc "US"/
     # "military"/tên khí tài dạng match_topic dò được. Đúng điều kiện "chuyên một chủ đề".
     "soldiersystems.net/feed": "CNQS Mỹ",
+    # ── 03 uỷ ban Hạ viện chuyển từ lớp [HTML] sang RSS và mục Quốc hội của Breaking Defense,
+    # thêm 25/12/2026. Cả 04 luồng chỉ nói việc của Quốc hội Mỹ, mà đo cùng ngày mỗi luồng chỉ
+    # 1/10 tới 1/15 bài tự neo được («Congress Sends … SAFEGUARDS Act to President Trump», «House
+    # scuttles rule to advance $1.1T defense policy bill»). Bài khí tài của Breaking Defense vẫn
+    # về CNQS Mỹ: luồng tổng của họ neo trước theo UU_TIEN_CHU_DE.
+    "intelligence.house.gov/feed": "Nội bộ Mỹ",
+    "homeland.house.gov/feed": "Nội bộ Mỹ",
+    "waysandmeans.house.gov/feed": "Nội bộ Mỹ",
+    "breakingdefense.com/category/congress": "Nội bộ Mỹ",
 }
 
 

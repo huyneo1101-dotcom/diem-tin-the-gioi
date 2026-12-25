@@ -311,3 +311,45 @@ phê, bản tuần, ngoại giao, tin bị loại để rỗng. Đo bằng `--ki
   nới lên quá 25% so với số đo hiện tại thì chính phép đo kêu VÀNG. 05 ca trong `khoe.py --tu-kiem`.
   ⚠️ KHÁC `canary.kiem_web()`, đừng gộp: canary hỏi *bản trên mạng có khớp bản dựng không*,
   phép cân này hỏi *bản dựng có còn gọn không*.
+
+## Sửa bảng nguồn 25/12/2026 — số đo từng nguồn
+
+Căn cứ: đợt đo 30 ngày (742 tin, 160 bài phân tích), rồi mở lại từng nguồn bằng chính `harvest.curl`
+và bộ bóc của kho phân tích trước khi sửa. «Khớp» = số bài tự neo được vào 5 chủ đề bằng tiêu đề.
+
+| Việc | Nguồn | Số đo 25/12/2026 |
+|---|---|---|
+| Bỏ | Aviation Week `aviationweek.com/rss.xml` | 10 bài, mới nhất 31/03/2026, có bài từ 2016 |
+| Bỏ | Bộ Năng lượng `energy.gov/rss.xml` | 10 bài, mới nhất 10/06/2020 |
+| Bỏ | Bruegel `bruegel.org/rss.xml` (bảng viện) | 10 mục lịch hội thảo, mới nhất 19/08, 0 bài trong kho |
+| Bỏ | SPF USA `/publications/feed/` (bảng viện) | trả trang chủ, 0 bài; curl thường nhận thân rỗng |
+| GIỮ | ISEAS `/category/articles-commentaries/feed/` | sống, 10 bài, mới nhất 23/12; bộ bóc hỏng vì trang chèn khối script và style trước `<?xml`, đã vá `parse_feed` |
+| GIỮ | MP-IDSA `idsa.in` | không phân giải được từ Mac và từ máy chủ tên miền Cloudflare, nhưng Wayback lưu mã 200 ngày 20/12, kho có 05 bài trong 30 ngày qua CI |
+| Đổi | Uỷ ban Đối ngoại Hạ viện: `/rss.xml` → trang `/news/press-releases` | luồng cũ mới nhất 12/03/2025; trang mới 10 liên kết, mới nhất 21/12, khớp 0/10 |
+| Đổi | Uỷ ban Tình báo Hạ viện: `/news/` → `/feed/` | 10 bài, mới nhất 22/12 |
+| Đổi | Uỷ ban An ninh Nội địa Hạ viện: `/news/` → `/feed/` | 10 bài, mới nhất 22/12 |
+| Đổi | Uỷ ban Thuế vụ Hạ viện: `/news/` → `/feed/` | 10 bài, mới nhất 23/12 |
+| Đổi | SAIIA: `/research/feed/` → `/feed/` | 30 bài, mới nhất 18/12 |
+| Thêm | Breaking Defense mục Quốc hội | 15 bài, khớp 1/15 nên gán cứng Nội bộ Mỹ |
+| Thêm | The Hill Thượng viện · Hạ viện | 15 + 15 bài, trùng nhau 6, khớp 0/15 và 1/15; trộn chuyện đời tư nên KHÔNG gán cứng |
+| Thêm | Lầu Năm Góc, tin bài (ContentType=1) | 20 bài, không trùng bài nào với luồng thông cáo ContentType=9, khớp 1/20 |
+| Thêm | Euractiv | 100 bài, khớp 4/100; mọi liên kết nay trỏ về `rapporteur.com` |
+| Thêm | Al-Monitor | 20 bài, khớp 1/20 (S-400 sang Indonesia) |
+| Thêm | Kyiv Independent | 15 bài, khớp 0/15 |
+
+⚠️ **Ba nguồn cuối nằm NGOÀI 5 chủ đề đang quét** (Huy đã bỏ «các vùng thế giới khác» khỏi phạm vi), nên
+gần như không góp tin nào. Sau 30 ngày mà vẫn 0 tin thì gỡ, đừng gán cứng chủ đề cho chúng.
+⚠️ **Bài học của ISEAS:** đếm bằng bộ bóc của `harvest.py` rồi kết luận cho nguồn thuộc kho phân tích là
+đo sai công cụ. Thấy 0 bài mà thân dài hàng trăm KB thì đếm chuỗi `<item` trong thân trước khi gạch tên.
+
+### Dời nguyên văn từ `CLAUDE.md` ngày 25/12/2026
+
+⚠️ SMH đã có sẵn trong bảng 18/09 dùng `/rss/national.xml` — đối chiếu nội dung thật 21/09
+thì đó gần như toàn tin trong nước (tai nạn xe buýt, cá mập cắn người), 0% chạm chủ đề. Hai
+dòng mới KHÔNG thay dòng cũ mà bù hai lát cắt đang thiếu: `politics/federal.xml` (chính
+trường liên bang, bắt trúng loại tin hợp chủ đề — ví dụ thật 21/09: *"Albanese takes AI
+fight to UN as Australia launches Security Council bid"*) và `world.xml` (đối ngoại/địa
+chính trị qua lăng kính Úc, ví dụ cùng ngày: *"The UN is an abject failure at stopping war.
+Could Australia help it escape Trump's America?"*). Ba masthead cùng mạng Nine — The Age,
+Brisbane Times, WAtoday — dùng `world.xml` **trùng 100% nội dung** với SMH (đã đối chiếu
+tiêu đề từng bài) nên KHÔNG thêm, tránh nạp trùng vô ích.

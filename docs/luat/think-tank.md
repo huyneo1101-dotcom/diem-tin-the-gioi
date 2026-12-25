@@ -529,7 +529,7 @@ feed sống, và trong 07 thì 02 phải bỏ:
 | FDD `https://www.fdd.org/category/analysis/feed/` | **nhánh `category/analysis`, KHÔNG dùng `/feed/` gốc** — feed gốc có 32/50 item nằm ở `/in_the_news/`, mà đường dẫn viết bằng gạch DƯỚI nên `NOISE_PATHS` (`/in-the-news/`, gạch ngang) không chặn được |
 | Inter-American Dialogue `https://thedialogue.org/feed` | **lấp vùng Mỹ Latin**, trước nay trắng hoàn toàn |
 | Real Instituto Elcano `https://www.realinstitutoelcano.org/en/feed/` | bản `/en/` — feed gốc ra bài tiếng Tây Ban Nha |
-| SPF USA `https://www.spfusa.org/feed/` | đăng rất thưa, gần như luôn nằm trong dòng "feed không ra bài" — bình thường, giống USIP |
+| ~~SPF USA `https://www.spfusa.org/feed/`~~ | BỎ 25/12/2026: mọi nhánh feed trả trang chủ, 0 bài. Cùng đợt bỏ Bruegel, đổi SAIIA sang `/feed/`, vá bộ bóc cho ISEAS: `van-hanh.md` mục cuối |
 
 ⛔ **ĐÃ ĐO VÀ BỎ, đừng cắm lại:** `defensepriorities.org/feed/` (10/10 item ở `/in-the-media/`,
 tức điểm báo) · `iss.europa.eu/rss.xml` EUISS (nội dung là *"X discussing … in Euronews"*, trích
