@@ -2,3 +2,5 @@
 [21:03Z] harvest 230 ung vien + telegram 19; chua kich duoc bot Telegram (gh workflow run bi chan quyen)
 [21:12Z] 4 agent xong; add_news nap, go 2 tin trung; san dat: DoiNgoai 6, NoiBo 5, Anh 3, Australia 5, BienDong 7, KHCN 7; Jay Lam: khong co file trong hang cho (ma 10)
 [21:12Z] DONE web-scan: +32 tin + 1 dien bien tap tran
+[21:13Z] START event-scan (CI, gop vao sang som)
+[21:17Z] DONE event-scan: +6 bai think-tank; khong tim thay su kien ky ket hay dien bien tap tran moi trong khung ngay
