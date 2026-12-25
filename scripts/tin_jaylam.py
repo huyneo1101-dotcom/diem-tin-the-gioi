@@ -83,6 +83,9 @@ TRUNG_VOI_MIN = 10
 # Huy hỏi "sao tin này biến mất".
 GIU_NGAY = 7
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import bot_luu  # noqa: E402
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SO_LOAI = ROOT / "logs" / "trung-jaylam.json"
 DT_KEY_FILE = pathlib.Path("/Users/Huy/Claude/.dt-bot-key")
@@ -99,17 +102,8 @@ THAM_SO_BO = ("utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_conte
 
 
 def _anon_key():
-    """Env trước, lùi về khoá publishable nhúng sẵn trong `index.html` — CÙNG quy ước
-    `telegram_bot.py::_anon_key()`."""
-    k = (os.environ.get("SUPABASE_ANON_KEY") or "").strip()
-    if k:
-        return k
-    try:
-        html_txt = (ROOT / "index.html").read_text(encoding="utf-8")
-    except OSError:
-        return ""
-    m = re.search(r"sb_publishable_[A-Za-z0-9_-]{10,}", html_txt)
-    return m.group(0) if m else ""
+    """Khoá công khai của kho. Một bản gốc ở `bot_luu.anon_key` (có trang dự phòng, vá 25/12/2026)."""
+    return bot_luu.anon_key()
 
 
 def _dt_key():

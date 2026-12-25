@@ -46,6 +46,7 @@ import zoneinfo
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from tg_api import call, tai_file  # noqa: E402
+import bot_luu  # noqa: E402
 import docx_text  # noqa: E402
 
 VN = zoneinfo.ZoneInfo("Asia/Ho_Chi_Minh")
@@ -160,15 +161,8 @@ LICH_SU_TRA_LOI_MAX = 500  # cắt câu trả lời cũ dài, đừng để 1 c�
 
 
 def _anon_key():
-    k = os.environ.get("SUPABASE_ANON_KEY", "").strip()
-    if k:
-        return k
-    try:
-        src = (ROOT / "index.html").read_text(encoding="utf-8")
-    except OSError:
-        return ""
-    m = re.search(r"sb_publishable_[A-Za-z0-9_-]{10,}", src)
-    return m.group(0) if m else ""
+    """Khoá công khai của kho. Một bản gốc ở `bot_luu.anon_key` (có trang dự phòng, vá 25/12/2026)."""
+    return bot_luu.anon_key()
 
 
 def _dt_bot_key():

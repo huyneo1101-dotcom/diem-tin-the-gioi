@@ -124,6 +124,21 @@ jobs:
           TOOLS="Bash(python3 *),Bash(ls *),Bash(grep *),Bash(head *),Bash(tail *),Bash(wc *),Bash(cat /tmp/*),Read,Write,Glob,Grep,WebSearch,WebFetch"
           claude -p "$(cat .github/prompts/telegram-bot.md)" --allowedTools "$TOOLS" --max-turns 90
 
+      # Lưu nhật ký hỏng thì câu trả lời vẫn đã tới người hỏi, nên KHÔNG làm đỏ job (đỏ là bước
+      # «Báo lỗi nếu trả lời hỏng» ở dưới nhắn nhầm "tra không xong"). Chỉ nhắn cho chat chủ.
+      # Thêm 25/12/2026: từ 07/10 tới 22/11 mọi lượt lưu đều hỏng mà không ai biết.
+      - name: Kiểm nhật ký câu hỏi đã lưu
+        if: steps.doc.outputs.co == 'true' && steps.traloi.outcome == 'success'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if ! python3 scripts/bot_luu.py --kiem-da-luu; then
+            echo "::warning::Bot đã trả lời nhưng chưa lưu đủ câu hỏi vào nhật ký dt_bot_hoi"
+            python3 scripts/telegram_bot.py --chat "${TELEGRAM_CHAT_ID%%,*}" \
+              --bao "📒 Bot vừa trả lời xong một câu hỏi nhưng chưa ghi được câu đó vào nhật ký. Người hỏi vẫn nhận đủ câu trả lời." || true
+          fi
+
       # Không im lặng khi hỏng: Huy đã nhận tin "đang tra" nên phải nhận được kết cục.
       - name: Báo lỗi nếu trả lời hỏng
         if: failure() && steps.doc.outputs.co == 'true'

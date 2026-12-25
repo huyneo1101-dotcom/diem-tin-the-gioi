@@ -54,8 +54,9 @@ def co_ma(args, ma):
 
 def chay(tb_path, bl_path):
     CA.clear()
+    so_tam = pathlib.Path(tempfile.mkdtemp()) / "luu.txt"      # đừng ghi vào sổ thật ở /tmp
     moi = {"SUPABASE_ANON_KEY": "sb_publishable_thu_khong_that", "DT_BOT_KEY": "ma-thu-123",
-           "DT_KEY_FILE": "/khong/co/file/nay"}
+           "DT_KEY_FILE": "/khong/co/file/nay", "BOT_SO_DA_LUU": str(so_tam)}
     with mock.patch.dict(os.environ, moi):
         tb = nap(tb_path, "tb_ghi_ma")
         bl = nap(bl_path, "bl_ghi_ma")
@@ -79,7 +80,44 @@ def chay(tb_path, bl_path):
         with mock.patch.object(bl.subprocess, "run", t):
             rc = bl.ghi({"chat_id": "1", "cau_hoi": "x"})
         kiem("[4] PHẢI CHẶN — bot_luu thiếu mã: mã thoát 1, không gửi mù", rc == 1 and not t.lenh)
+    chay_khoa_du_phong(tb_path, bl_path)
     return all(d for _, d in CA)
+
+
+def chay_khoa_du_phong(tb_path, bl_path):
+    """Ca thật 07/10 tới 22/11/2026: trang chính mất dòng khai khoá, mọi lượt ghi hỏng trong im lặng."""
+    with tempfile.TemporaryDirectory() as tmp:
+        g = pathlib.Path(tmp)
+        khoa = "sb_publishable_" + "x" * 24
+        (g / "index.html").write_text("<html>trang bị cắt mất dòng khoá</html>", encoding="utf-8")
+        (g / "luyen-so-thich.html").write_text(f"var K='{khoa}'", encoding="utf-8")
+        (g / "hoi.json").write_text('[{"chat":"1"},{"chat":"2"}]', encoding="utf-8")
+        moi = {"SUPABASE_ANON_KEY": "", "DT_BOT_KEY": "ma-thu-123", "DT_KEY_FILE": "/khong/co",
+               "BOT_SO_DA_LUU": str(g / "luu.txt"), "BOT_CAU_HOI": str(g / "hoi.json")}
+        with mock.patch.dict(os.environ, moi):
+            bl = nap(bl_path, "bl_khoa")
+            bl.ROOT = g
+            t = Tra()
+            with mock.patch.object(bl.subprocess, "run", t):
+                rc = bl.ghi({"chat_id": "1", "cau_hoi": "x"})
+            kiem("[5] trang chính mất khoá: lấy khoá ở trang dự phòng, vẫn lưu được",
+                 rc == 0 and t.lenh and f"apikey: {khoa}" in t.lenh[0])
+            kiem("[6] PHẢI KÊU: 2 lượt hỏi mới lưu 1 thì --kiem-da-luu trả mã 3", bl.kiem_da_luu() == 3)
+            with mock.patch.object(bl.subprocess, "run", Tra()):
+                bl.ghi({"chat_id": "2", "cau_hoi": "y"})
+            kiem("[7] đối chứng: lưu đủ 2/2 thì --kiem-da-luu im, mã 0", bl.kiem_da_luu() == 0)
+            import bot_luu
+            with mock.patch.object(bot_luu, "ROOT", g):
+                ba = [nap(tb_path, "tb_khoa")._anon_key(),
+                      nap(ROOT / "scripts" / "tin_jaylam.py", "tj_khoa")._anon_key(),
+                      nap(ROOT / "scripts" / "ho_so_doc_gia.py", "hs_khoa").anon_key()]
+            kiem("[9] ba script còn lại (bot, tin Jay Lâm, hồ sơ độc giả) dùng chung khoá dự phòng",
+                 ba == [khoa] * 3)
+            (g / "luyen-so-thich.html").write_text("không có khoá", encoding="utf-8")
+            t = Tra()
+            with mock.patch.object(bl.subprocess, "run", t):
+                rc = bl.ghi({"chat_id": "1", "cau_hoi": "x"})
+            kiem("[8] PHẢI CHẶN: không trang nào có khoá thì mã 1, không gửi mù", rc == 1 and not t.lenh)
 
 
 def ban_hong(goc, bo):
@@ -105,6 +143,9 @@ def main():
         ("gỡ chốt thiếu mã ở bot_luu", tb, ban_hong(bl, "    if not ma:\n"
          '        print("Thiếu mã DT_BOT_KEY — bảng dt_bot_hoi đã khoá chiều ghi (22/11/2026).",\n'
          "              file=sys.stderr)\n        return 1\n")),
+        ("gỡ trang dự phòng chứa khoá (hành vi cũ)", tb,
+         ban_hong(bl, ', "luyen-so-thich.html"')),
+        ("--kiem-da-luu không đếm, luôn cho qua", tb, ban_hong(bl, " if luu >= hoi else 3")),
     ]
     rang = True
     for ten, a, b in hong:

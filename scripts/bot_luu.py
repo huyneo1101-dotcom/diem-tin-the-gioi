@@ -28,8 +28,16 @@ Cơ chế gây vấp trước đó: khoá công khai nằm trong mọi app dùng
 chèn được dòng tuỳ ý; `tin_de_xuat` của bảng này được phiên quét tin trên máy Mac đọc lại
 trong chế độ không hỏi quyền ⇒ chữ người lạ gõ đi thẳng vào một phiên Claude chạy được lệnh.
 
-Key lấy theo thứ tự: biến môi trường `SUPABASE_ANON_KEY` → moi từ `index.html` (nó vốn
-công khai trong đó, không phải bí mật).
+Key lấy theo thứ tự: biến môi trường `SUPABASE_ANON_KEY` → moi từ các trang trong `NOI_CO_KHOA`
+(nó vốn công khai trong đó, không phải bí mật).
+
+⛔ KHÔNG CHỈ TRÔNG VÀO `index.html` (vá 25/12/2026, đừng gỡ chỗ dự phòng). Lượt quét 07/10 cắt nhầm
+670 dòng của trang, mất luôn dòng khai khoá, tới 22/11 mới dựng lại. Suốt 46 ngày đó mọi lượt ghi
+đều hỏng: hai câu hỏi ngày 17/10 và 13/11 không vào nhật ký, mà job vẫn xanh vì lời dặn cho phép
+«lưu hỏng thì đi tiếp». Nay có thêm trang thứ hai mang cùng khoá, và `--kiem-da-luu` để bước sau
+của quy trình biết mà báo cho Huy.
+
+    python3 scripts/bot_luu.py --kiem-da-luu     # mã 3 khi số lượt đã lưu ít hơn số lượt hỏi
 """
 import argparse
 import json
@@ -42,20 +50,27 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 URL = "https://ltmlueqkajqmduoqghdf.supabase.co"
 BANG = "dt_bot_hoi"
+NOI_CO_KHOA = ("index.html", "luyen-so-thich.html")
+SO_DA_LUU = pathlib.Path(os.environ.get("BOT_SO_DA_LUU", "/tmp/bot-luu-xong.txt"))
+CAU_HOI = pathlib.Path(os.environ.get("BOT_CAU_HOI", "/tmp/tg-questions.json"))
 
 
 def anon_key():
     k = os.environ.get("SUPABASE_ANON_KEY", "").strip()
     if k:
         return k
-    html = (ROOT / "index.html").read_text(encoding="utf-8")
     # Bắt CẢ HAI dạng: publishable key kiểu mới (`sb_publishable_…`, đang dùng) và JWT anon
     # kiểu cũ. Bản đầu chỉ bắt JWT nên không thấy key nào — web đã chuyển sang publishable.
-    m = re.search(r"sb_publishable_[A-Za-z0-9_-]{10,}", html)
-    if m:
-        return m.group(0)
-    m = re.search(r"eyJ[A-Za-z0-9_-]{20,}\.[A-Za-z0-9_-]{40,}\.[A-Za-z0-9_-]{20,}", html)
-    return m.group(0) if m else ""
+    for mau in (r"sb_publishable_[A-Za-z0-9_-]{10,}",
+                r"eyJ[A-Za-z0-9_-]{20,}\.[A-Za-z0-9_-]{40,}\.[A-Za-z0-9_-]{20,}"):
+        for ten in NOI_CO_KHOA:
+            try:
+                m = re.search(mau, (ROOT / ten).read_text(encoding="utf-8"))
+            except OSError:
+                continue
+            if m:
+                return m.group(0)
+    return ""
 
 
 def dt_key():
@@ -72,7 +87,8 @@ def dt_key():
 def ghi(ban_ghi):
     key, ma = anon_key(), dt_key()
     if not key:
-        print("Không tìm được anon key (env SUPABASE_ANON_KEY hoặc trong index.html).",
+        print("Không tìm được anon key (env SUPABASE_ANON_KEY hoặc trong "
+              f"{', '.join(NOI_CO_KHOA)}).",
               file=sys.stderr)
         return 1
     if not ma:
@@ -94,16 +110,40 @@ def ghi(ban_ghi):
     ma = out.rsplit("@@", 1)[-1] if "@@" in out else "?"
     if ma.startswith("2"):
         print(f"Đã lưu vào Supabase ({BANG}).")
+        try:
+            with SO_DA_LUU.open("a", encoding="utf-8") as so:
+                so.write("1\n")
+        except OSError as e:
+            print(f"Không ghi được {SO_DA_LUU}: {e}", file=sys.stderr)
         return 0
     print(f"Lưu Supabase HỎNG (HTTP {ma}): {out[:300]} {p.stderr[:200]}", file=sys.stderr)
     return 1
 
 
+def kiem_da_luu():
+    """Mã 0 khi mọi lượt hỏi của phiên này đã vào nhật ký, mã 3 khi thiếu. Chỉ in SỐ, không in chữ."""
+    try:
+        hoi = len(json.loads(CAU_HOI.read_text(encoding="utf-8")))
+    except (OSError, ValueError):
+        hoi = 0
+    try:
+        luu = len(SO_DA_LUU.read_text(encoding="utf-8").split())
+    except OSError:
+        luu = 0
+    print(f"Nhật ký câu hỏi: {luu}/{hoi} lượt đã lưu.")
+    return 0 if luu >= hoi else 3
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--json", metavar="PATH", required=True,
-                    help="file JSON chứa bản ghi cần lưu")
+    ap.add_argument("--json", metavar="PATH", help="file JSON chứa bản ghi cần lưu")
+    ap.add_argument("--kiem-da-luu", action="store_true",
+                    help="so số lượt đã lưu với số lượt hỏi của phiên này")
     args = ap.parse_args()
+    if args.kiem_da_luu:
+        return kiem_da_luu()
+    if not args.json:
+        ap.error("cần --json PATH hoặc --kiem-da-luu")
     try:
         bg = json.loads(pathlib.Path(args.json).read_text(encoding="utf-8"))
     except Exception as e:

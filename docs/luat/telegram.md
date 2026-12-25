@@ -394,6 +394,15 @@ hoặc đổi sang webhook.
 đã vấp thật với `Log: $RUN_URL`. Dùng block scalar `run: |`.
 ⚠️ Prompt cấm bot commit/push. Phiên bot chỉ đọc; `permissions: contents: read`.
 
+⛔ **NHẬT KÝ CÂU HỎI `dt_bot_hoi` TỪNG ĐỨNG TỪ 25/08 TỚI 25/12/2026, nguyên nhân và bản vá (25/12/2026).**
+Hai chuyện chồng nhau: (i) từ 27/08 tới 07/10 không có câu hỏi nào, đếm trên GitHub 261 lượt chạy đều bỏ
+qua bước «Trả lời»; (ii) hai câu hỏi ngày 17/10 và 13/11 được trả lời nhưng không lưu được, vì
+`bot_luu.py` lấy khoá công khai từ `index.html`, mà lượt quét 07/10 21:44 cắt mất đúng dòng đó, tới 22/11
+19:38 mới dựng lại. Job vẫn xanh vì lời dặn cho phép «lưu hỏng thì đi tiếp». Đường ghi file Jay Lâm và đường
+đọc lịch sử chat dùng chung cách lấy khoá nên cũng hỏng trong khoảng ấy. Đã vá: khoá có trang dự phòng
+(`bot_luu.NOI_CO_KHOA`, ba script kia gọi chung một hàm); quy trình có bước so số lượt đã lưu với số lượt hỏi,
+thiếu thì nhắn chat chủ. Canh: ca 5 tới 9 của `tests/test-ghi-kem-ma-dt.py`. Hai câu đã mất không lấy lại được.
+
 ### Học từ câu hỏi người đọc (thêm 27/07/2026, chỉ thị Huy)
 Mỗi lượt hỏi bot được phân loại, lưu lại, và nếu gợi ra tin đáng đưa thì **đề xuất cho Huy
 qua Telegram**. Huy đã chốt: **bot CHỈ đề xuất, không tự nạp web** · hồ sơ lưu **Supabase**.

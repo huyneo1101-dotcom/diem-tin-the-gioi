@@ -28,6 +28,9 @@ import pathlib
 import subprocess
 import sys
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import bot_luu  # noqa: E402
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 URL = "https://ltmlueqkajqmduoqghdf.supabase.co"
 # Mã cấp quyền ĐỌC hai bảng dt_* — nằm NGOÀI repo (repo này public), chmod 600.
@@ -64,13 +67,8 @@ def tai_bot_hoi(gioi_han=500):
 
 
 def anon_key():
-    k = os.environ.get("SUPABASE_ANON_KEY", "").strip()
-    if k:
-        return k
-    import re
-    html = (ROOT / "index.html").read_text(encoding="utf-8")
-    m = re.search(r"sb_publishable_[A-Za-z0-9_-]{10,}", html)
-    return m.group(0) if m else ""
+    """Khoá công khai của kho. Một bản gốc ở `bot_luu.anon_key` (có trang dự phòng, vá 25/12/2026)."""
+    return bot_luu.anon_key()
 
 
 def so_lieu(rows, chat=None):
