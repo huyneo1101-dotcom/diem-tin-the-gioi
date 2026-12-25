@@ -103,7 +103,7 @@ jobs:
         env:
           EMAIL_USER: ${{ secrets.EMAIL_USER }}
           EMAIL_APP_PASSWORD: ${{ secrets.EMAIL_APP_PASSWORD }}
-          EMAIL_TO: ${{ vars.EMAIL_TO || 'lamgiaphat1603@gmail.com,huyneo1101@gmail.com' }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
           SUBJECT_TAG: ${{ inputs.subject_tag || '' }}
           # TẮT EMAIL — chỉ thị Huy 27/07/2026: "từ giờ không cần gửi email cho ai nữa, gửi
           # telegram thôi". Đổi thành '1' là bật lại, không phải dựng lại gì.

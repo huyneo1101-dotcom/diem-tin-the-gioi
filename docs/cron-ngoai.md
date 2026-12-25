@@ -33,7 +33,7 @@ Bấm **Generate token**, copy chuỗi `github_pat_...` — **nó chỉ hiện M
 
 **https://console.cron-job.org/signup** — email + mật khẩu, không cần thẻ.
 
-> ✅ **ĐÃ DỰNG ĐỦ 6 MỐC 27/07/2026** (tài khoản `huyneo1101@gmail.com`), tất cả bật, timezone
+> ✅ **ĐÃ DỰNG ĐỦ 6 MỐC 27/07/2026**, tất cả bật, timezone
 > `Asia/Ho_Chi_Minh`, đều có "Save responses" + "Notify khi fail":
 >
 > | Job | ID | Workflow | Giờ VN |

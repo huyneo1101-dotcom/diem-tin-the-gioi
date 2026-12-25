@@ -12,7 +12,7 @@ const nodemailer = require('nodemailer');
 const WEB_URL = 'https://huyneo1101-dotcom.github.io/diem-tin-the-gioi';
 const EMAIL_USER = process.env.EMAIL_USER;
 const EMAIL_PASS = process.env.EMAIL_APP_PASSWORD;
-const EMAIL_TO = process.env.EMAIL_TO || 'lamgiaphat1603@gmail.com,huyneo1101@gmail.com';
+const EMAIL_TO = process.env.EMAIL_TO || '';   // secret EMAIL_TO, cấm ghi địa chỉ vào mã
 
 function extractDATA(html) {
   const i = html.indexOf('var DATA');
@@ -358,8 +358,8 @@ async function main() {
   // Chỉ bắt buộc secret khi THẬT SỰ gửi email. Với GUI_EMAIL=0 script vẫn phải chạy tới cuối
   // để ghi payload cho Telegram — chết ở đây là Telegram sáng chết theo, kể cả khi Huy đã gỡ
   // secret email khỏi repo (chuyện rất dễ xảy ra sau khi bỏ hẳn kênh email).
-  if (process.env.GUI_EMAIL !== '0' && (!EMAIL_USER || !EMAIL_PASS)) {
-    console.error('LỖI: thiếu secret EMAIL_USER/EMAIL_APP_PASSWORD.'); process.exit(1);
+  if (process.env.GUI_EMAIL !== '0' && (!EMAIL_USER || !EMAIL_PASS || !EMAIL_TO)) {
+    console.error('LỖI: thiếu secret EMAIL_USER/EMAIL_APP_PASSWORD/EMAIL_TO.'); process.exit(1);
   }
   const cur = readDATA('index.html');
   if (!cur) { console.error('LỖI: không đọc được DATA hiện tại (index.html).'); process.exit(1); }

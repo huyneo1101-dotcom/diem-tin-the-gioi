@@ -8,7 +8,7 @@ const nodemailer = require('nodemailer');
 const WEB_URL = 'https://huyneo1101-dotcom.github.io/diem-tin-the-gioi';
 const EMAIL_USER = process.env.EMAIL_USER;                 // gmail dùng để gửi
 const EMAIL_PASS = process.env.EMAIL_APP_PASSWORD;         // App Password 16 ký tự
-const EMAIL_TO = process.env.EMAIL_TO || 'lamgiaphat1603@gmail.com,huyneo1101@gmail.com';
+const EMAIL_TO = process.env.EMAIL_TO || '';   // secret EMAIL_TO, cấm ghi địa chỉ vào mã
 // Trần số tin liệt kê trong THÂN email. Nâng 30 -> 80 (chỉ thị Huy 27/07/2026: "gộp tất cả
 // những tin đã tiếp tục quét được tính từ sau email phiên buổi sáng").
 // VÌ SAO 30 KHÔNG ĐỦ: email TỐI phải gánh CẢ NGÀY tin thường, vì email SÁNG
@@ -226,8 +226,8 @@ async function main() {
     return;
   }
   const dryRun = process.env.DRY_RUN === '1';
-  if (!dryRun && (!EMAIL_USER || !EMAIL_PASS)) {
-    console.error('LỖI: thiếu secret EMAIL_USER / EMAIL_APP_PASSWORD.');
+  if (!dryRun && (!EMAIL_USER || !EMAIL_PASS || !EMAIL_TO)) {
+    console.error('LỖI: thiếu secret EMAIL_USER / EMAIL_APP_PASSWORD / EMAIL_TO.');
     process.exit(1); // lỗi cấu hình -> để job ĐỎ, không nuốt im lặng
   }
   const DATA = extractDATA();

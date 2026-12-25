@@ -190,14 +190,24 @@ def _c2():
 
 @ca(3, "nhận đúng ví A qua dấu hiệu băm")
 def _c3():
-    dau, nhan, _t, loi = doc_ho_so(_ho_so("huyneo1101@gmail.com"))
-    return loi is None and dau == "4b0e43b25e68" and nhan and nhan.startswith("ví A")
+    # Địa chỉ giả, bảng ví giả: mã này nằm ở kho công khai, cấm ghi địa chỉ thật.
+    VI_DA_BIET["16df94931c24"] = VI_DA_BIET["4b0e43b25e68"]
+    try:
+        dau, nhan, _t, loi = doc_ho_so(_ho_so("vi-a@example.com"))
+    finally:
+        del VI_DA_BIET["16df94931c24"]
+    return loi is None and dau == "16df94931c24" and nhan and nhan.startswith("ví A")
 
 
 @ca(4, "nhận đúng ví B qua dấu hiệu băm")
 def _c4():
-    dau, nhan, _t, loi = doc_ho_so(_ho_so("chidoanbusiness@gmail.com"))
-    return loi is None and dau == "fc00b51b4530" and nhan and nhan.startswith("ví B")
+    # Địa chỉ giả, bảng ví giả: mã này nằm ở kho công khai, cấm ghi địa chỉ thật.
+    VI_DA_BIET["96e3095cafed"] = VI_DA_BIET["fc00b51b4530"]
+    try:
+        dau, nhan, _t, loi = doc_ho_so(_ho_so("vi-b@example.com"))
+    finally:
+        del VI_DA_BIET["96e3095cafed"]
+    return loi is None and dau == "96e3095cafed" and nhan and nhan.startswith("ví B")
 
 
 @ca(5, "PHẢI KÊU — ví lạ thì trả nhãn rỗng để bên gọi thoát mã 3, không đoán bừa")
@@ -208,8 +218,8 @@ def _c5():
 
 @ca(6, "[đối chứng] hai email khác nhau KHÔNG ra cùng dấu hiệu")
 def _c6():
-    a = doc_ho_so(_ho_so("huyneo1101@gmail.com"))[0]
-    b = doc_ho_so(_ho_so("chidoanbusiness@gmail.com"))[0]
+    a = doc_ho_so(_ho_so("vi-a@example.com"))[0]
+    b = doc_ho_so(_ho_so("vi-b@example.com"))[0]
     return a != b
 
 
@@ -217,12 +227,13 @@ def _c6():
 def _c7():
     import contextlib
     import io as _io
-    ho_so = {"account": {"email": "huyneo1101@gmail.com", "full_name": "Ho Ten That",
+    ho_so = {"account": {"email": "vi-a@example.com", "full_name": "Ho Ten That",
                          "uuid": "aaaa-bbbb"},
              "organization": {"rate_limit_tier": "default_claude_max_5x",
                               "uuid": "cccc-dddd", "name": "Ten To Chuc"}}
     goc = globals()["lay_ho_so"]
     globals()["lay_ho_so"] = lambda t, mo=None: (ho_so, None)
+    VI_DA_BIET["16df94931c24"] = "ví A"
     os.environ["CLAUDE_CODE_OAUTH_TOKEN"] = "token-gia"
     b = _io.StringIO()
     try:
@@ -230,9 +241,10 @@ def _c7():
             ma = main([])
     finally:
         globals()["lay_ho_so"] = goc
+        VI_DA_BIET.pop("16df94931c24", None)
         os.environ.pop("CLAUDE_CODE_OAUTH_TOKEN", None)
     ra = b.getvalue()
-    cam = ["huyneo1101@gmail.com", "gmail.com", "Ho Ten That", "aaaa-bbbb", "cccc-dddd",
+    cam = ["vi-a@example.com", "example.com", "Ho Ten That", "aaaa-bbbb", "cccc-dddd",
            "Ten To Chuc", "token-gia"]
     return ma == 0 and not any(c in ra for c in cam)
 
@@ -243,7 +255,7 @@ def _c8():
     import io as _io
     goc = globals()["lay_ho_so"]
     globals()["lay_ho_so"] = lambda t, mo=None: (
-        _ho_so("huyneo1101@gmail.com", "default_claude_max_5x"), None)
+        _ho_so("vi-a@example.com", "default_claude_max_5x"), None)
     os.environ["CLAUDE_CODE_OAUTH_TOKEN"] = "x"
     b = _io.StringIO()
     try:
@@ -313,7 +325,7 @@ def _c13():
     globals()["dau_van_han_muc"] = lambda t, mo=None: (
         {"reset_7d": "1787684400", "reset_5h": "1787307000",
          "dung_7d": "0.35", "dung_5h": "0.48",
-         "email": "huyneo1101@gmail.com", "ten": "Ho Ten That"}, None)
+         "email": "vi-a@example.com", "ten": "Ho Ten That"}, None)
     os.environ["CLAUDE_CODE_OAUTH_TOKEN"] = "token-gia"
     b = _io.StringIO()
     try:
@@ -323,7 +335,7 @@ def _c13():
         globals()["lay_ho_so"], globals()["dau_van_han_muc"] = goc_hs, goc_van
         os.environ.pop("CLAUDE_CODE_OAUTH_TOKEN", None)
     ra = b.getvalue()
-    cam = ["huyneo1101@gmail.com", "gmail.com", "Ho Ten That", "token-gia"]
+    cam = ["vi-a@example.com", "example.com", "Ho Ten That", "token-gia"]
     return ma == 0 and "1787684400" in ra and not any(c in ra for c in cam)
 
 

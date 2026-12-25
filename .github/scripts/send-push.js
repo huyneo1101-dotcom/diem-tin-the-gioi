@@ -27,7 +27,7 @@ function hdr(them) {
 async function main() {
   if (!VAPID_PRIVATE) { console.log('Thiếu secret VAPID_PRIVATE — không gửi được.'); process.exitCode = 1; return; }
   if (!DT_BOT_KEY) { console.log('Thiếu secret DT_BOT_KEY — không đọc được danh sách đăng ký.'); process.exitCode = 1; return; }
-  webpush.setVapidDetails('mailto:huyneo1101@gmail.com', VAPID_PUBLIC, VAPID_PRIVATE);
+  webpush.setVapidDetails('https://huyneo1101-dotcom.github.io/diem-tin-the-gioi/', VAPID_PUBLIC, VAPID_PRIVATE);
 
   const r = await fetch(`${SB_URL}/rest/v1/rpc/push_ds_gui`, {
     method: 'POST', headers: hdr({ 'x-dt-key': DT_BOT_KEY }), body: '{}'
