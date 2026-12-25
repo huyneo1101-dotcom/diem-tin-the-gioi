@@ -2,11 +2,29 @@
  "ghiChu": "Do .github/scripts/loc_phieu.py tự giữ, đừng sửa tay",
  "tin": [
   {
+   "title": "\"Đất hiếm Mỹ đang được bán sang châu Á\" vì nhu cầu nội địa yếu",
+   "url": "https://vneconomy.vn/dat-hiem-my-dang-duoc-ban-cho-cac-nuoc-chau-a.htm",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "VnEconomy",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
    "title": "14 quốc gia ra tuyên bố chung kỷ niệm 10 năm phán quyết Biển Đông",
    "url": "https://www.state.gov/releases/office-of-the-spokesperson/2026/07/joint-statement-on-the-tenth-anniversary-of-the-philippines-china-south-china-sea-arbitral-tribunal-award/",
    "category": "Ngoại giao",
    "region": "Đông Á",
    "source": "U.S. Department of State",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "22 tổng chưởng lý bang thuộc phe Dân chủ phản đối kế hoạch áp thuế tới 12,5% của chính quyền Trump lên 59 nước và EU.",
+   "url": "https://x.com/ReutersLegal/status/2074264698564857881",
+   "category": "X/Twitter",
+   "region": "",
+   "source": "@ReutersLegal",
    "ngay": "2026-12-25",
    "phieu": true
   },
@@ -20,6 +38,51 @@
    "phieu": true
   },
   {
+   "title": "5 tập đoàn quốc phòng châu Âu lập liên danh Bliksem EXO phát triển thiết bị đánh chặn ngoài khí quyển",
+   "url": "https://www.defensenews.com/global/europe/2026/07/15/european-firms-plan-exo-atmospheric-interceptor-for-2027-test/",
+   "category": "Công nghệ quân sự",
+   "region": "Châu Âu/NATO",
+   "source": "Defense News",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "8 nước NATO ra mắt sáng kiến chòm vệ tinh HALO",
+   "url": "https://www.defensenews.com/space/2026/07/07/eight-nato-allies-launch-halo-satellite-constellation-initiative/",
+   "category": "Công nghệ quân sự",
+   "region": "Toàn cầu",
+   "source": "Defense News",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "82 binh sĩ Mali bị phe ly khai bắt giữ từ vụ tấn công tháng 4 được trả tự do",
+   "url": "https://www.mesabitribune.com/ap/world/mali-separatists-release-82-soldiers-including-some-held-since-a-major-attack-in-april/article_2f5dc528-fe73-561b-9e70-699388e89608.html",
+   "category": "Chính trị",
+   "region": "",
+   "source": "Associated Press",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "ADB hạ dự báo tăng trưởng châu Á - Thái Bình Dương 2026 xuống 4,9%",
+   "url": "https://baomoi.com/adb-tang-truong-cua-chau-a-va-thai-binh-duong-se-chi-con-4-9-trong-nam-2026-c55575554.epi",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Báo Mới",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "ADB hạ dự báo tăng trưởng châu Á vì chiến tranh Mỹ - Iran kéo dài",
+   "url": "https://vneconomy.vn/adb-ha-du-bao-tang-truong-kinh-te-chau-a.htm",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "VnEconomy",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
    "title": "AFRICOM và Morocco ký MOU lập Trung tâm Huấn luyện - Thử nghiệm Đa miền châu Phi (AMTEC)",
    "url": "https://www.africom.mil/pressrelease/36748/morocco-and-africom-seek-to-establish-the-africa-multidomain-training-and-experimentation",
    "category": "Ngoại giao",
@@ -29,6 +92,15 @@
    "phieu": true
   },
   {
+   "title": "AI đang định hình lại thị trường mua bán tài sản dầu khí Mỹ",
+   "url": "https://baomoi.com/ai-dang-dinh-hinh-lai-thi-truong-mua-ban-tai-san-dau-khi-my-c56832626.epi",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Tạp chí Petrotimes",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
    "title": "ASEAN họp không chính thức với Myanmar lần đầu kể từ đảo chính 2021",
    "url": "https://www.bloomberg.com/news/articles/2026-07-12/asean-begins-re-engaging-myanmar-in-first-talks-since-2021-coup",
    "category": "Ngoại giao",
@@ -36,6 +108,33 @@
    "source": "Bloomberg",
    "ngay": "2026-12-25",
    "phieu": true
+  },
+  {
+   "title": "ASEAN và Trung Quốc thông qua khung Bộ Quy tắc Ứng xử ở Biển Đông sau nhiều năm đàm phán",
+   "url": "",
+   "category": "Ngoại giao",
+   "region": "Đông Á",
+   "source": "ASEAN",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Africa Corps của Nga mất nhiều thị trấn ở Mali trước đà tấn công của JNIM",
+   "url": "https://sofrep.com/news/mission-accomplished-undone-africa-corps-loses-ground-wagner-once-held-in-mali",
+   "category": "Chính trị",
+   "region": "Toàn cầu",
+   "source": "SOFREP",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Ai Cập nhấn mạnh vai trò của Chính quyền Palestine tại Gaza",
+   "url": "https://baomoi.com/ai-cap-nhan-manh-vai-tro-cua-chinh-quyen-palestine-tai-gaza-c56831716.epi",
+   "category": "Chính trị",
+   "region": "Trung Đông",
+   "source": "Báo Tin Tức TTXVN",
+   "ngay": "2026-12-25",
+   "phieu": false
   },
   {
    "title": "Anh gia nhập chương trình tên lửa PrSM của Lục quân Mỹ, chi 254 triệu USD",
@@ -56,11 +155,92 @@
    "phieu": true
   },
   {
+   "title": "Anh khởi công đóng tàu ngầm hạt nhân lớp Dreadnought thứ ba mang tên lửa Trident",
+   "url": "",
+   "category": "Công nghệ quân sự",
+   "region": "Châu Âu/NATO",
+   "source": "Naval News",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Anh muốn lập quỹ chung NATO 50 tỷ USD cho sáng kiến tấn công tầm xa",
+   "url": "https://www.defensenews.com/global/europe/2026/07/09/uk-eyes-50-billion-in-pooled-nato-funds-for-new-long-range-strike-initiative/",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "Defense News",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Anh mở rộng vùng cấm drone tại 155 địa điểm liên quan đến quốc phòng",
+   "url": "https://baomoi.com/anh-mo-rong-vung-cam-drone-tai-155-dia-diem-lien-quan-den-quoc-phong-c56840763.epi",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "Báo VietnamPlus",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Anh trao hợp đồng đầu tiên ở châu Âu cho tên lửa đánh chặn drone giá rẻ",
+   "url": "https://www.gov.uk/government/news/uk-leads-europe-with-contracts-for-low-cost-air-defence-systems",
+   "category": "Công nghệ quân sự",
+   "region": "Châu Âu/NATO",
+   "source": "GOV.UK",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Anh và Canada ra tuyên bố chung về tài trợ quốc phòng đa phương",
+   "url": "https://www.gov.uk/government/news/joint-statement-from-prime-minister-starmer-and-prime-minister-carney-of-canada-on-defence-financing-8-july-2026",
+   "category": "Kinh tế",
+   "region": "Châu Âu/NATO",
+   "source": "Chính phủ Anh",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Anh và Hà Lan ký thỏa thuận 2,4 tỷ bảng đóng tàu đổ bộ thế hệ mới",
+   "url": "https://www.navalnews.com/naval-news/2026/07/uk-netherlands-new-amphibious-ships-deal-2026/",
+   "category": "Công nghệ quân sự",
+   "region": "Châu Âu/NATO",
+   "source": "Naval News",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Anh đầu tư 2 tỷ bảng xây phòng thí nghiệm AI huấn luyện quân đội",
+   "url": "https://www.gov.uk/government/news/ai-battle-lab-to-prepare-british-army-for-modern-warfare",
+   "category": "Công nghệ quân sự",
+   "region": "Châu Âu/NATO",
+   "source": "Bộ Quốc phòng Anh",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Apple cam kết chi 30 tỷ USD mua chip sản xuất tại Mỹ",
+   "url": "https://vneconomy.vn/apple-cam-ket-chi-30-ty-usd-mua-con-chip-san-xuat-o-my.htm",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "VnEconomy",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
    "title": "Aselsan ký hợp đồng 1,47 tỷ euro mở rộng sản xuất lá chắn phòng không Steel Dome của Thổ Nhĩ Kỳ",
    "url": "https://defence-industry.eu/aselsan-signs-e1-47-billion-contract-to-expand-turkish-air-defence-production-and-strengthen-the-steel-dome-architecture/",
    "category": "Công nghệ quân sự",
    "region": "Châu Âu/NATO",
    "source": "Defence Industry Europe",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Australia - Việt Nam ký Tuyên bố Tầm nhìn chung cập nhật về hợp tác quốc phòng",
+   "url": "https://www.minister.defence.gov.au/statements/2026-08-12/2026-updated-joint-vision-statement-further-defence-cooperation-between-department-defence-australia-ministry-national-defence-socialist-republic-viet-nam",
+   "category": "",
+   "region": "",
+   "source": "Bộ Quốc phòng Australia",
    "ngay": "2026-12-25",
    "phieu": true
   },
@@ -74,6 +254,141 @@
    "phieu": true
   },
   {
+   "title": "BIS cảnh báo rủi ro hệ thống từ đòn bẩy cao trong các quỹ đầu cơ trên thị trường trái phiếu",
+   "url": "",
+   "category": "Kinh tế",
+   "region": "Toàn cầu",
+   "source": "Financial Times",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Ba Lan cảnh báo Ukraine: biểu tượng UPA có thể cản trở con đường gia nhập EU",
+   "url": "https://vnexpress.net/ba-lan-canh-bao-ukraine-ve-kha-nang-gia-nhap-eu-5095266.html",
+   "category": "Ngoại giao",
+   "region": "",
+   "source": "VnExpress",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Ba Lan nhận lô xe tăng K2 đầu tiên từ Hàn Quốc trong hợp đồng 1.000 chiếc",
+   "url": "",
+   "category": "Công nghệ quân sự",
+   "region": "Châu Âu/NATO",
+   "source": "Breaking Defense",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Biên bản họp Fed hé lộ bất đồng sâu sắc về hướng đi lãi suất",
+   "url": "https://www.cnbc.com/2026/07/08/fed-minutes-june-2026-.html",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "CNBC",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Block V – biến thể tàu ngầm nguyên tử lớp Virginia mang hỏa lực tên lửa lớn hơn",
+   "url": "https://baomoi.com/block-v-bien-the-tau-ngam-nguyen-tu-lop-virginia-mang-hoa-luc-ten-lua-lon-hon-c56831969.epi",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Boeing lỗ quý mở rộng do đình trệ sản xuất và chi phí chương trình máy bay quân sự vượt dự toán",
+   "url": "",
+   "category": "Kinh tế",
+   "region": "Châu Mỹ",
+   "source": "CNBC",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Brazil khám xét 8 bang, ngăn âm mưu tấn công lễ nhậm chức của Tổng thống",
+   "url": "https://baomoi.com/brazil-kham-xet-8-bang-ngan-am-muu-tan-cong-le-nham-chuc-cua-tong-thong-c56832304.epi",
+   "category": "Chính trị",
+   "region": "Châu Mỹ",
+   "source": "Báo Tin Tức TTXVN",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Brazil khởi động tiến trình trả đũa thuế quan Mỹ",
+   "url": "https://www.aljazeera.com/news/2026/8/14/brazil-begins-exploring-retaliatory-options-to-new-us-tariffs",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Al Jazeera",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Burkina Faso cưỡng ép nhà báo qua đào tạo quân sự giữa lúc đối mặt lệnh trừng phạt mới từ Washington",
+   "url": "https://www.africanews.com/2026/08/15/burkina-faso-imposes-military-training-on-journalists/",
+   "category": "Chính trị",
+   "region": "",
+   "source": "Africanews",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Bán lẻ Mỹ tăng nhẹ, đơn xin trợ cấp thất nghiệp xuống mức thấp mười tuần",
+   "url": "https://www.census.gov/retail/sales.html",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "U.S. Census Bureau",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Bản đồ phủ sóng Starlink tại Việt Nam không hiển thị tên quần đảo Hoàng Sa, Trường Sa",
+   "url": "https://www.sggp.org.vn/ban-do-dich-vu-internet-ve-tinh-starlink-tai-viet-nam-khong-hien-thi-ten-quan-dao-hoang-sa-va-truong-sa-post866904.html",
+   "category": "Ngoại giao",
+   "region": "Đông Á",
+   "source": "Báo Sài Gòn Giải Phóng",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Bắc Kinh lần đầu lên tiếng chỉ trích tập trận Hán Quang 42 của Đài Loan",
+   "url": "https://tuoitre.vn/bac-kinh-lan-dau-len-tieng-ve-cuoc-tap-tran-quan-su-thuong-nien-cua-dai-loan-100260814155221377.htm",
+   "category": "Chính trị",
+   "region": "Đông Á",
+   "source": "Tuổi Trẻ",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Bằng chứng nghiêng về khả năng tên lửa Trung Quốc thử là JL-3",
+   "url": "https://x.com/aadilbrar/status/2074342035096768672",
+   "category": "X/Twitter",
+   "region": "",
+   "source": "@aadilbrar",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Bộ Tài chính Mỹ trừng phạt mạng lưới hạ tầng hỗ trợ ransomware, phối hợp với Anh",
+   "url": "https://home.treasury.gov/news/press-releases/sb0559",
+   "category": "Chính trị",
+   "region": "",
+   "source": "U.S. Department of the Treasury",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Bộ trưởng Quốc phòng Malaysia tuyên bố từ chức",
+   "url": "https://baomoi.com/bo-truong-quoc-phong-malaysia-tuyen-bo-tu-chuc-c56830509.epi",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
    "title": "Bộ trưởng Quốc phòng Nhật - Việt gặp tại Tokyo, khẳng định tăng cường hợp tác an ninh",
    "url": "https://www.japantimes.co.jp/news/2026/07/14/japan/vietnam-japan-defense/",
    "category": "Ngoại giao",
@@ -83,11 +398,74 @@
    "phieu": true
   },
   {
+   "title": "Bộ trưởng Ukraine từ chức, tuyên bố gia nhập quân đội",
+   "url": "https://baomoi.com/bo-truong-ukraine-tu-chuc-tuyen-bo-gia-nhap-quan-doi-c56832525.epi",
+   "category": "Chính trị",
+   "region": "Châu Âu/NATO",
+   "source": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
    "title": "CBO: thâm hụt ngân sách liên bang Mỹ chạm 1.400 tỷ USD trong 9 tháng đầu tài khóa 2026",
    "url": "https://www.cbo.gov/publication/61982",
    "category": "Kinh tế",
    "region": "",
    "source": "CBO",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "CENTCOM hoàn tất đợt không kích thứ hai, đánh khoảng 90 mục tiêu quân sự Iran",
+   "url": "https://english.alarabiya.net/News/middle-east/2026/07/09/latest-strikes-hit-90-military-targets-in-iran-us-military",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "Al Arabiya",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "CENTCOM khẳng định eo biển Hormuz vẫn mở cho tàu bè qua lại",
+   "url": "https://x.com/CENTCOM/status/2076278945993888116",
+   "category": "X/Twitter",
+   "region": "",
+   "source": "@CENTCOM",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "CENTCOM vô hiệu hóa tàu chở dầu vi phạm phong tỏa hải quân nhắm vào Iran",
+   "url": "https://x.com/CENTCOM/status/2077496765553811628",
+   "category": "X/Twitter",
+   "region": "",
+   "source": "@CENTCOM",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "CETA Ấn Độ - Anh và Hiệp định an sinh xã hội chính thức có hiệu lực",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2274280",
+   "category": "",
+   "region": "",
+   "source": "PIB India",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Canada cải tổ luật nhập cư, siết chỉ tiêu thường trú nhân giữa áp lực nhà ở",
+   "url": "",
+   "category": "Chính trị",
+   "region": "Châu Mỹ",
+   "source": "Reuters",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Canada dùng radar vượt đường chân trời của Úc để lấp khoảng trống giám sát Bắc Cực",
+   "url": "https://www.defensenews.com/global/asia-pacific/2026/07/13/canada-to-plug-surveillance-gaps-with-aussie-over-the-horizon-radar/",
+   "category": "Công nghệ quân sự",
+   "region": "Châu Mỹ",
+   "source": "Defense News",
    "ngay": "2026-12-25",
    "phieu": true
   },
@@ -101,11 +479,56 @@
    "phieu": true
   },
   {
+   "title": "Chip Nvidia xuất hiện trong UAV Iran tập kích lực lượng Mỹ",
+   "url": "https://baomoi.com/chip-nvidia-xuat-hien-trong-uav-iran-tap-kich-luc-luong-my-c56831897.epi",
+   "category": "Công nghệ quân sự",
+   "region": "Trung Đông",
+   "source": "Chuyên trang Công an Đà Nẵng - Báo Công an Nhân dân",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Chiến thuật UAV của Ukraine gây thiệt hại lớn bên trong lãnh thổ Nga",
+   "url": "https://www.cnbc.com/2026/07/09/ukraine-drone-strikes-russia-nato.html",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "CNBC",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Chính phủ liên minh tại Đức sụp đổ, mở đường cho bầu cử sớm giữa khủng hoảng ngân sách",
+   "url": "",
+   "category": "Chính trị",
+   "region": "Châu Âu/NATO",
+   "source": "AFP",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Chính phủ thúc đẩy phát triển công nghiệp vật liệu theo chiều sâu",
+   "url": "https://baomoi.com/chinh-phu-thuc-day-phat-trien-cong-nghiep-vat-lieu-theo-chieu-sau-c56832576.epi",
+   "category": "Chính trị",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "source": "Báo Xây Dựng",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
    "title": "Chính quyền Mỹ nêu bật thành tích ngăn chặn nhập cư trái phép",
    "url": "https://baomoi.com/chinh-quyen-my-neu-bat-thanh-tich-ngan-chan-nhap-cu-trai-phep-c55833933.epi",
    "category": "Chính trị",
    "region": "",
    "source": "Báo Tin Tức TTXVN",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Chính quyền Trump gỡ hạn chế với OpenAI, mở đường phát hành rộng GPT-5.6",
+   "url": "https://www.axios.com/2026/07/08/openai-gpt-trump-ban-lifted",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Axios",
    "ngay": "2026-12-25",
    "phieu": true
   },
@@ -117,6 +540,105 @@
    "source": "Al Jazeera",
    "ngay": "2026-12-25",
    "phieu": true
+  },
+  {
+   "title": "Chỉ số nhà quản trị mua hàng toàn cầu cho thấy sản xuất phục hồi nhẹ sau nhiều tháng thu hẹp",
+   "url": "",
+   "category": "Kinh tế",
+   "region": "Toàn cầu",
+   "source": "Reuters",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Chủ tịch Fed Warsh: Fed 'độc lập' dù thường xuyên gặp chính quyền Trump",
+   "url": "https://www.cnbc.com/2026/07/15/feds-warsh-says-he-meets-often-with-trump-administration.html",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "CNBC",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Chứng khoán 24/12: VN-Index mất hơn 34 điểm, áp lực bán lan rộng",
+   "url": "https://baomoi.com/chung-khoan-24-12-vn-index-mat-hon-34-diem-ap-luc-ban-lan-rong-c56841529.epi",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Tạp chí Điện tử & Ứng dụng",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Chứng khoán Mỹ lập đỉnh trong khi tăng trưởng thực chỉ quanh 1,9%, giới kinh tế chỉ ra AI",
+   "url": "https://www.cnbc.com/2026/07/10/stock-market-and-economy-out-of-sync.html",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "CNBC",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Các bộ trưởng quốc phòng NATO nhất trí mục tiêu chi tiêu quân sự mới cao hơn 2% GDP",
+   "url": "",
+   "category": "Ngoại giao",
+   "region": "Châu Âu/NATO",
+   "source": "NATO",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Các hãng chip Đài Loan và Hàn Quốc tăng đầu tư nhà máy tại Mỹ theo chính sách khuyến khích",
+   "url": "",
+   "category": "Kinh tế",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "source": "Nikkei Asia",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Các nước vùng Vịnh và Ai Cập họp khẩn ra tuyên bố chung về tái thiết Gaza",
+   "url": "",
+   "category": "Ngoại giao",
+   "region": "Trung Đông",
+   "source": "Al Jazeera",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Công bố báo cáo thương mại quốc tế Việt Nam 2026",
+   "url": "https://baomoi.com/cong-bo-bao-cao-thuong-mai-quoc-te-viet-nam-2026-c56841841.epi",
+   "category": "Kinh tế",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "source": "Đài Phát thanh và truyền hình Hà Nội",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Cơ quan Vũ trụ châu Âu và EU khởi động chùm vệ tinh trinh sát quân sự dùng chung",
+   "url": "",
+   "category": "Công nghệ quân sự",
+   "region": "Châu Âu/NATO",
+   "source": "SpaceNews",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Cố vấn thương mại Trump nhận định Trung Quốc vi phạm thỏa thuận nhưng Mỹ chọn không trả đũa",
+   "url": "https://www.bloomberg.com/news/articles/2026-07-15/trump-s-aides-see-china-cheating-on-trade-but-shun-retaliation",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Bloomberg",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Cục Xuất nhập khẩu phổ biến quy định mới về xuất xứ hàng hóa tại Gia Lai",
+   "url": "https://baomoi.com/cuc-xuat-nhap-khau-pho-bien-quy-dinh-moi-ve-xuat-xu-hang-hoa-tai-gia-lai-c56841538.epi",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Tạp chí Petrotimes",
+   "ngay": "2026-12-25",
+   "phieu": false
   },
   {
    "title": "Cựu Quốc vương Qatar Sheikh Hamad bin Khalifa Al Thani qua đời ở tuổi 74",
@@ -137,11 +659,56 @@
    "phieu": true
   },
   {
+   "title": "Cựu quan chức hoàng gia một nước vùng Vịnh qua đời, để lại di sản ngoại giao gây tranh cãi",
+   "url": "",
+   "category": "Chính trị",
+   "region": "Trung Đông",
+   "source": "Al Jazeera",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Cựu thủ tướng lưu vong tuyên bố sẽ trở về nước tham gia chính trường bất chấp lệnh truy nã",
+   "url": "",
+   "category": "Chính trị",
+   "region": "Nam Á",
+   "source": "Al Jazeera",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Cựu tổng thống một nước Đông Âu bị kết án tù vì tội tham nhũng trong nhiệm kỳ",
+   "url": "",
+   "category": "Chính trị",
+   "region": "Châu Âu/NATO",
+   "source": "Al Jazeera",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "DARPA trình diễn động cơ tên lửa hạt nhân nhiệt cho tàu vũ trụ cơ động nhanh trên quỹ đạo",
+   "url": "",
+   "category": "Công nghệ quân sự",
+   "region": "Châu Mỹ",
+   "source": "SpaceNews",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
    "title": "Delta Air Lines báo lãi kỷ lục quý 2, giữ nguyên dự báo cả năm 2026 bất chấp chi phí nhiên liệu cao",
    "url": "https://www.cnbc.com/2026/07/10/delta-air-lines-dal-q2-2026-earnings.html",
    "category": "Kinh tế",
    "region": "",
    "source": "CNBC",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Dow Jones lao dốc khi giá dầu nhảy hơn 5% vì căng thẳng Vùng Vịnh",
+   "url": "https://vneconomy.vn/dow-jones-lao-doc-khi-gia-dau-nhay-hon-5-do-cang-thang-o-vung-vinh.htm",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "VnEconomy",
    "ngay": "2026-12-25",
    "phieu": true
   },
@@ -155,11 +722,47 @@
    "phieu": true
   },
   {
+   "title": "Dệt may giữ đà tăng trưởng, mục tiêu xuất khẩu 51 tỷ USD",
+   "url": "https://baomoi.com/det-may-giu-da-tang-truong-muc-tieu-xuat-khau-51-ty-usd-c56832756.epi",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Đài Phát thanh và truyền hình Hà Nội",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
    "title": "Dự án Hydis của châu Âu chốt phương án thiết bị đánh chặn tên lửa siêu vượt âm",
    "url": "https://www.defensenews.com/global/europe/2026/07/13/europes-hydis-project-settles-on-concept-for-hypersonic-interceptor/",
    "category": "Công nghệ quân sự",
    "region": "Châu Âu/NATO",
    "source": "Defense News",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "EU buộc Google mở khả năng tương tác AI trên Android và chia sẻ dữ liệu tìm kiếm",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1634",
+   "category": "Chính trị",
+   "region": "Châu Âu/NATO",
+   "source": "European Commission",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "EU cấm LNG Nga, Mỹ kỳ vọng vào cơ hội xuất khẩu trị giá 45 tỷ USD",
+   "url": "https://baomoi.com/eu-cam-lng-nga-my-ky-vong-vao-co-hoi-xuat-khau-tri-gia-45-ty-usd-c56839308.epi",
+   "category": "Kinh tế",
+   "region": "Châu Âu/NATO",
+   "source": "Báo Tin Tức TTXVN",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "EU họp Hội đồng Đối ngoại, dự kiến thông qua gói trừng phạt Nga thứ 21",
+   "url": "https://www.consilium.europa.eu/en/meetings/fac/2026/07/13/",
+   "category": "Chính trị",
+   "region": "Châu Âu/NATO",
+   "source": "Council of the European Union",
    "ngay": "2026-12-25",
    "phieu": true
   },
@@ -173,11 +776,38 @@
    "phieu": true
   },
   {
+   "title": "EU khởi động khuôn khổ đối tác đầu tư hạ tầng mới với Liên minh châu Phi",
+   "url": "",
+   "category": "Ngoại giao",
+   "region": "Châu Phi",
+   "source": "Hội đồng châu Âu",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
    "title": "EU nhất trí mở cụm đàm phán gia nhập thứ 6 cho Ukraine và Moldova",
    "url": "https://www.euronews.com/my-europe/2026/07/10/eu-agrees-to-open-a-new-accession-cluster-with-ukraine-and-moldova",
    "category": "Ngoại giao",
    "region": "Châu Âu/NATO",
    "source": "Euronews",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "EU phát tín hiệu 'tan băng' trong quan hệ với Israel",
+   "url": "https://baomoi.com/eu-phat-tin-hieu-tan-bang-trong-quan-he-voi-israel-c56830653.epi",
+   "category": "Ngoại giao",
+   "region": "Trung Đông",
+   "source": "Báo Thế Giới & Việt Nam",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "EU ra tuyên bố cảnh báo bạo lực leo thang tại El Obeid, Sudan",
+   "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/07/10/sudan-statement-by-the-high-representative-on-behalf-of-the-eu-on-the-escalating-violence-in-el-obeid/",
+   "category": "Ngoại giao",
+   "region": "Toàn cầu",
+   "source": "Hội đồng châu Âu",
    "ngay": "2026-12-25",
    "phieu": true
   },
@@ -191,6 +821,69 @@
    "phieu": true
   },
   {
+   "title": "EU và Anh lần đầu áp lệnh trừng phạt chung nhắm vào mạng lưới tấn công mạng của Nga",
+   "url": "https://www.gov.uk/government/news/uk-and-eu-strike-russian-cyber-networks-with-new-sanctions",
+   "category": "Chính trị",
+   "region": "Châu Âu/NATO",
+   "source": "GOV.UK",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "EU và MBDA ký thỏa thuận phát triển tên lửa đánh chặn siêu vượt âm AQUILA trong dự án HYDIS",
+   "url": "https://www.navalnews.com/naval-news/2026/07/eu-signs-grant-for-mbda-led-hydis-hypersonic-interceptor-project",
+   "category": "Công nghệ quân sự",
+   "region": "Châu Âu/NATO",
+   "source": "Naval News",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "EU và Nhật Bản nâng cấp quan hệ lên Đối tác An ninh và Quốc phòng chính thức",
+   "url": "",
+   "category": "Ngoại giao",
+   "region": "Châu Âu/NATO",
+   "source": "Hội đồng châu Âu",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "EU và Ukraine ký thỏa thuận hợp tác sản xuất drone quy mô toàn khối",
+   "url": "https://www.euronews.com/my-europe/2026/07/15/von-der-leyen-and-zelenskyy-sign-eu-ukraine-drone-deal",
+   "category": "Ngoại giao",
+   "region": "Châu Âu/NATO",
+   "source": "Euronews",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "FRATERNO XXXIX chính thức khai mạc, khinh hạm Tamandaré lần đầu ra nước ngoài",
+   "url": "https://www.zona-militar.com/pt/2026/08/07/fraterno-xxxix-nova-fragata-tamandare-da-marinha-do-brasil-devera-fazer-sua-estreia-internacional-no-mar-argentino",
+   "category": "",
+   "region": "",
+   "source": "Zona Militar",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Fed công bố Báo cáo Chính sách Tiền tệ bán niên, tân Chủ tịch Warsh cam kết ổn định giá",
+   "url": "https://www.federalreserve.gov/monetarypolicy/files/20260710_mprfullreport.pdf",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Federal Reserve",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Fed giữ nguyên lãi suất nhưng phát tín hiệu thận trọng về lạm phát dịch vụ dai dẳng",
+   "url": "",
+   "category": "Kinh tế",
+   "region": "Châu Mỹ",
+   "source": "Federal Reserve",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
    "title": "Fed nhấn mạnh rủi ro lạm phát trong khi Beige Book cho thấy kinh tế Mỹ còn chống chịu",
    "url": "https://www.federalreserve.gov/newsevents/speech/cook20260715a.htm",
    "category": "Kinh tế",
@@ -200,11 +893,83 @@
    "phieu": true
   },
   {
+   "title": "Gia đình tiêm kích Mirage 2000 có những biến thể chiến đấu nào?",
+   "url": "https://baomoi.com/gia-dinh-tiem-kich-mirage-2000-co-nhung-bien-the-chien-dau-nao-c56831859.epi",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Giá dầu Brent giảm xuống dưới 90 USD/thùng",
+   "url": "https://baomoi.com/gia-dau-brent-giam-xuong-duoi-90-usd-thung-c56838677.epi",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Bnews",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Giá dầu hướng tới tuần tăng khi rủi ro nguồn cung từ Trung Đông vẫn hiện hữu",
+   "url": "https://www.cnbc.com/2026/07/10/oil-edges-lower-but-heads-for-weekly-gain-as-middle-east-supply-risks-persist.html",
+   "category": "Kinh tế",
+   "region": "Trung Đông",
+   "source": "CNBC",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Giá dầu thô tăng khi Mỹ mở các đợt không kích nhằm vào Iran.",
+   "url": "https://x.com/MarketWatch/status/2074618951120584923",
+   "category": "X/Twitter",
+   "region": "",
+   "source": "@MarketWatch",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Giá vàng lập kỷ lục mới khi nhà đầu tư tìm nơi trú ẩn giữa bất ổn địa chính trị",
+   "url": "",
+   "category": "Kinh tế",
+   "region": "Toàn cầu",
+   "source": "Financial Times",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Giá vàng thế giới bật tăng trở lại giữa căng thẳng Trung Đông",
+   "url": "https://vneconomy.vn/luc-bat-day-dua-gia-vang-bat-tang-tro-lai.htm",
+   "category": "Kinh tế",
+   "region": "Toàn cầu",
+   "source": "VnEconomy",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Giám sát thường xuyên dựa trên dữ liệu, cảnh báo sớm rủi ro đối với ổn định kinh tế vĩ mô",
+   "url": "https://baomoi.com/giam-sat-thuong-xuyen-dua-tren-du-lieu-canh-bao-som-rui-ro-doi-voi-on-dinh-kinh-te-vi-mo-c56832886.epi",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Báo Kiểm Toán",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
    "title": "Greenland buộc công ty dầu khí Mỹ hoãn khoan dầu",
    "url": "https://baomoi.com/greenland-buoc-cong-ty-dau-khi-my-hoan-khoan-dau-c55826753.epi",
    "category": "Kinh tế",
    "region": "",
    "source": "Báo Tin Tức TTXVN",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Hamas tuyên bố giải thể bộ máy dân sự cầm quyền ở Gaza sau gần 20 năm điều hành.",
+   "url": "https://x.com/AJEnglish/status/2074337860874912044",
+   "category": "X/Twitter",
+   "region": "",
+   "source": "@AJEnglish",
    "ngay": "2026-12-25",
    "phieu": true
   },
@@ -227,6 +992,42 @@
    "phieu": true
   },
   {
+   "title": "Hàn Quốc - Mỹ ấn định tập trận Ulchi Freedom Shield 2026 diễn ra 17-27/8, khoảng 18.000 quân Hàn tham gia",
+   "url": "https://www.upi.com/Top_News/World-News/2026/08/10/korea-Ulchi-Freedom-Shield-26-US-South-Korea-joint-military-exercise-launch/3191786354705/",
+   "category": "",
+   "region": "",
+   "source": "UPI",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Hàn Quốc ký chương trình đối tác cá thể hóa mở rộng hợp tác an ninh với NATO",
+   "url": "",
+   "category": "Ngoại giao",
+   "region": "Châu Âu/NATO",
+   "source": "NATO",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Hàn Quốc thử nghiệm thành công tàu ngầm KSS-III phóng tên lửa đạn đạo từ ống phóng thẳng đứng",
+   "url": "",
+   "category": "Công nghệ quân sự",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "source": "Naval News",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Hàn Quốc và Nhật Bản khôi phục hoàn toàn hiệp định chia sẻ tình báo quân sự GSOMIA",
+   "url": "",
+   "category": "Ngoại giao",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "source": "Bộ Ngoại giao Nhật Bản",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
    "title": "Hàng trăm UAV Ukraine lao vào Moscow, Nga lập tức đáp trả bằng tên lửa đạn đạo",
    "url": "https://baomoi.com/hang-tram-uav-ukraine-lao-vao-moscow-nga-lap-tuc-dap-tra-bang-ten-lua-dan-dao-c55844993.epi",
    "category": "Công nghệ quân sự",
@@ -236,11 +1037,47 @@
    "phieu": true
   },
   {
+   "title": "Hán Quang 42 kết thúc sau 10 ngày, Bộ trưởng Quốc phòng Đài Loan yêu cầu khắc phục điểm yếu",
+   "url": "https://focustaiwan.tw/politics/202608140027",
+   "category": "",
+   "region": "",
+   "source": "Focus Taiwan",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Hán Quang 42 tiếp tục ngày diễn tập 13/8, mô phỏng kịch bản phòng thủ trước nguy cơ tấn công từ đại lục",
+   "url": "https://www.taipeitimes.com/News/front/archives/2026/08/13/2003842000",
+   "category": "",
+   "region": "",
+   "source": "Taipei Times",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Hơn 10 triệu tỷ đồng tiền gửi của dân và thông điệp của Thủ tướng",
+   "url": "https://baomoi.com/hon-10-trieu-ty-dong-tien-gui-cua-dan-va-thong-diep-cua-thu-tuong-c56841203.epi",
+   "category": "Chính trị",
+   "region": "",
+   "source": "Báo VietnamNet",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
    "title": "Hơn 40 quốc gia ra tuyên bố chung kêu gọi thông báo trước khi phóng tên lửa",
    "url": "https://baomoi.com/hon-40-quoc-gia-ra-tuyen-bo-chung-keu-goi-thong-bao-truoc-khi-phong-ten-lua-c55817884.epi",
    "category": "Công nghệ quân sự",
    "region": "",
    "source": "Báo Thanh Hóa",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Hạ viện Cộng hòa công bố gói ngân sách đối chiếu 'Reconciliation 3.0' với 60 tỷ USD cho quốc phòng",
+   "url": "https://breakingdefense.com/2026/07/house-gop-releases-reconciliation-3-0-with-60b-for-defense/",
+   "category": "Chính trị",
+   "region": "",
+   "source": "Breaking Defense",
    "ngay": "2026-12-25",
    "phieu": true
   },
@@ -263,11 +1100,47 @@
    "phieu": true
   },
   {
+   "title": "Hải quân Mỹ thử nghiệm bầy drone mặt nước không người lái điều phối bằng AI ở Vịnh Ba Tư",
+   "url": "",
+   "category": "Công nghệ quân sự",
+   "region": "Châu Mỹ",
+   "source": "Task & Purpose",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
    "title": "Hải quân, Thủy quân lục chiến và Lục quân Mỹ định hình lại máy bay không người lái đồng đội chiến đấu (CCA)",
    "url": "https://breakingdefense.com/2026/07/the-autonomous-cca-wingmen-of-2030-may-look-nothing-like-todays-assumptions/",
    "category": "Công nghệ quân sự",
    "region": "",
    "source": "Breaking Defense",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "IEA: Hạn chế xuất khẩu đất hiếm của Trung Quốc đe dọa 6.500 tỷ USD sản xuất công nghiệp phương Tây",
+   "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2026",
+   "category": "Kinh tế",
+   "region": "Toàn cầu",
+   "source": "IEA",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "IMF cảnh báo căng thẳng Trung Đông đẩy cao áp lực lạm phát toàn cầu",
+   "url": "https://vneconomy.vn/imf-cang-thang-o-trung-dong-se-day-cao-ap-luc-lam-phat-toan-cau.htm",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "VnEconomy",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "IMF hạ dự báo tăng trưởng kinh tế toàn cầu, cảnh báo phân mảnh thương mại và nợ công",
+   "url": "",
+   "category": "Kinh tế",
+   "region": "Toàn cầu",
+   "source": "IMF",
    "ngay": "2026-12-25",
    "phieu": true
   },
@@ -281,6 +1154,42 @@
    "phieu": true
   },
   {
+   "title": "ISW: Iran tìm cách cản trở nỗ lực của phương Tây và vùng Vịnh nhằm mở lại eo biển Hormuz.",
+   "url": "https://x.com/TheStudyofWar/status/2074608031799652776",
+   "category": "X/Twitter",
+   "region": "",
+   "source": "@TheStudyofWar",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "ISW: Mỹ lần đầu không kích mục tiêu sâu trong nội địa Iran, cách bờ biển hơn 200km",
+   "url": "https://x.com/TheStudyofWar/status/2077544526793584900",
+   "category": "X/Twitter",
+   "region": "",
+   "source": "@TheStudyofWar",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "ISW: Ngừng bắn Mỹ-Iran về bản chất đã chấm dứt",
+   "url": "https://x.com/TheStudyofWar/status/2076846265736802511",
+   "category": "X/Twitter",
+   "region": "",
+   "source": "@TheStudyofWar",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Indonesia khẳng định tập trận hải quân với Trung Quốc gần Đài Loan chỉ là 'ngoại giao hàng hải thường lệ'",
+   "url": "https://news.usni.org/2026/08/13/chinese-indonesian-warships-drill-east-of-taiwan",
+   "category": "Chính trị",
+   "region": "Đông Á",
+   "source": "USNI News",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
    "title": "Indonesia khởi công đóng nội địa tàu ngầm Scorpène Evolved đầu tiên",
    "url": "https://www.navalnews.com/naval-news/2026/07/first-local-construction-of-scorpene-evolved-to-begin-this-month-in-indonesia/",
    "category": "Công nghệ quân sự",
@@ -290,11 +1199,56 @@
    "phieu": true
   },
   {
+   "title": "Iran mở rộng tấn công tàu chở dầu, rủi ro gián đoạn nguồn cung đang gia tăng",
+   "url": "https://baomoi.com/iran-mo-rong-tan-cong-tau-cho-dau-rui-ro-gian-doan-nguon-cung-dang-gia-tang-c56832016.epi",
+   "category": "Kinh tế",
+   "region": "Trung Đông",
+   "source": "Tạp chí VnEconomy",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Iran tuyên bố bắt giữ UAV trinh sát thứ 13 của Mỹ nhờ tác chiến điện tử",
+   "url": "https://baomoi.com/iran-tuyen-bo-bat-giu-uav-trinh-sat-thu-13-cua-my-nho-tac-chien-dien-tu-c56831026.epi",
+   "category": "Công nghệ quân sự",
+   "region": "Trung Đông",
+   "source": "Báo Nhà báo và Công luận",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Iran tập kích 85 căn cứ Mỹ ở vùng Vịnh, chứng khoán toàn cầu bán tháo và giá dầu vọt tăng",
+   "url": "https://fortune.com/2026/07/08/iran-strikes-gulf-global-selloff-stocks-oil-price/",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Fortune",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Iran tập kích trả đũa loạt căn cứ Mỹ ở Vùng Vịnh, Jordan chặn 8 tên lửa",
+   "url": "https://thanhnien.vn/iran-tan-cong-4-can-cu-my-ra-tuyen-bo-moi-ve-eo-bien-hormuz-185260709105914602.htm",
+   "category": "Chính trị",
+   "region": "",
+   "source": "Thanh Niên",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
    "title": "Israel bất ngờ trước tốc độ Iran khôi phục năng lực quân sự",
    "url": "https://baomoi.com/israel-bat-ngo-truoc-toc-do-iran-khoi-phuc-nang-luc-quan-su-c55834625.epi",
    "category": "Công nghệ quân sự",
    "region": "Trung Đông",
    "source": "Báo Tin Tức TTXVN",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Israel giới thiệu hệ thống laser Iron Beam sẵn sàng biên chế đánh chặn rocket tầm ngắn",
+   "url": "",
+   "category": "Công nghệ quân sự",
+   "region": "Trung Đông",
+   "source": "Defense News",
    "ngay": "2026-12-25",
    "phieu": true
   },
@@ -317,11 +1271,128 @@
    "phieu": true
   },
   {
+   "title": "Italy trục xuất 2 nhân viên Đại sứ quán Nga vì cáo buộc gián điệp",
+   "url": "https://www.themoscowtimes.com/2026/07/09/italy-expels-2-russian-embassy-employees-for-spying-a93208",
+   "category": "Chính trị",
+   "region": "",
+   "source": "The Moscow Times",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Khoảnh khắc Kiev chìm vào bóng tối trong đòn tập kích của Nga",
+   "url": "https://baomoi.com/khoanh-khac-kiev-chim-vao-bong-toi-trong-don-tap-kich-cua-nga-c56832169.epi",
+   "category": "Công nghệ quân sự",
+   "region": "Châu Âu/NATO",
+   "source": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
    "title": "Không quân Mỹ chuẩn bị tăng gấp ba sản lượng tên lửa LRASM và JASSM theo hợp đồng mới",
    "url": "https://www.navalnews.com/naval-news/2026/07/lrasm-and-jassm-production-to-triple-under-new-us-air-force-contract/",
    "category": "Công nghệ quân sự",
    "region": "",
    "source": "Naval News",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Không quân Mỹ công bố chương trình máy bay không người lái cộng tác CCA giai đoạn hai",
+   "url": "",
+   "category": "Công nghệ quân sự",
+   "region": "Châu Mỹ",
+   "source": "Breaking Defense",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Không quân Mỹ ký khung hợp đồng dài hạn mua hàng nghìn tên lửa hành trình giá rẻ FAMM",
+   "url": "https://www.defensenews.com/industry/techwatch/2026/07/15/us-air-force-turns-to-cheaper-cruise-missiles-it-can-buy-by-the-thousand/",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "Defense News",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Không quân Mỹ lần đầu bắn tên lửa AMRAAM thật từ drone đồng đội CCA",
+   "url": "https://breakingdefense.com/2026/07/in-first-air-force-fires-live-shot-off-cca-wingman-drone/",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "Breaking Defense",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Không quân Mỹ tìm giải pháp máy bay tiếp dầu cỡ nhỏ cho kịch bản chiến tranh Thái Bình Dương",
+   "url": "https://breakingdefense.com/2026/07/the-solution-to-the-tanker-problem-the-us-military-keeps-finding-in-pacific-wargames/",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "Breaking Defense",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Không quân Vũ trụ Mỹ chi 60 triệu USD cho 5 công ty thử nghiệm mạng vệ tinh đa nhà cung cấp",
+   "url": "https://spacenews.com/space-force-awards-five-companies-60-million-for-multi-vendor-satellite-network-tests/",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "SpaceNews",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Không quân Vũ trụ Mỹ chọn 5 công ty thử nghiệm kết nối Mạng Dữ liệu Không gian",
+   "url": "https://defensescoop.com/2026/08/13/space-force-taps-5-companies-space-data-network-connectivity-demos/",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "DefenseScoop",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Không quân Vũ trụ Mỹ đặt thêm 2 phương tiện cơ động quỹ đạo từ Impulse Space",
+   "url": "https://spacenews.com/space-force-orders-two-more-impulse-space-vehicles-for-maneuvering-demonstrations/",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "SpaceNews",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Không quân Ấn Độ và Malaysia khai mạc tập trận song phương Udara Shakti 2026 tại căn cứ Subang",
+   "url": "https://aninews.in/news/world/asia/india-malaysia-commence-bilateral-exercise-udara-shakti-2026-at-subang-air-base20260813020229/",
+   "category": "Công nghệ quân sự",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "source": "ANI News",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Khơi thông nguồn lực, thúc đẩy thương mại hóa kết quả nghiên cứu",
+   "url": "https://baomoi.com/khoi-thong-nguon-luc-thuc-day-thuong-mai-hoa-ket-qua-nghien-cuu-c56841502.epi",
+   "category": "Kinh tế",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "source": "Báo VietnamPlus",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Kinh tế Đức suy giảm năm thứ hai liên tiếp, mô hình công nghiệp xuất khẩu gặp thách thức",
+   "url": "",
+   "category": "Kinh tế",
+   "region": "Châu Âu/NATO",
+   "source": "Financial Times",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Kinh tế Ấn Độ tăng trưởng nhanh nhất nhóm nền kinh tế lớn nhờ đầu tư hạ tầng và tiêu dùng",
+   "url": "",
+   "category": "Kinh tế",
+   "region": "Nam Á",
+   "source": "Reuters",
    "ngay": "2026-12-25",
    "phieu": true
   },
@@ -335,6 +1406,42 @@
    "phieu": true
   },
   {
+   "title": "LHQ cảnh báo nguy cơ leo thang sau các cuộc tấn công mới ở Eo biển Hormuz",
+   "url": "https://news.un.org/en/story/2026/07/1167898",
+   "category": "Ngoại giao",
+   "region": "Trung Đông",
+   "source": "Liên Hợp Quốc",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "LHQ: JNIM dùng khoản tiền chuộc 50 triệu USD để mở rộng tấn công ở Mali",
+   "url": "https://www.theglobeandmail.com/world/article-islamist-group-used-50-million-ransom-to-escalate-its-attacks-in-mali/",
+   "category": "Chính trị",
+   "region": "Toàn cầu",
+   "source": "The Globe and Mail",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Libya's Haftar củng cố vai trò trung gian an ninh ở Sahel sau vụ giải cứu con tin Mỹ bị IS bắt giữ",
+   "url": "https://www.usnews.com/news/world/articles/2026-08-14/exclusive-libyas-haftar-played-key-role-in-release-of-us-hostage-held-by-islamic-state-sources-say",
+   "category": "Ngoại giao",
+   "region": "",
+   "source": "Reuters (qua US News)",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Lithuania ký MoU tham gia chương trình tàu chuẩn hóa của Na Uy bên lề thượng đỉnh",
+   "url": "https://www.navalnews.com/naval-news/2026/07/kongsberg-norway-standardised-vessels-lithuania-uk/",
+   "category": "",
+   "region": "",
+   "source": "Naval News",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
    "title": "Liên hợp quốc kêu gọi đàm phán tìm giải pháp lâu dài cho xung đột Trung Đông",
    "url": "https://baomoi.com/lien-hop-quoc-keu-goi-dam-phan-tim-giai-phap-lau-dai-cho-xung-dot-trung-dong-c55824811.epi",
    "category": "Ngoại giao",
@@ -344,11 +1451,65 @@
    "phieu": true
   },
   {
+   "title": "Liên minh châu Âu thông qua cơ chế trừng phạt mới nhắm vào lách luật xuất khẩu công nghệ",
+   "url": "",
+   "category": "Chính trị",
+   "region": "Châu Âu/NATO",
+   "source": "Reuters",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Lockheed Martin phát triển hệ thống tải trọng module cho tên lửa siêu vượt âm",
+   "url": "https://www.defensedaily.com/lockheed-martin-developing-modular-payload-system-for-hypersonic-missiles/weapons/",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "Defense Daily",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Làm cùng lúc 5 công việc vượt khủng hoảng tài chính, cách một người phụ nữ nuôi dạy ba người con thành doanh nhân và tỷ phú",
+   "url": "https://baomoi.com/lam-cung-luc-5-cong-viec-vuot-khung-hoang-tai-chinh-cach-mot-nguoi-phu-nu-nuoi-day-ba-nguoi-con-thanh-doanh-nhan-va-ty-phu-c56823751.epi",
+   "category": "Kinh tế",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "source": "Chuyên trang Doanh nhân & Pháp luật - Báo Pháp luật Việt Nam",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Lâm Đồng dự Hội nghị tổng kết công tác ngành ngân hàng năm 2026",
+   "url": "https://baomoi.com/lam-dong-du-hoi-nghi-tong-ket-cong-tac-nganh-ngan-hang-nam-2026-c56841470.epi",
+   "category": "Ngoại giao",
+   "region": "",
+   "source": "Báo Lâm Đồng",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
    "title": "Lãnh đạo IMF, WB, WTO, IEA ra tuyên bố chung phối hợp ứng phó tác động kinh tế của chiến sự Trung Đông",
    "url": "https://www.wto.org/english/news_e/news26_e/dgno_08jul26_448_e.htm",
    "category": "Kinh tế",
    "region": "Toàn cầu",
    "source": "WTO",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Lãnh đạo phe đối lập Pakistan bị bắt giữ giữa căng thẳng trước thềm bầu cử",
+   "url": "",
+   "category": "Chính trị",
+   "region": "Nam Á",
+   "source": "Al Jazeera",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Lạm phát Mỹ hạ nhiệt bất ngờ xuống 3,5% trong tháng 6, giảm mạnh nhất 6 năm",
+   "url": "https://www.cnbc.com/2026/07/14/consumer-price-index-inflation-report-june-2026.html",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "CNBC",
    "ngay": "2026-12-25",
    "phieu": true
   },
@@ -362,8 +1523,80 @@
    "phieu": true
   },
   {
+   "title": "Lầu Năm Góc chi tới 244 triệu USD cho Palantir theo hợp đồng không đấu thầu",
+   "url": "https://www.defenseone.com/business/2026/08/pentagon-palantir-no-bid/415400/",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "Defense One",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Lầu Năm Góc công bố hơn 500 triệu USD mua sắm mới qua chương trình APFIT, ưu tiên hệ thống tự hành và tác chiến điện tử",
+   "url": "https://defensescoop.com/2026/07/14/pentagon-announces-new-apfit-procurements-software/",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "DefenseScoop",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Lầu Năm Góc gia tăng cực mạnh quy mô phi đội tiêm kích F-15EX",
+   "url": "https://baomoi.com/lau-nam-goc-gia-tang-cuc-manh-quy-mo-phi-doi-tiem-kich-f-15ex-c56831223.epi",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Lầu Năm Góc khẳng định AUKUS 'toàn lực', cảnh báo liên minh 'cường quốc tầm trung' là viển vông",
+   "url": "https://breakingdefense.com/2026/08/on-asia-trip-dod-policy-chief-has-praise-for-aukus-and-a-warning-for-middle-powers/",
+   "category": "Ngoại giao",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "source": "Breaking Defense",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Lầu Năm Góc tìm UAV giá rẻ thay MQ-9 Reaper sau khi mất gần 30 chiếc ở Iran",
+   "url": "https://www.defensenews.com/industry/techwatch/2026/07/08/pentagon-to-explore-cheaper-replacements-for-the-mq-9-reaper/",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "Defense News",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Lầu Năm Góc, Boeing và RTX ký thỏa thuận khung 7 năm tăng sản xuất tên lửa đánh chặn SM-3",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4567790/department-of-war-boeing-and-rtx-forge-agreements-to-strengthen-production-of-c/",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "Department of War (war.gov)",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
    "title": "Lục quân Mỹ chọn 4 công ty phát triển xe phá bãi mìn tự hành (chương trình EABC)",
    "url": "https://breakingdefense.com/2026/07/army-selects-four-companies-for-new-autonomous-breaching-program/",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "Breaking Defense",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Lục quân Mỹ chọn nhà thầu phát triển pháo tầm xa thế hệ mới thay thế chương trình ERCA đã hủy",
+   "url": "",
+   "category": "Công nghệ quân sự",
+   "region": "Châu Mỹ",
+   "source": "Defense News",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Lục quân Mỹ chọn đơn vị phòng không chuẩn bị cho nhiệm vụ Golden Dome",
+   "url": "https://breakingdefense.com/2026/08/army-selects-air-defense-unit-to-prepare-for-golden-dome-mission/",
    "category": "Công nghệ quân sự",
    "region": "",
    "source": "Breaking Defense",
@@ -380,11 +1613,137 @@
    "phieu": true
   },
   {
+   "title": "Lục quân Philippines và Australia khởi động Exercise Carabaroo 2026 trong khuôn khổ Predator's Run",
+   "url": "https://tribune.net.ph/2026/07/22/phl-australian-armies-launch-exercise-carabaroo-2026",
+   "category": "",
+   "region": "",
+   "source": "Daily Tribune",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Lực lượng Không gian Mỹ hoàn tất tái cơ cấu mua sắm, lập 9 danh mục đầu tư",
+   "url": "https://spacenews.com/space-force-completes-procurement-reorganization-creating-nine-acquisition-portfolios/",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "SpaceNews",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Lực lượng Không gian Mỹ trao loạt hợp đồng công nghệ nhanh cho ngành công nghiệp thương mại",
+   "url": "https://www.spaceforce.mil/News/Article-Display/Article/4537826/space-force-delivers-rapid-tech-awards-for-commercial-industry/",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "Lực lượng Không gian Mỹ",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Mali ân xá cho cựu điệp viên Pháp bị kết án 20 năm tù vì cáo buộc âm mưu đảo chính",
+   "url": "https://www.france24.com/en/africa/20260813-mali-grants-presidential-pardon-to-french-national-sentenced-to-20-years-in-prison",
+   "category": "Ngoại giao",
+   "region": "",
+   "source": "France 24",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Mali ân xá điệp viên tình báo Pháp DGSE nhờ trung gian Morocco",
+   "url": "https://www.yabiladi.com/articles/details/200671/agent-francais-dgse-libere-mali.html",
+   "category": "Ngoại giao",
+   "region": "",
+   "source": "Yabiladi.com",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Minh bạch hóa chuỗi cung ứng cà-phê",
+   "url": "https://baomoi.com/minh-bach-hoa-chuoi-cung-ung-ca-phe-c56841574.epi",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Báo Nhân Dân",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Máy bay tác chiến điện tử MC-55A Peregrine của Úc lần đầu vào Biển Đông",
+   "url": "https://www.twz.com/air/australias-mc-55-electronic-warfare-jet-has-entered-the-south-china-sea",
+   "category": "Công nghệ quân sự",
+   "region": "Đông Á",
+   "source": "The War Zone (TWZ)",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Món quà đặc biệt của Thủ tướng Israel dành cho ông Trump",
+   "url": "https://baomoi.com/mon-qua-dac-biet-cua-thu-tuong-israel-danh-cho-ong-trump-c56832868.epi",
+   "category": "Chính trị",
+   "region": "Trung Đông",
+   "source": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
    "title": "Mỹ - Nhật Bản - Hàn Quốc thảo luận tăng cường hợp tác an ninh và kinh tế",
    "url": "https://baomoi.com/my-nhat-ban-han-quoc-thao-luan-tang-cuong-hop-tac-an-ninh-va-kinh-te-c55671695.epi",
    "category": "Kinh tế",
    "region": "Đông Á",
    "source": "Báo Tin Tức TTXVN",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Mỹ cam kết tiếp tục đàm phán với Iran bất chấp các cuộc tấn công gần đây",
+   "url": "https://www.axios.com/2026/07/09/trump-iran-strait-hormuz-battle",
+   "category": "Ngoại giao",
+   "region": "",
+   "source": "Axios",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Mỹ chuẩn bị gói trừng phạt kinh tế 'chưa từng có' với Iran, Trump nói không quan tâm ảnh hưởng bầu cử giữa kỳ",
+   "url": "https://www.scmp.com/news/world/middle-east/article/3364150/us-readies-iran-penalties-trump-downplays-midterms-impact",
+   "category": "Chính trị",
+   "region": "",
+   "source": "South China Morning Post",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Mỹ làm trung gian đạt thỏa thuận phân định biên giới biển giữa Liban và Israel",
+   "url": "",
+   "category": "Ngoại giao",
+   "region": "Trung Đông",
+   "source": "Bộ Ngoại giao Mỹ",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Mỹ lần đầu tập kích hạ tầng bên trong Iran kể từ ngừng bắn 8/4, bắn tên lửa hành trình vào 2 cầu đường sắt",
+   "url": "https://x.com/BarakRavid/status/2075011509323796967",
+   "category": "X/Twitter",
+   "region": "",
+   "source": "@BarakRavid",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Mỹ phát hiện chip Nvidia trong máy bay không người lái Iran",
+   "url": "https://baomoi.com/my-phat-hien-chip-nvidia-trong-may-bay-khong-nguoi-lai-iran-c56830210.epi",
+   "category": "Kinh tế",
+   "region": "Trung Đông",
+   "source": "Báo Tiền Phong",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Mỹ thu hồi quyền miễn trừ trừng phạt dầu mỏ với Iran sau loạt vụ tấn công tàu chở dầu ở Hormuz.",
+   "url": "https://x.com/Rory_Johnston/status/2074568070908002448",
+   "category": "X/Twitter",
+   "region": "",
+   "source": "@Rory_Johnston",
    "ngay": "2026-12-25",
    "phieu": true
   },
@@ -398,11 +1757,182 @@
    "phieu": true
   },
   {
+   "title": "Mỹ tái áp trừng phạt dầu mỏ Iran, giáng đòn nặng vào kinh tế Tehran",
+   "url": "https://tuoitre.vn/kinh-te-iran-hung-don-nang-sau-khi-my-tai-ap-lenh-trung-phat-100260709145610204.htm",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Tuổi Trẻ",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Mỹ tính chấm dứt viện trợ quân sự, Israel đứng trước bài toán ngân sách",
+   "url": "https://baomoi.com/my-tinh-cham-dut-vien-tro-quan-su-israel-dung-truoc-bai-toan-ngan-sach-c56832335.epi",
+   "category": "Công nghệ quân sự",
+   "region": "Trung Đông",
+   "source": "Báo Tin Tức TTXVN",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
    "title": "Mỹ và CARICOM IMPACS ký thỏa thuận chia sẻ dữ liệu sinh trắc học đầu tiên",
    "url": "https://www.state.gov/releases/office-of-the-spokesperson/2026/07/united-states-and-caricom-impacs-sign-landmark-biometrics-and-data-sharing-partnership-memorandum-of-cooperation/",
    "category": "Ngoại giao",
    "region": "",
    "source": "U.S. Department of State",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Mỹ và Trung Quốc gia hạn thỏa thuận đình chiến thương mại thêm 6 tháng",
+   "url": "https://baomoi.com/my-va-trung-quoc-gia-han-thoa-thuan-dinh-chien-thuong-mai-them-6-thang-c56841527.epi",
+   "category": "Kinh tế",
+   "region": "Đông Á",
+   "source": "Tạp chí Điện tử & Ứng dụng",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Mỹ và các nước \"Shield of the Americas\" ra tuyên bố chung về tiến trình bầu cử ở Colombia",
+   "url": "https://www.state.gov/releases/office-of-the-spokesperson/2026/07/joint-statement-by-members-of-the-shield-of-the-americas-3",
+   "category": "Ngoại giao",
+   "region": "",
+   "source": "Bộ Ngoại giao Mỹ",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Mỹ và các nước Mỹ Latinh ký sáng kiến chung chống tội phạm xuyên quốc gia và di cư bất hợp pháp",
+   "url": "",
+   "category": "Ngoại giao",
+   "region": "Châu Mỹ",
+   "source": "Bộ Ngoại giao Mỹ",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Mỹ và Ấn Độ ký thỏa thuận khung hợp tác công nghệ quốc phòng, bán dẫn và không gian",
+   "url": "",
+   "category": "Ngoại giao",
+   "region": "Nam Á",
+   "source": "Bộ Ngoại giao Mỹ",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Mỹ xác nhận Lebanon-Israel bước vào giai đoạn tiếp theo của thỏa thuận giải giáp Hezbollah",
+   "url": "https://english.alarabiya.net/News/middle-east/2026/07/09/us-says-lebanon-israel-enter-next-phase-of-hezbollah-disarmament-deal",
+   "category": "Ngoại giao",
+   "region": "Trung Đông",
+   "source": "Al Arabiya",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Mỹ áp thuế 25% lên hầu hết hàng hoá Brazil sau điều tra Section 301",
+   "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ustr-section-301-action-brazils-unreasonable-acts-policies-and-practices",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "USTR",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Mỹ điều thêm tàu sân bay tới Trung Đông giữa lo ngại về tình trạng USS Abraham Lincoln",
+   "url": "https://www.scmp.com/news/world/middle-east/article/3363960/us-sends-new-aircraft-carrier-mideast-amid-concerns-over-abraham-lincoln?utm_source=rss_feed",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "South China Morning Post",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Mỹ, Nhật Bản, Hàn Quốc ra tuyên bố chung tái khẳng định cam kết hòa bình eo biển Đài Loan",
+   "url": "https://www.state.gov/releases/office-of-the-spokesperson/2026/07/united-states-japan-republic-of-korea-rok-trilateral-foreign-ministers-meeting",
+   "category": "Ngoại giao",
+   "region": "",
+   "source": "Bộ Ngoại giao Mỹ",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Mỹ, Nhật, Hàn thiết lập ban thư ký ba bên thường trực điều phối an ninh khu vực",
+   "url": "",
+   "category": "Ngoại giao",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "source": "Bộ Ngoại giao Mỹ",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Mỹ: Lạm phát tăng lên mức cao nhất kể từ năm 2023",
+   "url": "https://baomoi.com/my-lam-phat-tang-len-muc-cao-nhat-ke-tu-nam-2023-c56832670.epi",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Báo Tin Tức TTXVN",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Mỹ: Việc rút khỏi USMCA có thể buộc Quốc hội phải hành động",
+   "url": "https://baomoi.com/my-viec-rut-khoi-usmca-co-the-se-buoc-quoc-hoi-phai-hanh-dong-c55575158.epi",
+   "category": "Chính trị",
+   "region": "",
+   "source": "Báo Mới",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "NATO công bố Tuyên bố thượng đỉnh Ankara",
+   "url": "https://x.com/NATO/status/2074834022019014926",
+   "category": "X/Twitter",
+   "region": "",
+   "source": "@NATO",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "NATO lập quỹ đầu tư mạo hiểm rót vốn cho startup công nghệ lưỡng dụng và AI quốc phòng",
+   "url": "",
+   "category": "Công nghệ quân sự",
+   "region": "Toàn cầu",
+   "source": "Defense News",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "NATO và Liên minh châu Âu ký tuyên bố hợp tác thứ tư về an ninh hàng hải và hạ tầng ngầm",
+   "url": "",
+   "category": "Ngoại giao",
+   "region": "Châu Âu/NATO",
+   "source": "NATO",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "NATO đàm phán mua tới 10 máy bay GlobalEye của Saab để thay phi đội AWACS Mỹ",
+   "url": "https://vnexpress.net/nato-vach-ke-hoach-thay-phi-doi-may-bay-mat-than-cua-my-5095100.html",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "VnExpress",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "NK News: Trung Quốc đề nghị làm trung gian thu xếp thượng đỉnh Mỹ - Triều",
+   "url": "https://baomoi.com/nk-news-trung-quoc-de-nghi-lam-trung-gian-thu-xep-thuong-dinh-my-trieu-c56831276.epi",
+   "category": "Ngoại giao",
+   "region": "Đông Á",
+   "source": "Báo Tin Tức TTXVN",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Na Uy và Đức đặt chung sáu tàu ngầm lớp 212CD, tiêu chuẩn hóa hạm đội tàu ngầm Bắc Âu",
+   "url": "",
+   "category": "Công nghệ quân sự",
+   "region": "Châu Âu/NATO",
+   "source": "Naval News",
    "ngay": "2026-12-25",
    "phieu": true
   },
@@ -416,6 +1946,33 @@
    "phieu": true
   },
   {
+   "title": "Nam Phi tổ chức bầu cử, đảng cầm quyền lần đầu mất đa số tuyệt đối sau ba thập niên",
+   "url": "",
+   "category": "Chính trị",
+   "region": "Châu Phi",
+   "source": "AFP",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Nga chỉ trích cam kết viện trợ 70 tỷ euro của NATO cho Ukraine là 'vô trách nhiệm'",
+   "url": "https://vnexpress.net/nga-chi-trich-cam-ket-cua-nato-voi-ukraine-5095210.html",
+   "category": "Ngoại giao",
+   "region": "",
+   "source": "VnExpress",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Nga cấm hoàn toàn xuất khẩu dầu diesel để bình ổn thị trường nội địa",
+   "url": "https://vneconomy.vn/nga-cam-hoan-toan-xuat-khau-dau-diesel.htm",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "VnEconomy",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
    "title": "Nga gắn nhãn 'điệp viên nước ngoài' cho chính trị gia phản chiến Nadezhdin",
    "url": "https://www.themoscowtimes.com/2026/07/10/anti-war-politician-boris-nadezhdin-branded-foreign-agent-a93222",
    "category": "Chính trị",
@@ -423,6 +1980,78 @@
    "source": "The Moscow Times",
    "ngay": "2026-12-25",
    "phieu": true
+  },
+  {
+   "title": "Nga không kích hạ tầng quân sự của Ukraine, Đức dự báo về triển vọng hòa bình",
+   "url": "https://baomoi.com/nga-khong-kich-ha-tang-quan-su-cua-ukraine-duc-du-bao-ve-trien-vong-hoa-binh-c56831431.epi",
+   "category": "Công nghệ quân sự",
+   "region": "Châu Âu/NATO",
+   "source": "Báo VietnamNet",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Nga muốn hợp tác sản xuất trực thăng Ka-226 tại Việt Nam",
+   "url": "https://baomoi.com/nga-muon-hop-tac-san-xuat-truc-thang-ka-226-tai-viet-nam-c56831309.epi",
+   "category": "Công nghệ quân sự",
+   "region": "Châu Âu/NATO",
+   "source": "Báo Giáo Dục & Thời Đại",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Nga oanh tạc các cơ sở công nghiệp quốc phòng Ukraine trong đợt tập kích quy mô lớn",
+   "url": "https://baomoi.com/nga-oanh-tac-cac-co-so-cong-nghiep-quoc-phong-ukraine-trong-dot-tap-kich-quy-mo-lon-c56832366.epi",
+   "category": "Công nghệ quân sự",
+   "region": "Châu Âu/NATO",
+   "source": "Báo Tiền Phong",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Nga thông qua luật siết chặt kiểm soát tổ chức phi chính phủ và truyền thông độc lập",
+   "url": "",
+   "category": "Chính trị",
+   "region": "Nga–Ukraine",
+   "source": "The Moscow Times",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Nga tiến hành đợt tập kích tên lửa - UAV lớn thứ tư nhằm vào Ukraine kể từ 1/6",
+   "url": "https://x.com/TheStudyofWar/status/2074262425554067757",
+   "category": "X/Twitter",
+   "region": "",
+   "source": "@TheStudyofWar",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Nga tuyên bố tiếp tục hỗ trợ quân sự cho các nước vùng Sahel",
+   "url": "https://baoquocte.vn/noi-chau-phi-dang-thuc-tinh-lan-thu-hai-nga-tuyen-bo-tiep-tuc-ho-tro-quan-su-cho-cac-nuoc-vung-sahel-416229.html",
+   "category": "Ngoại giao",
+   "region": "",
+   "source": "Thế giới & Việt Nam",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Nga tập kích Kiev bằng loạt tên lửa siêu thanh",
+   "url": "https://baomoi.com/nga-tap-kich-kiev-bang-loat-ten-lua-sieu-thanh-c56832400.epi",
+   "category": "Công nghệ quân sự",
+   "region": "Châu Âu/NATO",
+   "source": "Báo Công Lý",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Nga tập kích Kiev bằng tên lửa đạn đạo",
+   "url": "https://baomoi.com/nga-tap-kich-kiev-bang-ten-lua-dan-dao-c56832870.epi",
+   "category": "Công nghệ quân sự",
+   "region": "Châu Âu/NATO",
+   "source": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
+   "ngay": "2026-12-25",
+   "phieu": false
   },
   {
    "title": "Nga và Ukraine đưa ra tuyên bố đối nghịch về các vụ đánh tàu; giá lúa mì bật tăng",
@@ -439,6 +2068,42 @@
    "category": "Công nghệ quân sự",
    "region": "Châu Âu/NATO",
    "source": "VietTimes",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Nghị sĩ Cộng hòa lo ngại nguy cơ chính phủ đóng cửa ngay trước bầu cử giữa kỳ",
+   "url": "https://www.axios.com/2026/07/10/government-shutdown-congress-republicans-midterm-elections",
+   "category": "Chính trị",
+   "region": "",
+   "source": "Axios",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Nghị viện châu Âu thông qua đạo luật trí tuệ nhân tạo toàn diện đầu tiên trên thế giới",
+   "url": "",
+   "category": "Chính trị",
+   "region": "Châu Âu/NATO",
+   "source": "AFP",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Ngoại trưởng Mỹ công du vùng Vịnh thúc đẩy bình thường hóa quan hệ Saudi Arabia - Israel",
+   "url": "",
+   "category": "Ngoại giao",
+   "region": "Trung Đông",
+   "source": "Bộ Ngoại giao Mỹ",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Ngoại trưởng Mỹ điện đàm với Ngoại trưởng Saudi Arabia về an ninh khu vực",
+   "url": "https://www.state.gov/releases/office-of-the-spokesperson/2026/07/secretary-rubios-call-with-saudi-foreign-minister-prince-faisal-bin-farhan-al-saud-13",
+   "category": "Ngoại giao",
+   "region": "",
+   "source": "Bộ Ngoại giao Mỹ",
    "ngay": "2026-12-25",
    "phieu": true
   },
@@ -461,6 +2126,123 @@
    "phieu": true
   },
   {
+   "title": "Ngành Ngân hàng phát huy vai trò điều hành chính sách tiền tệ, hỗ trợ tăng trưởng kinh tế",
+   "url": "https://baomoi.com/nganh-ngan-hang-phat-huy-vai-tro-dieu-hanh-chinh-sach-tien-te-ho-tro-tang-truong-kinh-te-c56841792.epi",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Báo Đồng Tháp",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Ngân hàng Nhà nước: Tín dụng năm 2026 tăng 15,5%, điều hành chính sách tiền tệ linh hoạt hỗ trợ tăng trưởng kinh tế",
+   "url": "https://baomoi.com/ngan-hang-nha-nuoc-tin-dung-nam-2026-tang-15-5-dieu-hanh-chinh-sach-tien-te-linh-hoat-ho-tro-tang-truong-kinh-te-c56832678.epi",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Tạp chí Công thương",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Ngân hàng Thế giới cảnh báo gánh nặng nợ của các nước đang phát triển đạt mức cao kỷ lục",
+   "url": "",
+   "category": "Kinh tế",
+   "region": "Toàn cầu",
+   "source": "World Bank",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Ngân hàng Thụy Sĩ UBS công bố lợi nhuận quý tăng mạnh sau khi sáp nhập Credit Suisse",
+   "url": "",
+   "category": "Kinh tế",
+   "region": "Châu Âu/NATO",
+   "source": "CNBC",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Ngân hàng Trung ương Hàn Quốc nâng lãi suất lên 2,75%",
+   "url": "https://www.bok.or.kr/eng/bbs/E0000634/view.do?depth=400423&depth2=400417&depth3=400423&menuNo=400423&nttId=11062944&oldMenuNo=400423&pageIndex=1&pageUnit=10&programType=newsDataEng&searchCnd=1&searchKwd=",
+   "category": "Kinh tế",
+   "region": "Đông Á",
+   "source": "Bank of Korea",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Ngân hàng Trung ương Nhật Bản tăng lãi suất lần đầu sau nhiều năm, chấm dứt chính sách siêu nới lỏng",
+   "url": "",
+   "category": "Kinh tế",
+   "region": "Đông Á",
+   "source": "Nikkei Asia",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Ngân hàng Trung ương châu Âu hạ lãi suất lần thứ ba khi lạm phát khu vực đồng euro về gần mục tiêu",
+   "url": "",
+   "category": "Kinh tế",
+   "region": "Châu Âu/NATO",
+   "source": "Reuters",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Ngân hàng Việt Nam đầu tiên vào Trung tâm Tài chính quốc tế",
+   "url": "https://baomoi.com/ngan-hang-viet-nam-dau-tien-vao-trung-tam-tai-chinh-quoc-te-c56841922.epi",
+   "category": "Kinh tế",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "source": "Tạp chí Tri thức",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Người có nhiều tài khoản ngân hàng sẽ phải xác minh những gì?",
+   "url": "https://baomoi.com/nguoi-co-nhieu-tai-khoan-ngan-hang-se-phai-xac-minh-nhung-gi-c56832803.epi",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Báo Lào Cai",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Nhiều doanh nghiệp tăng giá bán xi măng từ đầu năm 2027",
+   "url": "https://baomoi.com/nhieu-doanh-nghiep-tang-gia-ban-xi-mang-tu-dau-nam-2027-c56832853.epi",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Báo Xây Dựng",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Nhà Trắng công bố báo cáo cáo buộc hơn 40 quốc gia tiếp tay Trung Quốc né thuế quan Mỹ",
+   "url": "https://www.washingtonpost.com/politics/2026/08/13/white-house-says-more-than-40-nations-help-china-dodge-tariffs/",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "The Washington Post",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Nhà Trắng công bố cải tổ nội các, thay thế ba bộ trưởng giữa nhiệm kỳ",
+   "url": "",
+   "category": "Chính trị",
+   "region": "Châu Mỹ",
+   "source": "Axios",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Nhà Trắng triển khai AI truy quét mạng lưới né thuế quan liên quan Trung Quốc",
+   "url": "https://www.bloomberg.com/news/articles/2026-08-13/trump-trade-enforcers-deploy-ai-to-crack-down-on-tariff-dodging",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Bloomberg",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
    "title": "Nhà khoa học Trung Quốc công bố vũ khí vi sóng công suất cao 100GW nhắm vệ tinh quỹ đạo thấp",
    "url": "https://www.scmp.com/news/china/science/article/3360000/100-gigawatts-china-unveils-its-high-power-microwave-weapon-arsenal",
    "category": "Công nghệ quân sự",
@@ -468,6 +2250,276 @@
    "source": "South China Morning Post",
    "ngay": "2026-12-25",
    "phieu": true
+  },
+  {
+   "title": "Nhà truyền giáo Mỹ bị bắt cóc ở Niger được thả sau 9 tháng giam giữ",
+   "url": "https://www.washingtonpost.com/world/2026/08/14/niger-kidnapped-us-missionary-released/91dd1474-97b9-11f1-9ef9-1be722184483_story.html",
+   "category": "Ngoại giao",
+   "region": "",
+   "source": "The Washington Post",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Nhìn lại năm 2026: Hormuz tê liệt, cú sốc năng lượng lan khắp toàn cầu",
+   "url": "https://baomoi.com/nhin-lai-nam-2026-hormuz-te-liet-cu-soc-nang-luong-lan-khap-toan-cau-c56830433.epi",
+   "category": "Kinh tế",
+   "region": "Trung Đông",
+   "source": "Báo Tin Tức TTXVN",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Nhóm Bộ Tứ QUAD ra tuyên bố chung mở rộng hợp tác an ninh hàng hải và hạ tầng số",
+   "url": "",
+   "category": "Ngoại giao",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "source": "Bộ Ngoại giao Nhật Bản",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Nhóm G7 ra tuyên bố chung thiết lập cơ chế giám sát chuỗi cung ứng khoáng sản chiến lược",
+   "url": "",
+   "category": "Ngoại giao",
+   "region": "Toàn cầu",
+   "source": "Reuters",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Nhóm nghị sĩ Mỹ đề xuất bán 100 tiêm kích F-16 cho Ukraine",
+   "url": "https://baomoi.com/nhom-nghi-si-my-de-xuat-ban-100-tiem-kich-f-16-cho-ukraine-c56832649.epi",
+   "category": "Công nghệ quân sự",
+   "region": "Châu Âu/NATO",
+   "source": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Nhận định 25/12: Sắc đỏ tiếp tục chi phối thị trường",
+   "url": "https://baomoi.com/nhan-dinh-25-12-sac-do-tiep-tuc-chi-phoi-thi-truong-c56841530.epi",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Tạp chí Điện tử & Ứng dụng",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Nhật Bản - New Zealand ký thỏa thuận hậu cần quân sự ACSA, nâng cấp quan hệ song phương",
+   "url": "https://www.mofa.go.jp/press/release/press1e_000382.html",
+   "category": "",
+   "region": "",
+   "source": "Bộ Ngoại giao Nhật Bản",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Nhật Bản hạ thủy khu trục hạm Aegis cỡ lớn đầu tiên lớp ASEV chuyên phòng thủ tên lửa đạn đạo",
+   "url": "",
+   "category": "Công nghệ quân sự",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "source": "Naval News",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Nhật Bản phản đối mạnh việc Putin thăm quần đảo Kuril tranh chấp ngay sau khi thị sát diễn tập",
+   "url": "https://www.cnbc.com/2026/08/14/putin-kuril-islands-japan.html",
+   "category": "",
+   "region": "",
+   "source": "CNBC",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Nhật Bản thông qua sửa đổi hiến pháp diễn giải cho phép mở rộng vai trò phòng vệ tập thể",
+   "url": "",
+   "category": "Chính trị",
+   "region": "Đông Á",
+   "source": "Reuters",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Nhật Bản và Anh hoàn tất phê chuẩn hiệp định phát triển chung tiêm kích thế hệ sáu GCAP",
+   "url": "",
+   "category": "Ngoại giao",
+   "region": "Đông Á",
+   "source": "Bộ Ngoại giao Nhật Bản",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Nhật Bản và Philippines ký hiệp định tiếp cận đối ứng cho phép quân đội hai nước đồn trú luân phiên",
+   "url": "",
+   "category": "Ngoại giao",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "source": "Bộ Ngoại giao Nhật Bản",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Những lát cắt phía sau nghìn tỷ USD kim ngạch thương mại",
+   "url": "https://baomoi.com/nhung-lat-cat-phia-sau-nghin-ty-usd-kim-ngach-thuong-mai-c56841510.epi",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Tạp chí Mekong Asean",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Những điểm nhấn trong cuộc gặp giữa Tổng thống Mỹ và tân Thủ tướng Israel",
+   "url": "https://baomoi.com/nhung-diem-nhan-trong-cuoc-gap-giua-tong-thong-my-va-tan-thu-tuong-israel-c56837815.epi",
+   "category": "Chính trị",
+   "region": "Trung Đông",
+   "source": "Báo Công An Nhân Dân",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Nigeria đàm phán tái cơ cấu nợ với các chủ nợ quốc tế giữa khủng hoảng tiền tệ",
+   "url": "",
+   "category": "Kinh tế",
+   "region": "Châu Phi",
+   "source": "Reuters",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Nâng cao 7 nhóm năng lực điều hành và lấy kết quả phát triển kinh tế làm thước đo",
+   "url": "https://baomoi.com/nang-cao-7-nhom-nang-luc-dieu-hanh-va-lay-ket-qua-phat-trien-kinh-te-lam-thuoc-do-c56832667.epi",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Tạp chí VnEconomy",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Nâng cao hiệu quả ứng dụng khoa học, công nghệ để thúc đẩy tăng trưởng",
+   "url": "https://baomoi.com/nang-cao-hieu-qua-ung-dung-khoa-hoc-cong-nghe-de-thuc-day-tang-truong-c56841662.epi",
+   "category": "Kinh tế",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "source": "Báo Cà Mau",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Nâng tầm hệ thống thương vụ, hỗ trợ doanh nghiệp vươn ra thế giới",
+   "url": "https://baomoi.com/nang-tam-he-thong-thuong-vu-ho-tro-doanh-nghiep-vuon-ra-the-gioi-c56832808.epi",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Báo Công An Nhân Dân",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "OECD kêu gọi cải cách thuế doanh nghiệp toàn cầu, cảnh báo cạnh tranh xuống đáy",
+   "url": "",
+   "category": "Kinh tế",
+   "region": "Toàn cầu",
+   "source": "OECD",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "OPEC mất dần quyền kiểm soát thị trường dầu mỏ",
+   "url": "https://baomoi.com/opec-mat-dan-quyen-kiem-soat-thi-truong-dau-mo-c56831719.epi",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Tạp chí Petrotimes",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "OPEC+ gia hạn cắt giảm sản lượng dầu nhằm giữ giá giữa lo ngại nhu cầu yếu",
+   "url": "",
+   "category": "Kinh tế",
+   "region": "Trung Đông",
+   "source": "Reuters",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "PANAMAX 2026 bế mạc, Bộ trưởng Quốc phòng Mỹ Hegseth dự lễ tại Panama",
+   "url": "https://www.prensa.com/judiciales/pete-hegseth-volvera-a-panama-para-clausurar-el-ejercicio-panamax-2026/",
+   "category": "",
+   "region": "",
+   "source": "La Prensa Panamá",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "PETROCONS đoàn kết vượt khó, phát huy truyền thống kiên cường của người Xây lắp Dầu khí",
+   "url": "https://baomoi.com/petrocons-doan-ket-vuot-kho-phat-huy-truyen-thong-kien-cuong-cua-nguoi-xay-lap-dau-khi-c56841431.epi",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Tạp chí Petrotimes",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Pakistan không kích miền Đông Afghanistan, nhiều người thiệt mạng",
+   "url": "https://baomoi.com/pakistan-khong-kich-mien-dong-afghanistan-nhieu-nguoi-thiet-mang-c56832332.epi",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "Báo VietnamPlus",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Pakistan không kích miền Đông Afghanistan, nhiều người thương vong",
+   "url": "https://baomoi.com/pakistan-khong-kich-mien-dong-afghanistan-nhieu-nguoi-thuong-vong-c56838934.epi",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "Đài Phát thanh và truyền hình Hà Nội",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Pakistan và Afghanistan liên tiếp không kích trả đũa, căng thẳng biên giới leo thang",
+   "url": "https://baomoi.com/pakistan-va-afghanistan-lien-tiep-khong-kich-tra-dua-cang-thang-bien-gioi-leo-thang-c56838462.epi",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "Báo Thanh Hóa",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Philippines có Phó Tổng thống mới",
+   "url": "https://baomoi.com/philippines-co-pho-tong-thong-moi-c56841851.epi",
+   "category": "Chính trị",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "source": "Đài Phát thanh và truyền hình Hà Nội",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Philippines nhận hệ thống tên lửa bờ BrahMos đầu tiên, tăng năng lực phòng thủ Biển Đông",
+   "url": "",
+   "category": "Công nghệ quân sự",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "source": "Naval News",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Philippines phê chuẩn Phó Tổng thống mới",
+   "url": "https://baomoi.com/philippines-phe-chuan-pho-tong-thong-moi-c56832849.epi",
+   "category": "Chính trị",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "source": "Đài Phát thanh và truyền hình Hà Nội",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Phiên toàn thể Hội nghị Tham tán thương mại năm 2026",
+   "url": "https://baomoi.com/phien-toan-the-hoi-nghi-tham-tan-thuong-mai-nam-2026-c56832683.epi",
+   "category": "Ngoại giao",
+   "region": "",
+   "source": "Tạp chí Công thương",
+   "ngay": "2026-12-25",
+   "phieu": false
   },
   {
    "title": "Pháp cấp phép Ukraine sản xuất nội địa tên lửa Aster-30, SCALP và bom AASM Hammer, giao 16 Rafale",
@@ -479,11 +2531,182 @@
    "phieu": true
   },
   {
+   "title": "Pháp giải tán quốc hội, tổng thống kêu gọi bầu cử lập pháp sớm sau thất bại bầu cử châu Âu",
+   "url": "",
+   "category": "Chính trị",
+   "region": "Châu Âu/NATO",
+   "source": "AFP",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Pháp tổ chức bầu cử tổng thống sớm hơn dự kiến",
+   "url": "https://baomoi.com/phap-to-chuc-bau-cu-tong-thong-som-hon-du-kien-c56839290.epi",
+   "category": "Chính trị",
+   "region": "Châu Âu/NATO",
+   "source": "Báo Thanh Hóa",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Pháp và Ý khởi động dự án chung phát triển tên lửa hành trình tấn công mặt đất tầm 1.000km",
+   "url": "",
+   "category": "Công nghệ quân sự",
+   "region": "Châu Âu/NATO",
+   "source": "Defense News",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Pháp điều chỉnh lịch bầu cử Tổng thống năm 2027",
+   "url": "https://baomoi.com/phap-dieu-chinh-lich-bau-cu-tong-thong-nam-2027-c56838222.epi",
+   "category": "Chính trị",
+   "region": "Châu Âu/NATO",
+   "source": "Đại Biểu Nhân Dân",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Phát hiện chip Nvidia trong UAV Iran tấn công vị trí Mỹ ở Trung Đông",
+   "url": "https://baomoi.com/phat-hien-chip-nvidia-trong-uav-iran-tan-cong-vi-tri-my-o-trung-dong-c56832103.epi",
+   "category": "Công nghệ quân sự",
+   "region": "Trung Đông",
+   "source": "Báo Tin Tức TTXVN",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Phát triển thị trường gỗ nội địa theo hướng bền vững",
+   "url": "https://baomoi.com/phat-trien-thi-truong-go-noi-dia-theo-huong-ben-vung-c56841626.epi",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Báo Nhân Dân",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Phân tích: Tổng thống Erdogan nổi lên là bên hưởng lợi chính trị lớn nhất từ thượng đỉnh NATO tại Ankara.",
+   "url": "https://x.com/EU_ISS/status/2074778368210268419",
+   "category": "X/Twitter",
+   "region": "",
+   "source": "@EU_ISS",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Phó Thủ tướng Thường trực Phạm Gia Túc: Thương vụ là tuyến đầu của nền kinh tế ở nước ngoài",
+   "url": "https://baomoi.com/pho-thu-tuong-thuong-truc-pham-gia-tuc-thuong-vu-la-tuyen-dau-cua-nen-kinh-te-o-nuoc-ngoai-c56832494.epi",
+   "category": "Kinh tế",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "source": "Báo Chính Phủ",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Phó Thủ tướng nêu thước đo mới với Thương vụ Việt Nam ở nước ngoài",
+   "url": "https://baomoi.com/pho-thu-tuong-neu-thuoc-do-moi-voi-thuong-vu-viet-nam-o-nuoc-ngoai-c56832562.epi",
+   "category": "Chính trị",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "source": "Báo VTC News",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Phú Nghĩa lấy phát triển kinh tế làm động lực tăng trưởng hai con số",
+   "url": "https://baomoi.com/phu-nghia-lay-phat-trien-kinh-te-lam-dong-luc-tang-truong-hai-con-so-c56832722.epi",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Báo Hà Nội Mới",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Phần Lan và Thụy Điển ký thỏa thuận hợp tác quốc phòng chung với các nước Baltic",
+   "url": "",
+   "category": "Ngoại giao",
+   "region": "Châu Âu/NATO",
+   "source": "Reuters",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Phổ biến quy định mới về xuất xứ hàng hóa, tháo gỡ vướng mắc cho doanh nghiệp",
+   "url": "https://baomoi.com/pho-bien-quy-dinh-moi-ve-xuat-xu-hang-hoa-thao-go-vuong-mac-cho-doanh-nghiep-c56841744.epi",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Báo Nhân Dân",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Putin thăm đảo Kuril tranh chấp ngay sau khi thị sát tổng kết diễn tập Hạm đội Thái Bình Dương, Nhật Bản phản đối mạnh",
+   "url": "https://meduza.io/en/news/2026/08/13/putin-visits-the-kuril-islands-for-the-first-time-japan-issues-a-strong-protest",
+   "category": "",
+   "region": "",
+   "source": "Meduza",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Quan hệ Mỹ - Trung Quốc năm 2026: Bốn cuộc gặp cấp cao, chưa nhiều kết quả thực chất",
+   "url": "https://baomoi.com/quan-he-my-trung-quoc-nam-2026-bon-cuoc-gap-cap-cao-chua-nhieu-ket-qua-thuc-chat-c56840072.epi",
+   "category": "Ngoại giao",
+   "region": "Đông Á",
+   "source": "Báo Tiền Phong",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
    "title": "Quân sự thế giới hôm nay, 22-7: Boeing ra mắt máy bay tác chiến hiệp đồng không người lái MQ-28 Ghost Bat",
    "url": "https://baomoi.com/quan-su-the-gioi-hom-nay-22-7-boeing-ra-mat-may-bay-tac-chien-hiep-dong-khong-nguoi-lai-mq-28-ghost-bat-c55672777.epi",
    "category": "Công nghệ quân sự",
    "region": "",
    "source": "Báo Quân Đội Nhân Dân",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Quân sự thế giới hôm nay, 24-12: Điều gì sẽ xảy ra nếu xuất hiện một cuộc xung đột ngoài không gian?",
+   "url": "https://baomoi.com/quan-su-the-gioi-hom-nay-24-12-dieu-gi-se-xay-ra-neu-xuat-hien-mot-cuoc-xung-dot-ngoai-khong-gian-c56841303.epi",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "Báo Quân Đội Nhân Dân",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Quốc hội Anh thông qua cải cách Thượng viện, loại bỏ ghế quý tộc cha truyền con nối",
+   "url": "",
+   "category": "Chính trị",
+   "region": "Châu Âu/NATO",
+   "source": "Reuters",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Quốc hội Hàn Quốc thông qua cải cách hệ thống công tố sau nhiều tháng bế tắc chính trị",
+   "url": "",
+   "category": "Chính trị",
+   "region": "Đông Á",
+   "source": "Reuters",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Quốc hội Mỹ thông qua dự luật ngân sách quốc phòng thường niên với mức chi kỷ lục",
+   "url": "",
+   "category": "Chính trị",
+   "region": "Châu Mỹ",
+   "source": "Reuters",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Quốc hội Mỹ thông qua luật cải cách quy trình chứng nhận kết quả bầu cử tổng thống",
+   "url": "",
+   "category": "Chính trị",
+   "region": "Châu Mỹ",
+   "source": "Reuters",
    "ngay": "2026-12-25",
    "phieu": true
   },
@@ -506,11 +2729,155 @@
    "phieu": true
   },
   {
+   "title": "Rheinmetall, MBDA phát triển vũ khí laser cho hải quân Đức",
+   "url": "https://www.defensenews.com/global/europe/2026/07/10/rheinmetall-mbda-to-develop-laser-weapon-for-german-navy/",
+   "category": "Công nghệ quân sự",
+   "region": "Châu Âu/NATO",
+   "source": "Defense News",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Rơi trực thăng trên dãy Pyrenees ở Tây Ban Nha, 3 người thiệt mạng",
+   "url": "https://baomoi.com/roi-truc-thang-tren-day-pyrenees-o-tay-ban-nha-3-nguoi-thiet-mang-c56832839.epi",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "Báo Tin Tức TTXVN",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "SK Hynix dự kiến đầu tư 10 tỷ USD vào AI và bán dẫn năm 2027",
+   "url": "https://baomoi.com/sk-hynix-du-kien-dau-tu-10-ty-usd-vao-ai-va-ban-dan-nam-2027-c56841551.epi",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Tạp chí Điện tử & Ứng dụng",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Sa thải tại Amazon phơi bày thị trường lao động Mỹ bị AI làm bão hòa",
+   "url": "https://www.cnbc.com/2026/07/11/burnout-frustration-and-heartbreak-amazon-layoffs-take-their-toll.html",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "CNBC",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Samsung Electronics báo lợi nhuận phục hồi nhờ giá chip nhớ tăng và nhu cầu AI",
+   "url": "",
+   "category": "Kinh tế",
+   "region": "Đông Á",
+   "source": "CNBC",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Saudi Arabia cân nhắc mở rộng tuyến ống dẫn dầu ra Biển Đỏ",
+   "url": "https://baomoi.com/saudi-arabia-can-nhac-mo-rong-tuyen-ong-dan-dau-ra-bien-do-c55575690.epi",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Báo Mới",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Saudi Arabia ký thỏa thuận sản xuất nội địa hệ thống phòng không tầm ngắn với đối tác châu Âu",
+   "url": "",
+   "category": "Công nghệ quân sự",
+   "region": "Trung Đông",
+   "source": "Defense News",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Saudi Arabia đánh chặn tên lửa hành trình và 2 UAV của Houthi",
+   "url": "https://baomoi.com/saudi-arabia-danh-chan-ten-lua-hanh-trinh-va-2-uav-cua-houthi-c56832143.epi",
+   "category": "Công nghệ quân sự",
+   "region": "Trung Đông",
+   "source": "Báo Tin Tức TTXVN",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Space Force hậu thuẫn thử nghiệm động cơ đẩy lai DOTS của Parabilis cho vệ tinh CubeSat cơ động",
+   "url": "https://spacenews.com/parabilis-tests-propulsion-system-for-maneuverable-cubesats/",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "SpaceNews",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
    "title": "Space Force ký hợp đồng 69 triệu USD với Slingshot Aerospace cho huấn luyện AI phòng thủ không gian",
    "url": "https://spacenews.com/space-force-awards-slingshot-69-million-for-ai-enabled-training-technology/",
    "category": "Công nghệ quân sự",
    "region": "",
    "source": "SpaceNews",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Space Force ký hợp đồng phóng chùm vệ tinh cảnh báo tên lửa siêu vượt âm lên quỹ đạo tầm trung",
+   "url": "",
+   "category": "Công nghệ quân sự",
+   "region": "Châu Mỹ",
+   "source": "SpaceNews",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Space Force đưa vào biên chế hệ thống gây nhiễu vệ tinh đối phương Meadowlands",
+   "url": "https://taskandpurpose.com/news/space-force-meadowlands-jamming-system/",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "Task & Purpose",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Space Force đề xuất ngân sách tăng mạnh cho năng lực tác chiến không gian phòng thủ vệ tinh",
+   "url": "",
+   "category": "Công nghệ quân sự",
+   "region": "Châu Mỹ",
+   "source": "SpaceNews",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Sàn thương mại điện tử Việt Nam cần gì để cạnh tranh với các nền tảng quốc tế?",
+   "url": "https://baomoi.com/san-thuong-mai-dien-tu-viet-nam-can-gi-de-canh-tranh-voi-cac-nen-tang-quoc-te-c56841705.epi",
+   "category": "Kinh tế",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "source": "Báo Gia Lai",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Thanh tra Chính phủ nêu khoản đầu tư 70 tỷ đồng của Handico có nguy cơ tổn thất",
+   "url": "https://baomoi.com/thanh-tra-chinh-phu-neu-khoan-dau-tu-70-ty-dong-cua-handico-co-nguy-co-ton-that-c56832925.epi",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Báo VietnamNet",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Thuế nhập khẩu 0% với linh kiện xe máy điện xuất khẩu",
+   "url": "https://baomoi.com/thue-nhap-khau-0-voi-linh-kien-xe-may-dien-xuat-khau-c56841553.epi",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Tạp chí Điện tử & Ứng dụng",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Thuế quan mới của Trump đe doạ tham vọng xuất khẩu drone hàng chục tỷ USD của Ukraine sang Mỹ",
+   "url": "https://kyivindependent.com/trump-imposes-steep-tariffs-on-drone-imports/",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Kyiv Independent",
    "ngay": "2026-12-25",
    "phieu": true
   },
@@ -524,11 +2891,92 @@
    "phieu": true
   },
   {
+   "title": "Thái tử Saudi Arabia và Thủ tướng Canada bàn hợp tác song phương tại Jeddah",
+   "url": "https://english.alarabiya.net/News/saudi-arabia/2026/07/09/mbs-canada-s-carney-discuss-regional-developments-bilateral-ties-in-jeddah",
+   "category": "Ngoại giao",
+   "region": "Trung Đông",
+   "source": "Al Arabiya",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Thâm hụt ngân sách Mỹ phình to, chi phí trả lãi nợ công vượt ngân sách quốc phòng",
+   "url": "",
+   "category": "Kinh tế",
+   "region": "Châu Mỹ",
+   "source": "Financial Times",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Thúc đẩy liên kết ba nhà, thương mại hóa sản phẩm khoa học, công nghệ trong nông nghiệp",
+   "url": "https://baomoi.com/thuc-day-lien-ket-ba-nha-thuong-mai-hoa-san-pham-khoa-hoc-cong-nghe-trong-nong-nghiep-c56840620.epi",
+   "category": "Kinh tế",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "source": "Báo Nhân Dân",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Thăm dò: Ken Paxton và James Talarico bám sát nhau trong cuộc đua vào Thượng viện Texas",
+   "url": "https://emersoncollegepolling.com/texas-2026-poll-paxton-and-talarico/",
+   "category": "Chính trị",
+   "region": "",
+   "source": "Emerson College Polling",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Thương mại Việt Nam – Indonesia đạt 18,26 tỉ USD sau 11 tháng",
+   "url": "https://baomoi.com/thuong-mai-viet-nam-indonesia-dat-18-26-ti-usd-sau-11-thang-c56841837.epi",
+   "category": "Kinh tế",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "source": "Báo Văn hóa",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Thương mại Việt Nam – Nhật Bản đạt 54,2 tỉ USD sau 11 tháng",
+   "url": "https://baomoi.com/thuong-mai-viet-nam-nhat-ban-dat-54-2-ti-usd-sau-11-thang-c56832943.epi",
+   "category": "Kinh tế",
+   "region": "Đông Á",
+   "source": "Báo Văn hóa",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
    "title": "Thượng nghị sĩ Lindsey Graham qua đời đột ngột ở tuổi 71",
    "url": "https://www.axios.com/2026/07/12/lindsey-graham-dies-suddenly-71",
    "category": "Chính trị",
    "region": "",
    "source": "Axios",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Thượng nghị sĩ kỳ cựu bang California qua đời ở tuổi 82 sau thời gian dài lâm bệnh",
+   "url": "",
+   "category": "Chính trị",
+   "region": "Châu Mỹ",
+   "source": "Axios",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Thượng viện Mỹ chặn dự luật ngân sách quốc phòng 1,15 nghìn tỷ USD vì chiến sự Iran",
+   "url": "https://thehill.com/policy/defense/5967878-senate-democrats-block-ndaa/",
+   "category": "Chính trị",
+   "region": "",
+   "source": "The Hill",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Thượng viện Mỹ rót 40 triệu USD tích hợp tên lửa Bullseye cho Thủy quân lục chiến đối phó Trung Quốc",
+   "url": "https://www.navalnews.com/naval-news/2026/07/usmc-general-atomics-bullseye-missile-china",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "Naval News",
    "ngay": "2026-12-25",
    "phieu": true
   },
@@ -540,6 +2988,33 @@
    "source": "Senate Foreign Relations Committee",
    "ngay": "2026-12-25",
    "phieu": true
+  },
+  {
+   "title": "Thượng đỉnh EU thông qua gói mở rộng, khởi động đàm phán kết nạp với Ukraine và Moldova",
+   "url": "",
+   "category": "Ngoại giao",
+   "region": "Châu Âu/NATO",
+   "source": "AFP",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Thế giới 24/12: Hai tàu dầu phát nổ ở Hormuz; Mỹ - Trung gia hạn đình chiến thương mại; Rome rực rỡ đón Giáng sinh",
+   "url": "https://baomoi.com/the-gioi-24-12-hai-tau-dau-phat-no-o-hormuz-my-trung-gia-han-dinh-chien-thuong-mai-rome-ruc-ro-don-giang-sinh-c56838919.epi",
+   "category": "Kinh tế",
+   "region": "Trung Đông",
+   "source": "Báo An Giang",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Thế giới năm 2027: Những phép thử ngoại giao giữa các cuộc xung đột kéo dài",
+   "url": "https://baomoi.com/the-gioi-nam-2027-nhung-phep-thu-ngoai-giao-giua-cac-cuoc-xung-dot-keo-dai-c56838293.epi",
+   "category": "Ngoại giao",
+   "region": "",
+   "source": "Báo Tin Tức TTXVN",
+   "ngay": "2026-12-25",
+   "phieu": false
   },
   {
    "title": "Thỏa thuận hạt nhân Mỹ - Ả Rập Xê Út dấy lên lo ngại về tham vọng làm giàu uranium của Riyadh",
@@ -560,6 +3035,96 @@
    "phieu": true
   },
   {
+   "title": "Thống đốc Fed Waller: có thể phải tăng lãi suất nếu lạm phát lõi tiếp tục nóng",
+   "url": "https://www.federalreserve.gov/newsevents/speech/waller20260713a.htm",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Federal Reserve",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Thống đốc một bang lớn của Mỹ tuyên bố không tái tranh cử vì lý do sức khỏe",
+   "url": "",
+   "category": "Chính trị",
+   "region": "Châu Mỹ",
+   "source": "Axios",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Thổ Nhĩ Kỳ tiếp tục bế tắc thương vụ mua F-35 dù Trump từng hứa ủng hộ",
+   "url": "https://www.semafor.com/article/08/13/2026/at-a-standstill-trkiyes-f-35-buy-faces-headwinds",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "Semafor",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Thụy Điển hội nhập hệ thống phòng không vào mạng lưới NATO sau khi gia nhập liên minh",
+   "url": "",
+   "category": "Công nghệ quân sự",
+   "region": "Châu Âu/NATO",
+   "source": "Breaking Defense",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Thủ lĩnh một phong trào chính trị khu vực từ chức sau nhiều năm cầm quyền",
+   "url": "",
+   "category": "Chính trị",
+   "region": "Trung Đông",
+   "source": "Al Jazeera",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Thủ tướng Israel nêu lập trường về loạt vấn đề khu vực sau cuộc gặp Tổng thống Mỹ, cảnh báo nóng tới Iran và Hamas",
+   "url": "https://baomoi.com/thu-tuong-israel-neu-lap-truong-ve-loat-van-de-khu-vuc-sau-cuoc-gap-tong-thong-my-canh-bao-nong-toi-iran-va-hamas-c56829869.epi",
+   "category": "Chính trị",
+   "region": "Trung Đông",
+   "source": "Báo Thế Giới & Việt Nam",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Thủ tướng nhấn mạnh hoạt động của ngành ngân hàng gắn với 4 ưu tiên của Chính phủ trong năm 2027",
+   "url": "https://baomoi.com/thu-tuong-nhan-manh-hoat-dong-cua-nganh-ngan-hang-gan-voi-4-uu-tien-cua-chinh-phu-trong-nam-2027-c56841477.epi",
+   "category": "Chính trị",
+   "region": "",
+   "source": "Tạp chí VnEconomy",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Thủ tướng Úc Albanese: AUKUS vẫn 'toàn lực tiến bước' sau cuộc gọi với Trump",
+   "url": "https://www.usnews.com/news/world/articles/2026-08-13/australias-albanese-says-aukus-remains-full-steam-ahead-after-trump-call",
+   "category": "Chính trị",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "source": "Reuters (qua US News)",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Thủy quân lục chiến Mỹ biên chế đại đội đầu tiên trang bị robot tiếp tế bốn chân",
+   "url": "",
+   "category": "Công nghệ quân sự",
+   "region": "Châu Mỹ",
+   "source": "Task & Purpose",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Thủy quân lục chiến Mỹ thử nghiệm thành công hệ thống phòng không tầm trung MRIC tại Guam",
+   "url": "https://www.defensenews.com/news/your-military/2026/07/10/us-marines-successfully-test-fire-new-medium-range-air-defense-system/",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "Defense News",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
    "title": "Tiêm kích F-16 Thổ Nhĩ Kỳ lao xuống đất, phát nổ dữ dội",
    "url": "https://baomoi.com/tiem-kich-f-16-tho-nhi-ky-lao-xuong-dat-phat-no-du-doi-c55827479.epi",
    "category": "Công nghệ quân sự",
@@ -567,6 +3132,303 @@
    "source": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
    "ngay": "2026-12-25",
    "phieu": true
+  },
+  {
+   "title": "Tiêm kích J-20 Trung Quốc mở rộng khả năng tấn công mục tiêu trên biển",
+   "url": "https://baomoi.com/tiem-kich-j-20-trung-quoc-mo-rong-kha-nang-tan-cong-muc-tieu-tren-bien-c56838363.epi",
+   "category": "Công nghệ quân sự",
+   "region": "Đông Á",
+   "source": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Tiêm kích NATO bắn hạ drone xâm nhập không phận Latvia giữa lúc diễn ra Baltic Trust 26",
+   "url": "https://www.cnbc.com/2026/08/14/nato-drone-latvia.html",
+   "category": "",
+   "region": "",
+   "source": "CNBC",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Toà Thương mại Quốc tế Mỹ giữ nguyên quyền của Trump chấm dứt miễn thuế 'de minimis'",
+   "url": "https://www.bloomberg.com/news/articles/2026-08-13/us-court-says-trump-can-halt-tariff-exemption-for-low-cost-goods",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Bloomberg",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Triều Tiên sửa đổi hiến pháp, chính thức định nghĩa Hàn Quốc là quốc gia thù địch",
+   "url": "",
+   "category": "Chính trị",
+   "region": "Đông Á",
+   "source": "Reuters",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Trump dọa cấm vận thương mại Tây Ban Nha, đòi Greenland tại thượng đỉnh NATO",
+   "url": "https://vneconomy.vn/tong-thong-trump-muon-cac-nuoc-nato-cat-toan-bo-giao-thuong-voi-tay-ban-nha.htm",
+   "category": "Ngoại giao",
+   "region": "",
+   "source": "VnEconomy",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Trump gợi ý cấp phép cho Ukraine tự lắp ráp tên lửa Patriot",
+   "url": "https://breakingdefense.com/2026/07/trump-leaves-summit-praising-nato-unification-floats-ukraine-made-patriots/",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "Breaking Defense",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Trump họp Situation Room bàn tấn công quy mô lớn hơn vào Iran",
+   "url": "https://x.com/BarakRavid/status/2077224198699659318",
+   "category": "X/Twitter",
+   "region": "",
+   "source": "@BarakRavid",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Trump nghiêng về việc gỡ trừng phạt và bán lại F-35 cho Thổ Nhĩ Kỳ",
+   "url": "https://www.defensenews.com/global/europe/2026/07/07/us-will-lift-sanctions-on-turkey-possibly-sell-f-35-fighter-jets-trump-says/",
+   "category": "Ngoại giao",
+   "region": "",
+   "source": "Defense News",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Trump ngỏ ý rút bớt quân Mỹ khỏi châu Âu, gắn với vấn đề Greenland",
+   "url": "https://dantri.com.vn/the-gioi/tong-thong-trump-noi-ve-kha-nang-rut-bot-quan-doi-my-khoi-chau-au-20260709143820283.htm",
+   "category": "Ngoại giao",
+   "region": "",
+   "source": "Dân Trí",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Trump nêu lại yêu sách Greenland, dọa rút quân khỏi châu Âu tại thượng đỉnh NATO",
+   "url": "https://x.com/SkyNews/status/2074614570178498894",
+   "category": "X/Twitter",
+   "region": "",
+   "source": "@SkyNews",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Trump quay sang chỉ trích Tây Ban Nha và đòi Greenland, phơi bày rạn nứt NATO",
+   "url": "https://x.com/straits_times/status/2074824111709175894",
+   "category": "X/Twitter",
+   "region": "",
+   "source": "@straits_times",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Trump sa thải toàn bộ ủy viên còn lại của Ủy ban Hỗ trợ Bầu cử Mỹ",
+   "url": "https://www.aljazeera.com/news/2026/7/10/donald-trump-removes-final-members-of-independent-us-election-commission",
+   "category": "Chính trị",
+   "region": "",
+   "source": "Al Jazeera",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Trump thông báo Quốc hội ý định đưa Syria ra khỏi danh sách quốc gia bảo trợ khủng bố",
+   "url": "https://english.alarabiya.net/News/middle-east/2026/07/08/trump-informs-congress-of-intent-to-remove-syria-from-state-sponsor-of-terror-list",
+   "category": "Ngoại giao",
+   "region": "",
+   "source": "Al Arabiya",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Trump tiếp Thủ tướng Iraq tại Nhà Trắng, xác nhận Mỹ rút hết quân khỏi Iraq trước 30/9",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4319286/iraq-transition/",
+   "category": "Ngoại giao",
+   "region": "",
+   "source": "U.S. Department of War",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Trump tín hiệu sẵn sàng nâng cấp quan hệ với Thổ Nhĩ Kỳ, xem xét bán máy bay F-35",
+   "url": "https://www.aljazeera.com/news/2026/7/7/trump-says-will-lift-sanctions-on-turkiye-consider-selling-f-35s",
+   "category": "Ngoại giao",
+   "region": "",
+   "source": "Al Jazeera",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Trump áp thuế tới 100% lên drone nhập khẩu nhằm vào nhà sản xuất Trung Quốc",
+   "url": "https://www.bloomberg.com/news/articles/2026-08-13/trump-imposes-100-tariffs-on-certain-drones-countering-china",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Bloomberg",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Trung Quốc cân nhắc siết xuất khẩu đất hiếm, đáp trả dự luật chip của Mỹ",
+   "url": "https://baomoi.com/trung-quoc-can-nhac-siet-xuat-khau-dat-hiem-dap-tra-du-luat-chip-cua-my-c56830493.epi",
+   "category": "Kinh tế",
+   "region": "Đông Á",
+   "source": "VietTimes",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Trung Quốc cảnh báo đáp trả nếu Mỹ siết kiểm soát xuất khẩu chip AI",
+   "url": "https://baomoi.com/trung-quoc-canh-bao-dap-tra-neu-my-siet-kiem-soat-xuat-khau-chip-ai-c56840112.epi",
+   "category": "Kinh tế",
+   "region": "Đông Á",
+   "source": "Báo Nhà báo và Công luận",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Trung Quốc phóng thử tên lửa đạn đạo tầm xa từ tàu ngầm ở Nam TBD, khu vực phản đối",
+   "url": "https://x.com/CBSNews/status/2074085955816804743",
+   "category": "X/Twitter",
+   "region": "",
+   "source": "@CBSNews",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Trung Quốc phô diễn tên lửa siêu vượt âm DF-17 trên truyền thông nhà nước giữa lúc RIMPAC diễn ra",
+   "url": "https://x.com/Defence_IDA/status/2074829888423645586",
+   "category": "X/Twitter",
+   "region": "",
+   "source": "@Defence_IDA",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Trung Quốc phạt hai công ty Nhật Bản vì xuất khẩu khoáng sản thiết yếu",
+   "url": "https://baomoi.com/trung-quoc-phat-hai-cong-ty-nhat-ban-vi-xuat-khau-khoang-san-thiet-yeu-c56831317.epi",
+   "category": "Kinh tế",
+   "region": "Đông Á",
+   "source": "Báo Tin Tức TTXVN",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Trung Quốc thử tên lửa đạn đạo phóng từ tàu ngầm (SLBM) ra Thái Bình Dương",
+   "url": "https://www.defensenews.com/global/asia-pacific/2026/07/07/chinese-ballistic-missile-test-is-said-to-undermine-nuclear-weapons-free-zone-in-south-pacific/",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "Defense News",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Trung Quốc trình làng máy bay không người lái tàng hình cỡ lớn nghi dùng cho tác chiến điện tử",
+   "url": "",
+   "category": "Công nghệ quân sự",
+   "region": "Đông Á",
+   "source": "Defense News",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Trung Quốc tung gói kích thích tài khóa lớn nhằm vực dậy tiêu dùng và thị trường bất động sản",
+   "url": "",
+   "category": "Kinh tế",
+   "region": "Đông Á",
+   "source": "Nikkei Asia",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Trung Quốc và Hàn Quốc nối lại đối thoại chiến lược ngoại giao-quốc phòng cấp thứ trưởng",
+   "url": "",
+   "category": "Ngoại giao",
+   "region": "Đông Á",
+   "source": "Reuters",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Trung Quốc và Nga khởi động tập trận \"Joint Sea-2026\" tại Thanh Đảo",
+   "url": "https://x.com/ShanghaiEye/status/2074256079043924148",
+   "category": "X/Twitter",
+   "region": "",
+   "source": "@ShanghaiEye",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Trung Quốc xem xét đáp trả Mỹ liên quan đến trí tuệ nhân tạo (AI) tiên tiến và thiết bị sản xuất bán dẫn",
+   "url": "https://baomoi.com/trung-quoc-xem-xet-dap-tra-my-lien-quan-den-tri-tue-nhan-tao-ai-tien-tien-va-thiet-bi-san-xuat-ban-dan-c56838597.epi",
+   "category": "Kinh tế",
+   "region": "Đông Á",
+   "source": "Báo Thế Giới & Việt Nam",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Trung Quốc điều tiêm kích J-10C, máy bay cảnh báo sớm tới Thái Lan tập trận Falcon Strike 2026",
+   "url": "https://www.globaltimes.cn/page/202608/1368153.shtml",
+   "category": "",
+   "region": "",
+   "source": "Global Times",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Trung Quốc-Indonesia tập trận hải quân chung phía đông Đài Loan, Đài Bắc phản đối",
+   "url": "https://www.bloomberg.com/news/articles/2026-08-11/china-indonesia-plan-joint-exercise-in-waters-east-of-taiwan",
+   "category": "Chính trị",
+   "region": "Đông Á",
+   "source": "Bloomberg",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Tuần dương hạm Varyag (lớp Slava) của Nga xuất hiện tại Thanh Đảo",
+   "url": "https://x.com/WarshipCam/status/2074680188416274448",
+   "category": "X/Twitter",
+   "region": "",
+   "source": "@WarshipCam",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Tên lửa hạt nhân RS-28 Sarmat và cuộc chạy đua hiện đại hóa kho vũ khí hạt nhân của Nga",
+   "url": "https://baomoi.com/ten-lua-hat-nhan-rs-28-sarmat-va-cuoc-chay-dua-hien-dai-hoa-kho-vu-khi-hat-nhan-cua-nga-c56841706.epi",
+   "category": "Công nghệ quân sự",
+   "region": "Châu Âu/NATO",
+   "source": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Tên lửa hạt nhân Sarmat có thể xuyên thủng hệ thống phòng thủ tên lửa của Mỹ?",
+   "url": "https://baomoi.com/ten-lua-hat-nhan-sarmat-co-the-xuyen-thung-he-thong-phong-thu-ten-lua-cua-my-c56830511.epi",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Tín dụng/GDP lên 155%, áp lực đổi mới hệ thống tài chính",
+   "url": "https://baomoi.com/tin-dung-gdp-len-155-ap-luc-doi-moi-he-thong-tai-chinh-c56832735.epi",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Tạp chí Điện tử & Ứng dụng",
+   "ngay": "2026-12-25",
+   "phieu": false
   },
   {
    "title": "Tòa Tối cao Mỹ mở rộng quyền sa thải của Tổng thống với cơ quan độc lập (Trump v. Slaughter)",
@@ -578,6 +3440,15 @@
    "phieu": true
   },
   {
+   "title": "Tòa án Tối cao Mỹ ra phán quyết giới hạn thẩm quyền cơ quan liên bang trong ban hành quy định",
+   "url": "",
+   "category": "Chính trị",
+   "region": "Châu Mỹ",
+   "source": "Reuters",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
    "title": "Tăng cường kiểm soát UAV quanh khu vực sân bay",
    "url": "https://baomoi.com/tang-cuong-kiem-soat-uav-quanh-khu-vuc-san-bay-c55827384.epi",
    "category": "Công nghệ quân sự",
@@ -585,6 +3456,78 @@
    "source": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
    "ngay": "2026-12-25",
    "phieu": true
+  },
+  {
+   "title": "Tăng cường phối hợp truyền thông về năng lượng nguyên tử",
+   "url": "https://baomoi.com/tang-cuong-phoi-hop-truyen-thong-ve-nang-luong-nguyen-tu-c56832397.epi",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Báo Nhân Dân",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Tăng trưởng GDP quý 2 Trung Quốc chậm lại còn 4,3%, thấp nhất kể từ 2022",
+   "url": "https://www.cnbc.com/2026/07/15/china-gdp-retail-sales-investment-june-.html",
+   "category": "Kinh tế",
+   "region": "Đông Á",
+   "source": "CNBC",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Tăng trưởng hai con số và bài toán an ninh năng lượng",
+   "url": "https://baomoi.com/tang-truong-hai-con-so-va-bai-toan-an-ninh-nang-luong-c56832266.epi",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Báo Xây Dựng",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Tổ chức Cấm Vũ khí Hóa học (OPCW) khôi phục quyền bỏ phiếu cho Syria",
+   "url": "https://www.aljazeera.com/news/2026/7/9/chemical-weapons-watchdog-restores-syrias-voting-rights-citing-progress",
+   "category": "Ngoại giao",
+   "region": "",
+   "source": "Al Jazeera",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Tổng thư ký NATO Rutte yêu cầu các thành viên đưa ra kế hoạch 'rõ ràng, cụ thể, khả tín' để đạt mục tiêu chi tiêu quốc phòng.",
+   "url": "https://x.com/NewsHour/status/2074278726158672130",
+   "category": "X/Twitter",
+   "region": "",
+   "source": "@NewsHour",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Tổng thống Mỹ bổ nhiệm Giám đốc Truyền thông Nhà Trắng mới",
+   "url": "https://baomoi.com/tong-thong-my-bo-nhiem-giam-doc-truyen-thong-nha-trang-moi-c56832850.epi",
+   "category": "Chính trị",
+   "region": "",
+   "source": "Đài Phát thanh và truyền hình Hà Nội",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Tổng thống Mỹ cảnh báo hệ lụy từ dự luật xuất khẩu chip",
+   "url": "https://baomoi.com/tong-thong-my-canh-bao-he-luy-tu-du-luat-xuat-khau-chip-c56831445.epi",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Báo Sài Gòn Giải Phóng",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Tổng thống Mỹ và tân Thủ tướng Israel thảo luận vấn đề Trung Đông",
+   "url": "https://baomoi.com/tong-thong-my-va-tan-thu-tuong-israel-thao-luan-van-de-trung-dong-c56832749.epi",
+   "category": "Chính trị",
+   "region": "Trung Đông",
+   "source": "Báo Tin Tức TTXVN",
+   "ngay": "2026-12-25",
+   "phieu": false
   },
   {
    "title": "Tổng thống Nga Putin lần đầu tới thăm quần đảo tranh chấp với Nhật Bản",
@@ -605,11 +3548,92 @@
    "phieu": true
   },
   {
+   "title": "Tổng thống Trump: Chưa có kế hoạch nối lại chiến tranh với Iran",
+   "url": "https://baomoi.com/tong-thong-trump-chua-co-ke-hoach-noi-lai-chien-tranh-voi-iran-c56838536.epi",
+   "category": "Chính trị",
+   "region": "Trung Đông",
+   "source": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Tổng thống Ukraine phê duyệt ngân sách quốc phòng kỷ lục cho năm 2027",
+   "url": "https://baomoi.com/tong-thong-ukraine-phe-duyet-ngan-sach-quoc-phong-ky-luc-cho-nam-2027-c56832296.epi",
+   "category": "Công nghệ quân sự",
+   "region": "Châu Âu/NATO",
+   "source": "Báo VietnamPlus",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Tổng thống một nước Nam Mỹ đối mặt thủ tục luận tội giữa bê bối tham nhũng",
+   "url": "",
+   "category": "Chính trị",
+   "region": "Châu Mỹ",
+   "source": "Al Jazeera",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "UAV lạ bị tiêm kích Phần Lan bắn hạ, giới chức khẩn trương truy tìm nguồn gốc",
+   "url": "https://baomoi.com/uav-la-bi-tiem-kich-phan-lan-ban-ha-gioi-chuc-khan-truong-truy-tim-nguon-goc-c56832772.epi",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "VietTimes",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "USV Typhoon lần đầu tiếp tế tự động trên biển cho tàu đổ bộ USS Essex tại RIMPAC 2026",
+   "url": "https://www.navalnews.com/naval-news/2026/07/typhoon-usv-uss-essex-at-sea-resupply",
+   "category": "",
+   "region": "",
+   "source": "Naval News",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Ukraine mở thêm hướng tập kích, đánh trúng hai cây cầu tiếp tế của Nga",
+   "url": "https://baomoi.com/ukraine-mo-them-huong-tap-kich-danh-trung-hai-cay-cau-tiep-te-cua-nga-c56831905.epi",
+   "category": "Công nghệ quân sự",
+   "region": "Châu Âu/NATO",
+   "source": "Báo Tin Tức TTXVN",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Ukraine phát triển UAV chuyên đánh sập cầu Crimea",
+   "url": "https://baomoi.com/ukraine-phat-trien-uav-chuyen-danh-sap-cau-crimea-c56832869.epi",
+   "category": "Công nghệ quân sự",
+   "region": "Châu Âu/NATO",
+   "source": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Ukraine tuyên bố bắn rơi tiêm kích Su-35S của Nga bằng hệ thống Patriot",
+   "url": "https://vnexpress.net/ukraine-ban-roi-tiem-kich-su-35s-nga-5095240.html",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "VnExpress",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
    "title": "Ukraine tìm cách 'hồi sinh' ngoại giao, Nga tuyên bố tập kích tàu chở hàng trên Biển Đen",
    "url": "https://baomoi.com/ukraine-tim-cach-hoi-sinh-ngoai-giao-nga-tuyen-bo-tap-kich-tau-cho-hang-tren-bien-den-c55674798.epi",
    "category": "Công nghệ quân sự",
    "region": "Châu Âu/NATO",
    "source": "Báo Thế Giới & Việt Nam",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Ukraine tập kích 10 tàu Nga ở biển Azov và Hắc Hải, cắt tiếp tế Crimea",
+   "url": "https://www.navalnews.com/naval-news/2026/07/ukrainian-drone-raid-russian-ships-crimea-supply-lines/",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "Naval News",
    "ngay": "2026-12-25",
    "phieu": true
   },
@@ -623,6 +3647,24 @@
    "phieu": true
   },
   {
+   "title": "Ukraine và Đông Nam Âu thúc đẩy trừng phạt Nga cùng hợp tác công nghệ quốc phòng",
+   "url": "https://www.president.gov.ua/en/news/u-kiyevi-vidbuvsya-v-samit-ukrayina-pivdenno-shidna-yevropa-105477",
+   "category": "Ngoại giao",
+   "region": "Châu Âu/NATO",
+   "source": "Office of the President of Ukraine",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Ukraine đối mặt nghi vấn mới về tính minh bạch trong mua sắm quốc phòng",
+   "url": "https://baomoi.com/ukraine-doi-mat-nghi-van-moi-ve-tinh-minh-bach-trong-mua-sam-quoc-phong-c56839536.epi",
+   "category": "Công nghệ quân sự",
+   "region": "Châu Âu/NATO",
+   "source": "Báo Tin Tức TTXVN",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
    "title": "Venezuela cấp phép cho BP và hai công ty nước ngoài khai thác khí đốt",
    "url": "https://baomoi.com/venezuela-cap-phep-cho-bp-va-hai-cong-ty-nuoc-ngoai-khai-thac-khi-dot-c55833629.epi",
    "category": "Kinh tế",
@@ -630,6 +3672,33 @@
    "source": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
    "ngay": "2026-12-25",
    "phieu": true
+  },
+  {
+   "title": "Venezuela kêu gọi giải phóng tài sản bị đóng băng ở nước ngoài để tái thiết sau động đất",
+   "url": "https://tuoitre.vn/venezuela-keu-goi-giai-phong-tai-san-dong-bang-o-nuoc-ngoai-de-tai-thiet-sau-dong-dat-100260709121855587.htm",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Tuổi Trẻ",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Video tên lửa Nga lao xuống cầu đông xe ở Kiev, nhiều phương tiện bị thiêu rụi",
+   "url": "https://baomoi.com/video-ten-lua-nga-lao-xuong-cau-dong-xe-o-kiev-nhieu-phuong-tien-bi-thieu-rui-c56838320.epi",
+   "category": "Công nghệ quân sự",
+   "region": "Châu Âu/NATO",
+   "source": "Báo VTC News",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Vinh danh 29 tập thể, 46 cá nhân tại Hội nghị Tiết kiệm điện",
+   "url": "https://baomoi.com/vinh-danh-29-tap-the-46-ca-nhan-tai-hoi-nghi-tiet-kiem-dien-c56832679.epi",
+   "category": "Ngoại giao",
+   "region": "",
+   "source": "Tạp chí Công thương",
+   "ngay": "2026-12-25",
+   "phieu": false
   },
   {
    "title": "Việt Nam - Anh tìm động lực tăng trưởng mới từ công nghệ và logistics",
@@ -641,6 +3710,24 @@
    "phieu": true
   },
   {
+   "title": "Việt Nam nâng cấp quan hệ lên Đối tác Chiến lược Toàn diện với một cường quốc lớn",
+   "url": "",
+   "category": "Ngoại giao",
+   "region": "Đông Á",
+   "source": "TTXVN",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Việt Nam tiết kiệm hơn 33,7 tỷ kWh điện: Góp phần bảo đảm an ninh năng lượng",
+   "url": "https://baomoi.com/viet-nam-tiet-kiem-hon-33-7-ty-kwh-dien-gop-phan-bao-dam-an-ninh-nang-luong-c56832616.epi",
+   "category": "Kinh tế",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "source": "Tạp chí Petrotimes",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
    "title": "Volkswagen cắt giảm một nửa số dòng xe, giảm công suất xuống 9 triệu xe/năm",
    "url": "https://www.cnbc.com/2026/07/10/volkswagen-vw-autos-job-cuts-germany.html",
    "category": "Kinh tế",
@@ -650,11 +3737,47 @@
    "phieu": true
   },
   {
+   "title": "Volkswagen tiếp tục cắt giảm nhân sự và đóng cửa nhà máy tại Đức giữa khủng hoảng xe điện",
+   "url": "",
+   "category": "Kinh tế",
+   "region": "Châu Âu/NATO",
+   "source": "CNBC",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Vì sao Tổng thống Zelensky sẵn sàng từ chức để đổi lấy hòa bình cho Ukraine?",
+   "url": "https://baomoi.com/vi-sao-tong-thong-zelensky-san-sang-tu-chuc-de-doi-lay-hoa-binh-cho-ukraine-c56832647.epi",
+   "category": "Chính trị",
+   "region": "Châu Âu/NATO",
+   "source": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
    "title": "Vết dầu loang đe dọa bờ biển Oman",
    "url": "https://baomoi.com/vet-dau-loang-de-doa-bo-bien-oman-c55827633.epi",
    "category": "Kinh tế",
    "region": "",
    "source": "Báo Tri thức & Cuộc sống",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Vụ phóng SLBM 6/7 vào Nam TBD là lần đầu Trung Quốc công khai kể từ 1982",
+   "url": "https://x.com/AndrewSErickson/status/2074315675036721291",
+   "category": "X/Twitter",
+   "region": "",
+   "source": "@AndrewSErickson",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "WTO cảnh báo làn sóng thuế quan mới có thể kéo giảm thương mại hàng hóa toàn cầu năm tới",
+   "url": "",
+   "category": "Kinh tế",
+   "region": "Toàn cầu",
+   "source": "Reuters",
    "ngay": "2026-12-25",
    "phieu": true
   },
@@ -668,11 +3791,146 @@
    "phieu": true
   },
   {
+   "title": "World Bank duyệt 890 triệu USD hỗ trợ điện mặt trời áp mái Ấn Độ",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/07/09/world-bank-supports-india-s-solar-rooftop-program-to-boost-clean-energy-create-jobs-and-unlock-private-capital",
+   "category": "Kinh tế",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "source": "World Bank",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Xã Long Điền phấn đấu tăng trưởng kinh tế năm 2027 từ 10% trở lên",
+   "url": "https://baomoi.com/xa-long-dien-phan-dau-tang-truong-kinh-te-nam-2027-tu-10-tro-len-c56841311.epi",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Báo Cà Mau",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Xã Đan Phượng phấn đấu tăng trưởng kinh tế 10,95%",
+   "url": "https://baomoi.com/xa-dan-phuong-phan-dau-tang-truong-kinh-te-10-95-c56832449.epi",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Đài Phát thanh và truyền hình Hà Nội",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Zelensky cách chức Bộ trưởng Quốc phòng Fedorov sau 6 tháng tại nhiệm",
+   "url": "https://x.com/defense_news/status/2077509272296972793",
+   "category": "X/Twitter",
+   "region": "",
+   "source": "@defense_news",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Zelensky ký thỏa thuận hợp tác sản xuất drone với Đan Mạch — thỏa thuận thứ chín thuộc mô hình liên kết quốc phòng của Ukraine.",
+   "url": "https://x.com/ZelenskyyUa/status/2074543396996161846",
+   "category": "X/Twitter",
+   "region": "",
+   "source": "@ZelenskyyUa",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Zelensky nêu ưu tiên tại thượng đỉnh NATO Ankara: có thêm phòng không và củng cố vị thế ngoại giao cho Ukraine.",
+   "url": "https://x.com/ZelenskyyUa/status/2074565135969009718",
+   "category": "X/Twitter",
+   "region": "",
+   "source": "@ZelenskyyUa",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Zelensky thúc giục xúc tiến khẩn cấp việc sản xuất tên lửa Patriot tại Ukraine",
+   "url": "https://www.aljazeera.com/news/2026/7/10/zelenskyy-urges-urgent-efforts-in-ukraine-to-start-patriot-production",
+   "category": "",
+   "region": "",
+   "source": "Al Jazeera",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Zelensky trình bày Chương trình Phòng thủ Chống tên lửa đạn đạo tại Paris",
+   "url": "https://x.com/ZelenskyyUa/status/2076634937990562023",
+   "category": "X/Twitter",
+   "region": "",
+   "source": "@ZelenskyyUa",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "[Infographic] Chứng khoán ngày 23/12: VN-Index giảm 14 điểm, thanh khoản HoSE lao dốc hơn 25%",
+   "url": "https://baomoi.com/infographic-chung-khoan-ngay-23-12-vn-index-giam-14-diem-thanh-khoan-hose-lao-doc-hon-25-c56832526.epi",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Báo Nhân Dân",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "[Video] Thủ tướng Lê Minh Hưng: Ngành ngân hàng không đi sau mà phải dẫn dắt thị trường",
+   "url": "https://baomoi.com/video-thu-tuong-le-minh-hung-nganh-ngan-hang-khong-di-sau-ma-phai-dan-dat-thi-truong-c56841344.epi",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Báo Nhân Dân",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Ông Trump khẳng định Mỹ muốn ở lại NATO",
+   "url": "https://baomoi.com/ong-trump-khang-dinh-my-muon-o-lai-nato-c55575411.epi",
+   "category": "Chính trị",
+   "region": "",
+   "source": "Báo Mới",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Ông Trump ký lệnh yêu cầu Hải quân Mỹ quay lại máy phóng hơi nước, cho phép đóng tàu ở nước ngoài",
+   "url": "https://www.straitstimes.com/world/united-states/trump-allows-us-navy-to-build-ships-abroad-orders-return-to-steam-catapults-on-carriers",
+   "category": "Công nghệ quân sự",
+   "region": "",
+   "source": "The Straits Times",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Ông Vicente Sotto III trở thành tân Phó Tổng thống Philippines",
+   "url": "https://baomoi.com/ong-vicente-sotto-iii-tro-thanh-tan-pho-tong-thong-philippines-c56831348.epi",
+   "category": "Chính trị",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "source": "Báo Tri thức & Cuộc sống",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
    "title": "Ông Zelensky: 'Ukraine sẽ chặn toàn bộ tên lửa Nga nếu có 10% kho Patriot của Mỹ'",
    "url": "https://baomoi.com/ong-zelensky-ukraine-se-chan-toan-bo-ten-lua-nga-neu-co-10-kho-patriot-cua-my-c55825597.epi",
    "category": "Công nghệ quân sự",
    "region": "Châu Âu/NATO",
    "source": "Tạp chí Mekong Asean (qua Báo Mới)",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Úc và Papua New Guinea ký hiệp ước an ninh song phương mang tính ràng buộc",
+   "url": "",
+   "category": "Ngoại giao",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "source": "Reuters",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Úc đầu tư nâng cấp căn cứ phía bắc để tiếp nhận máy bay ném bom B-52 luân phiên của Mỹ",
+   "url": "",
+   "category": "Công nghệ quân sự",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "source": "Defense News",
    "ngay": "2026-12-25",
    "phieu": true
   },
@@ -686,11 +3944,83 @@
    "phieu": true
   },
   {
+   "title": "Điểm tin kinh tế Việt Nam nổi bật ngày 24/12/2026",
+   "url": "https://baomoi.com/diem-tin-kinh-te-viet-nam-noi-bat-ngay-24-12-2026-c56841421.epi",
+   "category": "Kinh tế",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "source": "Bnews",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Điểm tin kinh tế thế giới nổi bật ngày 24/12/2026",
+   "url": "https://baomoi.com/diem-tin-kinh-te-the-gioi-noi-bat-ngay-24-12-2026-c56841464.epi",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Bnews",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Đà Nẵng: Khởi động dự án thúc đẩy quá trình chuyển dịch năng lượng bền vững tại Việt Nam",
+   "url": "https://baomoi.com/da-nang-khoi-dong-du-an-thuc-day-qua-trinh-chuyen-dich-nang-luong-ben-vung-tai-viet-nam-c56832832.epi",
+   "category": "Kinh tế",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "source": "Tạp chí Công thương",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Đài Loan - Mỹ đạt thoả thuận đồng sản xuất drone tấn công Mighty Hornet I",
+   "url": "https://www.taipeitimes.com/News/front/archives/2026/07/16/2003860815",
+   "category": "Công nghệ quân sự",
+   "region": "Đông Á",
+   "source": "Taipei Times",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Đài Loan hạ thủy tàu ngầm nội địa đầu tiên Hải Côn, tăng năng lực chống phong tỏa",
+   "url": "",
+   "category": "Công nghệ quân sự",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "source": "Naval News",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Đài Loan lần đầu diễn tập hải quân-tuần duyên hộ tống phá phong tỏa trong khuôn khổ Hán Quang 42",
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/08/13/2003862437",
+   "category": "",
+   "region": "",
+   "source": "Taipei Times",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
    "title": "Đài Loan thử tên lửa chống hạm siêu thanh phóng từ máy bay Hùng Phong III",
    "url": "https://www.asianmilitaryreview.com/2026/07/taiwan-advances-testing-of-air-launched-supersonic-anti-ship-missile-foc/",
    "category": "Công nghệ quân sự",
    "region": "Đông Á",
    "source": "Asian Military Review",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Đài Loan tổ chức bầu cử địa phương, đảng cầm quyền chịu tổn thất trước phe đối lập",
+   "url": "",
+   "category": "Chính trị",
+   "region": "Đông Á",
+   "source": "Reuters",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Đài Loan điều động HIMARS và tên lửa diệt hạm cho tập trận phòng thủ lớn",
+   "url": "https://news.usni.org/2026/07/15/taiwan-mobilizes-himars-anti-ship-missiles-for-major-defense-drill",
+   "category": "Công nghệ quân sự",
+   "region": "Đông Á",
+   "source": "USNI News",
    "ngay": "2026-12-25",
    "phieu": true
   },
@@ -704,11 +4034,47 @@
    "phieu": true
   },
   {
+   "title": "Đêm 6/7, lực lượng Ukraine tập kích 47 mục tiêu hậu phương Nga: phá 2 bệ phóng S-400, 2 tàu chở dầu 'hạm đội bóng tối' ở Biển Azov, đánh kho dầu Kerch.",
+   "url": "https://x.com/usf_army/status/2074099025750479261",
+   "category": "X/Twitter",
+   "region": "",
+   "source": "@usf_army",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Đình chiến thương mại Mỹ - Trung được gia hạn 6 tháng: Khoảng lặng mong manh trước cơn bão chip AI",
+   "url": "https://baomoi.com/dinh-chien-thuong-mai-my-trung-duoc-gia-han-6-thang-khoang-lang-mong-manh-truoc-con-bao-chip-ai-c56838138.epi",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Tạp Chí Doanh Nhân Trẻ",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Đại hội đồng Liên Hợp Quốc thông qua nghị quyết khung về quản trị trí tuệ nhân tạo toàn cầu",
+   "url": "",
+   "category": "Ngoại giao",
+   "region": "Toàn cầu",
+   "source": "UN News",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
    "title": "Đại sứ quán Mỹ ở Trung Đông chuẩn bị cho giai đoạn giảm nhân sự kéo dài",
    "url": "https://baomoi.com/dai-su-quan-my-o-trung-dong-chuan-bi-cho-giai-doan-giam-nhan-su-keo-dai-c55825197.epi",
    "category": "Ngoại giao",
    "region": "Trung Đông",
    "source": "Báo Tin Tức TTXVN",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Đảo chính quân sự lật đổ chính phủ dân sự tại một quốc gia Tây Phi",
+   "url": "",
+   "category": "Chính trị",
+   "region": "Châu Phi",
+   "source": "Al Jazeera",
    "ngay": "2026-12-25",
    "phieu": true
   },
@@ -722,11 +4088,101 @@
    "phieu": true
   },
   {
+   "title": "Đề xuất Khu kinh tế đặc biệt Trần Đề: Cơ hội tái cấu trúc không gian kinh tế vùng",
+   "url": "https://baomoi.com/de-xuat-khu-kinh-te-dac-biet-tran-de-co-hoi-tai-cau-truc-khong-gian-kinh-te-vung-c56832575.epi",
+   "category": "Kinh tế",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "source": "Bnews",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Đối thoại tháo gỡ vướng mắc thuế, hải quan",
+   "url": "https://baomoi.com/doi-thoai-thao-go-vuong-mac-thue-hai-quan-c56832730.epi",
+   "category": "Ngoại giao",
+   "region": "",
+   "source": "Đài Phát thanh và truyền hình Hà Nội",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
    "title": "Đức cảnh báo Mỹ không can thiệp bầu cử sau chương trình tài trợ cho các nhóm châu Âu",
    "url": "https://www.theguardian.com/us-news/2026/jul/15/germany-warns-against-election-interference-as-us-offers-funding-to-maga-aligned-causes-in-europe",
    "category": "Chính trị",
    "region": "Châu Âu/NATO",
    "source": "The Guardian",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Đức mua tên lửa Tomahawk của Mỹ, triển khai trên lãnh thổ",
+   "url": "https://www.defensenews.com/global/europe/2026/07/09/germany-to-buy-us-tomahawks-in-shift-toward-own-long-range-capability/",
+   "category": "",
+   "region": "",
+   "source": "Defense News",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Đức đặt mua thêm 20 tiêm kích Eurofighter phiên bản tác chiến điện tử để thay thế Tornado",
+   "url": "",
+   "category": "Công nghệ quân sự",
+   "region": "Châu Âu/NATO",
+   "source": "Breaking Defense",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Ưu đãi thuế nhập khẩu linh kiện để sản xuất xe máy điện chạy pin xuất khẩu",
+   "url": "https://baomoi.com/uu-dai-thue-nhap-khau-linh-kien-de-san-xuat-xe-may-dien-chay-pin-xuat-khau-c56832376.epi",
+   "category": "Kinh tế",
+   "region": "",
+   "source": "Báo VietnamPlus",
+   "ngay": "2026-12-25",
+   "phieu": false
+  },
+  {
+   "title": "Ước tính tổn thất chiến đấu của Nga tính đến ngày 7/7 theo số liệu của Lực lượng Vũ trang Ukraine.",
+   "url": "https://x.com/KyivIndependent/status/2074386662059024384",
+   "category": "X/Twitter",
+   "region": "",
+   "source": "@KyivIndependent",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Ấn Độ - Australia ký Tuyên bố chung Quốc phòng-An ninh và thỏa thuận uranium dân sự",
+   "url": "https://www.pm.gov.au/media/australia-india-joint-statement",
+   "category": "",
+   "region": "",
+   "source": "Văn phòng Thủ tướng Australia",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Ấn Độ - New Zealand nâng cấp lên Đối tác Chiến lược, ký thỏa thuận hàng hải và hậu cần quốc phòng",
+   "url": "https://www.pmindia.gov.in/en/news_updates/india-new-zealand-joint-statement/",
+   "category": "",
+   "region": "",
+   "source": "Văn phòng Thủ tướng Ấn Độ",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Ấn Độ thử nghiệm thành công tên lửa hành trình siêu vượt âm nội địa tầm bắn 1.500km",
+   "url": "",
+   "category": "Công nghệ quân sự",
+   "region": "Nam Á",
+   "source": "Defense News",
+   "ngay": "2026-12-25",
+   "phieu": true
+  },
+  {
+   "title": "Ấn Độ và Pháp gia hạn thỏa thuận hậu cần quân sự, mở rộng tiếp cận căn cứ Ấn Độ Dương",
+   "url": "",
+   "category": "Ngoại giao",
+   "region": "Nam Á",
+   "source": "Văn phòng Thủ tướng Ấn Độ",
    "ngay": "2026-12-25",
    "phieu": true
   }
