@@ -51,7 +51,7 @@ def chuan_ten(ten: str) -> str:
 
     NFC là bắt buộc, không phải cho chắc ăn: tên hãng có dấu tiếng Việt do Huy/Finder gõ ra
     dạng NFD, chuỗi trong mã nguồn và trong JSON do Claude ghi là NFC — trông y hệt, khác
-    byte, so khớp trượt câm (cùng gốc với bug cổng dàn ý bên QuanSu).
+    byte, so khớp trượt câm (cùng gốc với lỗi một cổng kiểm ở kho khác).
     """
     t = unicodedata.normalize("NFC", ten or "")
     return " ".join(t.split()).lower()

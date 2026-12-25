@@ -6,20 +6,20 @@ Huy chốt 14/11/2026, nguyên văn: *"Nội dung và tiêu đề các bài ph�
 Áp cho mọi tin mới nạp qua `add_news.py`: tiêu đề (`title`, `name`) đo như MỘT câu, còn
 `summary` và `significance` tách từng câu rồi đo từng câu.
 
-Máy chấm là BẢN GỐC DUY NHẤT `App/QuanSu/khu-mui-ai.py` (hàm `cau_bi_chan`, cùng ngưỡng cấp
-câu mà cổng dàn ý của bài phân tích dùng). Không chép bảng mẫu sang đây: hai bản sẽ tách
+Máy chấm là BẢN GỐC DUY NHẤT ở đường dẫn `KHU_MUI` bên dưới (hàm `cau_bi_chan`), dùng
+chung với việc khác ngoài trang này. Không chép bảng mẫu sang đây: hai bản sẽ tách
 nhánh ở lần Huy chê thêm từ kế tiếp mà không ai thấy.
 
 Đo trước khi cắm, 77 tin 12-14/11/2026: bản máy chấm cũ chặn 14 tin, trong đó 09 tin là chặn
 oan («điều trần», họ «Trần», «giữa kỳ 3/11», «trát đòi») — đã vá ở máy chấm cùng lượt (ca
-302-305 của `QuanSu/test-khu-mui-ai.py`). Sau vá còn 09/77 tin bị chặn, đều là lỗi giọng
+302-305 của bộ thử nằm cạnh nó). Sau vá còn 09/77 tin bị chặn, đều là lỗi giọng
 thật: «bà + tên riêng» thay cho chức danh, khuôn «không A mà B», «phép thử», «chạm».
 
 ⛔ KHÔNG BAO GIỜ CHẶN TIN (Huy chốt 14/11/2026, nguyên văn: *"đừng có chặn tin, chỉ thay đổi cách
 dịch, cách viết thôi"*). Khử mùi là việc của NGƯỜI VIẾT tin, làm TRƯỚC khi nạp: agent quét chạy
 `python3 scripts/khu_mui_tin.py <new_items.json>`, viết lại đúng câu bị nêu, rồi mới gọi
 `add_news.py`. Trong `add_news.py` cổng chỉ in nhắc, lô vẫn nạp đủ. Thiếu máy chấm (máy dự phòng
-GitHub không có thư mục `App/QuanSu`) cũng chỉ in một dòng.
+GitHub không có file đó) cũng chỉ in một dòng.
 
 Dùng: python3 scripts/khu_mui_tin.py <new_items.json>   # mã 1 = còn câu nên viết lại
 """

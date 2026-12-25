@@ -586,7 +586,7 @@ def chay(mod=None, im=False) -> int:
 
 # --------------------------------------------------------------- tự kiểm
 # Mỗi bản hỏng gỡ đúng MỘT lớp bảo vệ và khai ca nào PHẢI đỏ theo. Khai thừa ca là tự bịt mắt
-# mình: `--tu-kiem` sẽ báo trượt vì lý do sai (bài học 29/07 ở QuanSu).
+# mình: `--tu-kiem` sẽ báo trượt vì lý do sai (bài học 29/07).
 BAN_HONG = [
     ("bỏ lọc NOISE_PATHS",
      lambda s: s.replace("        if any(p in link.lower() for p in NOISE_PATHS):\n"

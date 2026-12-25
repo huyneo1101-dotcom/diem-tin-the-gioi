@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Trích "file thông tin nền" (Word Background vN.docx của quy trình SA BÀN) → briefing.json
+"""Trích "file thông tin nền" (Word Background vN.docx) → briefing.json
 để nạp vào web qua set_exercise_briefing.py.
 
-File nền có 2 phần cố định (quy tắc 80 QuanSu):
+File nền có 2 phần cố định (khuôn chung):
   PHẦN I  - BỐI CẢNH VÀ CÁC BÊN LIÊN QUAN   → backgroundDoc (trang 📔 Bối cảnh)
   PHẦN II - KHÁI NIỆM VÀ THUẬT NGỮ          → concepts [{term,def}] (trang 📚 Khái niệm)
 

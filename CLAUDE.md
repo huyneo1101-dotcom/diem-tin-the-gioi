@@ -29,7 +29,7 @@ Trang tin tĩnh (PWA) tiếng Việt, deploy tự động lên GitHub Pages khi 
 
 ⛔ **NGÀY CỦA TIN LÀ NGÀY ĐĂNG THẬT, ĐO BẰNG CÁCH MỞ BÀI (vá 25/08/2026, đừng gỡ):** cổng `scripts/ngay_that.py` gọi trong `add_news.py::main` đọc metadata có cấu trúc, CẤM quét ngày trong văn bản tự do; trang không in ngày thì BỎ tin (trừ tin mang `dateProofUrl`, Huy chốt 29/09/2026), trang không mở được thì GIỮ kèm dòng `⚠ NGÀY THẬT`; nguồn thiếu metadata thì thêm mẫu vào `doc_ngay`, đừng nới trần ngày; đường thoát `--bo-cong-ngay-that="lý do"`; canh bằng `tests/test-cong-ngay-that.py`. Cơ chế và số đo: `docs/luat/pham-vi-quet.md` mục «Dời nguyên văn từ `CLAUDE.md` ngày 13/11/2026».
 
-⛔ **TIÊU ĐỀ VÀ NỘI DUNG MỌI TIN PHẢI QUA KHỬ MÙI A.I, NHƯNG KHÔNG BAO GIỜ CHẶN TIN (Huy chốt 14/11/2026, đừng gỡ):** nguyên văn *"đừng có chặn tin, chỉ thay đổi cách dịch, cách viết thôi"*. Agent quét chạy `python3 scripts/khu_mui_tin.py <new_items.json>` TRƯỚC khi nạp rồi viết lại đúng câu bị nêu; `add_news.py` chỉ in nhắc, lô vẫn nạp đủ, thiếu máy chấm cũng chỉ in một dòng. Máy chấm là bản gốc duy nhất `App/QuanSu/khu-mui-ai.py::cau_bi_chan`, CẤM chép bảng mẫu sang repo này; báo nhầm thì vá ở máy chấm kèm ca trong `QuanSu/test-khu-mui-ai.py`. Canh bằng `tests/test-cong-khu-mui-tin.py` (ca 5 đỏ nếu cổng quay lại chặn tin).
+⛔ **TIÊU ĐỀ VÀ NỘI DUNG MỌI TIN PHẢI QUA KHỬ MÙI A.I, NHƯNG KHÔNG BAO GIỜ CHẶN TIN (Huy chốt 14/11/2026, đừng gỡ):** nguyên văn *"đừng có chặn tin, chỉ thay đổi cách dịch, cách viết thôi"*. Agent quét chạy `python3 scripts/khu_mui_tin.py <new_items.json>` TRƯỚC khi nạp rồi viết lại đúng câu bị nêu; `add_news.py` chỉ in nhắc, lô vẫn nạp đủ, thiếu máy chấm cũng chỉ in một dòng. Máy chấm là bản gốc duy nhất, hàm `cau_bi_chan` ở file mà `scripts/khu_mui_tin.py::KHU_MUI` trỏ tới, CẤM chép bảng mẫu sang repo này; báo nhầm thì vá ở máy chấm kèm ca trong bộ thử nằm cạnh nó. Canh bằng `tests/test-cong-khu-mui-tin.py` (ca 5 đỏ nếu cổng quay lại chặn tin).
 
 ⛔ **LỜI NHẮN CẢNH BÁO TELEGRAM VIẾT CHO NGƯỜI KHÔNG RÀNH KỸ THUẬT (Huy chốt 14/11/2026):** cấm chữ «mục hụt», «nguồn câm chủ đề», «sàn», «feed», «item», «neo», tên khoá mã, và cấm dòng hướng dẫn sửa mã hay dòng kể luật («Sàn Huy chốt…», «Nguồn chuyên một chủ đề thì khai vào…», «Soi: python3…»). Nhãn đầu dòng khai ở `soi_muc_cam.NHAN_*`, câu mở ở `canary.DA_GUI_CAN_XEM`; ca 31 của `tests/test-cong-muc-cam.py` chặn chữ nghề quay lại.
 
@@ -94,7 +94,7 @@ có, commit ngay, phần thiếu ghi `logs/scan-gaps.json`. Đổi lịch thì �
 🔎 **Lượt quét CI đỏ: đọc annotation trước, cấm `tail` log.** `gh run view <id> --log` dán nhãn
 `UNKNOWN STEP` cho mọi dòng nên `tail`/`--log-failed` chỉ ra bước dọn dẹp. Đường đúng: `gh run view
 <id>` (annotation nằm đầu) hoặc `gh run view <id> --log | grep -E 'hit your|##\[error\]'`. Vấp 05/12/2026:
-cả 03 lượt 04:00-04:16 chết vì **khung 5 giờ của tài khoản đã cạn** (04 phiên Opus dàn ý tự động đốt
+cả 03 lượt 04:00-04:16 chết vì **khung 5 giờ của tài khoản đã cạn** (04 phiên Opus chạy việc khác đốt
 23:41-00:38), không phải lỗi mạng; từ 06/12 bước quét in `::error title=HẾT HẠN MỨC CLAUDE` và bỏ
 vòng thử lại 60 giây. Gặp nhãn đó thì đi tìm phiên nào mở khung trùm lên 04:00 (luật mục 27).
 
@@ -209,7 +209,7 @@ bản trong repo (`--kiem` tính lại dấu vân tay từ chính nội dung nê
 
 📓 *Số đo lúc dựng bảng độ gần (06/08/2026): `DIEMTIN-nhat-ky-va.md` khối 03.*
 
-## Nguồn theo 3 tầng (chuẩn báo cáo/INTREP — áp dụng từ 11/07/2026)
+## Nguồn theo 3 tầng (chuẩn báo cáo — áp dụng từ 11/07/2026)
 **Nguyên tắc:** dữ kiện/sự kiện neo vào nguồn CHÍNH THỨC (tầng 1); số liệu kinh tế/quân sự neo vào nguồn DỮ LIỆU (tầng 2); kết luận/nhận định chiến lược (field `significance` + phần Phân tích) neo vào VIỆN NGHIÊN CỨU (tầng 3). Báo chí/hãng tin (dưới cùng) dùng để PHÁT HIỆN sự kiện sớm, KHÔNG tự mình làm chỗ dựa cho kết luận — luôn đối chiếu. Tin quân sự chỉ có 1 nguồn (Army Recognition/Naval News/blog) → kiểm chứng thêm bằng thông cáo bộ quốc phòng/ảnh chính thức/Janes/SIPRI. Khi tin bắt nguồn từ thông báo chính thức, link THẲNG tới nguồn gốc tầng 1 thay vì báo dẫn lại.
 
 ### Tầng 1 — Nguồn chính thức (xác minh sự kiện; ưu tiên cao nhất)
@@ -545,7 +545,7 @@ vào bình thường. **Không phải chặn địa lý, nên VPN Mỹ không gi
 `lay_trang.lay()` (thang đầy đủ). Không phải sửa gì khi thêm nguồn mới.
 
 **🪜 CẮM THANG 06 ĐƯỜNG VÀO `curl()` — 30/07/2026 (chỉ thị Huy), thay cho "chỉ thử ĐÚNG một lượt
-curl_cffi" trước đó.** Dùng CHUNG một hàm với `App/QuanSu/kho-nen/kiem-url.py` (import
+curl_cffi" trước đó.** Dùng CHUNG một hàm với các công cụ khác trên máy (import
 `congcu/lay_trang.py` bằng đường tuyệt đối, đừng dựng lại logic riêng ở từng repo — mục 14 CLAUDE.md
 toàn cục cấm hai bản của cùng một thứ).
 - 📓 *Đo thật lúc cắm thang (30/07/2026) và lỗi `id_` của `duong_wayback()` (canh bằng `ca_26` của `congcu/test-lay-trang.py`): `DIEMTIN-nhat-ky-va.md` khối 08.*

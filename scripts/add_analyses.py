@@ -42,7 +42,7 @@ Guardrail CHẶN (raise, phải sửa JSON rồi chạy lại):
 - thiếu field bắt buộc (date/outlet/title/summary/takeaway/url);
 - `date` sai định dạng hoặc ở TƯƠNG LAI (xét cả so với ngày lô lẫn so với hôm nay giờ VN).
   ⛔ **KHÔNG còn chặn bài CŨ** — bỏ 29/07/2026 theo chỉ thị Huy, vì mục này nay kiêm KHO
-  NỀN cho việc viết phân tích tập trận: bài viện ra 6 tháng trước vẫn dùng làm nền tốt.
+  NỀN tra cứu lâu dài: bài viện ra 6 tháng trước vẫn dùng làm nền tốt.
   `MAX_AGE_DAYS` giờ CHỈ còn áp cho `--candidates` (khung liệt kê ứng viên hằng ngày),
   không áp cho khâu nạp. Guardrail tuổi của `add_news.py` (tin thời sự) giữ nguyên;
 - `url` không http(s), là trang chủ, hoặc trỏ live-blog;
@@ -77,7 +77,7 @@ VN = zoneinfo.ZoneInfo("Asia/Ho_Chi_Minh")
 
 # Khung LIỆT KÊ ứng viên của `--candidates` (luồng routine sáng nhặt bài mới trong tuần).
 # ⛔ KHÔNG còn là guardrail nạp: khâu nạp đã BỎ chặn tuổi bài 29/07/2026 (xem `check_date`)
-# để mục này kiêm kho nền cho bài phân tích tập trận. Đổi số ở đây chỉ đổi phạm vi liệt kê.
+# để mục này kiêm kho nền tra cứu lâu dài. Đổi số ở đây chỉ đổi phạm vi liệt kê.
 MAX_AGE_DAYS = 7
 
 # Trần số bài in ra MỖI VIỆN. 26 viện × 12 bài thì danh sách ứng viên dài hơn cả bài phân
@@ -1015,7 +1015,7 @@ def check_date(item_date: str, batch_date: datetime.date, today_vn: datetime.dat
     """Kiểm ngày bài think-tank.
 
     ⛔ **BỎ CHẶN TUỔI BÀI 29/07/2026 — chỉ thị Huy: *"bỏ chặn bài cũ hơn 7 ngày chỉ riêng
-    trong mục think-tank"*.** Mục này nay kiêm KHO NỀN cho việc viết phân tích tập trận:
+    trong mục think-tank"*.** Mục này nay kiêm KHO NỀN tra cứu lâu dài:
     một bài RAND/CSBA ra tháng 2 vẫn dùng làm nền tốt như bài ra tuần này — khác hẳn tin
     thời sự, thứ mà "cũ 2 ngày" là hỏng thật. Khung 7 ngày cũ được đặt cho luồng routine
     sáng nhặt bài mới; nó chưa bao giờ đúng với vai kho nền.

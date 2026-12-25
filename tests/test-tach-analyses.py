@@ -193,7 +193,7 @@ def chay(html=None, sw=None, im=False) -> int:
 
 # --------------------------------------------------------------- tự kiểm
 # Mỗi bản hỏng gỡ đúng MỘT lớp bảo vệ, và khai ca nào PHẢI đỏ theo. Khai thừa ca là tự bịt
-# mắt mình: `--tu-kiem` sẽ báo trượt vì lý do sai (bài học 29/07 ở QuanSu).
+# mắt mình: `--tu-kiem` sẽ báo trượt vì lý do sai (bài học 29/07).
 BAN_HONG = [
     # Hai bản hỏng cho MỘT ca, vì từ 21/08/2026 đường từ boot tới kho có HAI mắt nối tiếp:
     # boot gọi hàm bọc, hàm bọc gọi loadAnalyses(). Gỡ mắt nào cũng làm kho không bao giờ về,

@@ -145,8 +145,8 @@ jobs:
           # playbook là việc theo khuôn (mục 23). Khâu cần Opus (nhận định tuần) đã tự khai
           # model "opus" ở agent con trong $PROMPT_FILE nên không bị ảnh hưởng.
           # 🔎 HẾT HẠN MỨC PHẢI HIỆN Ở ĐẦU TRANG LƯỢT CHẠY (vá 06/12/2026). Sáng 05/12 cả 03 lượt
-          # 04:00-04:16 VN chết vì khung 5 giờ của tài khoản đã cạn (04 phiên Opus dàn ý tự động
-          # QD-391 đốt 23:41-00:38), câu báo "You've hit your session limit · resets 9:20pm (UTC)"
+          # 04:00-04:16 VN chết vì khung 5 giờ của tài khoản đã cạn (04 phiên Opus chạy việc khác
+          # đốt 23:41-00:38), câu báo "You've hit your session limit · resets 9:20pm (UTC)"
           # nằm chìm giữa 290 dòng log, `gh run view --log` dán nhãn "UNKNOWN STEP" nên tail log chỉ
           # thấy bước dọn dẹp, và vòng thử lại 60 giây vô ích vì hạn mức không hồi trong 60 giây.
           # Nay: bắt câu báo hạn mức -> annotation ::error (hiện ngay trang tóm tắt + `gh run view`)

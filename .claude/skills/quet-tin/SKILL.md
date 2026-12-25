@@ -149,7 +149,7 @@ thì **NỚI thành 48 giờ** cho riêng chủ đề đó. KHÔNG nới quá 48
 > *"Nội dung và tiêu đề các bài phải chạy khử mùi A.I"*). ⛔ **KHÔNG BAO GIỜ BỎ TIN vì lý do này**
 > (Huy chốt cùng ngày: *"đừng có chặn tin, chỉ thay đổi cách dịch, cách viết thôi"*). TRƯỚC khi gọi
 > `add_news.py`, chạy `python3 scripts/khu_mui_tin.py <new_items.json>`: máy chấm
-> `App/QuanSu/khu-mui-ai.py` soát `title` và từng câu `summary`, `significance`; mã 1 thì viết lại
+> (đường dẫn khai sẵn trong script) soát `title` và từng câu `summary`, `significance`; mã 1 thì viết lại
 > ĐÚNG câu bị nêu, giữ nguyên tin, chạy lại tới khi sạch. `add_news.py` chỉ in nhắc, không chặn lô.
 > Viết ngay từ đầu cho sạch: gọi người bằng CHỨC DANH, cấm «ông/bà +
 > tên» («Tổng thư ký ITU Doreen Bogdan-Martin», không «bà Doreen»); cấm khuôn «không A mà B»,
@@ -160,7 +160,7 @@ thì **NỚI thành 48 giờ** cho riêng chủ đề đó. KHÔNG nới quá 48
 
 ## Nguyên tắc cốt lõi (giữ nguyên)
 - **Chất lượng > số lượng.** Thà ít tin đạt chuẩn còn hơn nhồi tin sai. Được phép trả mảng rỗng.
-- **Nguồn 3 tầng (chuẩn INTREP):** sự kiện ← nguồn CHÍNH THỨC (tầng 1); số liệu ← nguồn DỮ LIỆU (tầng
+- **Nguồn 3 tầng (chuẩn báo cáo):** sự kiện ← nguồn CHÍNH THỨC (tầng 1); số liệu ← nguồn DỮ LIỆU (tầng
   2); nhận định (`significance`) ← VIỆN NGHIÊN CỨU (tầng 3). Báo chí chỉ để PHÁT HIỆN tin, luôn đối chiếu.
 - **Ưu tiên nguồn chính phủ/chính thức**: tin từ thông báo chính thức → link THẲNG nguồn gốc
   (defense.gov, state.gov, centcom.mil, defence.gov.au, nato.int, mofa…). Truyền thông nhà nước độc tài

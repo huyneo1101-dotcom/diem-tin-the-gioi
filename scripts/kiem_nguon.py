@@ -7,7 +7,7 @@
 
 Mã thoát: 0 = mọi nguồn trọng yếu còn sống · 1 = có nguồn hỏng · 2 = không đo được.
 
-VÌ SAO CÓ SCRIPT NÀY (30/07/2026, sau khi Huy bắt được vụ kho nền QuanSu khai
+VÌ SAO CÓ SCRIPT NÀY (30/07/2026, sau khi Huy bắt được vụ một bảng nguồn khác khai
 "defence.gov.au timeout hoàn toàn" trong khi 19/19 URL trả 200 qua trình duyệt):
 nguồn bị chặn KHÔNG kêu. Nó chỉ đơn giản là không đóng góp ứng viên nào — giống hệt
 một feed sống mà hôm nay không có bài hợp chủ đề. Không có gì phân biệt hai ca đó,

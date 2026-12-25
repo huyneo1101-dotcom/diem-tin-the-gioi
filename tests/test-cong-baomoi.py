@@ -3,7 +3,7 @@
 """TEST HỒI QUY CHO CỔNG BÁO MỚI của scripts/add_news.py.
 
 ⚠ VÌ SAO CÓ FILE NÀY — luật đúc 29.7.2026 (CLAUDE.md toàn cục, mục 17):
-Cổng dàn ý của QuanSu đã CÂM từ ngày dựng tới 29.7.2026 mà không ai biết, vì nó thuộc loại
+Một cổng kiểm ở kho khác đã CÂM từ ngày dựng tới 29.7.2026 mà không ai biết, vì nó thuộc loại
 "hỏng thì im lặng cho qua": không có gì để chặn thì cổng im, và cổng chết cũng im y hệt.
 Cổng Báo Mới ở đây CÙNG MỘT LOẠI — hỏng thì nó chỉ đơn giản là không nhắc gì, phiên quét
 vẫn chạy xanh, và bài Báo Mới hợp chủ đề âm thầm rơi khỏi bản tin.

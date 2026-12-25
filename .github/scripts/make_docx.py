@@ -996,7 +996,7 @@ def main(now=None):
 
     # ⛔ KHÔNG in dòng tiêu đề "ĐIỂM TIN NGÀY d.M.yyyy" — mẫu 01/09/2026 vào THẲNG mục (1).
     # Ngày của bản tin nằm ở TÊN FILE (`ten_file`), nên bỏ dòng này không mất thông tin nào.
-    # Thêm lại là lệch mẫu ngay dòng đầu tiên, chỗ người duyệt nhìn trước nhất.
+    # Thêm lại là lệch mẫu ngay dòng đầu tiên, chỗ người đọc nhìn trước nhất.
     idx = 0
     for name, items in sections:
         if not items:

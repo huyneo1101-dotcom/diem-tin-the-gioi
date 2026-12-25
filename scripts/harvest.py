@@ -848,7 +848,7 @@ def bao_nguon_hong():
     không đóng góp ứng viên nào, y hệt một feed sống mà hôm nay không có bài hợp chủ đề.
     Không có gì phân biệt hai ca đó, nên Breaking Defense · Naval Technology · army.mil
     nằm chết trong bảng nguồn suốt nhiều ngày trong khi tài liệu vẫn ghi chúng "dùng tốt".
-    Cùng họ với cổng dàn ý câm vì NFD ở QuanSu: hỏng thì im lặng, mà sạch cũng im lặng.
+    Cùng họ với một cổng kiểm từng câm vì NFD ở kho khác: hỏng thì im lặng, mà sạch cũng im lặng.
     """
     rong = VET_NGUON.get("feed_rong", [])
     cffi_va = VET_NGUON["cffi_va_duoc"]

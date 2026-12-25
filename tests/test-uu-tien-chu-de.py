@@ -130,7 +130,7 @@ def ca_01():
     ra = khu_trung_theo_url(HV.uu_tien_chu_de(lo))
     assert len(ra) == 1, f"phải còn đúng 1 bài, có {len(ra)}"
     assert ra[0]["chu_de"] == CD_TT, \
-        f'bài tập trận bị chủ đề {ra[0]["chu_de"]!r} ăn mất — chủ đề 05 sẽ báo 0 bài'
+        f'tin tập trận bị chủ đề {ra[0]["chu_de"]!r} ăn mất — chủ đề 05 sẽ báo 0 bài'
 
 
 def ca_02():

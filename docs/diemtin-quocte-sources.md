@@ -7,7 +7,7 @@
 > Cột "✓" ở dưới chỉ đếm số `<item>` lúc dò 09/07, **không đo tuổi bài** — CSIS bị chấm "10 ✓" trong
 > khi feed bỏ hoang từ 2016. Muốn dùng nguồn nào thì fetch kiểm lại trước.
 
-> **Bản sao thuộc Điểm Tin** (copy từ SA BÀN `QuanSu/nguon-tin.md` ngày 2026-07-09 để TÁCH ĐỘC LẬP).
+> **Bản sao thuộc Điểm Tin** (tách từ một bảng nguồn chung ngày 2026-07-09, nay ĐỘC LẬP).
 > Dùng cho: **"Công nghệ quân sự" (nhất là CNQS Mỹ)** → Nhóm 1–3; **CNQS đồng minh** → Nhóm 6/2 (→ tab Thế giới); **toàn bộ "Phân tích"** → Nhóm 5 + The Diplomat; **thời sự Thế giới/Mỹ (CT/KT/NG)** → Nhóm 7 + báo lớn.
 > Cột **RSS** đã dò ngày 2026-07-09 (curl + đếm `<item>`). Feed sống → dùng RSS trước; "⚠️ chặn/không feed" → crawl HTML hoặc WebSearch.
 >
@@ -132,4 +132,4 @@
 93. **Anadolu Agency — World** (Thổ Nhĩ Kỳ, hãng NHÀ NƯỚC → chỉ dẫn dữ kiện, không xem là khách quan) — https://www.aa.com.tr/en · RSS: `https://www.aa.com.tr/en/rss/default?cat=world` (18)
 
 ---
-*93 nguồn: 1–66 copy từ SA BÀN + 67–93 báo/hãng quốc tế lớn (dò RSS 09/07). Tổng ~53 feed RSS sống; nguồn chặn bot/không feed → WebSearch/HTML. Sửa nguồn tại đây — độc lập với `QuanSu/nguon-tin.md`.*
+*93 nguồn: 1–66 từ bảng nguồn chung + 67–93 báo/hãng quốc tế lớn (dò RSS 09/07). Tổng ~53 feed RSS sống; nguồn chặn bot/không feed → WebSearch/HTML. Sửa nguồn tại đây — độc lập với bảng nguồn chung.*
