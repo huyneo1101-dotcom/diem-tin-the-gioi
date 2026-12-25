@@ -1996,3 +1996,12 @@ Sau vòng bổ sung + nhiều lượt WebSearch trực tiếp của phiên đi�
 - [worldNews] Hải cảnh Trung Quốc cứu bốn thủy thủ Malaysia gần Scarborough (Xinhua, 24/12): trang không in ngày đăng
 - [usNews] Lực lượng Không gian tính xây mạng dữ liệu (DefenseScoop, 22/12): URL đã có trong kho
 - [usNews] Tàu ngầm lớp Virginia chậm tiến độ (Defense News, 22/12): trùng tin đã đăng, đã gỡ sau khi nạp
+
+## 2026-12-26 phien sang som
+- [usNews] 7 bài The Hill (Trinidad rút nhân viên ngoại giao khỏi Cuba; thuế than anthracite; vụ nổ Serbia; nạn nhân Epstein; Musk - Panetta; giá diesel; NCPC): trang không cho đọc ngày đăng, chưa có link đối chứng
+- [CNQS] Hợp đồng ngày 23/12 trên war.gov (CX2 chống drone): trang không cho đọc ngày đăng
+- [worldNews] Tháo dỡ tàu ngầm HMS Swiftsure (Navy Lookout) và khoảng trống tàu hộ vệ Type 23: trùng tin đã đăng 22-23/12
+- [Báo Mới] Anh tháo dỡ khoang lò phản ứng tàu ngầm: trùng tin đã đăng 23/12
+- [Báo Mới] Anh lập vùng cấm UAV tại hơn 150 cơ sở quốc phòng: trùng tin đã đăng 24/12
+- [worldNews] Nước Anh đoàn kết với Phần Lan (Yahoo) và quân nhân Anh thừa cân (AOL): bản đăng lại, chưa mở được bài gốc
+- [worldNews] Australia Boxing Day: tin bán lẻ, ngoài trọng tâm

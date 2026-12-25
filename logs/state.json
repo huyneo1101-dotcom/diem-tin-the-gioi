@@ -9,15 +9,14 @@
     }
   },
   "web-scan": {
-    "lastRunAt": "2026-12-26T04:01:50+07:00",
+    "lastRunAt": "2026-12-26T04:12:25+07:00",
     "lastSlot": "sang",
-    "lastStatus": "RUNNING",
-    "note": "dang quet",
+    "lastStatus": "DONE",
+    "note": "+32 tin va 1 dien bien tap tran, phien sang som CI",
     "lastSuccess": {
       "toi": "2026-09-12",
-      "sang": "2026-12-25"
-    },
-    "heartbeat": "2026-12-26T04:12:06+07:00"
+      "sang": "2026-12-26"
+    }
   },
   "event-scan": {
     "lastRunAt": "2026-12-25T04:11:52+07:00",
