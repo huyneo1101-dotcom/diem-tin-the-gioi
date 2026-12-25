@@ -20,13 +20,17 @@ nào hiện ra, chỉ có mục 🏛️ Think-tank trống hoặc 442 bài gắn
 import json
 import pathlib
 import re
+import shutil
 import subprocess
 import sys
+import tempfile
+import unicodedata
 
 REPO = pathlib.Path(__file__).resolve().parent.parent
 INDEX = REPO / "index.html"
 SW = REPO / "sw.js"
 KHO = REPO / "data" / "analyses.json"
+NAP = REPO / "scripts" / "add_analyses.py"
 
 
 def _index(nguon=None) -> str:
@@ -159,6 +163,82 @@ def ca_guardrail_trung_url(html, sw):
     return f"{len(thieu)} url think-tank KHÔNG được guardrail nhìn thấy" if thieu else None
 
 
+# ─────────────── CỬA NẠP: nhãn khu vực và tiêu đề (vá 25/12/2026) ───────────────
+# Chạy `add_analyses.py` THẬT trên một repo giả trong thư mục tạm, không đụng kho thật. Đo bằng
+# thứ nằm trong kho sau khi chạy, không đo bằng lời script in ra.
+def _bai_nap(so, **k):
+    return {"date": "2026-01-05", "outlet": "CSIS", "author": "", "title": f"Bài thử số {so} đã dịch",
+            "summary": "Tóm tắt", "takeaway": "Điều rút ra", "topic": "Thử", "region": "Đông Á",
+            "url": f"https://www.csis.org/analysis/bai-thu-so-{so}", **k}
+
+
+def nap_thu(bai, nguon_script):
+    """Trả (mã thoát, {đuôi url: bài trong kho}, số bài trong file chờ sửa hoặc None)."""
+    with tempfile.TemporaryDirectory() as tmp:
+        g = pathlib.Path(tmp)
+        (g / "scripts").mkdir()
+        (g / "data").mkdir()
+        (g / "scripts" / "add_analyses.py").write_text(nguon_script, encoding="utf-8")
+        shutil.copy(REPO / "scripts" / "analyses_store.py", g / "scripts" / "analyses_store.py")
+        (g / "index.html").write_text('var DATA = {"analyses":[]};', encoding="utf-8")
+        (g / "data" / "analyses.json").write_text(
+            json.dumps([_bai_nap(0)], ensure_ascii=False), encoding="utf-8")
+        lo = g / "lo.json"
+        lo.write_text(json.dumps({"date": "2026-01-10", "analyses": bai}, ensure_ascii=False),
+                      encoding="utf-8")
+        r = subprocess.run([sys.executable, "-B", str(g / "scripts" / "add_analyses.py"), str(lo)],
+                           capture_output=True, text=True)
+        kho = json.loads((g / "data" / "analyses.json").read_text(encoding="utf-8"))
+        cho = g / "lo.json.tu-choi.json"
+        n_cho = len(json.loads(cho.read_text(encoding="utf-8"))["analyses"]) if cho.exists() else None
+        return r.returncode, {a["url"].rsplit("-", 1)[-1]: a for a in kho}, n_cho
+
+
+# (tên ca, lô, hàm soi (mã, kho, số chờ sửa) -> đạt?). ★ = ca PHẢI CHẶN.
+CA_NAP = [
+    ("★ 10 nhãn ghép hai vùng («Nam Á/Nhật Bản») bị từ chối, bài kia vẫn vào",
+     [_bai_nap(1, region="Nam Á/Nhật Bản"), _bai_nap(2)],
+     lambda m, k, c: m == 0 and "1" not in k and "2" in k and c == 1),
+    ("★ 11 nhãn không có trong danh mục («Sao Hoả») bị từ chối",
+     [_bai_nap(1, region="Sao Hoả"), _bai_nap(2)], lambda m, k, c: "1" not in k and "2" in k and c == 1),
+    ("★ 12 nhãn để trống bị từ chối", [_bai_nap(1, region=""), _bai_nap(2)],
+     lambda m, k, c: "1" not in k and "2" in k and c == 1),
+    ("★ 13 tiêu đề tiếng Anh bị từ chối", [_bai_nap(1, title="NATO After Ankara"), _bai_nap(2)],
+     lambda m, k, c: "1" not in k and "2" in k and c == 1),
+    ("★ 14 tiêu đề tiếng Pháp có dấu vẫn bị từ chối",
+     [_bai_nap(1, title="Centrafrique après les élections : consolider la sécurité"), _bai_nap(2)],
+     lambda m, k, c: "1" not in k and "2" in k and c == 1),
+    ("★ 15 cả lô hỏng thì mã khác 0 và kho giữ nguyên", [_bai_nap(1, title="Beijing Scan Issue 5")],
+     lambda m, k, c: m != 0 and set(k) == {"0"} and c == 1),
+    ("16 đối chứng: nhãn có đúng một đáp án thì tự quy đổi",
+     [_bai_nap(1, region="Đông Nam Á"), _bai_nap(2, region="Úc/Ấn Độ Dương-Thái Bình Dương"),
+      _bai_nap(3, region="Tây Phi – Sahel"), _bai_nap(4, region="Nga/Ukraine-NATO")],
+     lambda m, k, c: m == 0 and c is None and [k[x]["region"] for x in "1234"] == [
+         "Đông Á", "Ấn Độ Dương - Thái Bình Dương", "Châu Phi", "Châu Âu/NATO"]),
+    ("17 đối chứng: đủ 10 nhãn hợp lệ đi qua nguyên vẹn",
+     [_bai_nap(i, region=r) for i, r in enumerate(
+         ["Châu Âu/NATO", "Trung Đông", "Đông Á", "Toàn cầu", "Châu Mỹ", "Ấn Độ Dương - Thái Bình Dương",
+          "Châu Phi", "Nam Á", "Bắc Cực", "Trung Á"], 1)],
+     lambda m, k, c: m == 0 and len(k) == 11 and k["6"]["region"] == "Ấn Độ Dương - Thái Bình Dương"
+     and k["1"]["region"] == "Châu Âu/NATO"),
+    ("18 đối chứng: nhãn và tiêu đề gõ dạng NFD (dán từ macOS) vẫn qua",
+     [_bai_nap(1, region=unicodedata.normalize("NFD", "Đông Nam Á"),
+               title=unicodedata.normalize("NFD", "NATO sau thượng đỉnh Ankara"))],
+     lambda m, k, c: m == 0 and k["1"]["region"] == "Đông Á"),
+    ("★ 19 một bài thiếu ô, một bài sai kiểu, một bài trùng kho: ba bài bị bỏ, bài lành vẫn vào",
+     [_bai_nap(1, summary=""), _bai_nap(2, author=["A", "B"]), _bai_nap(0), _bai_nap(3)],
+     lambda m, k, c: m == 0 and set(k) == {"0", "3"} and c == 2),
+]
+
+
+def ca_cua_nap(so):
+    def chay_ca(html, sw, nguon=None):
+        ten, bai, dat = CA_NAP[so]
+        m, k, c = nap_thu(bai, nguon or NAP.read_text(encoding="utf-8"))
+        return None if dat(m, k, c) else f"mã {m} · kho {sorted(k)} · chờ sửa {c}"
+    return chay_ca
+
+
 CA = [
     ("kho data/analyses.json tồn tại và đủ takeaway", ca_kho_ton_tai),
     ("index.html giữ DATA.analyses rỗng", ca_index_rong),
@@ -169,7 +249,7 @@ CA = [
     ("sw.js precache kho cho bản offline", ca_sw_precache),
     ("không script Python nào đọc analyses từ index.html", ca_script_python_khong_doc_index),
     ("guardrail trùng-url vẫn thấy đủ kho think-tank", ca_guardrail_trung_url),
-]
+] + [(ten, ca_cua_nap(i)) for i, (ten, _, _) in enumerate(CA_NAP)]
 
 
 def chay(html=None, sw=None, im=False) -> int:
@@ -224,6 +304,38 @@ BAN_HONG = [
 ]
 
 
+# Bản hỏng của CỬA NẠP: gỡ đúng một lớp trong `add_analyses.py`, khai những ca PHẢI đỏ theo.
+BAN_HONG_NAP = [
+    ("nhãn lạ quay về nạp nguyên (hành vi trước 25/12)",
+     '    return None, f"«{goc}» ghép nhiều khu vực', '    return goc, f"«{goc}» ghép nhiều khu vực', [0]),
+    ("nhãn không nhận ra được thì cho qua",
+     '            return None, f"«{goc}» không có trong danh mục', '            return goc, f"«{goc}» không có trong danh mục', [1]),
+    ("nhãn trống được cho qua", '        return None, "nhãn để trống"', '        return "", "nhãn để trống"', [2]),
+    ("gỡ phép soi tiêu đề chưa dịch", '    if not la_tieng_viet(it["title"]):', '    if False:', [3, 4, 5]),
+    ("nới phép soi tiêu đề sang mọi chữ có dấu", 'CHU_RIENG_VIET = re.compile("[', 'CHU_RIENG_VIET = re.compile("[éèêàâôóãç', [4]),
+    ("gỡ bảng quy đổi (chặn oan nhãn có đáp án rõ)",
+     "_TRA_KHU_VUC.update({_nhan(ten): v for v, ds in QUY_KHU_VUC.items() for ten in ds})", "", [6, 8]),
+    ("bỏ chuẩn hoá NFC ở nhãn", 's = unicodedata.normalize("NFC", str(s or "")).lower()', 's = str(s or "").lower()', [8]),
+    ("một bài hỏng lại kéo cả lô", "        except SystemExit as e:\n", "        except ZeroDivisionError as e:\n", [0, 3, 9]),
+    ("ô sai kiểu dữ liệu làm script vỡ", "        except Exception as e:  # noqa: BLE001 — ô", "        except ZeroDivisionError as e:  # ô", [9]),
+]
+
+
+def tu_kiem_cua_nap() -> int:
+    goc, hong = NAP.read_text(encoding="utf-8"), 0
+    print("\n=== Cửa nạp trên các bản HỎNG của add_analyses.py ===")
+    for ten, tim, thay, ca_do in BAN_HONG_NAP:
+        if goc.count(tim) != 1:
+            print(f"❌ {ten}: chuỗi neo khớp {goc.count(tim)} chỗ (phải đúng 1)")
+            hong += 1
+            continue
+        ban = goc.replace(tim, thay, 1)
+        xanh = [CA_NAP[i][0][:6].strip() for i in ca_do if ca_cua_nap(i)(None, None, ban) is None]
+        print(f"{'❌' if xanh else '✅'} {ten}" + (f" — ca vẫn XANH: {', '.join(xanh)}" if xanh else ""))
+        hong += bool(xanh)
+    return hong
+
+
 def tu_kiem() -> int:
     print("=== Chạy trên bản THẬT (mọi ca phải xanh) ===")
     if chay():
@@ -244,6 +356,7 @@ def tu_kiem() -> int:
         do = fn(h, s) is not None
         print(f"{'✅' if do else '❌'} {ten}\n     → ca '{ca_phai_do}' {'ĐỎ đúng như khai' if do else 'VẪN XANH — ca đó vô dụng'}")
         hong += 0 if do else 1
+    hong += tu_kiem_cua_nap()
     print()
     print("TỰ KIỂM ĐẠT — bộ ca này thật sự bắt được lỗi" if not hong else f"✗ {hong} bản hỏng KHÔNG bị bắt")
     return 1 if hong else 0

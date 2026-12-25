@@ -112,6 +112,14 @@ Afghanistan → `Nam Á`, **đừng** gán `Ấn Độ Dương - Thái Bình Dư
 Turkmenistan · Kyrgyzstan · Tajikistan · Caucasus → `Trung Á`; vùng cực bắc · tuyến biển Bắc Cực
 · Svalbard · Greenland → `Bắc Cực`. Không dặn ở mức đó thì nhãn lớn hút hết, đúng như 616 bài cũ.
 
+⛔ **NHÃN LẠ VÀ TIÊU ĐỀ CHƯA DỊCH BỊ CHẶN Ở CỬA NẠP (vá 25/12/2026, đừng gỡ).** `add_analyses.py`
+trước đó chỉ cảnh báo nhãn lạ rồi vẫn nạp, nên có 83 bài mang nhãn ngoài danh mục; tiêu đề thì không
+kiểm, nên có 100 bài còn nguyên tiếng Anh (83 bài từ `QuetThinkTank/gop_bu_4kv.py`, script lấy thẳng
+tiêu đề gốc). Nay `quy_khu_vuc()` tự đổi nhãn có đúng một đáp án, `la_tieng_viet()` soi chữ chỉ tiếng
+Việt mới có, còn lại thì **từ chối riêng bài đó**, bài khác trong lô vẫn vào kho. Bài bị từ chối nằm ở
+`<file lô>.tu-choi.json`. Quy ước nhãn khai một chỗ ở `QUY_KHU_VUC`. Canh: ca 10-19 của
+`tests/test-tach-analyses.py`. Đợt vá kho cũ: `scripts/va-kho-phan-tich-25-12.py`.
+
 ⚠️ **ĐO PHÂN BỐ KHU VỰC BẰNG TỪ KHOÁ THÌ PHẢI LỌC NHIỄU TRƯỚC.** Phép đo đầu đếm chuỗi `Ấn Độ`
 ra **52** bài, nhưng `Ấn Độ` khớp cả trong `Ấn Độ Dương` — bỏ chuỗi đó đi thì còn **27**. Con số
 52 dẫn thẳng tới kết luận sai *"19 bài Ấn Độ bị gán nhầm Đông Á"*, trong khi phần lớn là bài Đông

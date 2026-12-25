@@ -102,6 +102,11 @@ Mục 🧠 Phân tích → 🏛️ Think-tank (`DATA.analyses`).
    `region`/`author`/`outlet`/`date`). Số liệu mập mờ/lỗi ký tự → BỎ, không đoán.
 3. Ghi `/tmp/analyses.json` = `{"date":"<hôm nay VN>","analyses":[...]}` rồi
    `python3 /Users/Huy/Claude/diem-tin-the-gioi/scripts/add_analyses.py /tmp/analyses.json`.
+   - `title` phải dịch sang tiếng Việt; `region` chép đúng một trong 10 nhãn của `VALID_REGIONS`
+     (Đông Nam Á và Biển Đông gán `Đông Á`; Úc gán `Ấn Độ Dương - Thái Bình Dương`; Ấn Độ, Pakistan,
+     Afghanistan gán `Nam Á`; Caucasus gán `Trung Á`; Greenland gán `Bắc Cực`).
+   - Bài hỏng bị từ chối riêng, các bài khác vẫn vào kho (25/12/2026). Thấy `⛔ TỪ CHỐI` thì sửa trong
+     `/tmp/analyses.json.tu-choi.json` rồi chạy lại đúng file đó một lần; vẫn trượt thì bỏ bài.
 4. **SINH KHÁI NIỆM cho đúng những bài vừa nạp** (thêm 29/07/2026, chỉ thị Huy) — mục 📚 Khái niệm
    gom khái niệm từ CẢ tập trận lẫn think-tank, mà bài viện nghiên cứu mới là chỗ thuật ngữ lạ dày
    nhất. Với mỗi bài vừa nạp, rút **1–3 thuật ngữ** người đọc phổ thông không hiểu ngay (học thuyết,

@@ -32,13 +32,15 @@ Dùng:
       "summary":  "2-3 câu bài viết nói gì",
       "takeaway": "1-2 câu: điều rút ra / vì sao đáng đọc",
       "topic":    "Răn đe hạt nhân", # nhãn ngắn, hiện thành badge
-      "region":   "Đông Á",          # tuỳ chọn, xem VALID_REGIONS
+      "region":   "Đông Á",          # BẮT BUỘC, một trong VALID_REGIONS
       "url":      "https://www.csis.org/analysis/..."
     }
   ]
 }
 
-Guardrail CHẶN (raise, phải sửa JSON rồi chạy lại):
+Guardrail TỪ CHỐI TỪNG BÀI (từ 25/12/2026): bài nào hỏng thì bỏ riêng bài đó kèm lý do, các bài
+còn lại vẫn nạp. Bài bị từ chối ghi ra `<tên file lô>.tu-choi.json` để sửa rồi chạy lại đúng file
+đó. Cả lô bị từ chối thì mã thoát 1 và kho không đổi. Trước đó một bài hỏng làm cả lô không vào.
 - thiếu field bắt buộc (date/outlet/title/summary/takeaway/url);
 - `date` sai định dạng hoặc ở TƯƠNG LAI (xét cả so với ngày lô lẫn so với hôm nay giờ VN).
   ⛔ **KHÔNG còn chặn bài CŨ** — bỏ 29/07/2026 theo chỉ thị Huy, vì mục này nay kiêm KHO
@@ -48,10 +50,12 @@ Guardrail CHẶN (raise, phải sửa JSON rồi chạy lại):
 - `url` không http(s), là trang chủ, hoặc trỏ live-blog;
 - `url` trùng nhau trong lô, hoặc đã có trong DATA (bất kỳ mảng nào — kể cả đã nạp làm tin
   thường ở worldNews/usNews, tránh một bài nằm 2 chỗ);
-- domain của `url` không thuộc THINKTANK_DOMAINS.
+- domain của `url` không thuộc THINKTANK_DOMAINS;
+- `region` trống hoặc ngoài VALID_REGIONS mà bảng QUY_KHU_VUC không quy đổi được rõ ràng
+  (nhãn quy đổi được thì tự đổi và in ra, xem `quy_khu_vuc`);
+- `title` chưa dịch sang tiếng Việt (xem `la_tieng_viet`).
 
-CẢNH BÁO (in ra, không chặn): `region` ngoài danh sách; tiêu đề nghi trùng bài đã có
-(Jaccard ≥ 0.6).
+CẢNH BÁO (in ra, không chặn): tiêu đề nghi trùng bài đã có (Jaccard ≥ 0.6).
 
 Gặp lỗi "domain không phải think-tank": đây KHÔNG phải lỗi để lách bằng cách đổi url.
 Bài không phải của viện nghiên cứu thì BỎ (đưa vào bản tin thường nếu là tin). Nếu đúng là
@@ -66,6 +70,7 @@ import pathlib
 import re
 import subprocess
 import sys
+import unicodedata
 import urllib.parse
 import xml.etree.ElementTree as ET
 import zoneinfo
@@ -92,6 +97,90 @@ VALID_REGIONS = {
     "Châu Âu/NATO", "Trung Đông", "Đông Á", "Toàn cầu", "Châu Mỹ",
     "Ấn Độ Dương - Thái Bình Dương", "Châu Phi", "Nam Á", "Bắc Cực", "Trung Á",
 }
+
+# ══ QUY ĐỔI NHÃN KHU VỰC (25/12/2026) ══
+# CƠ CHẾ GÂY VẤP: nhãn lạ trước đây chỉ in cảnh báo rồi vẫn nạp, nên từ 26/08 đến 17/12/2026 có
+# 83 bài mang nhãn ngoài danh mục («Đông Nam Á», «Bắc Mỹ», «Úc/AUKUS», để trống…). Trên web các
+# bài đó không nằm dưới bộ lọc khu vực nào. Cảnh báo in ra lúc 04:00 thì không ai đọc.
+# Quy ước đã chốt trong đợt rà: Đông Nam Á và Biển Đông gán Đông Á; Úc, New Zealand và Nam Thái
+# Bình Dương gán Ấn Độ Dương - Thái Bình Dương; Caucasus gán Trung Á; Greenland gán Bắc Cực;
+# Afghanistan gán Nam Á (`docs/luat/think-tank.md`, mục «GÁN NHÃN»).
+# ⚠️ CHỈ thêm tên có đúng MỘT đáp án. Nhãn ghép hai vùng khác nhau («Nam Á/Nhật Bản») phải để cho
+# người chọn, nên hàm trả None và bài bị từ chối.
+QUY_KHU_VUC = {
+    "Đông Á": ["đông nam á", "asean", "biển đông", "đông bắc á", "trung quốc", "đài loan",
+               "eo biển đài loan", "hồng kông", "nhật bản", "hàn quốc", "triều tiên",
+               "bán đảo triều tiên", "việt nam", "philippines", "indonesia", "malaysia",
+               "singapore", "thái lan", "campuchia", "lào", "myanmar"],
+    "Ấn Độ Dương - Thái Bình Dương": [
+        "ấn độ dương", "thái bình dương", "ấn độ dương - tbd", "ấn độ dương tbd", "indo-pacific",
+        "châu á - thái bình dương", "úc", "australia", "new zealand", "aukus", "châu đại dương",
+        "nam thái bình dương"],
+    "Châu Mỹ": ["mỹ", "hoa kỳ", "bắc mỹ", "nam mỹ", "trung mỹ", "mỹ latinh", "mỹ la tinh",
+                "mỹ latin", "canada", "tây bán cầu", "caribe"],
+    "Châu Âu/NATO": ["châu âu", "nato", "eu", "liên minh châu âu", "đông âu", "tây âu", "bắc âu",
+                     "baltic", "nga", "ukraine", "nga - ukraine", "anh", "pháp", "đức"],
+    "Trung Đông": ["iran", "israel", "vùng vịnh", "gaza", "syria", "iraq", "trung cận đông"],
+    "Châu Phi": ["tây phi", "đông phi", "bắc phi", "nam phi", "trung phi", "sahel", "mali",
+                 "sừng châu phi", "libya", "sudan"],
+    "Nam Á": ["ấn độ", "pakistan", "bangladesh", "sri lanka", "nepal", "maldives", "afghanistan"],
+    "Trung Á": ["caucasus", "nam caucasus", "kavkaz", "nam kavkaz", "kazakhstan", "uzbekistan",
+                "turkmenistan", "kyrgyzstan", "tajikistan", "azerbaijan", "armenia"],
+    "Bắc Cực": ["greenland", "svalbard", "vùng cực bắc"],
+    "Toàn cầu": ["thế giới", "quốc tế", "global", "toàn thế giới"],
+}
+
+
+def _nhan(s: str) -> str:
+    """Đưa nhãn về một dạng để so: NFC, chữ thường, mọi loại gạch ngang thành « - » khi có cách."""
+    s = unicodedata.normalize("NFC", str(s or "")).lower()
+    s = re.sub(r"\s*[–—]\s*", " - ", s)
+    s = re.sub(r"\s+", " ", s).strip(" .;:")
+    return re.sub(r"dương\s*-\s*thái", "dương - thái", s)
+
+
+_TRA_KHU_VUC = {_nhan(v): v for v in VALID_REGIONS}
+_TRA_KHU_VUC.update({_nhan(ten): v for v, ds in QUY_KHU_VUC.items() for ten in ds})
+
+
+def quy_khu_vuc(nhan: str) -> tuple:
+    """Trả (nhãn trong VALID_REGIONS, "") hoặc (None, lý do). Không bao giờ đoán.
+
+    Nhãn ghép («Úc/Ấn Độ Dương-Thái Bình Dương», «Tây Phi / Sahel») chỉ quy đổi khi MỌI vế cùng
+    ra một khu vực. Vế không nhận ra được thì cũng dừng: «Mỹ / Răn đe hạt nhân» có thể là Châu Mỹ
+    mà cũng có thể là Toàn cầu.
+    """
+    goc = str(nhan or "").strip()
+    if not goc:
+        return None, "nhãn để trống"
+    n = _nhan(goc)
+    if n in _TRA_KHU_VUC:
+        return _TRA_KHU_VUC[n], ""
+    ve = [x for x in (_nhan(x) for x in re.split(r"[/·&,+|;]| và ", n)) if x]
+    ra = set()
+    for x in ve:
+        if x in _TRA_KHU_VUC:
+            ra.add(_TRA_KHU_VUC[x])
+            continue
+        con = {_TRA_KHU_VUC.get(y.strip()) for y in x.split("-")}
+        if None in con:
+            return None, f"«{goc}» không có trong danh mục và không quy đổi được"
+        ra |= con
+    if len(ra) == 1:
+        return ra.pop(), ""
+    return None, f"«{goc}» ghép nhiều khu vực ({', '.join(sorted(ra))}), phải chọn một"
+
+
+# Chữ CHỈ tiếng Việt mới có. Cố ý bỏ các chữ dùng chung với tiếng Pháp, Tây Ban Nha, Bồ Đào Nha
+# (é è ê à â ô ó ã…): «U.S.-China Détente?» và «Centrafrique après les élections» đều có dấu mà
+# vẫn là tiêu đề chưa dịch. Đo 25/12/2026 trên 1.450 bài: phép này bắt đúng 100 tiêu đề chưa
+# dịch, không bắt oan tiêu đề tiếng Việt nào.
+CHU_RIENG_VIET = re.compile("[đăơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịĩọỏốồổỗộớờởỡợụủũứừửữựỳỵỷỹ]")
+
+
+def la_tieng_viet(tieu_de: str) -> bool:
+    return bool(CHU_RIENG_VIET.search(unicodedata.normalize("NFC", tieu_de or "").lower()))
+
 
 # Domain của viện nghiên cứu (tầng 3 trong CLAUDE.md) + vài nơi xuất bản nghiên cứu chiến
 # lược tương đương. Kiểm theo DOMAIN chứ không theo tên `outlet` vì tên viết mỗi lúc một
@@ -1483,6 +1572,72 @@ def list_candidates() -> None:
             print(f"  {area}: " + " · ".join(con))
 
 
+def soi_bai(i: int, it: dict, batch_date, today_vn, seen_batch: set, existing_urls: set,
+            existing_titles: list, warnings: list) -> dict:
+    """Kiểm MỘT bài rồi trả bản sạch để ghi. Hỏng thì `die()`; `main` bắt lại và chỉ bỏ bài đó."""
+    if not isinstance(it, dict):
+        die(f"bài #{i} không phải một object JSON")
+    missing = REQUIRED_FIELDS - {k for k, v in it.items() if str(v or "").strip()}
+    if missing:
+        die(f"bài #{i} ('{str(it.get('title', '?'))[:50]}') thiếu field: {', '.join(sorted(missing))}")
+
+    check_date(str(it["date"]), batch_date, today_vn)
+
+    url = clean_url(it["url"])
+    if not url.startswith(("http://", "https://")):
+        die(f"bài #{i} url không phải http(s): {url}")
+    if BAD_URL.search(url):
+        die(f"bài #{i} url trỏ live-blog: {url}")
+    if is_homepage(url):
+        die(f"bài #{i} url là trang chủ/trang mục, không phải bài cụ thể: {url}")
+    if not is_thinktank(url):
+        die(
+            f"bài #{i} domain '{domain_of(url)}' KHÔNG thuộc danh sách viện nghiên cứu.\n"
+            f"       Mục này là 🏛️ Think-tank — bài báo chí thường thì BỎ (hoặc đưa vào bản tin "
+            f"qua add_news.py).\n"
+            f"       Nếu đây đúng là viện nghiên cứu thật: thêm domain vào THINKTANK_DOMAINS "
+            f"trong scripts/add_analyses.py."
+        )
+    if url in seen_batch:
+        die(f"bài #{i} trùng url với bài khác trong cùng lô: {url}")
+    if url in existing_urls:
+        die(f"bài #{i} url ĐÃ CÓ trong DATA (bài trùng): {url}")
+
+    # Hai lỗi do người viết bài sửa được ngay thì báo cùng lúc, khỏi phải chạy lại hai vòng.
+    can_sua = []
+    region, ly_do = quy_khu_vuc(it.get("region"))
+    if region is None:
+        can_sua.append(f"khu vực: {ly_do}; chọn đúng một trong {' | '.join(sorted(VALID_REGIONS))}")
+    if not la_tieng_viet(it["title"]):
+        can_sua.append("tiêu đề CHƯA DỊCH sang tiếng Việt")
+    if can_sua:
+        die(f"bài #{i} '{it['title'][:80]}'\n       " + "\n       ".join(can_sua))
+    if region != str(it.get("region")).strip():
+        warnings.append(f"bài #{i} khu vực '{it.get('region')}' đã quy đổi thành '{region}'")
+
+    for old in existing_titles:
+        if jaccard(it["title"], old) >= 0.6:
+            warnings.append(f"bài #{i} tiêu đề nghi TRÙNG bài đã có: '{old[:60]}'")
+            break
+
+    sach = {
+        "date": it["date"],
+        "region": region,
+        "topic": (it.get("topic") or "").strip() or "Phân tích",
+        "outlet": it["outlet"].strip(),
+        "author": (it.get("author") or "").strip(),
+        "title": it["title"].strip(),
+        "summary": it["summary"].strip(),
+        "takeaway": it["takeaway"].strip(),
+        "url": url,
+        # Ngày ĐƯA LÊN (khác `date` = ngày đăng bài). Email sáng dùng field này để biết
+        # bài nào vừa nạp trong phiên, không phải bài cũ nằm sẵn trong mảng.
+        "_addedDate": today_vn.isoformat(),
+    }
+    seen_batch.add(url)
+    return sach
+
+
 def main() -> None:
     if len(sys.argv) == 2 and sys.argv[1] == "--candidates":
         list_candidates()
@@ -1526,57 +1681,37 @@ def main() -> None:
     seen_batch = set()
     warnings = []
     clean = []
+    # Từng bài một: bài hỏng bị bỏ riêng, không kéo cả lô theo. Phiên quét 04:00 chạy không có
+    # người ngồi máy, nên một nhãn gõ sai không được phép làm mất những bài còn lại.
+    tu_choi = []
     for i, it in enumerate(items, 1):
-        missing = REQUIRED_FIELDS - {k for k, v in it.items() if str(v).strip()}
-        if missing:
-            die(f"bài #{i} ('{it.get('title', '?')[:50]}') thiếu field: {', '.join(sorted(missing))}")
+        try:
+            clean.append(soi_bai(i, it, batch_date, today_vn, seen_batch, existing_urls,
+                                 existing_titles, warnings))
+        except SystemExit as e:
+            tu_choi.append((it, str(e.code).removeprefix("LỖI: ")))
+        except Exception as e:  # noqa: BLE001 — ô sai kiểu dữ liệu cũng chỉ hỏng bài của nó
+            tu_choi.append((it, f"bài #{i} dữ liệu sai kiểu: {type(e).__name__}: {e}"))
 
-        check_date(it["date"], batch_date, today_vn)
-
-        url = clean_url(it["url"])
-        if not url.startswith(("http://", "https://")):
-            die(f"bài #{i} url không phải http(s): {url}")
-        if BAD_URL.search(url):
-            die(f"bài #{i} url trỏ live-blog: {url}")
-        if is_homepage(url):
-            die(f"bài #{i} url là trang chủ/trang mục, không phải bài cụ thể: {url}")
-        if not is_thinktank(url):
-            die(
-                f"bài #{i} domain '{domain_of(url)}' KHÔNG thuộc danh sách viện nghiên cứu.\n"
-                f"       Mục này là 🏛️ Think-tank — bài báo chí thường thì BỎ (hoặc đưa vào bản tin "
-                f"qua add_news.py).\n"
-                f"       Nếu đây đúng là viện nghiên cứu thật: thêm domain vào THINKTANK_DOMAINS "
-                f"trong scripts/add_analyses.py."
-            )
-        if url in seen_batch:
-            die(f"bài #{i} trùng url với bài khác trong cùng lô: {url}")
-        if url in existing_urls:
-            die(f"bài #{i} url ĐÃ CÓ trong DATA (bài trùng): {url}")
-        seen_batch.add(url)
-
-        region = (it.get("region") or "").strip()
-        if region and region not in VALID_REGIONS:
-            warnings.append(f"bài #{i} region lạ: '{region}' (không chặn, nhưng web lọc theo khu vực sẽ không gom đúng)")
-
-        for old in existing_titles:
-            if jaccard(it["title"], old) >= 0.6:
-                warnings.append(f"bài #{i} tiêu đề nghi TRÙNG bài đã có: '{old[:60]}'")
-                break
-
-        clean.append({
-            "date": it["date"],
-            "region": region,
-            "topic": (it.get("topic") or "").strip() or "Phân tích",
-            "outlet": it["outlet"].strip(),
-            "author": (it.get("author") or "").strip(),
-            "title": it["title"].strip(),
-            "summary": it["summary"].strip(),
-            "takeaway": it["takeaway"].strip(),
-            "url": url,
-            # Ngày ĐƯA LÊN (khác `date` = ngày đăng bài). Email sáng dùng field này để biết
-            # bài nào vừa nạp trong phiên, không phải bài cũ nằm sẵn trong mảng.
-            "_addedDate": today_vn.isoformat(),
-        })
+    duoi = ".tu-choi.json"
+    file_tu_choi = pathlib.Path(sys.argv[1] if sys.argv[1].endswith(duoi) else sys.argv[1] + duoi)
+    # Bài trùng thì không có gì để sửa, nên không đưa vào file chờ sửa.
+    can_sua = [it for it, ly_do in tu_choi if "(bài trùng)" not in ly_do and "trùng url" not in ly_do]
+    if tu_choi:
+        print(f"⛔ TỪ CHỐI {len(tu_choi)}/{len(items)} bài:")
+        for _, ly_do in tu_choi:
+            print(f"  ✗ {ly_do}")
+    if can_sua:
+        try:
+            file_tu_choi.write_text(json.dumps(
+                {"date": batch_date.isoformat(), "analyses": can_sua},
+                ensure_ascii=False, indent=1), encoding="utf-8")
+            print(f"  → SỬA {len(can_sua)} bài trong {file_tu_choi} rồi chạy lại đúng file đó "
+                  f"(bài đạt đã nạp, đừng nạp lại cả lô).")
+        except OSError as e:
+            print(f"  ⚠️ không ghi được {file_tu_choi}: {e} — sửa trong file lô gốc rồi chạy lại.")
+    if not clean:
+        die("cả lô bị từ chối, kho không đổi")
 
     # Bài mới lên đầu, rồi sắp toàn mảng theo ngày đăng giảm dần cho khớp cách web hiển thị.
     merged = clean + kho

@@ -135,7 +135,13 @@ tách như cũ.
      Đông · CNQS · Mỹ-Trung-Đài Loan; 1–2 bài vùng khác đang có chuyện). LOẠI: chính trị
      xã hội nội bộ Mỹ, quảng bá viện, điểm sách/điểm báo. Agent MỞ ĐỌC (WebFetch) rồi viết tiếng Việt
      đủ field. Số liệu mập mờ → BỎ, không đoán.
-   - Ghi `/tmp/analyses.json` rồi `python3 scripts/add_analyses.py /tmp/analyses.json`.
+   - `title` phải DỊCH sang tiếng Việt. `region` BẮT BUỘC, chép đúng một nhãn trong 10 nhãn: `Châu Âu/NATO`
+     · `Trung Đông` · `Đông Á` · `Toàn cầu` · `Châu Mỹ` · `Ấn Độ Dương - Thái Bình Dương` · `Châu Phi` ·
+     `Nam Á` · `Bắc Cực` · `Trung Á`. Đông Nam Á và Biển Đông gán `Đông Á`; Úc gán `Ấn Độ Dương - Thái
+     Bình Dương`; Ấn Độ, Pakistan, Afghanistan gán `Nam Á`; Caucasus gán `Trung Á`; Greenland gán `Bắc Cực`.
+   - Ghi `/tmp/analyses.json` rồi `python3 scripts/add_analyses.py /tmp/analyses.json`. Bài hỏng bị từ
+     chối riêng, các bài khác vẫn vào kho. Thấy dòng `⛔ TỪ CHỐI` thì sửa trong file
+     `/tmp/analyses.json.tu-choi.json` rồi chạy lại đúng file đó MỘT lần; vẫn trượt thì bỏ bài, đi tiếp.
    - **SINH KHÁI NIỆM cho chính những bài vừa nạp** (29/07/2026): mỗi bài rút 1–3 thuật ngữ người
      đọc phổ thông không hiểu ngay, định nghĩa tiếng Việt 1–3 câu ĐỌC RIÊNG VẪN HIỂU. Ghi
      `/tmp/kn-analyses.json` = `[{"url":"...","concepts":[{"term":"...","def":"..."}]}]` rồi
