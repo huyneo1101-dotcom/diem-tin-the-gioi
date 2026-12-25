@@ -1,0 +1,2516 @@
+{
+ "ghi_chu": "Dữ liệu cho scripts/va-kho-phan-tich-25-12.py. Áp theo địa chỉ bài, so ô «cu» trước khi ghi.",
+ "soat": "25/12/2026: đọc 40 bài bốc ngẫu nhiên (hạt giống 2512), mọi cặp trùng, mọi bài đổi ngày, mọi đề nghị khu vực",
+ "muc": [
+  {
+   "url": "https://www.lowyinstitute.org/the-interpreter/how-southeast-asia-can-make-us-china-cooperation-work",
+   "truong": "region",
+   "cu": "Đông Nam Á",
+   "moi": "Đông Á",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://fulcrum.sg/article/long-reads/nationalism-and-militarisation-in-thai-cambodian-border-conflict-2025-26/",
+   "truong": "region",
+   "cu": "Đông Nam Á",
+   "moi": "Đông Á",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://warontherocks.com/cogs-of-war/the-arsenal-of-democracy-needs-the-credit-market/",
+   "truong": "region",
+   "cu": "Mỹ",
+   "moi": "Châu Mỹ",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://www.atlanticcouncil.org/dispatches/natos-indo-pacific-partners-are-a-strategic-asset-in-countering-crink/",
+   "truong": "region",
+   "cu": "Ấn Độ Dương-Thái Bình Dương",
+   "moi": "Ấn Độ Dương - Thái Bình Dương",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://www.lowyinstitute.org/the-interpreter/paraguay-s-unlikely-loyalty-why-a-landlocked-nation-keeps-faith-with-taiwan",
+   "truong": "region",
+   "cu": "Mỹ-Trung-Đài Loan",
+   "moi": "Châu Mỹ",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://www.orfonline.org/expert-speak/beyond-arms-deals-poland-and-south-korea-s-emerging-security-partnership",
+   "truong": "region",
+   "cu": "Châu Âu",
+   "moi": "Châu Âu/NATO",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://fulcrum.sg/article/commentaries/vietnams-myanmar-opening-tests-aseans-leverage/",
+   "truong": "region",
+   "cu": "Đông Nam Á",
+   "moi": "Đông Á",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://www.cfr.org/articles/washingtons-indian-ocean-misread",
+   "truong": "region",
+   "cu": "Ấn Độ Dương-Thái Bình Dương",
+   "moi": "Ấn Độ Dương - Thái Bình Dương",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://www.aspistrategist.org.au/beyond-sensors-the-philippines-needs-help-in-exploiting-maritime-surveillance-data/",
+   "truong": "region",
+   "cu": "Đông Nam Á",
+   "moi": "Đông Á",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://www.aspi.org.au/report/defending-high-frontier/",
+   "truong": "region",
+   "cu": "Úc",
+   "moi": "Ấn Độ Dương - Thái Bình Dương",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://eastasiaforum.org/2026/11/27/asean-must-move-beyond-its-fear-of-external-support/",
+   "truong": "region",
+   "cu": "Đông Nam Á",
+   "moi": "Đông Á",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://www.lowyinstitute.org/the-interpreter/power-influence-and-the-australia-solomon-islands-treaty",
+   "truong": "region",
+   "cu": "Châu Đại Dương",
+   "moi": "Ấn Độ Dương - Thái Bình Dương",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://www.aspistrategist.org.au/to-help-themselves-and-us-australia-and-japan-should-service-missiles-together/",
+   "truong": "region",
+   "cu": "Châu Đại Dương",
+   "moi": "Ấn Độ Dương - Thái Bình Dương",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://warontherocks.com/britains-balancing-act-between-washington-and-brussels/",
+   "truong": "region",
+   "cu": "Châu Âu",
+   "moi": "Châu Âu/NATO",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://www.brookings.edu/articles/americas-lost-advantage-in-the-strategic-triangle/",
+   "truong": "region",
+   "cu": "Bắc Mỹ",
+   "moi": "Toàn cầu",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://www.ussc.edu.au/hegseth-has-survived-an-attempt-to-oust-him-for-now-a-much-bigger-fight-looms",
+   "truong": "region",
+   "cu": "Bắc Mỹ",
+   "moi": "Châu Mỹ",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://jamestown.org/prc-escalates-political-warfare-against-philippines/",
+   "truong": "region",
+   "cu": "Đông Nam Á",
+   "moi": "Đông Á",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://www.lowyinstitute.org/the-interpreter/greater-sunrise-the-questions-woodside-s-exit-leaves-unanswered",
+   "truong": "region",
+   "cu": "Úc · Đông Nam Á",
+   "moi": "Ấn Độ Dương - Thái Bình Dương",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://www.lowyinstitute.org/the-interpreter/australia-should-do-more-to-back-japan-and-the-icc-in-the-face-of-us-sanctions",
+   "truong": "region",
+   "cu": "Úc · Nhật Bản",
+   "moi": "Ấn Độ Dương - Thái Bình Dương",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://www.aspistrategist.org.au/ghost-sharks-mines-wont-be-much-use-if-australia-cant-act-fast-enough/",
+   "truong": "region",
+   "cu": "Úc · Ấn Độ Dương - TBD",
+   "moi": "Ấn Độ Dương - Thái Bình Dương",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://www.csis.org/analysis/new-zealands-two-track-china-policy",
+   "truong": "region",
+   "cu": "Nam Thái Bình Dương · Trung Quốc",
+   "moi": "Ấn Độ Dương - Thái Bình Dương",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://ridl.io/the-sco-after-2022-russian-ambitions-and-reality/",
+   "truong": "region",
+   "cu": "",
+   "moi": "Trung Á",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn để trống"
+  },
+  {
+   "url": "https://warontherocks.com/deception-in-mass-autonomous-warfare/",
+   "truong": "region",
+   "cu": "Ukraine · Toàn cầu",
+   "moi": "Châu Âu/NATO",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://jamestown.org/russian-diesel-deal-and-energy-ceasefire-expose-moscows-limits/",
+   "truong": "region",
+   "cu": "Nga/Đông Âu",
+   "moi": "Châu Âu/NATO",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://www.orfonline.org/expert-speak/sahel-s-geopolitical-reset-and-russia-s-strategic-opening",
+   "truong": "region",
+   "cu": "Châu Phi/Sahel",
+   "moi": "Châu Phi",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://timbuktu-institute.org/index.php/toutes-l-actualites/item/1817-the-gambia-barrow-piles-up-endorsements-as-the-opposition-divides",
+   "truong": "region",
+   "cu": "Châu Phi/Tây Phi",
+   "moi": "Châu Phi",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://fulcrum.sg/article/commentaries/why-an-unofficial-claim-to-batanes-still-matters/",
+   "truong": "region",
+   "cu": "Đông Nam Á",
+   "moi": "Đông Á",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://fulcrum.sg/article/aseanfocus/what-asean-mediation-can-and-cannot-do/",
+   "truong": "region",
+   "cu": "Đông Nam Á",
+   "moi": "Đông Á",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://www.lowyinstitute.org/the-interpreter/west-philippine-sea-transparency-alone-won-t-deter-china",
+   "truong": "region",
+   "cu": "Đông Nam Á",
+   "moi": "Đông Á",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://www.rusi.org/explore-our-research/publications/commentary/china-not-just-claiming-south-china-sea-it-learning-govern-it",
+   "truong": "region",
+   "cu": "Đông Nam Á",
+   "moi": "Đông Á",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://fulcrum.sg/article/commentaries/the-strategic-implications-of-the-new-china-laos-military-facility/",
+   "truong": "region",
+   "cu": "Đông Nam Á",
+   "moi": "Đông Á",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://jamestown.org/turkiye-expands-its-security-strategy-in-libya/",
+   "truong": "region",
+   "cu": "Bắc Phi / Trung Đông",
+   "moi": "Châu Phi",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://fas.org/publication/visual-comparison-sentinel-and-minuteman-iii-icbm/",
+   "truong": "region",
+   "cu": "Mỹ / Răn đe hạt nhân",
+   "moi": "Châu Mỹ",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://mwi.westpoint.edu/dispersion-will-not-save-you-survivability-in-the-age-of-middle-strike-drones/",
+   "truong": "region",
+   "cu": "Mỹ / Chiến tranh drone",
+   "moi": "Toàn cầu",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "đề nghị gốc là Châu Mỹ, nhưng bài rút bài học chiến thuật chung từ chiến trường Ukraine, không bàn gì về châu Mỹ"
+  },
+  {
+   "url": "https://www.iseas.edu.sg/articles-commentaries/iseas-perspective/2026-73-pax-silica-the-luzon-economic-corridor-and-the-dilemma-of-philippine-economic-security/",
+   "truong": "region",
+   "cu": "Đông Nam Á",
+   "moi": "Đông Á",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://www.sipri.org/commentary/essay/2026/europe-must-prioritize-consistency-and-de-escalation-space-nuclear-nexus",
+   "truong": "region",
+   "cu": "Châu Âu",
+   "moi": "Châu Âu/NATO",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://cepa.org/article/china-needs-russia-in-the-fight/",
+   "truong": "region",
+   "cu": "Mỹ-Trung / Nga",
+   "moi": "Toàn cầu",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://www.aspi.org.au/report/making-littoral-force-operational/",
+   "truong": "region",
+   "cu": "Úc / Ấn Độ Dương - Thái Bình Dương",
+   "moi": "Ấn Độ Dương - Thái Bình Dương",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://timbuktu-institute.org/index.php/toutes-l-actualites/item/1799-togo-lome-positions-itself-as-a-strategic-partner-of-the-aes-in-the-face-of-the-terrorist-threat",
+   "truong": "region",
+   "cu": "Tây Phi / Sahel",
+   "moi": "Châu Phi",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://www.aspistrategist.org.au/what-natos-ankara-summit-meant-for-the-indo-pacific/",
+   "truong": "region",
+   "cu": "Úc & Ấn Độ Dương - Thái Bình Dương",
+   "moi": "Ấn Độ Dương - Thái Bình Dương",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://www.aspistrategist.org.au/a-paradoxical-purge-xi-shows-his-power-and-his-trouble-in-controlling-the-pla/",
+   "truong": "region",
+   "cu": "",
+   "moi": "Đông Á",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn để trống"
+  },
+  {
+   "url": "https://jamestown.org/the-prcs-compute-push-goes-global/",
+   "truong": "region",
+   "cu": "",
+   "moi": "Toàn cầu",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn để trống"
+  },
+  {
+   "url": "https://www.orfonline.org/expert-speak/far-friends-near-foes-xi-trump-and-the-taiwan-question",
+   "truong": "region",
+   "cu": "Trung Quốc",
+   "moi": "Đông Á",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://carnegieendowment.org/emissary/2026/10/space-weapons-us-arms-race",
+   "truong": "region",
+   "cu": "Mỹ",
+   "moi": "Châu Mỹ",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://cepa.org/article/russias-rage-fixes-on-the-british/",
+   "truong": "region",
+   "cu": "",
+   "moi": "Châu Âu/NATO",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn để trống"
+  },
+  {
+   "url": "https://www.ussc.edu.au/the-missing-market-why-us-and-allies-rare-earth-derisking-needs-a-demand-side-strategy",
+   "truong": "region",
+   "cu": "Úc",
+   "moi": "Toàn cầu",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://cepa.org/article/nato-drones-swarm-or-be-swarmed/",
+   "truong": "region",
+   "cu": "",
+   "moi": "Châu Âu/NATO",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn để trống"
+  },
+  {
+   "url": "https://www.longwarjournal.org/archives/2026/09/us-forces-complete-departure-from-iraq-as-anti-islamic-state-mission-in-iraq-ends.php",
+   "truong": "region",
+   "cu": "",
+   "moi": "Trung Đông",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn để trống"
+  },
+  {
+   "url": "https://www.lowyinstitute.org/the-interpreter/australia-s-cash-splash-in-solomons-will-cost-more-than-it-delivers",
+   "truong": "region",
+   "cu": "",
+   "moi": "Ấn Độ Dương - Thái Bình Dương",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn để trống"
+  },
+  {
+   "url": "https://egmontinstitute.be/a-decade-of-eu-support-to-the-g5-sahel-a-critical-assessment-of-the-eus-security-assistance-toolkit/",
+   "truong": "region",
+   "cu": "Tây Phi – Sahel",
+   "moi": "Châu Phi",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://www.lowyinstitute.org/publications/can-the-middle-hold-australian-middle-power-diplomacy-in-a-ruptured-world-order",
+   "truong": "region",
+   "cu": "Úc/Ấn Độ Dương-Thái Bình Dương",
+   "moi": "Ấn Độ Dương - Thái Bình Dương",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://www.understandingwar.org/backgrounder/russian-offensive-campaign-assessment-september-19-2026",
+   "truong": "region",
+   "cu": "Nga - Ukraine",
+   "moi": "Châu Âu/NATO",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://www.piie.com/blogs/realtime-economics/2026/will-trump-xi-summit-make-limited-progress-ai",
+   "truong": "region",
+   "cu": "Bắc Mỹ",
+   "moi": "Toàn cầu",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://www.cnas.org/publications/reports/drones-missiles-and-the-u-s-munitions-shortage",
+   "truong": "region",
+   "cu": "Bắc Mỹ",
+   "moi": "Châu Mỹ",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://cepa.org/article/russias-rigged-elections-still-serve-a-purpose/",
+   "truong": "region",
+   "cu": "Nga/Đông Âu",
+   "moi": "Châu Âu/NATO",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://www.aspistrategist.org.au/china-is-building-an-ai-system-for-tailoring-its-foreign-propaganda/",
+   "truong": "region",
+   "cu": "Trung Quốc/Đông Á",
+   "moi": "Đông Á",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://icds.ee/en/the-trump-xi-second-summit-what-europe-stands-to-lose/",
+   "truong": "region",
+   "cu": "Châu Âu/Mỹ-Trung",
+   "moi": "Châu Âu/NATO",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://www.lowyinstitute.org/the-interpreter/the-trade-climate-has-already-changed-canberra-is-still-adjusting-too-slowly",
+   "truong": "region",
+   "cu": "Úc/Ấn Độ Dương-Thái Bình Dương",
+   "moi": "Ấn Độ Dương - Thái Bình Dương",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://fulcrum.sg/article/commentaries/regional-haze-casts-a-pall-on-aseans-influence/",
+   "truong": "region",
+   "cu": "Đông Nam Á",
+   "moi": "Đông Á",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://www.sipri.org/commentary/essay/2026/military-spending-mounts-parliamentary-oversight-must-keep-pace",
+   "truong": "region",
+   "cu": "",
+   "moi": "Toàn cầu",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn để trống"
+  },
+  {
+   "url": "https://www.brookings.edu/articles/the-right-dome-for-america/",
+   "truong": "region",
+   "cu": "Bắc Mỹ",
+   "moi": "Châu Mỹ",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://www.belfercenter.org/research-analysis/why-us-letting-china-write-rules-ai-cities",
+   "truong": "region",
+   "cu": "Mỹ",
+   "moi": "Toàn cầu",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://timbuktu-institute.org/index.php/toutes-l-actualites/item/1735-artificial-intelligence-a-new-propaganda-lever-for-jnim-in-mali",
+   "truong": "region",
+   "cu": "Mali/Sahel",
+   "moi": "Châu Phi",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://mwi.westpoint.edu/the-corcyra-dilemma-what-happens-when-deterrence-over-taiwan-fails/",
+   "truong": "region",
+   "cu": "Mỹ-Trung-Đài Loan",
+   "moi": "Đông Á",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://cepa.org/article/nato-must-match-russias-long-range-missile-arsenal/",
+   "truong": "region",
+   "cu": "Nga/Ukraine-NATO",
+   "moi": "Châu Âu/NATO",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://carnegieendowment.org/emissary/2026/09/us-canada-trade-war-fallout-asia",
+   "truong": "region",
+   "cu": "Bắc Mỹ",
+   "moi": "Châu Mỹ",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://www.piie.com/blogs/realtime-economics/2026/trump-invoked-zombie-statute-justify-tariffs-canada",
+   "truong": "region",
+   "cu": "Bắc Mỹ",
+   "moi": "Châu Mỹ",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://cimsec.org/from-the-paracels-to-the-far-seas-how-china-closed-their-maritime-medical-platform-gap/",
+   "truong": "region",
+   "cu": "Biển Đông",
+   "moi": "Đông Á",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://www.rusi.org/explore-our-research/publications/commentary/2027-will-test-new-zealands-defence-speed-relevance-0",
+   "truong": "region",
+   "cu": "Úc/AUKUS",
+   "moi": "Ấn Độ Dương - Thái Bình Dương",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://cepa.org/article/fighting-ai-with-ai-the-uss-new-cyber-rules-of-engagement/",
+   "truong": "region",
+   "cu": "",
+   "moi": "Châu Mỹ",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn để trống"
+  },
+  {
+   "url": "https://www.orfonline.org/expert-speak/the-french-paradox-of-european-strategic-autonomy",
+   "truong": "region",
+   "cu": "Châu Âu",
+   "moi": "Châu Âu/NATO",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://www.csis.org/analysis/uncertain-future-thailands-gas-sector",
+   "truong": "region",
+   "cu": "Đông Nam Á",
+   "moi": "Đông Á",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://fulcrum.sg/the-philippines-needs-an-air-power-strategy-not-just-new-fighters/",
+   "truong": "region",
+   "cu": "Đông Nam Á",
+   "moi": "Đông Á",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://fulcrum.sg/a-green-water-testbed-vietnams-new-multi-role-frigate/",
+   "truong": "region",
+   "cu": "Đông Nam Á",
+   "moi": "Đông Á",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://cepa.org/article/trumps-route-begins-to-re-make-the-south-caucasus/",
+   "truong": "region",
+   "cu": "Đông Âu",
+   "moi": "Trung Á",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://www.defensepriorities.org/explainers/accommodation-an-underutilized-strategy-for-great-power-rivals/",
+   "truong": "region",
+   "cu": "Bắc Mỹ",
+   "moi": "Toàn cầu",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://www.lowyinstitute.org/the-interpreter/malaysia-s-full-stop-and-asean-s-creeping-taiwan-consensus",
+   "truong": "region",
+   "cu": "Đông Nam Á",
+   "moi": "Đông Á",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://ridl.io/pariahs-in-the-same-boat-how-the-war-bound-moscow-and-pyongyang/",
+   "truong": "region",
+   "cu": "Nga",
+   "moi": "Đông Á",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://understandingwar.org/research/china-taiwan/china-taiwan-update-august-25-2026/",
+   "truong": "region",
+   "cu": "Đông Á/Đài Loan",
+   "moi": "Đông Á",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://www.brookings.edu/articles/beyond-winning-and-losing-what-beijing-wants-from-the-iran-war/",
+   "truong": "region",
+   "cu": "Mỹ-Trung/Trung Đông",
+   "moi": "Trung Đông",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://idsa.in/publisher/issuebrief/assessing-japans-2026-defence-white-paper",
+   "truong": "region",
+   "cu": "Nam Á/Nhật Bản",
+   "moi": "Đông Á",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://ecfr.eu/publication/in-the-bears-paw-how-europeans-can-loosen-russias-grip-on-belarus/",
+   "truong": "region",
+   "cu": "Châu Âu/Nga",
+   "moi": "Châu Âu/NATO",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://agsi.org/analysis/charting-a-path-to-a-durable-end-state-in-iran/",
+   "truong": "region",
+   "cu": "Trung Đông/Iran",
+   "moi": "Trung Đông",
+   "loai": "NHÃN NGOÀI DANH MỤC",
+   "ly_do": "nhãn không nằm trong 10 khu vực hợp lệ"
+  },
+  {
+   "url": "https://www.lowyinstitute.org/the-interpreter/tianwen-2-china-s-asteroid-sample-is-only-the-first-step",
+   "truong": "region",
+   "cu": "Toàn cầu",
+   "moi": "Đông Á",
+   "loai": "SAI KHU VỰC",
+   "ly_do": "tàu vũ trụ Trung Quốc, không phải chuyện toàn cầu"
+  },
+  {
+   "url": "https://www.aspistrategist.org.au/a-monster-fpv-ukraine-puts-tv-guidance-in-the-mighty-flamingo-cruise-missile/",
+   "truong": "region",
+   "cu": "Ấn Độ Dương - Thái Bình Dương",
+   "moi": "Châu Âu/NATO",
+   "loai": "SAI KHU VỰC",
+   "ly_do": "đòn đánh cầu Kerch bằng tên lửa Flamingo của Ukraine"
+  },
+  {
+   "url": "https://www.orfonline.org/expert-speak/ai-in-india-s-defence-decision-making-accountability-and-strategic-risk",
+   "truong": "region",
+   "cu": "Ấn Độ Dương - Thái Bình Dương",
+   "moi": "Nam Á",
+   "loai": "SAI KHU VỰC",
+   "ly_do": "bài về Ấn Độ dùng AI quân sự; luật kho: Ấn Độ gán Nam Á"
+  },
+  {
+   "url": "https://www.orfonline.org/expert-speak/china-s-fifth-plenum-purges-party-control-and-the-stakes-for-india",
+   "truong": "region",
+   "cu": "Nam Á",
+   "moi": "Đông Á",
+   "loai": "SAI KHU VỰC",
+   "ly_do": "thanh trừng nội bộ Trung Quốc; Ấn Độ chỉ là góc nhìn"
+  },
+  {
+   "url": "https://carnegieendowment.org/emissary/2026/10/india-us-relations-strong-foundation-rubio-trip",
+   "truong": "region",
+   "cu": "Ấn Độ Dương - Thái Bình Dương",
+   "moi": "Nam Á",
+   "loai": "SAI KHU VỰC",
+   "ly_do": "quan hệ Mỹ-Ấn"
+  },
+  {
+   "url": "https://www.piie.com/blogs/realtime-economics/2026/trumps-greenland-deal-preserves-status-quo-making-islands",
+   "truong": "region",
+   "cu": "Châu Âu/NATO",
+   "moi": "Bắc Cực",
+   "loai": "SAI KHU VỰC",
+   "ly_do": "Greenland; luật kho gán Bắc Cực"
+  },
+  {
+   "url": "https://egmontinstitute.be/china-in-the-arctic-separating-risk-from-rhetoric/",
+   "truong": "region",
+   "cu": "Châu Âu/NATO",
+   "moi": "Bắc Cực",
+   "loai": "SAI KHU VỰC",
+   "ly_do": "Trung Quốc ở Bắc Cực"
+  },
+  {
+   "url": "https://www.longwarjournal.org/archives/2026/07/anti-taliban-resistance-groups-increase-attacks-in-northeast-afghanistan-district-center-briefly-falls.php",
+   "truong": "region",
+   "cu": "Trung Đông",
+   "moi": "Nam Á",
+   "loai": "SAI KHU VỰC",
+   "ly_do": "kháng chiến chống Taliban ở Afghanistan"
+  },
+  {
+   "url": "https://warontherocks.com/somali-pirates-are-back-but-the-coalition-that-beat-them-isnt-coming/",
+   "truong": "region",
+   "cu": "Toàn cầu",
+   "moi": "Châu Phi",
+   "loai": "SAI KHU VỰC",
+   "ly_do": "hải tặc Somalia"
+  },
+  {
+   "url": "https://cepa.org/article/kremlin-shivers-as-us-enters-the-south-caucasus/",
+   "truong": "region",
+   "cu": "Châu Âu/NATO",
+   "moi": "Trung Á",
+   "loai": "SAI KHU VỰC",
+   "ly_do": "Nam Kavkaz; luật kho gán Trung Á"
+  },
+  {
+   "url": "https://cepa.org/article/russia-azerbaijan-relations-back-on-the-rocks/",
+   "truong": "region",
+   "cu": "Châu Âu/NATO",
+   "moi": "Trung Á",
+   "loai": "SAI KHU VỰC",
+   "ly_do": "quan hệ Nga-Azerbaijan"
+  },
+  {
+   "url": "https://www.aspistrategist.org.au/the-return-of-the-armed-merchant-ship-this-time-with-explosive-boats/",
+   "truong": "region",
+   "cu": "Ấn Độ Dương - Thái Bình Dương",
+   "moi": "Toàn cầu",
+   "loai": "SAI KHU VỰC",
+   "ly_do": "tàu buôn vũ trang, bài học hải quân chung, điểm xuất phát ở Libya"
+  },
+  {
+   "url": "https://www.orfonline.org/expert-speak/china-s-nuclear-weapons-and-the-changing-calculus-of-deterrence",
+   "truong": "region",
+   "cu": "Nam Á",
+   "moi": "Đông Á",
+   "loai": "SAI KHU VỰC",
+   "ly_do": "trọng tâm là kho hạt nhân Trung Quốc, Ấn Độ là góc nhìn"
+  },
+  {
+   "url": "https://www.lowyinstitute.org/the-interpreter/pakistan-takes-the-one-china-policy-into-its-airspace",
+   "truong": "region",
+   "cu": "Đông Á",
+   "moi": "Nam Á",
+   "loai": "SAI KHU VỰC",
+   "ly_do": "Pakistan cấm hãng bay Đài Loan"
+  },
+  {
+   "url": "https://cepa.org/article/a-tungsten-truce-allies-cannot-compete-for-access/",
+   "truong": "region",
+   "cu": "Châu Âu/NATO",
+   "moi": "Toàn cầu",
+   "loai": "SAI KHU VỰC",
+   "ly_do": "vonfram Việt Nam và Mỹ, không riêng châu Âu"
+  },
+  {
+   "url": "https://www.aspistrategist.org.au/the-lesson-from-germany-under-reacting-to-hybrid-threats-is-dangerous/",
+   "truong": "region",
+   "cu": "Ấn Độ Dương - Thái Bình Dương",
+   "moi": "Châu Âu/NATO",
+   "loai": "SAI KHU VỰC",
+   "ly_do": "vụ drone ở Đức, rút bài học cho khu vực khác"
+  },
+  {
+   "url": "https://www.lowyinstitute.org/the-interpreter/what-the-west-should-make-of-xi-s-return-to-delhi-for-the-brics",
+   "truong": "region",
+   "cu": "Ấn Độ Dương - Thái Bình Dương",
+   "moi": "Nam Á",
+   "loai": "SAI KHU VỰC",
+   "ly_do": "Tập Cận Bình tới Delhi, trọng tâm Ấn Độ"
+  },
+  {
+   "url": "https://www.rusi.org/explore-our-research/publications/commentary/north-africas-flaring-problem-europes-gas-opportunity",
+   "truong": "region",
+   "cu": "Trung Đông",
+   "moi": "Châu Phi",
+   "loai": "SAI KHU VỰC",
+   "ly_do": "khí đốt Bắc Phi, Libya"
+  },
+  {
+   "url": "https://www.aspistrategist.org.au/australia-can-lead-the-international-legal-case-against-the-talibans-violation-of-womens-rights/",
+   "truong": "region",
+   "cu": "Ấn Độ Dương - Thái Bình Dương",
+   "moi": "Nam Á",
+   "loai": "SAI KHU VỰC",
+   "ly_do": "Taliban và quyền phụ nữ Afghanistan"
+  },
+  {
+   "url": "https://warontherocks.com/cogs-of-war/the-u-s-navys-subsea-rare-earth-vulnerability/",
+   "truong": "region",
+   "cu": "Ấn Độ Dương - Thái Bình Dương",
+   "moi": "Châu Mỹ",
+   "loai": "SAI KHU VỰC",
+   "ly_do": "đất hiếm cho tàu ngầm Mỹ"
+  },
+  {
+   "url": "http://www.hudson.org/national-security-defense/strategy-gray-zone-hard-work-implementation-nadia-schadlow",
+   "truong": "region",
+   "cu": "Đông Á",
+   "moi": "Toàn cầu",
+   "loai": "SAI KHU VỰC",
+   "ly_do": "bàn hoạch định chiến lược Mỹ, không có nước Đông Á"
+  },
+  {
+   "url": "https://cepa.org/article/ukraines-africa-campaign-fighting-russia-on-europes-southern-border/",
+   "truong": "region",
+   "cu": "Châu Âu/NATO",
+   "moi": "Châu Phi",
+   "loai": "SAI KHU VỰC",
+   "ly_do": "Ukraine đối đầu Nga ở Sahel, Bắc Phi"
+  },
+  {
+   "url": "https://www.aspistrategist.org.au/resilience-cooperation-self-reliance-what-the-uss-strategies-mean-for-the-indo-pacific/",
+   "truong": "region",
+   "cu": "Đông Á",
+   "moi": "Ấn Độ Dương - Thái Bình Dương",
+   "loai": "SAI KHU VỰC",
+   "ly_do": "chiến lược Mỹ với Ấn Độ Dương - Thái Bình Dương và Úc"
+  },
+  {
+   "url": "https://www.atlanticcouncil.org/dispatches/what-the-indo-pacific-thinks-of-the-new-us-national-defense-strategy/",
+   "truong": "region",
+   "cu": "Đông Á",
+   "moi": "Ấn Độ Dương - Thái Bình Dương",
+   "loai": "SAI KHU VỰC",
+   "ly_do": "phản ứng khu vực Ấn Độ Dương - Thái Bình Dương"
+  },
+  {
+   "url": "https://www.lowyinstitute.org/the-interpreter/trump-rolled-out-the-red-carpet-and-handed-xi-a-narrative-win",
+   "truong": "outlet",
+   "cu": "Lowy Institute (PISM)",
+   "moi": "Lowy Institute",
+   "loai": "SAI TÊN VIỆN",
+   "ly_do": "bài The Interpreter của Lowy, ghi kèm PISM"
+  },
+  {
+   "url": "https://www.rusi.org/explore-our-research/publications/commentary/balochistans-insurgency-turning-security-development-cost",
+   "truong": "title",
+   "cu": "Balochistan's Insurgency Is Turning Security into a Development Cost",
+   "moi": "Cuộc nổi dậy ở Balochistan đang biến an ninh thành chi phí phát triển",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.hudson.org/national-security-defense/trumps-steam-obsession-risks-crippling-us-carrier-fleet-bryan-clark",
+   "truong": "title",
+   "cu": "Trump's Steam Obsession Risks Crippling the US Carrier Fleet",
+   "moi": "Nỗi ám ảnh hơi nước của Trump có nguy cơ làm tê liệt hạm đội tàu sân bay Mỹ",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.aspistrategist.org.au/indonesias-china-exercise-was-a-judgement-failure-not-an-alignment-shift/",
+   "truong": "title",
+   "cu": "Indonesia's China exercise was a judgement failure, not an alignment shift",
+   "moi": "Cuộc tập trận của Indonesia với Trung Quốc là sai lầm phán đoán, không phải đổi phe",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/expert-speak/devolution-diplomacy-india-s-approach-to-sri-lanka-s-provincial-councils",
+   "truong": "title",
+   "cu": "Devolution Diplomacy: India's Approach to Sri Lanka's Provincial Councils",
+   "moi": "Ngoại giao phân quyền: cách tiếp cận của Ấn Độ với các hội đồng tỉnh Sri Lanka",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.csis.org/analysis/tracking-fy-2027-defense-appropriations-reconciliation-and-supplemental-request",
+   "truong": "title",
+   "cu": "Tracking FY 2027 Defense Appropriations, Reconciliation, and the Supplemental Request",
+   "moi": "Theo dõi ngân sách quốc phòng tài khoá 2027, gói hoà giải và đề nghị bổ sung",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.lowyinstitute.org/the-interpreter/aukus-much-ado-about-hmas-stirling",
+   "truong": "title",
+   "cu": "AUKUS: Much ado about HMAS Stirling",
+   "moi": "AUKUS: ồn ào quanh căn cứ HMAS Stirling",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://agsi.org/analysis/qalibaf-the-strait-of-hormuz-will-not-reopen/",
+   "truong": "title",
+   "cu": "Qalibaf: The Strait of Hormuz Will Not Reopen",
+   "moi": "Qalibaf: eo biển Hormuz sẽ không mở lại",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.atlanticcouncil.org/dispatches/what-shrinking-us-missile-stocks-means-for-allies-and-adversaries-around-the-world/",
+   "truong": "title",
+   "cu": "What shrinking US missile stocks means for allies and adversaries around the world",
+   "moi": "Kho tên lửa Mỹ vơi đi có ý nghĩa gì với đồng minh và đối thủ",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://warontherocks.com/the-commercial-space-race/",
+   "truong": "title",
+   "cu": "The Commercial Space Race",
+   "moi": "Cuộc đua vũ trụ thương mại",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.aspistrategist.org.au/fear-not-for-aukus-as-britains-new-prime-minister-takes-over/",
+   "truong": "title",
+   "cu": "Fear not for AUKUS as Britain's new prime minister takes over",
+   "moi": "Anh có Thủ tướng mới, AUKUS vẫn vững",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://warontherocks.com/hyman-rickover-and-the-birth-of-nuclear-power/",
+   "truong": "title",
+   "cu": "Hyman Rickover and the Birth of Nuclear Power",
+   "moi": "Hyman Rickover và sự ra đời của năng lượng hạt nhân",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://southasianvoices.org/geo-m-oth-n-islamabad-memorandum-08-11-2026/",
+   "truong": "title",
+   "cu": "The World Without the Islamabad Memorandum",
+   "moi": "Thế giới không có Biên bản ghi nhớ Islamabad",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.aspistrategist.org.au/teodoros-visit-to-darwin-and-australia-philippine-defence-ties-views-from-aspi-analysts/",
+   "truong": "title",
+   "cu": "Teodoro's visit to Darwin and Australia-Philippine defence ties: views from ASPI analysts",
+   "moi": "Chuyến thăm Darwin của Teodoro và quan hệ quốc phòng Úc-Philippines: góc nhìn từ ASPI",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/expert-speak/the-indus-waters-treaty-under-pressure-the-reach-for-nuclear-signalling",
+   "truong": "title",
+   "cu": "The Indus Waters Treaty Under Pressure: The Reach for Nuclear Signalling",
+   "moi": "Hiệp ước Nước sông Ấn chịu sức ép: khi tín hiệu hạt nhân được đưa ra",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.atlanticcouncil.org/blogs/africasource/how-to-push-back-against-malis-propagandists-help-factual-creators-go-viral/",
+   "truong": "title",
+   "cu": "How to push back against Mali's propagandists? Help factual creators go viral",
+   "moi": "Đẩy lùi tuyên truyền ở Mali bằng cách giúp người làm nội dung xác thực lan toả",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.lowyinstitute.org/the-interpreter/when-manila-s-politics-shift-so-could-the-us-alliance",
+   "truong": "title",
+   "cu": "When Manila's politics shift, so could the US alliance",
+   "moi": "Khi chính trường Manila đổi chiều, liên minh với Mỹ cũng có thể đổi",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://warontherocks.com/why-military-cooperation-in-the-indian-ocean-still-falls-short/",
+   "truong": "title",
+   "cu": "Why Military Cooperation in the Indian Ocean Still Falls Short",
+   "moi": "Vì sao hợp tác quân sự ở Ấn Độ Dương vẫn chưa đạt yêu cầu",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.aspistrategist.org.au/fault-lines-whatever-floats-your-boat/",
+   "truong": "title",
+   "cu": "Fault Lines – Scarborough Shoal, South Korea at RIMPAC, shipriders",
+   "moi": "Fault Lines: bãi cạn Scarborough, Hàn Quốc tại RIMPAC và sĩ quan đi cùng tàu",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.hudson.org/arms-control-nonproliferation/chinas-nuclear-coming-age-richard-weitz",
+   "truong": "title",
+   "cu": "China's Nuclear Coming of Age",
+   "moi": "Trung Quốc bước vào tuổi trưởng thành hạt nhân",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.lowyinstitute.org/the-interpreter/at-a-crossroads-how-beijing-sees-manila-s-south-china-sea-turn",
+   "truong": "title",
+   "cu": "At a crossroads: How Beijing sees Manila's South China Sea turn",
+   "moi": "Ngã ba đường: Bắc Kinh nhìn bước ngoặt Biển Đông của Manila ra sao",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://cimsec.org/restoring-americas-maritime-dominance-in-the-western-hemisphere/",
+   "truong": "title",
+   "cu": "Restoring America's Maritime Dominance in the Western Hemisphere",
+   "moi": "Khôi phục ưu thế hàng hải của Mỹ ở Tây Bán cầu",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://icds.ee/en/the-offer-ukraines-allies-shouldnt-make/",
+   "truong": "title",
+   "cu": "The Offer Ukraine’s Allies Shouldn’t Make",
+   "moi": "Lời đề nghị mà đồng minh của Ukraine không nên đưa ra",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/between-escalation-and-negotiation-the-new-middle-east-calculus",
+   "truong": "title",
+   "cu": "Between Escalation and Negotiation: The New Middle East Calculus",
+   "moi": "Giữa leo thang và đàm phán: phép tính mới ở Trung Đông",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/expert-speak/the-many-firsts-in-india-s-new-defence-acquisition-policy",
+   "truong": "title",
+   "cu": "The Many Firsts In India's New Defence Acquisition Policy",
+   "moi": "Nhiều điểm lần đầu trong chính sách mua sắm quốc phòng mới của Ấn Độ",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.longwarjournal.org/archives/2026/08/iraq-pressured-by-regional-countries-to-rein-in-iran-backed-militias-as-new-data-on-extent-of-attacks-released.php",
+   "truong": "title",
+   "cu": "Iraq pressured by regional countries to rein in Iran-backed militias as new data on extent of attacks released",
+   "moi": "Iraq bị các nước trong khu vực ép kiềm chế dân quân thân Iran khi công bố số liệu mới về các vụ tấn công",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.rusi.org/explore-our-research/publications/commentary/swarming-softwares-defence-industrial-implications",
+   "truong": "title",
+   "cu": "Swarming Software's Defence Industrial Implications",
+   "moi": "Hệ quả công nghiệp quốc phòng của phần mềm điều khiển bầy drone",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/the-technology-fault-line-in-the-us-south-korea-alliance",
+   "truong": "title",
+   "cu": "The Technology Fault Line in the US–South Korea Alliance",
+   "moi": "Vết rạn công nghệ trong liên minh Mỹ-Hàn",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/no-deal-still-dealing-the-us-russia-impasse",
+   "truong": "title",
+   "cu": "No Deal, Still Dealing: The US-Russia Impasse",
+   "moi": "Chưa có thoả thuận, vẫn mặc cả: thế bế tắc Mỹ-Nga",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/america-s-munitions-challenge-industrial-constraints-and-strategic-consequences",
+   "truong": "title",
+   "cu": "America's Munitions Challenge: Industrial Constraints and Strategic Consequences",
+   "moi": "Bài toán đạn dược của Mỹ: giới hạn công nghiệp và hệ quả chiến lược",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/japan-s-defence-export-reset",
+   "truong": "title",
+   "cu": "Japan's Defence Export Reset",
+   "moi": "Nhật Bản thiết lập lại chính sách xuất khẩu quốc phòng",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/caught-in-the-strait-europe-between-law-and-power-at-hormuz",
+   "truong": "title",
+   "cu": "Caught in the Strait: Europe Between Law and Power at Hormuz",
+   "moi": "Kẹt trong eo biển: châu Âu giữa luật pháp và sức mạnh ở Hormuz",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://icds.ee/en/connecting-the-ends-a-baltic-indo-pacific-agenda-for-undersea-infrastructure-security/",
+   "truong": "title",
+   "cu": "Connecting the Ends: A Baltic–Indo-Pacific Agenda for Undersea Infrastructure Security - International Centre for Defence and Security",
+   "moi": "Kết nối hai đầu: nghị trình Baltic và Ấn Độ Dương - Thái Bình Dương về an ninh hạ tầng ngầm",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://icds.ee/en/eu-defence-series-europes-tech-challenge/",
+   "truong": "title",
+   "cu": "EU Defence Series: Europe’s Tech Challenge",
+   "moi": "Loạt bài quốc phòng EU: thách thức công nghệ của châu Âu",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/buying-time-not-immunity-japan-s-rare-earth-dilemma",
+   "truong": "title",
+   "cu": "Buying Time, Not Immunity: Japan's Rare Earth Dilemma",
+   "moi": "Mua được thời gian, không mua được miễn nhiễm: thế khó đất hiếm của Nhật Bản",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/expert-speak/enhancing-the-interoperability-of-india-s-business-sustainability-reporting-with-international-standards",
+   "truong": "title",
+   "cu": "Enhancing the Interoperability of India’s Business Sustainability Reporting with International Standards",
+   "moi": "Tăng tương thích giữa chuẩn báo cáo bền vững doanh nghiệp của Ấn Độ và chuẩn quốc tế",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/expert-speak/mapping-russian-investment-in-india",
+   "truong": "title",
+   "cu": "Mapping Russian Investment in India",
+   "moi": "Bản đồ đầu tư của Nga tại Ấn Độ",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/west-bengal-s-manufacturing-paradox-reading-the-fy-2026-27-state-budget",
+   "truong": "title",
+   "cu": "West Bengal's Manufacturing Paradox: Reading the FY 2026-27 State Budget",
+   "moi": "Nghịch lý sản xuất của Tây Bengal qua ngân sách bang tài khoá 2026-27",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.cacianalyst.org/publications/analytical-articles/item/13981-from-soviet-pipelines-to-eurasian-energy-corridors-russian-gas-exports-to-iran-through-azerbaijan.html",
+   "truong": "title",
+   "cu": "From Soviet Pipelines to Eurasian Energy Corridors: Russian Gas Exports to Iran Through Azerbaijan",
+   "moi": "Từ đường ống thời Liên Xô tới hành lang năng lượng Á-Âu: khí đốt Nga sang Iran qua Azerbaijan",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/operationalizing-strategic-trust-the-india-australia-uranium-partnership",
+   "truong": "title",
+   "cu": "Operationalizing Strategic Trust: The India–Australia Uranium Partnership",
+   "moi": "Đưa lòng tin chiến lược vào vận hành: hợp tác urani Ấn Độ-Úc",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://icds.ee/en/georgias-foreign-policy-pivot-from-euro-atlantic-integration-to-strategic-irrelevance/",
+   "truong": "title",
+   "cu": "Georgia’s Foreign Policy Pivot: From Euro-Atlantic Integration to Strategic Irrelevance",
+   "moi": "Gruzia xoay trục đối ngoại: từ hội nhập châu Âu - Đại Tây Dương tới chỗ mất vị thế chiến lược",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/russia-s-fuel-crisis-exposes-deeper-economic-fault-lines",
+   "truong": "title",
+   "cu": "Russia’s Fuel Crisis Exposes Deeper Economic Fault Lines",
+   "moi": "Khủng hoảng nhiên liệu của Nga phơi bày vết rạn kinh tế sâu hơn",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/expert-speak/asean-s-energy-vulnerability-and-the-impact-of-the-hormuz-crisis",
+   "truong": "title",
+   "cu": "ASEAN’s Energy Vulnerability and the Impact of the Hormuz Crisis",
+   "moi": "Điểm yếu năng lượng của ASEAN và tác động của khủng hoảng Hormuz",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://icds.ee/en/franco-baltic-way-forward-towards-a-european-armament-bloc/",
+   "truong": "title",
+   "cu": "Franco-Baltic Way Forward: Towards a European Armament Bloc",
+   "moi": "Con đường Pháp-Baltic: tiến tới một khối vũ khí châu Âu",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/china-s-use-of-armed-coercion-in-the-indo-pacific-current-patterns-and-regional-responses",
+   "truong": "title",
+   "cu": "China’s Use of Armed Coercion in the Indo-Pacific: Current Patterns and Regional Responses",
+   "moi": "Trung Quốc dùng cưỡng ép vũ trang ở Ấn Độ Dương - Thái Bình Dương: cách làm hiện nay và phản ứng khu vực",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/expert-speak/the-battle-for-hormuz-power-deterrence-and-global-order",
+   "truong": "title",
+   "cu": "The Battle for Hormuz: Power, Deterrence, and Global Order",
+   "moi": "Cuộc chiến giành Hormuz: sức mạnh, răn đe và trật tự toàn cầu",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://southasianvoices.org/nuc-m-in-n-southern-asia-peacetime-taboo-07-18-2026/",
+   "truong": "title",
+   "cu": "Southern Asia’s Nuclear Shift: Why New Delhi and Beijing Are Breaking Their Peacetime Taboo",
+   "moi": "Nam Á đổi chiều hạt nhân: vì sao New Delhi và Bắc Kinh phá điều cấm kỵ thời bình",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/beijing-scan-issue-5",
+   "truong": "title",
+   "cu": "Beijing Scan Issue 5",
+   "moi": "Điểm tin Bắc Kinh (Beijing Scan), số 5",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/taiwan-and-beyond-china-s-multi-front-maritime-lawfare",
+   "truong": "title",
+   "cu": "Taiwan and Beyond: China's Multi-Front Maritime Lawfare",
+   "moi": "Đài Loan và xa hơn: cuộc chiến pháp lý trên biển nhiều mặt trận của Trung Quốc",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/the-quad-s-indo-pacific-play-maritime-security-as-a-public-good",
+   "truong": "title",
+   "cu": "The Quad’s Indo-Pacific Play: Maritime Security as a Public Good",
+   "moi": "Nước cờ Ấn Độ Dương - Thái Bình Dương của Bộ Tứ: an ninh biển là hàng hoá công",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://icds.ee/en/under-the-russian-flag-reflagging-and-the-future-of-shadow-fleet-enforcement/",
+   "truong": "title",
+   "cu": "Under the Russian Flag: Reflagging and the Future of Shadow Fleet Enforcement",
+   "moi": "Treo cờ Nga: đổi cờ và tương lai của việc chặn đội tàu bóng tối",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://icds.ee/en/nato-after-ankara/",
+   "truong": "title",
+   "cu": "NATO After Ankara",
+   "moi": "NATO sau thượng đỉnh Ankara",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/anatomy-of-a-failed-ceasefire",
+   "truong": "title",
+   "cu": "Anatomy of A Failed Ceasefire",
+   "moi": "Giải phẫu một lệnh ngừng bắn đổ vỡ",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.cacianalyst.org/publications/analytical-articles/item/13979-uzbekistans-caucasus-turn-what-mirziyoyev’s-tbilisi-visit-means-for-the-middle-corridor-and-the-cku-railway.html",
+   "truong": "title",
+   "cu": "Uzbekistan's Caucasus Turn: What Mirziyoyev’s Tbilisi Visit Means for the Middle Corridor and the CKU Railway",
+   "moi": "Uzbekistan quay sang Caucasus: chuyến thăm Tbilisi của Mirziyoyev có ý nghĩa gì với Hành lang Giữa và đường sắt Trung Quốc-Kyrgyzstan-Uzbekistan",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://southasianvoices.org/sec-f-in-n-pak-hangor-submarine-07-10-2026/",
+   "truong": "title",
+   "cu": "Beneath the Surface: Pakistan’s Hangor Submarine and Maritime Deterrence in South Asia",
+   "moi": "Dưới mặt nước: tàu ngầm Hangor của Pakistan và răn đe trên biển ở Nam Á",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/india-japan-s-growing-embrace-unsettles-china",
+   "truong": "title",
+   "cu": "India-Japan's Growing Embrace Unsettles China",
+   "moi": "Ấn Độ và Nhật Bản xích lại làm Trung Quốc bất an",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/the-nato-ankara-summit-make-or-break-again",
+   "truong": "title",
+   "cu": "The NATO Ankara Summit: Make-or-Break (Again)?",
+   "moi": "Thượng đỉnh NATO Ankara: lại một lần quyết định thành bại?",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/asean-and-russia-at-35-symbolism-strategy-and-the-limits-of-partnership",
+   "truong": "title",
+   "cu": "ASEAN and Russia at 35: Symbolism, Strategy, and the Limits of Partnership",
+   "moi": "ASEAN và Nga tròn 35 năm: biểu tượng, chiến lược và giới hạn của quan hệ đối tác",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://southasianvoices.org/ec-m-bd-n-sa-gulf-dependence-07-09-2026/",
+   "truong": "title",
+   "cu": "South Asia’s Gulf Dependence: Lessons from the Iran War",
+   "moi": "Nam Á lệ thuộc vùng Vịnh: bài học từ chiến tranh Iran",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/china-s-grey-zone-coercion-at-taiwan-s-pratas-islands",
+   "truong": "title",
+   "cu": "China’s Grey-Zone Coercion at Taiwan’s Pratas Islands",
+   "moi": "Trung Quốc cưỡng ép kiểu vùng xám ở quần đảo Đông Sa của Đài Loan",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/why-the-indo-pacific-should-care-about-the-nato-summit",
+   "truong": "title",
+   "cu": "Why the Indo-Pacific Should Care About the NATO Summit",
+   "moi": "Vì sao Ấn Độ Dương - Thái Bình Dương nên quan tâm thượng đỉnh NATO",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/from-burden-to-asset-china-s-recalibration-of-north-korea",
+   "truong": "title",
+   "cu": "From Burden to Asset: China's Recalibration of North Korea",
+   "moi": "Từ gánh nặng thành tài sản: Trung Quốc định vị lại Triều Tiên",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/pm-modi-s-new-arc-of-trust-will-hold-indo-pacific-together",
+   "truong": "title",
+   "cu": "PM Modi’s New Arc of Trust Will Hold Indo-Pacific Together",
+   "moi": "Vòng cung tin cậy mới của Thủ tướng Modi sẽ gắn kết Ấn Độ Dương - Thái Bình Dương",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://saiia.org.za/research/emerging-middle-powers-report-2026-tested-trusted-torn/",
+   "truong": "title",
+   "cu": "Emerging Middle Powers Report 2026: Tested, Trusted, Torn?",
+   "moi": "Báo cáo cường quốc tầm trung mới nổi 2026: được thử thách, được tin, hay bị giằng xé?",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.cacianalyst.org/publications/analytical-articles/item/13977-iran’s-turn-to-the-east-afghanistan-and-the-contest-over-eurasia’s-corridors.html",
+   "truong": "title",
+   "cu": "Iran’s Turn to the East: Afghanistan and the Contest Over Eurasia’s Corridors",
+   "moi": "Iran quay sang phương Đông: Afghanistan và cuộc giành hành lang Á-Âu",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.cacianalyst.org/publications/analytical-articles/item/13975-patriarch-shio-iii-a-new-era-in-the-georgian-orthodox-church.html",
+   "truong": "title",
+   "cu": "Patriarch Shio III: A New Era in the Georgian Orthodox Church",
+   "moi": "Thượng phụ Shio III: kỷ nguyên mới của Giáo hội Chính thống Gruzia",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://saiia.org.za/project-link/russias-strategic-engagement-in-africa/",
+   "truong": "title",
+   "cu": "Africa-Russia Strategic Engagement",
+   "moi": "Can dự chiến lược giữa châu Phi và Nga",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.cacianalyst.org/publications/analytical-articles/item/13971-pashinyan-won-armenia’s-fate-is-still-up-for-grabs.html",
+   "truong": "title",
+   "cu": "Pashinyan Won: Armenia’s Fate Is Still Up for Grabs",
+   "moi": "Pashinyan thắng, số phận Armenia vẫn để ngỏ",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/india-south-korea-cepa-2-0-why-space-commerce-cannot-be-left-out",
+   "truong": "title",
+   "cu": "India–South Korea CEPA 2.0: Why Space Commerce Cannot Be Left Out",
+   "moi": "Hiệp định CEPA 2.0 Ấn-Hàn: vì sao không thể bỏ thương mại vũ trụ ra ngoài",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/beijing-scan-issue-4",
+   "truong": "title",
+   "cu": "Beijing Scan Issue 4",
+   "moi": "Điểm tin Bắc Kinh (Beijing Scan), số 4",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://saiia.org.za/research/why-africa-needs-its-own-digital-infrastructure-strategy/",
+   "truong": "title",
+   "cu": "Building the Africa Stack: Key DPI Priorities for the Continent",
+   "moi": "Xây dựng Africa Stack: các ưu tiên về hạ tầng số công cộng cho châu Phi",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/fighting-online-youth-radicalisation-australia-and-india-can-teach-each-other",
+   "truong": "title",
+   "cu": "Fighting online youth radicalisation, Australia and India can teach each other",
+   "moi": "Úc và Ấn Độ có thể học nhau trong chống cực đoan hoá thanh niên trên mạng",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/modi-takaichi-summit-deepening-india-japan-ties-in-a-changing-indo-pacific",
+   "truong": "title",
+   "cu": "Modi-Takaichi Summit: Deepening India-Japan Ties in a Changing Indo-Pacific",
+   "moi": "Thượng đỉnh Modi-Takaichi: làm sâu quan hệ Ấn-Nhật trong khu vực đang đổi thay",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/bangladesh-in-the-indo-pacific-an-analysis-of-the-interim-government-s-foreign-policy",
+   "truong": "title",
+   "cu": "Bangladesh in the Indo-Pacific: An Analysis of the Interim Government’s Foreign Policy",
+   "moi": "Bangladesh ở Ấn Độ Dương - Thái Bình Dương: phân tích đối ngoại của chính phủ lâm thời",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/as-china-expands-nuclear-arsenal-india-s-deterrent-is-outgrowing-its-doctrine",
+   "truong": "title",
+   "cu": "As China Expands Nuclear Arsenal, India's Deterrent Is Outgrowing Its Doctrine",
+   "moi": "Trung Quốc mở rộng kho hạt nhân, răn đe của Ấn Độ vượt khỏi học thuyết",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/china-s-maritime-coercion-playbook-around-the-senkakus",
+   "truong": "title",
+   "cu": "China’s Maritime Coercion Playbook Around the Senkakus",
+   "moi": "Bài bản cưỡng ép trên biển của Trung Quốc quanh Senkaku",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.cacianalyst.org/publications/analytical-articles/item/13972-russia’s-double-game-in-afghanistan-and-central-asia.html",
+   "truong": "title",
+   "cu": "Russia’s Double Game in Afghanistan and Central Asia",
+   "moi": "Nga chơi nước đôi ở Afghanistan và Trung Á",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/expert-speak/russia-s-wartime-adaptation-against-ukraine",
+   "truong": "title",
+   "cu": "Russia’s Wartime Adaptation Against Ukraine",
+   "moi": "Nga thích nghi thời chiến trước Ukraine",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/expert-speak/beijing-scan-issue-3",
+   "truong": "title",
+   "cu": "Beijing Scan Issue 3",
+   "moi": "Điểm tin Bắc Kinh (Beijing Scan), số 3",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://fiia.fi/en/news/the-nordic-baltic-eight-policy-brief-protecting-critical-undersea-infrastructure",
+   "truong": "title",
+   "cu": "The Nordic-Baltic Eight policy brief: Protecting critical undersea infrastructure",
+   "moi": "Tóm lược chính sách của nhóm 8 nước Bắc Âu - Baltic: bảo vệ hạ tầng ngầm trọng yếu",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/japan-s-ai-pivot-navigating-labour-scarcity-in-an-ageing-society",
+   "truong": "title",
+   "cu": "Japan’s AI Pivot: Navigating Labour Scarcity in an Ageing Society",
+   "moi": "Nhật Bản xoay sang AI để xoay xở với thiếu lao động trong xã hội già hoá",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/the-future-battlefield-lessons-from-ukraine-iran-and-china-s-strategic-posture",
+   "truong": "title",
+   "cu": "The Future Battlefield: Lessons from Ukraine, Iran and China’s Strategic Posture",
+   "moi": "Chiến trường tương lai: bài học từ Ukraine, Iran và thế trận chiến lược của Trung Quốc",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/putin-s-beijing-visit-and-the-state-of-russia-china-ties",
+   "truong": "title",
+   "cu": "Putin’s Beijing Visit and the State of Russia–China Ties",
+   "moi": "Chuyến thăm Bắc Kinh của Putin và hiện trạng quan hệ Nga-Trung",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/what-s-in-a-name-the-curious-case-of-the-indo-pacific",
+   "truong": "title",
+   "cu": "What’s in a Name? The Curious Case of the Indo-Pacific",
+   "moi": "Tên gọi nói gì? Câu chuyện lạ của khái niệm Ấn Độ Dương - Thái Bình Dương",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/expert-speak/the-policy-edge-of-japan-and-south-korea-in-securing-critical-minerals",
+   "truong": "title",
+   "cu": "The Policy Edge of Japan and South Korea in Securing Critical Minerals",
+   "moi": "Lợi thế chính sách của Nhật Bản và Hàn Quốc trong bảo đảm khoáng sản thiết yếu",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/spying-by-openness-unpacking-china-s-new-intelligence-posture",
+   "truong": "title",
+   "cu": "Spying by Openness: Unpacking China's New Intelligence Posture",
+   "moi": "Do thám bằng sự cởi mở: giải mã thế trận tình báo mới của Trung Quốc",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/beyond-capacity-the-south-korean-playbook-for-india-s-shipbuilding-push",
+   "truong": "title",
+   "cu": "Beyond Capacity: The South Korean Playbook for India’s Shipbuilding Push",
+   "moi": "Không chỉ công suất: bài bản Hàn Quốc cho tham vọng đóng tàu của Ấn Độ",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/india-s-counterterrorism-doctrine-in-jammu-and-kashmir-post-operation-sindoor",
+   "truong": "title",
+   "cu": "India's Counterterrorism Doctrine in Jammu and Kashmir Post Operation Sindoor",
+   "moi": "Học thuyết chống khủng bố của Ấn Độ ở Jammu và Kashmir sau Chiến dịch Sindoor",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/post-sindoor-escalation-dominance-and-india-s-strategic-imperatives",
+   "truong": "title",
+   "cu": "Post Sindoor: Escalation Dominance and India's Strategic Imperatives",
+   "moi": "Sau Sindoor: ưu thế leo thang và đòi hỏi chiến lược của Ấn Độ",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/-free-and-open-indo-pacific-at-ten-from-shaping-order-to-managing-disorder",
+   "truong": "title",
+   "cu": "‘Free and Open Indo-Pacific’ at Ten: From Shaping Order to Managing Disorder",
+   "moi": "Ấn Độ Dương - Thái Bình Dương tự do và rộng mở tròn mười năm: từ định hình trật tự tới quản lý hỗn loạn",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/the-strategic-logic-driving-russia-s-taliban-engagement",
+   "truong": "title",
+   "cu": "The Strategic Logic Driving Russia's Taliban Engagement",
+   "moi": "Logic chiến lược khiến Nga bắt tay Taliban",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/connectivity-as-coercion-how-iran-turned-the-strait-of-hormuz-into-leverage",
+   "truong": "title",
+   "cu": "Connectivity as Coercion: How Iran Turned the Strait of Hormuz into Leverage",
+   "moi": "Kết nối thành công cụ cưỡng ép: Iran biến eo biển Hormuz thành đòn bẩy ra sao",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/a-new-american-template-for-the-indo-pacific",
+   "truong": "title",
+   "cu": "A New American Template for the Indo-Pacific?",
+   "moi": "Một khuôn mẫu mới của Mỹ cho Ấn Độ Dương - Thái Bình Dương?",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/mythos-drives-south-korea-s-ai-security-debate",
+   "truong": "title",
+   "cu": "Mythos Drives South Korea’s AI Security Debate",
+   "moi": "Mythos khuấy động tranh luận an ninh AI ở Hàn Quốc",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/did-beijing-set-the-terms-chinese-perspectives-on-the-trump-xi-meeting",
+   "truong": "title",
+   "cu": "Did Beijing Set the Terms? Chinese Perspectives on the Trump–Xi Meeting",
+   "moi": "Bắc Kinh có đặt luật chơi? Góc nhìn Trung Quốc về cuộc gặp Trump-Tập",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/gender-responsive-budgeting-towards-the-promise-of-inclusive-cities",
+   "truong": "title",
+   "cu": "Gender-Responsive Budgeting: Towards the Promise of Inclusive Cities",
+   "moi": "Ngân sách đáp ứng giới: hướng tới lời hứa đô thị bao trùm",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/pathways-to-green-steel-trilateral-opportunities-for-india-japan-and-south-korea",
+   "truong": "title",
+   "cu": "Pathways to Green Steel: Trilateral Opportunities for India, Japan, and South Korea",
+   "moi": "Đường tới thép xanh: cơ hội ba bên cho Ấn Độ, Nhật Bản và Hàn Quốc",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/russian-perspectives-on-the-trump-xi-summit",
+   "truong": "title",
+   "cu": "Russian Perspectives on the Trump-Xi Summit",
+   "moi": "Góc nhìn Nga về thượng đỉnh Trump-Tập",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/after-the-fanfare-beijing-s-reading-of-the-trump-xi-summit",
+   "truong": "title",
+   "cu": "After the Fanfare: Beijing's Reading of the Trump-Xi Summit",
+   "moi": "Sau màn đón rước: Bắc Kinh đọc thượng đỉnh Trump-Tập ra sao",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/research/beijing-scan-issue-2",
+   "truong": "title",
+   "cu": "Beijing Scan Issue 2",
+   "moi": "Điểm tin Bắc Kinh (Beijing Scan), số 2",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://southasianvoices.org/geo-m-in-n-ind-us-relations-07-23-2026/",
+   "truong": "title",
+   "cu": "U.S.-China Détente? Implications for India",
+   "moi": "Mỹ-Trung hoà hoãn? Hàm ý với Ấn Độ",
+   "loai": "TIÊU ĐỀ TIẾNG ANH",
+   "ly_do": "tiêu đề chưa dịch"
+  },
+  {
+   "url": "https://www.orfonline.org/expert-speak/far-friends-near-foes-xi-trump-and-the-taiwan-question",
+   "truong": "title",
+   "cu": "Xi Cận Bình và chiến lược \"xa giao gần công\" với vấn đề Đài Loan trong quan hệ Mỹ-Trung",
+   "moi": "Tập Cận Bình và chiến lược \"xa giao gần công\" với vấn đề Đài Loan trong quan hệ Mỹ-Trung",
+   "loai": "LỖI GẶP KHI SOÁT",
+   "ly_do": "tiêu đề ghi lẫn \"Xi Cận Bình\""
+  },
+  {
+   "url": "https://www.crisisgroup.org/cmt/europe-central-asia/ukraine/amid-ukraines-battlefield-struggles-zelenskyys-domestic-legacy-work-progress",
+   "truong": "date",
+   "cu": "2026-01-30",
+   "moi": "2026-01-28",
+   "loai": "SAI NGÀY",
+   "ly_do": "ngày đăng đọc trên trang bài 25/12/2026; ngày cũ trong kho là ngày trang được cập nhật"
+  },
+  {
+   "url": "https://www.crisisgroup.org/spc/global/lecture-australian-national-university-future-multilateral-cooperation",
+   "truong": "date",
+   "cu": "2026-03-05",
+   "moi": "2026-02-24",
+   "loai": "SAI NGÀY",
+   "ly_do": "ngày đăng đọc trên trang bài 25/12/2026; ngày cũ trong kho là ngày trang được cập nhật"
+  },
+  {
+   "url": "https://www.crisisgroup.org/opd/asia-pacific/china-taiwan-strait-united-states/thanks-trump-xi-has-time-his-side-taiwan",
+   "truong": "date",
+   "cu": "2026-03-05",
+   "moi": "2026-02-25",
+   "loai": "SAI NGÀY",
+   "ly_do": "ngày đăng đọc trên trang bài 25/12/2026; ngày cũ trong kho là ngày trang được cập nhật"
+  },
+  {
+   "url": "https://spfusa.org/publications/us-japan-alliance-digest-vol-5-03/",
+   "truong": "date",
+   "cu": "2026-05-05",
+   "moi": "2026-02-13",
+   "loai": "SAI NGÀY",
+   "ly_do": "ngày đăng đọc trên trang bài 25/12/2026; ngày cũ trong kho là ngày trang được cập nhật"
+  },
+  {
+   "url": "https://spfusa.org/publications/us-japan-alliance-digest-vol-5-04/",
+   "truong": "date",
+   "cu": "2026-05-05",
+   "moi": "2026-02-27",
+   "loai": "SAI NGÀY",
+   "ly_do": "ngày đăng đọc trên trang bài 25/12/2026; ngày cũ trong kho là ngày trang được cập nhật"
+  },
+  {
+   "url": "https://spfusa.org/publications/us-japan-alliance-digest-vol-5-05/",
+   "truong": "date",
+   "cu": "2026-05-05",
+   "moi": "2026-03-16",
+   "loai": "SAI NGÀY",
+   "ly_do": "ngày đăng đọc trên trang bài 25/12/2026; ngày cũ trong kho là ngày trang được cập nhật"
+  },
+  {
+   "url": "https://spfusa.org/publications/us-japan-alliance-digest-vol-5-07/",
+   "truong": "date",
+   "cu": "2026-05-05",
+   "moi": "2026-04-15",
+   "loai": "SAI NGÀY",
+   "ly_do": "ngày đăng đọc trên trang bài 25/12/2026; ngày cũ trong kho là ngày trang được cập nhật"
+  },
+  {
+   "url": "https://timbuktu-institute.org/index.php/toutes-l-actualites/item/1797-burkina-faso-captain-traore-pushes-the-sovereigntist-logic-on-all-fronts",
+   "truong": "date",
+   "cu": "2026-09-25",
+   "moi": "2026-10-06",
+   "loai": "SAI NGÀY",
+   "ly_do": "ngày đăng đọc trên trang bài 25/12/2026; ngày cũ trong kho là ngày trang được cập nhật"
+  },
+  {
+   "url": "https://www.ussc.edu.au/missiles-and-multipolarity-can-an-indo-pacific-coalition-defeat-china-s-missile-overmatch",
+   "truong": "date",
+   "cu": "2026-04-30",
+   "moi": "2026-01-20",
+   "loai": "SAI NGÀY",
+   "ly_do": "ngày đăng đọc trên trang bài 25/12/2026; ngày cũ trong kho là ngày trang được cập nhật"
+  },
+  {
+   "url": "https://www.ussc.edu.au/aukus-cements-the-us-and-australian-alliance-but-at-what-cost",
+   "truong": "date",
+   "cu": "2026-04-09",
+   "moi": "2026-04-08",
+   "loai": "SAI NGÀY",
+   "ly_do": "ngày đăng đọc trên trang bài 25/12/2026; ngày cũ trong kho là ngày trang được cập nhật"
+  },
+  {
+   "url": "https://www.ussc.edu.au/under-trump-australia-juggles-a-precarious-alliance-it-can-t-replace",
+   "truong": "date",
+   "cu": "2026-04-02",
+   "moi": "2026-03-31",
+   "loai": "SAI NGÀY",
+   "ly_do": "ngày đăng đọc trên trang bài 25/12/2026; ngày cũ trong kho là ngày trang được cập nhật"
+  },
+  {
+   "url": "https://www.ussc.edu.au/the-pentagon-plans-to-deploy-submarine-to-an-expanding-facility-near-perth",
+   "truong": "date",
+   "cu": "2026-02-10",
+   "moi": "2026-02-07",
+   "loai": "SAI NGÀY",
+   "ly_do": "ngày đăng đọc trên trang bài 25/12/2026; ngày cũ trong kho là ngày trang được cập nhật"
+  },
+  {
+   "url": "https://www.ussc.edu.au/asean-top-diplomats-hope-for-breakthrough-to-ease-conflicts-in-scs-and-myanmar-in-cebu-meet",
+   "truong": "date",
+   "cu": "2026-02-02",
+   "moi": "2026-01-28",
+   "loai": "SAI NGÀY",
+   "ly_do": "ngày đăng đọc trên trang bài 25/12/2026; ngày cũ trong kho là ngày trang được cập nhật"
+  },
+  {
+   "url": "http://www.hudson.org/defense-strategy/iran-deal-pressure-grows-how-ukraine-reshaping-warfare-mary-kissel",
+   "truong": "date",
+   "cu": "2026-05-28",
+   "moi": "2026-05-27",
+   "loai": "SAI NGÀY",
+   "ly_do": "ngày đăng đọc trên trang bài 25/12/2026; ngày cũ trong kho là ngày trang được cập nhật"
+  },
+  {
+   "url": "http://www.hudson.org/security-alliances/visit-ukraine-walter-russel-mead",
+   "truong": "date",
+   "cu": "2026-05-26",
+   "moi": "2026-05-22",
+   "loai": "SAI NGÀY",
+   "ly_do": "ngày đăng đọc trên trang bài 25/12/2026; ngày cũ trong kho là ngày trang được cập nhật"
+  },
+  {
+   "url": "http://www.hudson.org/security-alliances/no-ammo-taiwan-polymarket-bye-phelan-will-driscoll-go-distance-bryan-clark",
+   "truong": "date",
+   "cu": "2026-04-28",
+   "moi": "2026-04-24",
+   "loai": "SAI NGÀY",
+   "ly_do": "ngày đăng đọc trên trang bài 25/12/2026; ngày cũ trong kho là ngày trang được cập nhật"
+  },
+  {
+   "url": "http://www.hudson.org/security-alliances/president-trump-attends-nato-summit-peter-rough",
+   "truong": "date",
+   "cu": "2026-07-07",
+   "moi": "2026-07-05",
+   "loai": "SAI NGÀY",
+   "ly_do": "ngày đăng đọc trên trang bài 25/12/2026; ngày cũ trong kho là ngày trang được cập nhật"
+  },
+  {
+   "url": "http://www.hudson.org/foreign-policy/europe-indo-pacific-us-strategy-patrick-cronin",
+   "truong": "date",
+   "cu": "2026-06-15",
+   "moi": "2026-06-12",
+   "loai": "SAI NGÀY",
+   "ly_do": "ngày đăng đọc trên trang bài 25/12/2026; ngày cũ trong kho là ngày trang được cập nhật"
+  },
+  {
+   "url": "http://www.hudson.org/foreign-policy/taiwan-china-us-strategy-patrick-cronin",
+   "truong": "date",
+   "cu": "2026-06-08",
+   "moi": "2026-06-05",
+   "loai": "SAI NGÀY",
+   "ly_do": "ngày đăng đọc trên trang bài 25/12/2026; ngày cũ trong kho là ngày trang được cập nhật"
+  },
+  {
+   "url": "http://www.hudson.org/security-alliances/aukus-security-project-bryan-clark",
+   "truong": "date",
+   "cu": "2026-06-01",
+   "moi": "2026-05-30",
+   "loai": "SAI NGÀY",
+   "ly_do": "ngày đăng đọc trên trang bài 25/12/2026; ngày cũ trong kho là ngày trang được cập nhật"
+  },
+  {
+   "url": "http://www.hudson.org/national-security-defense/strategy-gray-zone-hard-work-implementation-nadia-schadlow",
+   "truong": "date",
+   "cu": "2026-05-15",
+   "moi": "2026-05-13",
+   "loai": "SAI NGÀY",
+   "ly_do": "ngày đăng đọc trên trang bài 25/12/2026; ngày cũ trong kho là ngày trang được cập nhật"
+  },
+  {
+   "url": "https://www.csis.org/analysis/us-force-posture-strategy-asia-pacific-region-independent-assessment",
+   "truong": "date",
+   "cu": "2026-02-11",
+   "moi": "2012-08-01",
+   "loai": "SAI NGÀY",
+   "ly_do": "ngày đăng đọc trên trang bài 25/12/2026; ngày cũ trong kho là ngày trang được cập nhật"
+  },
+  {
+   "url": "https://www.csis.org/analysis/us-force-posture-strategy-asia-pacific-region-independent-assessment",
+   "truong": "takeaway",
+   "cu": "Là tài liệu điều trần chính thức nên trích dẫn được thẳng về thế trận lực lượng Mỹ trong khu vực. Lưu ý khi dùng: trang web chỉ đăng phần giới thiệu kèm file tuyên bố đầy đủ để tải, muốn lấy số liệu và khuyến nghị cụ thể thì phải mở bản tải xuống.",
+   "moi": "Là tài liệu điều trần chính thức nên trích dẫn được thẳng về thế trận lực lượng Mỹ trong khu vực. Lưu ý khi dùng: trang web chỉ đăng phần giới thiệu kèm file tuyên bố đầy đủ để tải, muốn lấy số liệu và khuyến nghị cụ thể thì phải mở bản tải xuống. Bản điều trần ra ngày 1/8/2012 nên thế trận mô tả đã cũ, chỉ dùng làm mốc so sánh.",
+   "loai": "SAI NGÀY",
+   "ly_do": "bài năm 2012 bị nạp như bài năm 2026"
+  },
+  {
+   "url": "https://www.crisisgroup.org/anb/africa/africa-russia-ukraine/recruits-duped-joining-russian-war-effort-spark-african-outcry",
+   "truong": "summary",
+   "cu": "Bài viết của Crisis Group, đăng ngày hai mươi bảy tháng hai năm hai nghìn hai mươi sáu trong chuyên mục về châu Phi liên quan đến xung đột Nga-Ukraine, mang tựa đề Những người bị lừa gia nhập nỗ lực chiến tranh của Nga gây phẫn nộ tại châu Phi. Tựa đề cho thấy bài phản ánh tình trạng công dân các nước châu Phi bị lừa tuyển mộ tham gia vào nỗ lực chiến tranh của Nga, gây làn sóng phản ứng trong khu vực.",
+   "moi": "Ngày 25/2/2026, 11 người Nam Phi mắc kẹt nhiều tháng dưới quyền chỉ huy của Nga ở Donbas về tới Durban, sau khi Tổng thống Cyril Ramaphosa gọi điện cho Tổng thống Vladimir Putin. Theo Crisis Group, các công ty môi giới lao động ở nhiều nước châu Phi hứa việc làm rồi đưa người sang mặt trận Ukraine. Tháng 11/2025, Ngoại trưởng Ukraine cho biết hơn 1.400 người từ 36 nước châu Phi đang ở trong quân đội Nga. Lãnh đạo phe đa số Quốc hội Kenya Kimani Ichung’wah nêu con số ít nhất 1.000 người Kenya, nhiều người ký hợp đồng tiếng Nga mà không hiểu nội dung. Bộ Ngoại giao Nigeria bày tỏ quan ngại sâu sắc, còn Kenya cân nhắc cấm công dân nhập ngũ cho nước ngoài.",
+   "loai": "KHÔNG CÓ RUỘT",
+   "ly_do": "viết lại từ thân bài tải được ngày 25/12/2026; bản cũ tự khai không lấy được nội dung"
+  },
+  {
+   "url": "https://www.crisisgroup.org/anb/africa/africa-russia-ukraine/recruits-duped-joining-russian-war-effort-spark-african-outcry",
+   "truong": "takeaway",
+   "cu": "Cả phần mô tả trang lẫn phần thân bài đều không lấy được nội dung thực chất, chỉ trả về menu điều hướng của trang web, nên phải mở link đọc trực tiếp mới lấy được luận điểm và số liệu.",
+   "moi": "Chiến tranh Ukraine đã trở thành chuyện trong nước của nhiều chính phủ châu Phi. Dư luận càng bức xúc thì các nước này càng khó giữ lập trường không liên kết.",
+   "loai": "KHÔNG CÓ RUỘT",
+   "ly_do": "viết lại từ thân bài tải được ngày 25/12/2026; bản cũ tự khai không lấy được nội dung"
+  },
+  {
+   "url": "https://www.crisisgroup.org/anb/africa/africa-russia-ukraine/recruits-duped-joining-russian-war-effort-spark-african-outcry",
+   "truong": "author",
+   "cu": "",
+   "moi": "Pauline Bax",
+   "loai": "KHÔNG CÓ RUỘT",
+   "ly_do": "trang có ghi tên tác giả"
+  },
+  {
+   "url": "https://www.crisisgroup.org/anb/europe-central-asia/ukraine/un-vote-shows-enduring-uneven-international-support-ukraine",
+   "truong": "summary",
+   "cu": "Bài của Crisis Group, đăng ngày hai mươi lăm tháng hai năm hai nghìn không trăm hai mươi sáu, thuộc dạng phân tích ngắn về khu vực Châu Âu và Trung Á, chuyên mục Ukraine. Tựa đề cho biết nội dung bàn về một cuộc bỏ phiếu tại Đại Hội đồng Liên Hợp Quốc cho thấy mức ủng hộ quốc tế dành cho Ukraine tiếp tục kéo dài nhưng không đồng đều giữa các nước thành viên, gợi ý có sự phân hóa trong lập trường của cộng đồng quốc tế về cuộc chiến.",
+   "moi": "Ngày 24/2/2026, Đại hội đồng Liên Hợp Quốc thông qua nghị quyết nhân 04 năm Nga tấn công toàn diện Ukraine, kêu gọi ngừng bắn ngay và hoà bình công bằng, với 107 phiếu thuận và 12 phiếu chống trên 193 thành viên. Mỹ đề nghị bỏ hai đoạn khẳng định quyền chủ quyền của Ukraine nhưng chỉ 11 nước ủng hộ, sau đó bỏ phiếu trắng, Hungary cũng vậy. Số phiếu thuận tăng so với 93 phiếu năm 2025, phần lớn nhờ các nước Mỹ Latinh, nhưng còn xa mức 141 phiếu của năm 2022 và 2023. Trừ Ai Cập, Jordan và Tunisia, các nước Ả Rập bỏ phiếu trắng hoặc vắng mặt; Brazil, Trung Quốc, Ấn Độ và Indonesia bỏ phiếu trắng.",
+   "loai": "KHÔNG CÓ RUỘT",
+   "ly_do": "viết lại từ thân bài tải được ngày 25/12/2026; bản cũ tự khai không lấy được nội dung"
+  },
+  {
+   "url": "https://www.crisisgroup.org/anb/europe-central-asia/ukraine/un-vote-shows-enduring-uneven-international-support-ukraine",
+   "truong": "takeaway",
+   "cu": "Trang không trả về nội dung bài nên phải mở link đọc trực tiếp mới lấy được luận điểm và số liệu cụ thể của cuộc bỏ phiếu này.",
+   "moi": "Một bộ phận lớn thành viên Liên Hợp Quốc vẫn coi cuộc chiến của Nga là vi phạm Hiến chương và sẵn sàng nói ra. Nhóm Ả Rập rút sự ủng hộ vì thất vọng với cách phương Tây phản ứng trước chiến tranh Gaza.",
+   "loai": "KHÔNG CÓ RUỘT",
+   "ly_do": "viết lại từ thân bài tải được ngày 25/12/2026; bản cũ tự khai không lấy được nội dung"
+  },
+  {
+   "url": "https://www.crisisgroup.org/anb/europe-central-asia/ukraine/un-vote-shows-enduring-uneven-international-support-ukraine",
+   "truong": "author",
+   "cu": "",
+   "moi": "Richard Gowan",
+   "loai": "KHÔNG CÓ RUỘT",
+   "ly_do": "trang có ghi tên tác giả"
+  },
+  {
+   "url": "https://www.crisisgroup.org/anb/europe-central-asia/ukraine/eu-explores-fast-track-ukraine-peace-talks-inch-forward",
+   "truong": "summary",
+   "cu": "Bài đăng trên Crisis Group ngày 18/2/2026, thuộc mục theo dõi khủng hoảng khu vực Âu-Trung Á về Ukraine, mang tiêu đề về việc Liên minh châu Âu tìm cách đẩy nhanh tiến trình đàm phán hòa bình cho Ukraine và những bước tiến chậm rãi trong thương lượng. Tuy nhiên trang chỉ trả về khối menu điều hướng của website Crisis Group gồm các mục châu Phi, châu Á Thái Bình Dương, châu Âu, Trung Đông và các chương trình toàn cầu, chứ không có phần nội dung bài viết thực sự, còn mô tả trang cũng để trống nên không có thêm dữ kiện để tham chiếu.",
+   "moi": "Chủ tịch Ủy ban châu Âu Ursula von der Leyen được cho là đã nêu ý tưởng kết nạp Ukraine trước, còn quyền lợi đầy đủ chỉ mở ra khi nước này hoàn thành cải cách theo yêu cầu. Kyiv muốn vào EU năm 2027, có thể gắn với một thoả thuận hoà bình. Hai phương án nhẹ hơn cũng đang được bàn: làm trước các cải cách kỹ thuật và để quyết định chính trị lại sau, hoặc cho hưởng quyền lợi theo từng bước cải cách. Thay đổi cách kết nạp cần toàn bộ 27 nước đồng thuận, trong khi Hungary dưới thời Thủ tướng Viktor Orbán nhiều khả năng phủ quyết, Pháp và Hà Lan muốn giữ nguyên tắc xét theo năng lực.",
+   "loai": "KHÔNG CÓ RUỘT",
+   "ly_do": "viết lại từ thân bài tải được ngày 25/12/2026; bản cũ tự khai không lấy được nội dung"
+  },
+  {
+   "url": "https://www.crisisgroup.org/anb/europe-central-asia/ukraine/eu-explores-fast-track-ukraine-peace-talks-inch-forward",
+   "truong": "takeaway",
+   "cu": "Trang không trả về nội dung bài nên phải mở link đọc trực tiếp mới lấy được luận điểm và số liệu.",
+   "moi": "Kết nạp nhanh giúp Tổng thống Volodymyr Zelensky dễ thuyết phục dân chúng khi phải nhượng bộ, nhưng tạo tiền lệ cho 08 nước ứng viên khác. Lợi ích thật như quyền bỏ phiếu, tiền quỹ và tự do đi lại vẫn chờ các nước thành viên chấp thuận.",
+   "loai": "KHÔNG CÓ RUỘT",
+   "ly_do": "viết lại từ thân bài tải được ngày 25/12/2026; bản cũ tự khai không lấy được nội dung"
+  },
+  {
+   "url": "https://www.crisisgroup.org/anb/europe-central-asia/ukraine/eu-explores-fast-track-ukraine-peace-talks-inch-forward",
+   "truong": "author",
+   "cu": "",
+   "moi": "Marta Mucznik",
+   "loai": "KHÔNG CÓ RUỘT",
+   "ly_do": "trang có ghi tên tác giả"
+  },
+  {
+   "url": "https://www.crisisgroup.org/cmt/europe-central-asia/ukraine/amid-ukraines-battlefield-struggles-zelenskyys-domestic-legacy-work-progress",
+   "truong": "summary",
+   "cu": "Bài bình luận mang tựa đề về việc giữa lúc Ukraine gặp khó khăn trên chiến trường, di sản đối nội của Tổng thống Volodymyr Zelensky vẫn còn dang dở. Tiêu đề cho thấy bài bàn về mối quan hệ giữa tình hình quân sự bất lợi của Ukraine và tiến trình cải cách, quản trị trong nước dưới thời ông Zelensky.",
+   "moi": "Crisis Group nhận định các phe phái Ukraine đã gác tranh cãi từ năm 2022, nhưng đồng thuận nội bộ đang rạn nứt. Tháng 7/2025, Tổng thống Volodymyr Zelensky cho thông qua luật tước quyền độc lập của hai cơ quan chống tham nhũng rồi phải rút lại vì biểu tình và sức ép của EU. Khoảng ba tháng sau, Timur Mindich, một người thân cận, bị cáo buộc cầm đầu đường dây lấy 100 triệu USD tiền lại quả từ nhà thầu của công ty điện hạt nhân Energoatom. Bộ trưởng năng lượng đương nhiệm và người tiền nhiệm phải từ chức, Chánh văn phòng Andriy Yermak cũng từ chức, Kyrylo Budanov lên thay. Theo thăm dò tháng 12/2025, Tổng thống Zelensky dẫn đầu vòng một với 22% nhưng thua đậm cựu Tổng tư lệnh Valeriy Zaluzhnyi hoặc Chánh văn phòng Budanov ở vòng hai.",
+   "loai": "KHÔNG CÓ RUỘT",
+   "ly_do": "viết lại từ thân bài tải được ngày 25/12/2026; bản cũ tự khai không lấy được nội dung"
+  },
+  {
+   "url": "https://www.crisisgroup.org/cmt/europe-central-asia/ukraine/amid-ukraines-battlefield-struggles-zelenskyys-domestic-legacy-work-progress",
+   "truong": "takeaway",
+   "cu": "Trang nguồn không trả về phần nội dung chính của bài, chỉ hiện khung điều hướng của website Crisis Group, nên không có đoạn văn nào của tác giả được tải về để đối chiếu số liệu hay lập luận cụ thể.",
+   "moi": "Ukraine chưa thể bầu cử khi còn thiết quân luật và hơn một phần tư dân số phải di tản. Crisis Group khuyên Tổng thống Zelensky chuẩn bị sớm cho ngày chuyển giao lãnh đạo, vì chiến tranh kết thúc theo hướng nào cũng kéo theo đòi hỏi bầu cử.",
+   "loai": "KHÔNG CÓ RUỘT",
+   "ly_do": "viết lại từ thân bài tải được ngày 25/12/2026; bản cũ tự khai không lấy được nội dung"
+  },
+  {
+   "url": "https://www.crisisgroup.org/qna/africa/central-african-republic-russia-rwanda/centrafrique-apres-les-elections-consolider-les-gains-securitaires",
+   "truong": "summary",
+   "cu": "Trang xuất bản của Crisis Group cho bài mang tiêu đề Centrafrique après les élections: consolider les gains sécuritaires, xếp trong mục hỏi đáp khu vực châu Phi về Cộng hòa Trung Phi, đặt trong quan hệ với Nga và Rwanda.",
+   "moi": "Cộng hoà Trung Phi tổ chức cùng lúc bốn cuộc bầu cử ngày 28/12/2025. Tổng thống Faustin-Archange Touadéra thắng ngay vòng đầu với 77,9% phiếu; phần lớn đảng đối lập tẩy chay, nhiều nhân vật tố gian lận. Ngày bầu cử yên ổn, trừ vùng đông nam nơi dân quân AAKG tấn công thị trấn Bambouti. An ninh khá lên nhờ khoảng 14.000 quân và 3.000 cảnh sát Liên Hợp Quốc, khoảng 1.500 lính Wagner, hơn 1.000 quân Rwanda và thoả thuận hoà bình 2019, được ba nhóm vũ trang lớn quay lại năm 2025. Theo ước tính Crisis Group đã đối chiếu, chiến dịch trấn áp làm ít nhất 1.000 dân thường thiệt mạng.",
+   "loai": "KHÔNG CÓ RUỘT",
+   "ly_do": "viết lại từ thân bài tải được ngày 25/12/2026; bản cũ tự khai không lấy được nội dung"
+  },
+  {
+   "url": "https://www.crisisgroup.org/qna/africa/central-african-republic-russia-rwanda/centrafrique-apres-les-elections-consolider-les-gains-securitaires",
+   "truong": "takeaway",
+   "cu": "Nội dung lấy được từ đường link chỉ gồm khung điều hướng và danh mục các chuyên mục của website Crisis Group như cảnh báo sớm, đa phương tiện, các chương trình khu vực và vấn đề toàn cầu, không có đoạn văn nào thuộc thân bài viết thật sự — phải mở link đọc trực tiếp mới lấy được luận điểm và số liệu.",
+   "moi": "Thành quả an ninh dựa vào lực lượng nước ngoài đang có nguy cơ giảm: phái bộ Liên Hợp Quốc bị cắt ngân sách, Nga muốn thay Wagner bằng Quân đoàn châu Phi. Tác giả khuyên Bangui cải cách quân đội, giữ thoả thuận 2019 và đối thoại với phe đối lập.",
+   "loai": "KHÔNG CÓ RUỘT",
+   "ly_do": "viết lại từ thân bài tải được ngày 25/12/2026; bản cũ tự khai không lấy được nội dung"
+  },
+  {
+   "url": "https://www.crisisgroup.org/qna/africa/central-african-republic-russia-rwanda/centrafrique-apres-les-elections-consolider-les-gains-securitaires",
+   "truong": "author",
+   "cu": "",
+   "moi": "Charles Bouëssel",
+   "loai": "KHÔNG CÓ RUỘT",
+   "ly_do": "trang có ghi tên tác giả"
+  },
+  {
+   "url": "https://www.crisisgroup.org/anb/asia-pacific/japan-china-united-states/japanese-leader-wrestles-middle-east-shock-planned-trip-washington",
+   "truong": "summary",
+   "cu": "Trang xuất bản của Crisis Group cho bài này, xếp trong mục phân tích khu vực châu Á - Thái Bình Dương, đặt trong quan hệ giữa Nhật Bản, Trung Quốc và Mỹ. Nội dung lấy được từ đường link chỉ gồm khung điều hướng và danh mục các chuyên mục của website Crisis Group như cảnh báo sớm, đa phương tiện, các chương trình khu vực và vấn đề toàn cầu, không có đoạn văn nào thuộc thân bài viết thật sự.",
+   "moi": "Thủ tướng Nhật Bản Sanae Takaichi gặp Tổng thống Donald Trump lần thứ hai ngày 19/3/2026 trong thế nhiều sức ép hơn lần đầu. Quan hệ với Trung Quốc căng từ ngày 7/11/2025, khi Thủ tướng Takaichi nói chiến tranh ở Đài Loan có thể là tình huống đe doạ sự tồn vong của Nhật, còn Tổng thống Trump không lên tiếng ủng hộ rõ ràng. Tokyo hứa chi quốc phòng 2% GDP sớm một năm, trong khi Washington yêu cầu 3,5%. Khoảng 95% dầu của Nhật nhập từ Trung Đông, 70% đi qua eo biển Hormuz, nên chiến sự Iran kéo dài sẽ gây lạm phát và cản kế hoạch hiện đại hoá quân đội.",
+   "loai": "KHÔNG CÓ RUỘT",
+   "ly_do": "viết lại từ thân bài tải được ngày 25/12/2026; bản cũ tự khai không lấy được nội dung"
+  },
+  {
+   "url": "https://www.crisisgroup.org/anb/asia-pacific/japan-china-united-states/japanese-leader-wrestles-middle-east-shock-planned-trip-washington",
+   "truong": "takeaway",
+   "cu": "Trang không trả về nội dung bài nên phải mở link đọc trực tiếp mới lấy được luận điểm và số liệu.",
+   "moi": "Nhật Bản phải giữ liên minh với Mỹ và cùng lúc giữ lập trường phản đối đơn phương dùng vũ lực thay đổi hiện trạng, trong khi chính Mỹ đang đánh Iran.",
+   "loai": "KHÔNG CÓ RUỘT",
+   "ly_do": "viết lại từ thân bài tải được ngày 25/12/2026; bản cũ tự khai không lấy được nội dung"
+  },
+  {
+   "url": "https://www.crisisgroup.org/anb/asia-pacific/japan-china-united-states/japanese-leader-wrestles-middle-east-shock-planned-trip-washington",
+   "truong": "author",
+   "cu": "",
+   "moi": "Matt Wheeler",
+   "loai": "KHÔNG CÓ RUỘT",
+   "ly_do": "trang có ghi tên tác giả"
+  },
+  {
+   "url": "https://www.crisisgroup.org/opd/asia-pacific/china-taiwan-strait-united-states/thanks-trump-xi-has-time-his-side-taiwan",
+   "truong": "summary",
+   "cu": "Bài cập nhật ý kiến của Crisis Group, đăng ngày năm tháng ba năm hai nghìn không trăm hai mươi sáu trong chuyên mục quan hệ Trung Quốc Đài Loan Hoa Kỳ, mang tiêu đề cho rằng nhờ chính sách của Tổng thống Trump, Chủ tịch Trung Quốc Tập Cận Bình đang có lợi thế thời gian nghiêng về phía mình trong vấn đề Đài Loan. Đây là bài bình luận quan điểm của tổ chức về eo biển Đài Loan, thuộc chuyên mục Châu Á Thái Bình Dương.",
+   "moi": "Khả năng Trung Quốc đánh Đài Loan trong ngắn hạn đã giảm, dù vẫn còn quá cao, nhưng lý do không đáng yên tâm. Theo bài viết, diễn biến một năm qua khiến Chủ tịch Tập Cận Bình có cơ sở tin rằng Tổng thống Donald Trump sẽ tạo thuận lợi cho Bắc Kinh mở rộng ảnh hưởng với hòn đảo mà không cần mạo hiểm đổ quân. Nhận định này khác với cảnh báo phổ biến ở Washington, chẳng hạn phát biểu tháng 1/2025 của Marco Rubio tại phiên điều trần phê chuẩn chức Ngoại trưởng rằng Trung Quốc sẽ tìm cách đánh chiếm Đài Loan trước khi hết thập niên nếu cán cân quân sự châu Á không thay đổi mạnh.",
+   "loai": "KHÔNG CÓ RUỘT",
+   "ly_do": "viết lại từ thân bài tải được ngày 25/12/2026; bản cũ tự khai không lấy được nội dung"
+  },
+  {
+   "url": "https://www.crisisgroup.org/opd/asia-pacific/china-taiwan-strait-united-states/thanks-trump-xi-has-time-his-side-taiwan",
+   "truong": "takeaway",
+   "cu": "Trang không trả về nội dung bài nên phải mở link đọc trực tiếp mới lấy được luận điểm và số liệu cụ thể mà tác giả dùng để chứng minh lập luận.",
+   "moi": "Nguy cơ chiến tranh giảm không có nghĩa là Đài Loan an toàn hơn, vì sức ép của Bắc Kinh ít bị Mỹ cản hơn trước. Trang Crisis Group chỉ đăng đoạn mở đầu, bản đầy đủ ở Foreign Policy.",
+   "loai": "KHÔNG CÓ RUỘT",
+   "ly_do": "viết lại từ thân bài tải được ngày 25/12/2026; bản cũ tự khai không lấy được nội dung"
+  },
+  {
+   "url": "https://www.crisisgroup.org/spc/global/lecture-australian-national-university-future-multilateral-cooperation",
+   "truong": "summary",
+   "cu": "Bài của Crisis Group ghi lại một bài giảng tại Đại học Quốc gia Australia về tương lai của hợp tác đa phương, đăng ngày năm tháng ba năm hai nghìn không trăm hai mươi sáu trong mục các bài phát biểu toàn cầu của tổ chức. Tựa đề cho thấy nội dung xoay quanh việc định hình lại các cơ chế hợp tác đa phương trong giai đoạn hiện nay, khi trật tự quốc tế đang chịu nhiều sức ép.",
+   "moi": "Chủ tịch Crisis Group Comfort Ero nói tại Đại học Quốc gia Úc ngày 24/2/2026 rằng Hội đồng Bảo an khó còn giải quyết được các cuộc chiến lớn, nhưng vẫn là nơi các nước lớn mặc cả trong phạm vi hẹp và ngăn khủng hoảng lan rộng. Số nghị quyết giảm từ 57 năm 2021 còn 44 năm 2025. Liên Hợp Quốc vẫn có khoảng 60.000 quân gìn giữ hoà bình, song Mỹ chậm đóng tiền và chủ yếu ủng hộ những phái bộ gắn với lợi ích của mình, khiến nhiều phái bộ phải cắt người và bớt tuần tra. Hội đồng Hoà bình do Tổng thống Donald Trump lập cho Gaza được dự báo sẽ làm hệ thống quốc tế thêm phân mảnh, còn vai trò của Hội đồng Bảo an chưa thể thay thế.",
+   "loai": "KHÔNG CÓ RUỘT",
+   "ly_do": "viết lại từ thân bài tải được ngày 25/12/2026; bản cũ tự khai không lấy được nội dung"
+  },
+  {
+   "url": "https://www.crisisgroup.org/spc/global/lecture-australian-national-university-future-multilateral-cooperation",
+   "truong": "takeaway",
+   "cu": "Ngoài tiêu đề, ngày đăng và chuyên mục, trang không trả về nội dung bài nên phải mở link đọc trực tiếp mới lấy được luận điểm và số liệu cụ thể mà diễn giả đưa ra trong bài giảng.",
+   "moi": "Úc đang vận động ghế uỷ viên không thường trực nhiệm kỳ 2029-2030. Bài giảng khuyên Canberra dựng liên minh giữa các nước được bầu, yêu cầu giao nhiệm vụ kèm đủ nguồn lực và chống những khoản cắt giảm làm lực lượng gìn giữ hoà bình mất tác dụng.",
+   "loai": "KHÔNG CÓ RUỘT",
+   "ly_do": "viết lại từ thân bài tải được ngày 25/12/2026; bản cũ tự khai không lấy được nội dung"
+  },
+  {
+   "url": "https://www.crisisgroup.org/spc/global/lecture-australian-national-university-future-multilateral-cooperation",
+   "truong": "author",
+   "cu": "",
+   "moi": "Comfort Ero",
+   "loai": "KHÔNG CÓ RUỘT",
+   "ly_do": "trang có ghi tên tác giả"
+  },
+  {
+   "url": "https://www.crisisgroup.org/cmt/asia-pacific/taiwan-strait-china-united-states/three-body-problem-taiwan-strait",
+   "truong": "summary",
+   "cu": "Bài đăng trên Crisis Group ngày hai tháng ba năm hai nghìn không trăm hai mươi sáu, thuộc mục bình luận khu vực châu Á Thái Bình Dương về eo biển Đài Loan và quan hệ Trung Quốc - Hoa Kỳ, với tiêu đề ví tình thế ở eo biển Đài Loan như một bài toán ba vật thể, ám chỉ sự tương tác phức tạp giữa ba bên Trung Quốc, Đài Loan và Hoa Kỳ.",
+   "moi": "Crisis Group cho rằng nguyên trạng ở eo biển Đài Loan đang mong manh vì cả ba bên. Bắc Kinh tách chữ “hoà bình” khỏi cụm “thống nhất” trong văn bản về Kế hoạch 5 năm 2026-2030, rồi ngày 29/12/2025 mở cuộc tập trận lớn nhất từ trước tới nay quanh đảo, giả định phong toả toàn bộ, với hơn 200 máy bay và 27 quả rocket, ít nhất 10 quả rơi trong vùng tiếp giáp lãnh hải. Đài Bắc bế tắc vì phe đối lập nhiều lần chặn tăng ngân sách quốc phòng. Washington phát tín hiệu lẫn lộn trước chuyến thăm Bắc Kinh của Tổng thống Donald Trump. Chiến dịch chống tham nhũng đã loại 05 trong 07 uỷ viên Quân uỷ Trung ương Trung Quốc.",
+   "loai": "KHÔNG CÓ RUỘT",
+   "ly_do": "viết lại từ thân bài tải được ngày 25/12/2026; bản cũ tự khai không lấy được nội dung"
+  },
+  {
+   "url": "https://www.crisisgroup.org/cmt/asia-pacific/taiwan-strait-china-united-states/three-body-problem-taiwan-strait",
+   "truong": "takeaway",
+   "cu": "Nội dung lấy được từ trang chỉ là khối menu điều hướng của website gồm các mục châu Phi, châu Á Thái Bình Dương, châu Âu, Mỹ Latinh, Trung Đông và các chương trình toàn cầu, chứ không phải phần thân bài thực sự, nên phải mở link đọc trực tiếp mới lấy được luận điểm và số liệu.",
+   "moi": "Thanh trừng có thể làm chậm một chiến dịch lớn trong ngắn hạn, nhưng lớp tướng mới thiếu kinh nghiệm làm tăng nguy cơ tính sai. Cả ba bên được khuyên tránh hành động đơn phương trước cuộc gặp giữa hai nhà lãnh đạo Mỹ và Trung Quốc.",
+   "loai": "KHÔNG CÓ RUỘT",
+   "ly_do": "viết lại từ thân bài tải được ngày 25/12/2026; bản cũ tự khai không lấy được nội dung"
+  },
+  {
+   "url": "https://www.lowyinstitute.org/the-interpreter/australia-s-opening-to-break-its-indonesia-investment-drought",
+   "truong": "summary",
+   "cu": "Bài bàn cách phá thế đóng băng đầu tư của Úc vào Indonesia, với luận điểm rằng lôi kéo nhà đầu tư vào Đông Nam Á vốn không dễ, nhưng chỗ chính phủ có thể giúp là dựng sẵn danh mục dự án khả thi để nhà đầu tư lựa chọn. Bối cảnh được nêu là đồng rupiah của Indonesia đã mất giá kỷ lục mười một phần trăm so với đồng đô la Mỹ kể từ khi Tổng thống Prabowo Subianto nhậm chức.",
+   "moi": "Đầu tư của Úc vào Đông Nam Á giảm từ năm 2022, còn 104 tỷ đô la, chưa bằng một nửa số vốn Úc đặt ở New Zealand, và ba phần tư nằm ở Singapore. Indonesia có gần 300 triệu dân nhưng chỉ nhận 7 tỷ. Tác giả Iona Main cho rằng luật lệ khó đoán, tham nhũng và mức chấp nhận rủi ro thấp của các quỹ hưu trí Úc đang cản dòng vốn. Từ khi Tổng thống Prabowo Subianto đắc cử tháng 2/2024, vốn ngoại ròng vào cổ phiếu và trái phiếu chính phủ Indonesia giảm khoảng 7%, đồng rupiah mất kỷ lục 11% so với USD.",
+   "loai": "KHÔNG CÓ RUỘT",
+   "ly_do": "viết lại từ thân bài tải được ngày 25/12/2026; bản cũ tự khai không lấy được nội dung"
+  },
+  {
+   "url": "https://www.lowyinstitute.org/the-interpreter/australia-s-opening-to-break-its-indonesia-investment-drought",
+   "truong": "takeaway",
+   "cu": "Các luận điểm cụ thể và khuyến nghị chính sách chi tiết không truy được từ dữ liệu đã thu, vì trang chỉ trả về phần giới thiệu bản tin và danh mục bài liên quan chứ không phải nội dung đầy đủ.",
+   "moi": "Canberra khó làm thị trường Indonesia hấp dẫn hơn, nhưng có thể chi tiền cho khâu chuẩn bị dự án và nghiên cứu khả thi, để có thêm dự án đủ hồ sơ gọi vốn.",
+   "loai": "KHÔNG CÓ RUỘT",
+   "ly_do": "viết lại từ thân bài tải được ngày 25/12/2026; bản cũ tự khai không lấy được nội dung"
+  },
+  {
+   "url": "https://www.lowyinstitute.org/the-interpreter/australia-s-opening-to-break-its-indonesia-investment-drought",
+   "truong": "author",
+   "cu": "",
+   "moi": "Iona Main",
+   "loai": "KHÔNG CÓ RUỘT",
+   "ly_do": "trang có ghi tên tác giả"
+  },
+  {
+   "url": "https://spfusa.org/publications/us-japan-alliance-digest-vol-5-05/",
+   "truong": "summary",
+   "cu": "Đây là số của bản tin US-Japan Alliance Digest do Sáng kiến Liên minh NEXT Mỹ và Nhật của Sasakawa USA biên soạn hai tuần một lần. Theo mô tả trang, số này ghi nhận công tác chuẩn bị cho cuộc gặp thượng đỉnh giữa Thủ tướng Takaichi và Tổng thống Trump tại Washington ngày mười chín tháng Ba, với các nội dung dự kiến bàn thảo gồm cả thuế quan của Mỹ.",
+   "moi": "Số ra ngày 16/3/2026. Nhật Bản và Mỹ chuẩn bị cuộc gặp Takaichi - Trump ngày 19/3 giữa lúc Mỹ và Israel đánh Iran. Hai nước xả kho dầu dự trữ để ghìm giá, Tổng thống Trump thúc Nhật cử tàu tới eo biển Hormuz, còn Mỹ điều nhóm tàu đổ bộ USS Tripoli và Đơn vị Viễn chinh Thuỷ quân lục chiến 31 từ Nhật sang Trung Đông. Bộ trưởng Kinh tế Akazawa bàn gói đầu tư đợt hai hơn 100 tỷ USD, trong khi Mỹ mở nhiều cuộc điều tra thương mại nhằm vào Nhật và các nước khác. Cuộc tập trận Iron Fist từ 23/2 đến 9/3 kết thúc bằng nội dung đổ bộ giành lại đảo xa ở Okinawa. Eli Lilly đầu tư 126 triệu USD vào nhà máy Kobe.",
+   "loai": "KHÔNG CÓ RUỘT",
+   "ly_do": "viết lại từ thân bài tải được ngày 25/12/2026; bản cũ tự khai không lấy được nội dung"
+  },
+  {
+   "url": "https://spfusa.org/publications/us-japan-alliance-digest-vol-5-05/",
+   "truong": "takeaway",
+   "cu": "Phần thân bản tin với các đề mục và diễn biến chi tiết không truy được từ dữ liệu đã thu, trang chỉ trả về đoạn giới thiệu, nên phải mở link đọc trực tiếp mới lấy được luận điểm và số liệu.",
+   "moi": "Mỹ điều quân từ Nhật Bản sang Trung Đông ngay sau khi hai nước tập giành lại đảo, cho thấy chiến sự Iran đang kéo giãn nguồn lực dành cho Đông Á.",
+   "loai": "KHÔNG CÓ RUỘT",
+   "ly_do": "viết lại từ thân bài tải được ngày 25/12/2026; bản cũ tự khai không lấy được nội dung"
+  },
+  {
+   "url": "https://spfusa.org/publications/us-japan-alliance-digest-vol-5-07/",
+   "truong": "summary",
+   "cu": "Số của bản tin US-Japan Alliance Digest, bản tổng hợp hai tuần một lần về các diễn biến song phương do Sáng kiến Liên minh NEXT Mỹ và Nhật của Sasakawa USA biên soạn. Theo mô tả trang, số này xoay quanh việc Mỹ và Nhật cùng theo đuổi con đường ngoại giao với Iran, trong khi Washington chỉ trích vai trò của Tokyo trong cuộc khủng hoảng.",
+   "moi": "Số ra ngày 15/4/2026. Thủ tướng Takaichi điện đàm với Tổng thống Iran Pezeshkian, kêu gọi giảm leo thang và mở lại eo biển Hormuz, trong khi Tổng thống Trump tiếp tục chê Nhật Bản không góp quân dù Mỹ đóng 50.000 quân tại đây. Nhật lần đầu tham gia đầy đủ hai cuộc tập trận Salaknib và Balikatan của Mỹ và Philippines, với 420 lính ở Salaknib, 1.400 người cùng tàu chiến, máy bay và tên lửa chống hạm Type 88 ở Balikatan, trở thành nước góp quân lớn thứ ba. Đoàn thượng nghị sĩ Mỹ của cả hai đảng thăm Nhật Bản, Hàn Quốc và Đài Loan. Ngân hàng SMBC mở trụ sở thứ hai tại Mỹ ở Charlotte với 50,5 triệu USD.",
+   "loai": "KHÔNG CÓ RUỘT",
+   "ly_do": "viết lại từ thân bài tải được ngày 25/12/2026; bản cũ tự khai không lấy được nội dung"
+  },
+  {
+   "url": "https://spfusa.org/publications/us-japan-alliance-digest-vol-5-07/",
+   "truong": "takeaway",
+   "cu": "Phần thân bản tin không truy được từ dữ liệu đã thu, trang chỉ trả về đoạn giới thiệu, nên muốn có luận điểm và số liệu đầy đủ phải mở link đọc trực tiếp.",
+   "moi": "Hiệp định Tiếp cận Đối ứng Nhật Bản - Philippines có hiệu lực từ năm 2025 giúp Nhật chuyển từ quan sát viên sang bên trực tiếp tham gia, mở rộng hợp tác an ninh ba bên với Mỹ.",
+   "loai": "KHÔNG CÓ RUỘT",
+   "ly_do": "viết lại từ thân bài tải được ngày 25/12/2026; bản cũ tự khai không lấy được nội dung"
+  },
+  {
+   "url": "https://spfusa.org/publications/us-japan-alliance-digest-vol-5-04/",
+   "truong": "summary",
+   "cu": "Số của bản tin US-Japan Alliance Digest do Sáng kiến Liên minh NEXT Mỹ và Nhật của Sasakawa USA biên soạn hai tuần một lần. Theo mô tả trang, số này ghi nhận việc Tổng thống Trump ngày 17/2 công bố ba dự án đầu tư đầu tiên của Nhật vào Mỹ theo Sáng kiến Đầu tư Chiến lược song phương, và ba ngày sau đó Tòa án Tối cao Mỹ ra một phán quyết liên quan tới ông.",
+   "moi": "Số ra ngày 27/2/2026. Ngày 17/2, Tổng thống Trump công bố ba dự án đầu tư đầu tiên của Nhật Bản vào Mỹ: nhà máy điện khí 33 tỷ USD ở Ohio, cảng xuất dầu thô 1,2 tỷ USD ở Texas và nhà máy kim cương nhân tạo 600 triệu USD ở Georgia. Ba ngày sau, Tòa án Tối cao Mỹ phán quyết Tổng thống không có quyền khẩn cấp để áp thuế đối ứng; hơn 1.000 công ty đã kiện để được hoàn thuế. Từ 16/2, Nhật cho bán ô tô sản xuất tại Mỹ mà không kiểm tra an toàn thêm. Hai nước họp Đối thoại Răn đe Mở rộng ngày 18/2, bàn về kho hạt nhân Trung Quốc và chương trình tên lửa Triều Tiên. Thuỷ quân lục chiến Mỹ xác nhận kế hoạch trả căn cứ Futenma không đổi.",
+   "loai": "KHÔNG CÓ RUỘT",
+   "ly_do": "viết lại từ thân bài tải được ngày 25/12/2026; bản cũ tự khai không lấy được nội dung"
+  },
+  {
+   "url": "https://spfusa.org/publications/us-japan-alliance-digest-vol-5-04/",
+   "truong": "takeaway",
+   "cu": "Phần thân bản tin không truy được từ dữ liệu đã thu, trang chỉ trả về đoạn giới thiệu, nên muốn có luận điểm và số liệu đầy đủ phải mở link đọc trực tiếp.",
+   "moi": "Phán quyết của Tòa án Tối cao làm mất lý do ban đầu của gói đầu tư, nhưng Nhật Bản vẫn cam kết thực hiện và chỉ yêu cầu thuế mới không nặng hơn thuế cũ.",
+   "loai": "KHÔNG CÓ RUỘT",
+   "ly_do": "viết lại từ thân bài tải được ngày 25/12/2026; bản cũ tự khai không lấy được nội dung"
+  },
+  {
+   "url": "https://spfusa.org/publications/us-japan-alliance-digest-vol-5-03/",
+   "truong": "summary",
+   "cu": "Số của bản tin US-Japan Alliance Digest do Sáng kiến Liên minh NEXT Mỹ và Nhật của Sasakawa USA biên soạn hai tuần một lần. Theo mô tả trang, số này ghi nhận Thủ tướng Nhật Takaichi cùng đảng Dân chủ Tự do cầm quyền thắng áp đảo trong cuộc bầu cử ngày 8/2, giành số ghế lớn nhất của đảng này kể từ sau Chiến tranh thế giới thứ hai với 316 ghế.",
+   "moi": "Số ra ngày 13/2/2026. Đảng Dân chủ Tự do của Thủ tướng Takaichi giành 316 ghế Hạ viện trong cuộc bầu cử 8/2, nhiều nhất từ sau Thế chiến II, đủ siêu đa số để vượt phủ quyết của Thượng viện. Ngày 30/1, Thượng viện Mỹ phê chuẩn Trung tướng Joel Carey chỉ huy Không lực số 5, lần đầu sau 69 năm tách chức này khỏi chức tư lệnh quân Mỹ tại Nhật Bản. Hai nước thống nhất ngày 28/1 rút gọn thủ tục bán vũ khí để giao hàng nhanh hơn. Bộ trưởng Kinh tế Akazawa tới Washington từ 12/2, bàn các dự án cho gói đầu tư 550 tỷ USD.",
+   "loai": "KHÔNG CÓ RUỘT",
+   "ly_do": "viết lại từ thân bài tải được ngày 25/12/2026; bản cũ tự khai không lấy được nội dung"
+  },
+  {
+   "url": "https://spfusa.org/publications/us-japan-alliance-digest-vol-5-03/",
+   "truong": "takeaway",
+   "cu": "Phần thân bản tin không truy được từ dữ liệu đã thu, trang chỉ trả về đoạn giới thiệu, nên muốn có luận điểm và số liệu đầy đủ phải mở link đọc trực tiếp.",
+   "moi": "Tách hai chức chỉ huy giúp tư lệnh quân Mỹ tại Nhật Bản nhận thêm quyền điều hành tác chiến liên quân. Kết quả bầu cử giúp Thủ tướng Takaichi dễ tăng chi quốc phòng hơn.",
+   "loai": "KHÔNG CÓ RUỘT",
+   "ly_do": "viết lại từ thân bài tải được ngày 25/12/2026; bản cũ tự khai không lấy được nội dung"
+  },
+  {
+   "url": "https://www.ussc.edu.au/missiles-and-multipolarity-can-an-indo-pacific-coalition-defeat-china-s-missile-overmatch",
+   "truong": "summary",
+   "cu": "Nghiên cứu của Trung tâm Nghiên cứu Hoa Kỳ tại Đại học Sydney đặt câu hỏi liệu một liên minh trong khu vực Ấn Độ Dương – Thái Bình Dương có hóa giải được ưu thế áp đảo về tên lửa của Trung Quốc hay không, trong bối cảnh trật tự đa cực. Đây là mảng trực tiếp liên quan tới bài toán chống tiếp cận và khước từ khu vực mà mọi kịch bản tập trận ở Tây Thái Bình Dương đều phải tính tới.",
+   "moi": "Nghiên cứu của USSC cho rằng khó có nước nào ở Ấn Độ Dương - Thái Bình Dương tự mình chặn được một đòn không kích và tên lửa ồ ạt của Trung Quốc. Tháng 6/2025, trung tâm mời 20 chuyên gia diễn tập trên bàn tại Honolulu để thử phương án phòng thủ tên lửa chung giữa Nhật Bản, Úc, Hàn Quốc, Đài Loan và Mỹ. Ba việc bị coi là khó về chính trị: đặt khí tài mặt đất trên đất nước khác, bắn mục tiêu đang hướng vào nước khác, gộp hệ thống điều khiển hoả lực. Hai cách làm khả thi sớm là kết nối sẵn mạng dữ liệu để kích hoạt khi có chiến sự, và để nước bị tấn công tự phòng thủ còn đối tác góp cảm biến tầm xa.",
+   "loai": "KHÔNG CÓ RUỘT",
+   "ly_do": "viết lại từ thân bài tải được ngày 25/12/2026; bản cũ tự khai không lấy được nội dung"
+  },
+  {
+   "url": "https://www.ussc.edu.au/missiles-and-multipolarity-can-an-indo-pacific-coalition-defeat-china-s-missile-overmatch",
+   "truong": "takeaway",
+   "cu": "Ưu thế tên lửa của Trung Quốc là bài toán phải giải bằng liên minh chứ không bằng năng lực của một nước — đây là điểm neo khi đọc mọi kịch bản chống tiếp cận ở Tây Thái Bình Dương. Lưu ý: phải mở link đọc trực tiếp, công cụ trích nội dung chỉ trả về khung điều hướng của website.",
+   "moi": "Phòng thủ chung chưa đảo được cán cân tên lửa nhưng làm chậm đà nới khoảng cách của Trung Quốc. Năm bên nên ký thoả thuận chia sẻ dữ liệu theo dõi mục tiêu trước khi có xung đột.",
+   "loai": "KHÔNG CÓ RUỘT",
+   "ly_do": "viết lại từ thân bài tải được ngày 25/12/2026; bản cũ tự khai không lấy được nội dung"
+  },
+  {
+   "url": "https://www.orfonline.org/research/the-dark-ocean-equation-structuring-a-hybrid-undersea-naval-force",
+   "truong": "summary",
+   "cu": "Bài phân tích xem xét cách hải quân các nước nên tích hợp phương tiện lặn không người lái cỡ cực lớn (XLUUV) cùng với tàu ngầm có thủy thủ đoàn. Các tiến bộ gần đây về cảm biến và học máy đang làm giảm lợi thế tàng hình truyền thống của tàu ngầm, buộc hải quân phải phân tán rủi ro tác chiến dưới nước qua nhiều loại nền tảng khác nhau thay vì chỉ dựa vào tàu ngầm.",
+   "moi": "Bài phân tích xem xét cách hải quân các nước nên tích hợp phương tiện lặn không người lái cỡ cực lớn (XLUUV) cùng với tàu ngầm có thủy thủ đoàn. Các tiến bộ gần đây về cảm biến và học máy đang làm giảm lợi thế tàng hình truyền thống của tàu ngầm, buộc hải quân phải phân tán rủi ro tác chiến dưới nước qua nhiều loại nền tảng khác nhau thay vì chỉ dựa vào tàu ngầm. Bài dẫn các vụ Iran bắt giữ drone ngầm của Mỹ và Trung Quốc từng thu giữ phương tiện ngầm của Mỹ để minh chứng vai trò ngày càng tăng của loại khí tài này ở vùng biển tranh chấp. Với Ấn Độ, tác giả khuyến nghị cùng phát triển XLUUV với Anh, Mỹ, Úc hoặc Nga, dành ngân sách riêng cho nghiên cứu và thử nghiệm, áp dụng chuẩn kỹ thuật quốc tế đã được kiểm chứng và định rõ quy tắc cho quyết định tự động trước khi triển khai hệ thống có vũ trang.",
+   "loai": "GỘP BÀI TRÙNG",
+   "ly_do": "gộp dữ kiện riêng của bản trùng trước khi xoá bản đó"
+  },
+  {
+   "url": "https://www.orfonline.org/research/the-dark-ocean-equation-structuring-a-hybrid-undersea-naval-force",
+   "truong": "concepts",
+   "cu": [
+    {
+     "term": "XLUUV (phương tiện lặn không người lái cỡ cực lớn)",
+     "def": "Extra-Large Uncrewed Underwater Vehicle — tàu ngầm tự hành cỡ lớn không có thủy thủ đoàn, có thể hoạt động độc lập trong thời gian dài để trinh sát, rà phá thủy lôi hoặc hỗ trợ tác chiến chống ngầm, với chi phí vận hành thấp hơn tàu ngầm truyền thống."
+    },
+    {
+     "term": "Học thuyết quân sự tụt hậu so với công nghệ (doctrine lag)",
+     "def": "Tình trạng quy tắc, quy trình chỉ huy và khung pháp lý quân sự phát triển chậm hơn nhiều so với tốc độ tiến bộ của công nghệ mới (như hệ thống tự hành), khiến quân đội sở hữu khí tài hiện đại nhưng chưa có quy tắc rõ ràng để sử dụng chúng một cách an toàn, có trách nhiệm."
+    }
+   ],
+   "moi": [
+    {
+     "term": "XLUUV (phương tiện lặn không người lái cỡ cực lớn)",
+     "def": "Extra-Large Uncrewed Underwater Vehicle — tàu ngầm tự hành cỡ lớn không có thủy thủ đoàn, có thể hoạt động độc lập trong thời gian dài để trinh sát, rà phá thủy lôi hoặc hỗ trợ tác chiến chống ngầm, với chi phí vận hành thấp hơn tàu ngầm truyền thống."
+    },
+    {
+     "term": "Học thuyết quân sự tụt hậu so với công nghệ (doctrine lag)",
+     "def": "Tình trạng quy tắc, quy trình chỉ huy và khung pháp lý quân sự phát triển chậm hơn nhiều so với tốc độ tiến bộ của công nghệ mới (như hệ thống tự hành), khiến quân đội sở hữu khí tài hiện đại nhưng chưa có quy tắc rõ ràng để sử dụng chúng một cách an toàn, có trách nhiệm."
+    },
+    {
+     "term": "Lực lượng tác chiến ngầm lai ghép",
+     "def": "Mô hình kết hợp tàu ngầm truyền thống có người lái với các phương tiện ngầm tự hành không người lái, nhằm tăng độ linh hoạt và khả năng chống chịu trong tác chiến mà vẫn giữ chi phí hợp lý, thay vì thay thế hoàn toàn tàu ngầm bằng máy."
+    },
+    {
+     "term": "ISR (tình báo, giám sát, trinh sát)",
+     "def": "Cụm hoạt động quân sự thu thập thông tin về đối phương hoặc khu vực tác chiến, bao gồm tình báo, theo dõi liên tục và trinh sát bằng các phương tiện như vệ tinh, máy bay không người lái hoặc tàu ngầm tự hành."
+    }
+   ],
+   "loai": "GỘP BÀI TRÙNG",
+   "ly_do": "gộp dữ kiện riêng của bản trùng trước khi xoá bản đó"
+  },
+  {
+   "url": "https://warontherocks.com/how-can-u-s-special-operations-forces-help-defeat-china-on-taiwan/",
+   "truong": "summary",
+   "cu": "Tác giả, cựu sĩ quan Lực lượng Đặc biệt Lục quân Mỹ, đề xuất thay mô hình cố vấn quân sự luân phiên hiện tại ở Đài Loan bằng mô hình đồn trú dài hạn, lấy 'Detachment A' ở Tây Berlin (1956-1990) làm hình mẫu — khi đó khoảng 100 lính đặc nhiệm Mỹ đóng lâu dài để chuẩn bị lực lượng kháng chiến trong trường hợp Liên Xô chiếm đóng thành phố. Ông lập luận công tác cố vấn cho Đài Loan không thể coi như một kỳ trao đổi ngắn hạn — mô hình luân phiên hiện tại làm mất chuyên môn khu vực, quan hệ đối tác và trí nhớ thể chế mỗi khi đổi quân. Đề xuất lập 'Detachment Taiwan' — đội cố vấn cố định, chuyên nghiệp, để phủ nhận khả năng Trung Quốc thắng nhanh.",
+   "moi": "Tác giả, cựu sĩ quan Lực lượng Đặc biệt Lục quân Mỹ, đề xuất thay mô hình cố vấn quân sự luân phiên hiện tại ở Đài Loan bằng mô hình đồn trú dài hạn, lấy 'Detachment A' ở Tây Berlin (1956-1990) làm hình mẫu — khi đó khoảng 100 lính đặc nhiệm Mỹ đóng lâu dài để chuẩn bị lực lượng kháng chiến trong trường hợp Liên Xô chiếm đóng thành phố. Ông lập luận công tác cố vấn cho Đài Loan không thể coi như một kỳ trao đổi ngắn hạn — mô hình luân phiên hiện tại làm mất chuyên môn khu vực, quan hệ đối tác và trí nhớ thể chế mỗi khi đổi quân. Đề xuất lập 'Detachment Taiwan' — đội cố vấn cố định, chuyên nghiệp, để phủ nhận khả năng Trung Quốc thắng nhanh. Detachment A khi đó hoạt động bí mật. Theo tác giả, chỉ đội cố vấn thường trực mới xây được năng lực kháng cự khiến một cuộc xâm lược trở nên quá đắt đỏ với Bắc Kinh.",
+   "loai": "GỘP BÀI TRÙNG",
+   "ly_do": "gộp dữ kiện riêng của bản trùng trước khi xoá bản đó"
+  },
+  {
+   "url": "https://timbuktu-institute.org/index.php/toutes-l-actualites/item/1930-niger-does-persistent-insecurity-explain-the-restriction-of-freedoms-and-population-displacement",
+   "truong": "summary",
+   "cu": "Bài ghi nhận hai vụ tấn công cuối tháng 11/2026 làm 11 binh sĩ thiệt mạng gần Baroua (vùng Diffa, quy cho Boko Haram) và 13 vệ binh quốc gia thiệt mạng tại Sanam (vùng Tillabéri). Bài cũng nêu vụ nhà báo Moussa Kaka mất tích từ 31/8/2026 và việc ủy ban ba bên Mali, Niger, UNHCR họp lại ngày 2/12 sau bảy năm đình chỉ, khi Niger đang tiếp nhận 129.681 người tị nạn Mali tính đến 31/10/2026.",
+   "moi": "Viện Timbuktu cho rằng bất an ở Niger mang tính cơ cấu, trên nhiều mặt trận, và chỉ dùng quân sự thì chưa ổn định được đất nước. Ngày 24/11 gần Baroua (vùng Diffa), một vụ tấn công quy cho Boko Haram làm 11 binh sĩ chết, 5 bị thương; ngày 26/11 tại Sanam (Tillabéri, gần biên giới Mali), 13 lính vệ binh chết, 20 bị thương. Nhà báo Moussa Kaka mất tích từ 31/8, sau đó Bộ trưởng Tư pháp xác nhận ông đang bị giam mà chưa công bố tội danh. Đến 31/10, Niger đang chứa 129.681 người tị nạn và xin tị nạn từ Mali, tổng số người tị nạn tăng 17% trong một năm.",
+   "loai": "GỘP BÀI TRÙNG",
+   "ly_do": "bản trùng ghi đủ ngày, thương vong và số người tị nạn hơn"
+  },
+  {
+   "url": "https://timbuktu-institute.org/index.php/toutes-l-actualites/item/1930-niger-does-persistent-insecurity-explain-the-restriction-of-freedoms-and-population-displacement",
+   "truong": "takeaway",
+   "cu": "Bài cho rằng chiến lược thuần quân sự đã bộc lộ giới hạn và Niger đang trong vòng luẩn quẩn bất ổn, hạn chế tự do, di dời dân cư. Chỉ 6.828 người tị nạn Mali muốn hồi hương cho thấy ổn định chưa được bảo đảm.",
+   "moi": "Uỷ ban ba bên Mali, Niger và UNHCR họp lại ngày 2/12 sau bảy năm gián đoạn, nhưng chỉ 6.828 người Mali muốn hồi hương, còn di tản nội địa vẫn tăng. Theo tác giả, ổn định ở Niger còn xa, và chuỗi bất an, di tản, siết tự do đang tự củng cố lẫn nhau.",
+   "loai": "GỘP BÀI TRÙNG",
+   "ly_do": "gộp dữ kiện riêng của bản trùng trước khi xoá bản đó"
+  },
+  {
+   "url": "https://timbuktu-institute.org/index.php/toutes-l-actualites/item/1797-burkina-faso-captain-traore-pushes-the-sovereigntist-logic-on-all-fronts",
+   "truong": "summary",
+   "cu": "Bài viết mô tả Đại úy Ibrahim Traoré thúc đẩy chiến lược tự chủ quốc gia trên nhiều lĩnh vực cùng lúc. Về công nghiệp quốc phòng, ông công bố Burkina Faso đã sản xuất được gần 300 xe bọc thép trong 10 tháng nhằm giảm phụ thuộc nhập khẩu vũ khí. Về ngoại giao, ba nước liên minh AES (Burkina Faso, Mali, Niger) cùng phát biểu chung tại Đại hội đồng Liên Hợp Quốc, kêu gọi một trật tự đa phương công bằng hơn, đặt lợi ích người dân lên trên. Về quản lý viện trợ, chính phủ yêu cầu các tổ chức phi chính phủ phải dành 80% nguồn lực cho hoạt động thực địa, nhằm tăng hiệu quả sử dụng viện trợ trong khủng hoảng an ninh hiện tại.",
+   "moi": "Bài viết mô tả Đại úy Ibrahim Traoré thúc đẩy chiến lược tự chủ quốc gia trên nhiều lĩnh vực cùng lúc. Về công nghiệp quốc phòng, ông công bố Burkina Faso đã sản xuất được gần 300 xe bọc thép trong 10 tháng nhằm giảm phụ thuộc nhập khẩu vũ khí. Về ngoại giao, ba nước liên minh AES (Burkina Faso, Mali, Niger) cùng phát biểu chung tại Đại hội đồng Liên Hợp Quốc, kêu gọi một trật tự đa phương công bằng hơn, đặt lợi ích người dân lên trên. Về quản lý viện trợ, chính phủ yêu cầu các tổ chức phi chính phủ phải dành 80% nguồn lực cho hoạt động thực địa, nhằm tăng hiệu quả sử dụng viện trợ trong khủng hoảng an ninh hiện tại. Số xe bọc thép này do công ty Faso Armored sản xuất.",
+   "loai": "GỘP BÀI TRÙNG",
+   "ly_do": "gộp dữ kiện riêng của bản trùng trước khi xoá bản đó"
+  },
+  {
+   "url": "https://timbuktu-institute.org/index.php/toutes-l-actualites/item/1797-burkina-faso-captain-traore-pushes-the-sovereigntist-logic-on-all-fronts",
+   "truong": "takeaway",
+   "cu": "Logic chủ quyền của Traoré không chỉ là khẩu hiệu chính trị mà đang được thể chế hóa đồng thời ở ba mặt trận — quốc phòng, ngoại giao đa phương và quản lý viện trợ — cho thấy một chiến lược có chủ đích hơn là phản ứng tức thời.",
+   "moi": "Logic chủ quyền của Traoré không chỉ là khẩu hiệu chính trị mà đang được thể chế hóa đồng thời ở ba mặt trận — quốc phòng, ngoại giao đa phương và quản lý viện trợ — cho thấy một chiến lược có chủ đích hơn là phản ứng tức thời. Giới quan sát vẫn hoài nghi khả năng duy trì các biện pháp này trong dài hạn.",
+   "loai": "GỘP BÀI TRÙNG",
+   "ly_do": "gộp dữ kiện riêng của bản trùng trước khi xoá bản đó"
+  },
+  {
+   "url": "https://www.iseas.edu.sg/articles-commentaries/iseas-perspective/2026-74-will-the-cambodia-thailand-unclos-compulsory-conciliation-prove-conciliatory-by-phattharaphong-saengkrai/",
+   "truong": "region",
+   "cu": "Ấn Độ Dương - Thái Bình Dương",
+   "moi": "Đông Á",
+   "loai": "GỘP BÀI TRÙNG",
+   "ly_do": "bản trùng mang nhãn Đông Á, đúng quy ước Đông Nam Á gán Đông Á"
+  },
+  {
+   "url": "https://www.aspistrategist.org.au/australian-innovation-is-needed-to-break-chinas-grip-on-critical-minerals/",
+   "truong": "summary",
+   "cu": "Không quốc gia nào có đủ trữ lượng khoáng sản, quy mô và chi phí lao động thấp để cạnh tranh trực tiếp với ngành khoáng sản thiết yếu tập trung của Trung Quốc, nên Australia, Mỹ và đồng minh cần chuyển sang đổi mới công nghệ thay vì chỉ dựa vào hiệp ước, trợ cấp và thuế quan. Mỹ đang xây khối thương mại khoáng sản thiết yếu FORGE trước khi Trung Quốc nối lại kiểm soát xuất khẩu đất hiếm.",
+   "moi": "Không quốc gia nào có đủ trữ lượng khoáng sản, quy mô và chi phí lao động thấp để cạnh tranh trực tiếp với ngành khoáng sản thiết yếu tập trung của Trung Quốc, nên Australia, Mỹ và đồng minh cần chuyển sang đổi mới công nghệ thay vì chỉ dựa vào hiệp ước, trợ cấp và thuế quan. Mỹ đang xây khối thương mại khoáng sản thiết yếu FORGE trước khi Trung Quốc nối lại kiểm soát xuất khẩu đất hiếm. Washington dùng thuế nhập khẩu, giá sàn và trợ cấp, nhưng phối hợp 30 nước quanh các công cụ ấy vừa đắt vừa rủi ro; mốc Trung Quốc nối lại kiểm soát là tháng 11.",
+   "loai": "GỘP BÀI TRÙNG",
+   "ly_do": "gộp dữ kiện riêng của bản trùng trước khi xoá bản đó"
+  },
+  {
+   "url": "https://www.aspistrategist.org.au/australian-innovation-is-needed-to-break-chinas-grip-on-critical-minerals/",
+   "truong": "takeaway",
+   "cu": "Công ty khởi nghiệp ElectraLith của Australia với phương pháp chiết xuất lithium sạch được nêu như ví dụ có thể loại cơ sở chế biến Trung Quốc khỏi chuỗi cung ứng.",
+   "moi": "Công ty khởi nghiệp ElectraLith của Australia với phương pháp chiết xuất lithium sạch được nêu như ví dụ có thể loại cơ sở chế biến Trung Quốc khỏi chuỗi cung ứng. Bài lấy bài học khủng hoảng dầu năm 1973: thế độc quyền dầu Trung Đông bị phá bằng đổi mới chứ không bằng hiệp ước.",
+   "loai": "GỘP BÀI TRÙNG",
+   "ly_do": "gộp dữ kiện riêng của bản trùng trước khi xoá bản đó"
+  },
+  {
+   "url": "https://understandingwar.org/research/china-taiwan/xi-jinpings-military-purges-leave-him-increasingly-powerful-but-isolated/",
+   "truong": "summary",
+   "cu": "Báo cáo đặc biệt phân tích việc Bộ Quốc phòng Trung Quốc ngày 25 tháng Một thông báo điều tra Trương Hựu Hiệp và Lưu Chấn Lập vì bị nghi vi phạm nghiêm trọng kỷ luật và pháp luật, khi cả hai còn là ủy viên Quân ủy Trung ương. Trương giữ ghế Phó Chủ tịch Quân ủy từ tháng Mười năm 2017, trực tiếp dưới quyền Tập Cận Bình, rồi được nâng lên Phó Chủ tịch thứ nhất tháng Mười năm 2022. Theo báo cáo, các cuộc thanh trừng củng cố quyền kiểm soát quân đội của Tập nhưng khiến ông bị cô lập hoặc chỉ còn quanh mình những kẻ xu nịnh.",
+   "moi": "Báo cáo đặc biệt phân tích việc Bộ Quốc phòng Trung Quốc ngày 25 tháng Một thông báo điều tra Trương Hựu Hiệp và Lưu Chấn Lập vì bị nghi vi phạm nghiêm trọng kỷ luật và pháp luật, khi cả hai còn là ủy viên Quân ủy Trung ương. Trương giữ ghế Phó Chủ tịch Quân ủy từ tháng Mười năm 2017, trực tiếp dưới quyền Tập Cận Bình, rồi được nâng lên Phó Chủ tịch thứ nhất tháng Mười năm 2022. Theo báo cáo, các cuộc thanh trừng củng cố quyền kiểm soát quân đội của Tập nhưng khiến ông bị cô lập hoặc chỉ còn quanh mình những kẻ xu nịnh. Lưu Chấn Lập là Tổng Tham mưu trưởng từ tháng 9 năm 2022. Các đợt thanh trừng từ năm 2023 đã giảm Quân ủy Trung ương từ bảy còn hai thành viên, tính cả Tập, quy mô chưa từng có kể từ Cách mạng Văn hóa. Báo cáo do ISW và Viện Doanh nghiệp Mỹ (AEI) cùng thực hiện.",
+   "loai": "GỘP BÀI TRÙNG",
+   "ly_do": "gộp dữ kiện riêng của bản trùng trước khi xoá bản đó"
+  },
+  {
+   "url": "https://understandingwar.org/research/china-taiwan/xi-jinpings-military-purges-leave-him-increasingly-powerful-but-isolated/",
+   "truong": "takeaway",
+   "cu": "Việc chỉ còn quanh mình những kẻ xu nịnh kéo theo rủi ro Tập Cận Bình tính toán sai trong các quyết định quân sự.",
+   "moi": "Việc chỉ còn quanh mình những kẻ xu nịnh kéo theo rủi ro Tập Cận Bình tính toán sai trong các quyết định quân sự. Đợt thanh trừng có thể liên quan bất đồng về thời hạn 2027 cho phương án đánh chiếm Đài Loan.",
+   "loai": "GỘP BÀI TRÙNG",
+   "ly_do": "gộp dữ kiện riêng của bản trùng trước khi xoá bản đó"
+  }
+ ],
+ "gop": [
+  {
+   "bo": "https://www.orfonline.org/expert-speak/the-dark-ocean-equation-structuring-a-hybrid-undersea-naval-force",
+   "giu": "https://www.orfonline.org/research/the-dark-ocean-equation-structuring-a-hybrid-undersea-naval-force",
+   "ly_do": "ORF: một bài ở hai đường /expert-speak/ và /research/; giữ bản có tên tác giả"
+  },
+  {
+   "bo": "https://warontherocks.com/2026/08/how-can-u-s-special-operations-forces-help-defeat-china-on-taiwan/",
+   "giu": "https://warontherocks.com/how-can-u-s-special-operations-forces-help-defeat-china-on-taiwan/",
+   "ly_do": "War on the Rocks: một bài, hai đường (có và không có /2026/08/)"
+  },
+  {
+   "bo": "https://www.crisisgroup.org/content/washington-1-july-2026-1",
+   "giu": "https://www.crisisgroup.org/content/hormuz-1-july-2026-1",
+   "ly_do": "Crisis Group CrisisWatch: cùng một đoạn sự kiện đăng trên 5 trang nước"
+  },
+  {
+   "bo": "https://www.crisisgroup.org/content/saudi-1-july-2026-1",
+   "giu": "https://www.crisisgroup.org/content/hormuz-1-july-2026-1",
+   "ly_do": "như trên (trang Saudi)"
+  },
+  {
+   "bo": "https://www.crisisgroup.org/content/tehran-1-july-2026-2",
+   "giu": "https://www.crisisgroup.org/content/hormuz-1-july-2026-1",
+   "ly_do": "như trên (trang Tehran)"
+  },
+  {
+   "bo": "https://www.crisisgroup.org/content/bahrain-1-july-2026-1",
+   "giu": "https://www.crisisgroup.org/content/hormuz-1-july-2026-1",
+   "ly_do": "như trên (trang Bahrain)"
+  },
+  {
+   "bo": "https://www.crisisgroup.org/ru/anb/africa/africa-russia-ukraine/recruits-duped-joining-russian-war-effort-spark-african-outcry",
+   "giu": "https://www.crisisgroup.org/anb/africa/africa-russia-ukraine/recruits-duped-joining-russian-war-effort-spark-african-outcry",
+   "ly_do": "bản giao diện /ru/ của cùng bài"
+  },
+  {
+   "bo": "https://www.crisisgroup.org/uk/anb/europe-central-asia/ukraine/un-vote-shows-enduring-uneven-international-support-ukraine",
+   "giu": "https://www.crisisgroup.org/anb/europe-central-asia/ukraine/un-vote-shows-enduring-uneven-international-support-ukraine",
+   "ly_do": "bản giao diện /uk/ của cùng bài"
+  },
+  {
+   "bo": "https://www.crisisgroup.org/uk/anb/europe-central-asia/ukraine/eu-explores-fast-track-ukraine-peace-talks-inch-forward",
+   "giu": "https://www.crisisgroup.org/anb/europe-central-asia/ukraine/eu-explores-fast-track-ukraine-peace-talks-inch-forward",
+   "ly_do": "bản giao diện /uk/ của cùng bài"
+  },
+  {
+   "bo": "https://www.crisisgroup.org/uk/cmt/europe-central-asia/ukraine/amid-ukraines-battlefield-struggles-zelenskyys-domestic-legacy-work-progress",
+   "giu": "https://www.crisisgroup.org/cmt/europe-central-asia/ukraine/amid-ukraines-battlefield-struggles-zelenskyys-domestic-legacy-work-progress",
+   "ly_do": "bản giao diện /uk/ của cùng bài"
+  },
+  {
+   "bo": "https://www.crisisgroup.org/fr/qna/africa/central-african-republic-russia-rwanda/centrafrique-apres-les-elections-consolider-les-gains-securitaires",
+   "giu": "https://www.crisisgroup.org/qna/africa/central-african-republic-russia-rwanda/centrafrique-apres-les-elections-consolider-les-gains-securitaires",
+   "ly_do": "bản giao diện /fr/ của cùng bài"
+  },
+  {
+   "bo": "https://timbuktu-institute.org/index.php/toutes-l-actualites/item/1929-niger-l-insecurite-persistante-expolique-t-elle-la-restriction-des-libertes-et-les-deplacements-de-populations",
+   "giu": "https://timbuktu-institute.org/index.php/toutes-l-actualites/item/1930-niger-does-persistent-insecurity-explain-the-restriction-of-freedoms-and-population-displacement",
+   "ly_do": "Timbuktu: bản đường dẫn tiếng Pháp và bản tiếng Anh của cùng bài; giữ bản nào cũng được, đề nghị bỏ #60 nếu muốn giữ đường tiếng Anh"
+  },
+  {
+   "bo": "https://timbuktu-institute.org/index.php/toutes-l-actualites/item/1796-burkina-faso-le-capitaine-traore-pousse-la-logique-souverainiste-sur-tous-les-fronts",
+   "giu": "https://timbuktu-institute.org/index.php/toutes-l-actualites/item/1797-burkina-faso-captain-traore-pushes-the-sovereigntist-logic-on-all-fronts",
+   "ly_do": "Timbuktu: bản tiếng Pháp (#1796) và tiếng Anh (#1797), hai ngày lệch nhau 11 ngày"
+  },
+  {
+   "bo": "https://fulcrum.sg/article/long-reads/will-the-cambodia-thailand-unclos-compulsory-conciliation-prove-conciliatory/",
+   "giu": "https://www.iseas.edu.sg/articles-commentaries/iseas-perspective/2026-74-will-the-cambodia-thailand-unclos-compulsory-conciliation-prove-conciliatory-by-phattharaphong-saengkrai/",
+   "ly_do": "Fulcrum đăng lại bài ISEAS Perspective 2026/74; giữ bản gốc có tác giả"
+  },
+  {
+   "bo": "https://cset.georgetown.edu/article/taiwans-tech-hurdles-threaten-military-capability-and-potential-coalition-defense/",
+   "giu": "https://warontherocks.com/cogs-of-war/taiwans-tech-hurdles-threaten-military-capability-and-potential-coalition-defense/",
+   "ly_do": "trang CSET giới thiệu lại bài đăng ở War on the Rocks, cùng hai tác giả"
+  },
+  {
+   "bo": "https://www.ussc.edu.au/australian-innovation-is-needed-to-break-china-s-grip-on-critical-minerals",
+   "giu": "https://www.aspistrategist.org.au/australian-innovation-is-needed-to-break-chinas-grip-on-critical-minerals/",
+   "ly_do": "USSC đăng lại bài ASPI Strategist, đoạn địa chỉ trùng nhau"
+  },
+  {
+   "bo": "https://www.aei.org/articles/china-taiwan-update-special-report-xi-jinpings-military-purges-leave-him-increasingly-powerful-but-isolated/",
+   "giu": "https://understandingwar.org/research/china-taiwan/xi-jinpings-military-purges-leave-him-increasingly-powerful-but-isolated/",
+   "ly_do": "báo cáo chung ISW/AEI đăng hai nơi"
+  }
+ ],
+ "bo_de_nghi": [
+  {
+   "url": "https://mwi.westpoint.edu/dispersion-will-not-save-you-survivability-in-the-age-of-middle-strike-drones/",
+   "de_nghi": "Châu Mỹ",
+   "thay_bang": "Toàn cầu",
+   "ly_do": "đề nghị gốc là Châu Mỹ, nhưng bài rút bài học chiến thuật chung từ chiến trường Ukraine, không bàn gì về châu Mỹ"
+  },
+  {
+   "url": "https://www.aspistrategist.org.au/how-australia-should-seek-african-support-for-a-security-council-seat/",
+   "de_nghi": "Châu Phi",
+   "thay_bang": null,
+   "ly_do": "trọng tâm là chính sách đối ngoại của Úc; nhãn đang có hợp lệ, đổi sang Châu Phi không đúng hơn"
+  },
+  {
+   "url": "https://www.aspistrategist.org.au/fear-not-for-aukus-as-britains-new-prime-minister-takes-over/",
+   "de_nghi": "Không cần lo cho AUKUS khi Anh có Thủ tướng mới",
+   "thay_bang": "Anh có Thủ tướng mới, AUKUS vẫn vững",
+   "ly_do": "bản dịch đề nghị gượng hoặc lệch nghĩa"
+  },
+  {
+   "url": "https://www.orfonline.org/expert-speak/the-indus-waters-treaty-under-pressure-the-reach-for-nuclear-signalling",
+   "de_nghi": "Hiệp ước Nước sông Ấn chịu sức ép: khi người ta phát tín hiệu hạt nhân",
+   "thay_bang": "Hiệp ước Nước sông Ấn chịu sức ép: khi tín hiệu hạt nhân được đưa ra",
+   "ly_do": "bản dịch đề nghị gượng hoặc lệch nghĩa"
+  },
+  {
+   "url": "https://warontherocks.com/why-military-cooperation-in-the-indian-ocean-still-falls-short/",
+   "de_nghi": "Vì sao hợp tác quân sự ở Ấn Độ Dương vẫn chưa đạt",
+   "thay_bang": "Vì sao hợp tác quân sự ở Ấn Độ Dương vẫn chưa đạt yêu cầu",
+   "ly_do": "bản dịch đề nghị gượng hoặc lệch nghĩa"
+  },
+  {
+   "url": "https://icds.ee/en/connecting-the-ends-a-baltic-indo-pacific-agenda-for-undersea-infrastructure-security/",
+   "de_nghi": "Nối hai đầu: nghị trình Baltic và Ấn Độ Dương - Thái Bình Dương về an ninh hạ tầng ngầm",
+   "thay_bang": "Kết nối hai đầu: nghị trình Baltic và Ấn Độ Dương - Thái Bình Dương về an ninh hạ tầng ngầm",
+   "ly_do": "bản dịch đề nghị gượng hoặc lệch nghĩa"
+  },
+  {
+   "url": "https://www.orfonline.org/research/the-nato-ankara-summit-make-or-break-again",
+   "de_nghi": "Thượng đỉnh NATO Ankara: lại một phen được ăn cả ngã về không?",
+   "thay_bang": "Thượng đỉnh NATO Ankara: lại một lần quyết định thành bại?",
+   "ly_do": "bản dịch đề nghị gượng hoặc lệch nghĩa"
+  },
+  {
+   "url": "https://saiia.org.za/research/why-africa-needs-its-own-digital-infrastructure-strategy/",
+   "de_nghi": "Xây tầng hạ tầng số châu Phi: các ưu tiên cho châu lục",
+   "thay_bang": "Xây dựng Africa Stack: các ưu tiên về hạ tầng số công cộng cho châu Phi",
+   "ly_do": "bản dịch đề nghị gượng hoặc lệch nghĩa"
+  },
+  {
+   "url": "https://www.cacianalyst.org/publications/analytical-articles/item/13972-russia’s-double-game-in-afghanistan-and-central-asia.html",
+   "de_nghi": "Trò hai mặt của Nga ở Afghanistan và Trung Á",
+   "thay_bang": "Nga chơi nước đôi ở Afghanistan và Trung Á",
+   "ly_do": "bản dịch đề nghị gượng hoặc lệch nghĩa"
+  },
+  {
+   "url": "https://fiia.fi/en/news/the-nordic-baltic-eight-policy-brief-protecting-critical-undersea-infrastructure",
+   "de_nghi": "Bản tóm lược chính sách Bắc Âu - Baltic: bảo vệ hạ tầng ngầm trọng yếu",
+   "thay_bang": "Tóm lược chính sách của nhóm 8 nước Bắc Âu - Baltic: bảo vệ hạ tầng ngầm trọng yếu",
+   "ly_do": "bản dịch đề nghị gượng hoặc lệch nghĩa"
+  }
+ ],
+ "cho_quyet": [
+  {
+   "url": "http://www.hudson.org/defense-strategy/iran-deal-pressure-grows-how-ukraine-reshaping-warfare-mary-kissel",
+   "tieu_de": "Sức ép quanh thỏa thuận Iran tăng lên và cách Ukraine đang định hình lại chiến tranh",
+   "ly_do": "trang chỉ có lời giới thiệu (âm thanh, bản tin thành viên hoặc điều trần)"
+  },
+  {
+   "url": "http://www.hudson.org/security-alliances/visit-ukraine-walter-russel-mead",
+   "tieu_de": "Chuyến thăm Ukraine",
+   "ly_do": "trang chỉ có lời giới thiệu (âm thanh, bản tin thành viên hoặc điều trần)"
+  },
+  {
+   "url": "http://www.hudson.org/security-alliances/no-ammo-taiwan-polymarket-bye-phelan-will-driscoll-go-distance-bryan-clark",
+   "tieu_de": "Không còn đạn cho Đài Loan, Polymarket, tạm biệt Phelan, liệu Driscoll có trụ được",
+   "ly_do": "trang chỉ có lời giới thiệu (âm thanh, bản tin thành viên hoặc điều trần)"
+  },
+  {
+   "url": "http://www.hudson.org/foreign-policy/greenland-venezuela-ukraine-crazy-global-politics-luke-coffey",
+   "tieu_de": "Greenland, Venezuela, Ukraine và nền chính trị toàn cầu điên rồ",
+   "ly_do": "trang chỉ có lời giới thiệu (âm thanh, bản tin thành viên hoặc điều trần)"
+  },
+  {
+   "url": "https://warontherocks.com/how-ukraine-put-russia-on-the-backfoot/",
+   "tieu_de": "Cách Ukraine đẩy Nga vào thế bị động",
+   "ly_do": "trang chỉ có lời giới thiệu (âm thanh, bản tin thành viên hoặc điều trần)"
+  },
+  {
+   "url": "http://www.hudson.org/security-alliances/president-trump-attends-nato-summit-peter-rough",
+   "tieu_de": "Tổng thống Trump dự thượng đỉnh NATO",
+   "ly_do": "trang chỉ có lời giới thiệu (âm thanh, bản tin thành viên hoặc điều trần)"
+  },
+  {
+   "url": "https://warontherocks.com/can-bankova-muster-political-will-to-make-institutional-reforms-during-war/",
+   "tieu_de": "Liệu Bankova có đủ ý chí chính trị để cải cách thể chế giữa chiến tranh",
+   "ly_do": "trang chỉ có lời giới thiệu (âm thanh, bản tin thành viên hoặc điều trần)"
+  },
+  {
+   "url": "http://www.hudson.org/foreign-policy/europe-indo-pacific-us-strategy-patrick-cronin",
+   "tieu_de": "Châu Âu, Ấn Độ Dương-Thái Bình Dương và chiến lược của Mỹ",
+   "ly_do": "trang chỉ có lời giới thiệu (âm thanh, bản tin thành viên hoặc điều trần)"
+  },
+  {
+   "url": "http://www.hudson.org/foreign-policy/taiwan-china-us-strategy-patrick-cronin",
+   "tieu_de": "Đài Loan, Trung Quốc và chiến lược của Mỹ",
+   "ly_do": "trang chỉ có lời giới thiệu (âm thanh, bản tin thành viên hoặc điều trần)"
+  },
+  {
+   "url": "http://www.hudson.org/security-alliances/aukus-security-project-bryan-clark",
+   "tieu_de": "Hệ thống không người lái và dự án an ninh mới của AUKUS",
+   "ly_do": "trang chỉ có lời giới thiệu (âm thanh, bản tin thành viên hoặc điều trần)"
+  },
+  {
+   "url": "http://www.hudson.org/defense-strategy/ukraines-forward-drone-line-bryan-clark",
+   "tieu_de": "Tuyến drone tiền tuyến của Ukraine",
+   "ly_do": "trang chỉ có lời giới thiệu (âm thanh, bản tin thành viên hoặc điều trần)"
+  },
+  {
+   "url": "https://www.ussc.edu.au/aukus-cements-the-us-and-australian-alliance-but-at-what-cost",
+   "tieu_de": "AUKUS củng cố liên minh Mỹ-Úc, nhưng với cái giá nào?",
+   "ly_do": "mẩu trích báo chí, không phải bài của viện"
+  },
+  {
+   "url": "https://www.ussc.edu.au/under-trump-australia-juggles-a-precarious-alliance-it-can-t-replace",
+   "tieu_de": "Dưới thời Trump, Úc chật vật xoay xở một liên minh không thể thay thế",
+   "ly_do": "mẩu trích báo chí, không phải bài của viện"
+  },
+  {
+   "url": "https://www.ussc.edu.au/trump-s-hormuz-request-forces-a-hard-look-at-japan-s-pacifist-identity",
+   "tieu_de": "Yêu cầu của Trump về Hormuz buộc Nhật nhìn lại bản sắc hòa bình",
+   "ly_do": "mẩu trích báo chí, không phải bài của viện"
+  },
+  {
+   "url": "https://www.ussc.edu.au/the-pentagon-plans-to-deploy-submarine-to-an-expanding-facility-near-perth",
+   "tieu_de": "Lầu Năm Góc dự định triển khai tàu ngầm tới một cơ sở đang mở rộng gần Perth",
+   "ly_do": "mẩu trích báo chí, không phải bài của viện"
+  },
+  {
+   "url": "https://www.ussc.edu.au/asean-top-diplomats-hope-for-breakthrough-to-ease-conflicts-in-scs-and-myanmar-in-cebu-meet",
+   "tieu_de": "Ngoại trưởng ASEAN kỳ vọng đột phá để hạ nhiệt Biển Đông và Myanmar tại cuộc gặp Cebu",
+   "ly_do": "mẩu trích báo chí, không phải bài của viện"
+  },
+  {
+   "url": "https://www.csis.org/analysis/us-force-posture-strategy-asia-pacific-region-independent-assessment",
+   "tieu_de": "Chiến lược bố trí lực lượng của Mỹ tại châu Á – Thái Bình Dương: một đánh giá độc lập",
+   "ly_do": "trang chỉ có lời giới thiệu (âm thanh, bản tin thành viên hoặc điều trần)"
+  }
+ ]
+}
