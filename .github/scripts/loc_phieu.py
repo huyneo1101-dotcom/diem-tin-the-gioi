@@ -96,7 +96,7 @@ def nap_trang(repo):
     chinh = (data.get("worldNews") or []) + (data.get("usNews") or [])
     if not chinh:
         raise LoiDuLieu("index.html không có tin nào")
-    tho = chinh + (data.get("xNews") or []) + (data.get("analyses") or [])
+    tho = chinh + (data.get("xNews") or [])
     for ev in (data.get("exercises") or []) + (data.get("dipEvents") or []):
         tho += ev.get("items") or []
     tam = list(data.get("rejectedNews") or [])
