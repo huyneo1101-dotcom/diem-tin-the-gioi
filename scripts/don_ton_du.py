@@ -74,7 +74,7 @@ FILE_SINH = (
     'docs/ung-vien-ci.json',
     'docs/probe-ci.json',
     'preferences.json',
-    'data/tin-cu-co-phieu.json',
+    'docs/tin-cu-co-phieu.json',
 )
 THU_MUC_SINH = ('logs/',)
 

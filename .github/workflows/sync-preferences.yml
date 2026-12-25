@@ -1,6 +1,6 @@
 name: Sync reader preferences
 # Keo tong hop 👍/👎 (view cong khai vote_stats) tu Supabase ve repo, loc qua
-# .github/scripts/loc_phieu.py roi moi ghi preferences.json + data/tin-cu-co-phieu.json.
+# .github/scripts/loc_phieu.py roi moi ghi preferences.json + docs/tin-cu-co-phieu.json.
 # Chay tren may GitHub (khong bi Cloudflare/proxy chan nhu moi truong quet), commit vao main
 # de session quet doc file LOCAL (luon truy cap duoc, khong phu thuoc mang ngoai).
 on:
@@ -41,7 +41,7 @@ jobs:
           # chi giu phieu khop du lieu cua trang; loi thi thoat ma khac 0 va file cu giu nguyen.
           python3 .github/scripts/loc_phieu.py --stats "$RUNNER_TEMP/stats.json" \
             --items "$RUNNER_TEMP/items.json" --liked "$RUNNER_TEMP/liked.json"
-          if [ -z "$(git status --porcelain preferences.json data/tin-cu-co-phieu.json)" ]; then
+          if [ -z "$(git status --porcelain preferences.json docs/tin-cu-co-phieu.json)" ]; then
             echo "khong doi — bo qua."
             echo "changed=0" >> "$GITHUB_ENV"
           else
@@ -52,7 +52,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add preferences.json data/tin-cu-co-phieu.json
+          git add preferences.json docs/tin-cu-co-phieu.json
           git commit -m "chore: cap nhat so thich nguoi doc (vote_stats)"
           # Nhieu nguon cung push vao main => rebase roi thu lai neu bi tu choi
           for i in 1 2 3 4 5; do

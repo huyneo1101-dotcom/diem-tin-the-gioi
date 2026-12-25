@@ -9,7 +9,7 @@ Phiếu chỉ được dùng để TRA vào dữ liệu của chính trang; ch�
   · stats: `key` phải có trong danh mục chuyên mục / khu vực / nguồn của trang.
 
 "Dữ liệu của trang" = DATA trong index.html · baomoi-saved.json · data/analyses.json ·
-luyen-so-thich.html · và data/tin-cu-co-phieu.json. File cuối do chính script này giữ: mục
+luyen-so-thich.html · và docs/tin-cu-co-phieu.json. File cuối do chính script này giữ: mục
 Bị loại tự dọn sau 1-2 ngày, tin cũ cũng bị cắt khỏi index.html, nên phiếu thật của tin đã dọn
 sẽ rơi nếu không nhớ lại. Nó giữ (i) tin đã có phiếu, mãi mãi; (ii) tin Bị loại và Báo Mới
 trong SO_NGAY_NHO ngày. Chỉ chép từ dữ liệu trang, không bao giờ chép từ phiếu. Đợt gieo đầu
@@ -32,7 +32,7 @@ import sys
 import unicodedata
 
 SO_NGAY_NHO = 45          # view vote_thich_theo_bai nhìn lại 21 ngày, để dư gấp đôi
-KHO_CU = "data/tin-cu-co-phieu.json"
+KHO_CU = "docs/tin-cu-co-phieu.json"
 NGUON_GHI = "supabase vote_stats + vote_items + vote_thich_theo_bai, da loc theo du lieu trang (auto by GitHub Action)"
 
 

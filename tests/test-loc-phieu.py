@@ -46,14 +46,14 @@ def chay(stats=(), items=(), liked=(), html=None, kho=None, phieu_tho=None):
     """Dựng kho giả, chạy script thật như workflow gọi → (mã thoát, preferences, kho, đầu ra)."""
     with tempfile.TemporaryDirectory(prefix="loc-phieu-") as d:
         d = pathlib.Path(d)
-        (d / "data").mkdir()
+        (d / "docs").mkdir()
         if html is None:
             html = ("<script>\nvar DATA = " + json.dumps(
                 {"worldNews": [TIN], "usNews": [], "rejectedNews": [LOAI]}, ensure_ascii=False)
                 + ";\nvar REGIONS=[\n ['Đông Á',['nhat']],\n ['Trung Đông',['iran']]\n];\n</script>")
         if html is not False:
             (d / "index.html").write_text(html, encoding="utf-8")
-        (d / "data/tin-cu-co-phieu.json").write_text(
+        (d / "docs/tin-cu-co-phieu.json").write_text(
             json.dumps({"tin": [CU]}) if kho is None else kho, encoding="utf-8")
         (d / "preferences.json").write_text(json.dumps(CU_PREF), encoding="utf-8")
         lenh = [sys.executable, str(MOD), "--repo", str(d)]
@@ -63,7 +63,7 @@ def chay(stats=(), items=(), liked=(), html=None, kho=None, phieu_tho=None):
             lenh += ["--" + c, str(d / (c + ".json"))]
         r = subprocess.run(lenh, capture_output=True, text=True)
         return (r.returncode, json.loads((d / "preferences.json").read_text(encoding="utf-8")),
-                (d / "data/tin-cu-co-phieu.json").read_text(encoding="utf-8"), r.stdout + r.stderr)
+                (d / "docs/tin-cu-co-phieu.json").read_text(encoding="utf-8"), r.stdout + r.stderr)
 
 
 def it(title=TIN["title"], cat="Công nghệ quân sự", reg="Đông Á", src="Naval News", n=1, sign=1):

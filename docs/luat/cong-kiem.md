@@ -103,7 +103,7 @@ oan và tưởng cổng hỏng.
 Chữ trong phiếu chỉ để TRA; chữ ghi ra là chữ của trang (`.github/scripts/loc_phieu.py`). Phiếu
 không khớp tin nào của trang thì bỏ, không đọc được dữ liệu trang thì dừng và giữ file cũ.
 ⛔ Đừng nới bằng cách cho tiêu đề hoặc địa chỉ của phiếu đi thẳng ra. Phiếu thật bị bỏ thì tìm
-xem tin gốc nằm ở đâu. Tin đã dọn khỏi trang được nhớ ở `data/tin-cu-co-phieu.json` (máy tự giữ).
+xem tin gốc nằm ở đâu. Tin đã dọn khỏi trang được nhớ ở `docs/tin-cu-co-phieu.json` (máy tự giữ).
 Đo lúc dựng: 155/155 dòng đếm và 355/355 tiêu đề khớp. Máy chủ có thêm trần độ dài `votes_do_dai`.
 Bộ thử: `tests/test-loc-phieu.py --tu-kiem` (10 ca · 09 bản hỏng).
 
