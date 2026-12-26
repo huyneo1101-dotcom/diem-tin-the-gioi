@@ -334,7 +334,7 @@ a{color:inherit}
 .rp-themes button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .morebtn{flex:none;background:none;border:1px solid var(--line);border-radius:999px;padding:3px 11px;font-size:.8rem;color:var(--ink);cursor:pointer;white-space:nowrap}
 .morebtn:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
-.morebtn.sm{padding:2px 9px;font-size:.72rem}
+.morebtn.sm{padding:2px 9px;font-size:.72rem;white-space:normal;text-align:left;max-width:100%}
 /* ==== Trang chủ — layout Broadsheet (A). Màu qua biến --* nên tự đổi theo Sáng/Tối/Intel ==== */
 .bs-lead{display:grid;grid-template-columns:1.62fr 1fr;gap:0;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);margin-bottom:20px}
 .bs-main{padding:16px 22px 18px 0;border-right:1px solid var(--line)}
@@ -373,7 +373,7 @@ a{color:inherit}
 .bs-am{font-size:.64rem;color:var(--muted);margin-top:3px}
 .bs-foot{font-size:.68rem;color:var(--muted2);text-align:center;padding:6px 0 4px;border-top:1px solid var(--line2)}
 @media (max-width:640px){
-  .bs-lead,.bs-cols{grid-template-columns:1fr}
+  .bs-lead,.bs-cols{grid-template-columns:minmax(0,1fr)}
   .bs-main{border-right:0;border-bottom:1px solid var(--line);padding:14px 0 16px}
   .bs-side{padding:14px 0 4px}
   .bs-col{padding:0}
