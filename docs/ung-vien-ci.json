@@ -1,5 +1,5 @@
 {
-  "tao_luc": "2026-12-26T03:47:54+07:00",
+  "tao_luc": "2026-12-26T07:26:34+07:00",
   "moi_truong": "CI",
   "khung_ngay": [
     "2026-12-25",
@@ -29,14 +29,6 @@
       "tieu_de": "Trump refuses to rule out military action against Cuba",
       "nguon": "France 24",
       "url": "https://www.france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Tập trận",
-      "ngay": "2026-12-25",
-      "tieu_de": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action",
-      "nguon": "France 24",
-      "url": "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action"
     },
     {
       "lop": "RSS",
@@ -125,6 +117,14 @@
       "tieu_de": "Xe buýt \"điên\" đâm 45 ô tô trong 2 giờ, cảnh sát Singapore buộc nổ súng",
       "nguon": "Dân Trí",
       "url": "https://dantri.com.vn/the-gioi/xe-buyt-dien-dam-45-o-to-trong-2-gio-canh-sat-singapore-buoc-no-sung-20261225080956350.htm"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Tập trận",
+      "ngay": "2026-12-26",
+      "tieu_de": "Cuba’s UN ambassador casts doubt on US military operation as Pentagon weighs options",
+      "nguon": "The Hill",
+      "url": "https://thehill.com/policy/international/6302438-cuba-ambassador-warns-us-invasion/"
     },
     {
       "lop": "RSS",
@@ -221,6 +221,14 @@
       "tieu_de": "Thủ tướng Singapore Lawrence Wong sẽ thăm làm việc tại Việt Nam",
       "nguon": "Báo Chính phủ",
       "url": "https://baochinhphu.vn/thu-tuong-singapore-lawrence-wong-se-tham-lam-viec-tai-viet-nam-102261130182319866.htm"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Tập trận",
+      "ngay": "2026-12-25",
+      "tieu_de": "Xe buýt đâm 45 ô tô ở Singapore, buộc cảnh sát phải bắn hạ tài xế",
+      "nguon": "VietnamNet",
+      "url": "https://vietnamnet.vn/xe-buyt-dam-45-o-to-o-singapore-buoc-canh-sat-phai-ban-ha-tai-xe-2588447.html"
     },
     {
       "lop": "RSS",
@@ -386,14 +394,6 @@
       "lop": "RSS",
       "chu_de": "CNQS Mỹ",
       "ngay": "2026-12-24",
-      "tieu_de": "Erin Carper Appointed as First Space Force Portfolio Acquisition Executive for SATCOM and PNT",
-      "nguon": "Defense Daily",
-      "url": "https://www.defensedaily.com/erin-carper-appointed-as-first-space-force-portfolio-acquisition-executive-for-satcom-and-pnt/space/"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-24",
       "tieu_de": "Space Force Debuts New Badge Every Officer Will Earn After Training Course",
       "nguon": "Air & Space Forces Magazine",
       "url": "https://www.airandspaceforces.com/space-force-new-badge-officer-training-course-grads/"
@@ -521,14 +521,6 @@
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-25",
-      "tieu_de": "Navalnaya Thanks Britain for Backing Navalny Allies in New Asylum Rules",
-      "nguon": "The Moscow Times",
-      "url": "https://www.themoscowtimes.com/2026/12/25/navalnaya-thanks-britain-for-backing-navalny-allies-in-new-asylum-rules-a812619"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-26",
       "tieu_de": "British Sikh killer’s mother loses appeal against deportation to India",
       "nguon": "The Hindu",
@@ -554,9 +546,17 @@
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "?",
-      "tieu_de": "Analysis: Xi-Trump honeymoon tests Taiwan's diplomatic resolve",
+      "tieu_de": "Taiwan's 'family friendly' tech industry holds back working moms",
       "nguon": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/editor-s-picks/china-up-close/analysis-xi-trump-honeymoon-tests-taiwan-s-diplomatic-resolve"
+      "url": "https://asia.nikkei.com/spotlight/big-in-asia/taiwan-s-family-friendly-tech-industry-holds-back-working-moms"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-26",
+      "tieu_de": "Live: Australia rocked by double-strike as NZ seamer narrowly avoids no ball",
+      "nguon": "ABC News AU (world)",
+      "url": "https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586"
     },
     {
       "lop": "RSS",
@@ -565,14 +565,6 @@
       "tieu_de": "Drag queen's circus skills and Australian roots shine on global stage",
       "nguon": "ABC News AU (world)",
       "url": "https://www.abc.net.au/news/2026-12-26/aubrey-wodonga-drag-queen-germany-circus-aubrey-wodonga/107511378"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-26",
-      "tieu_de": "Australian technology set to change detection of deadly leftovers from war",
-      "nguon": "ABC News AU (world)",
-      "url": "https://www.abc.net.au/news/2026-12-26/new-sydney-made-device-to-change-how-landmines-cleared-globally/107524484"
     },
     {
       "lop": "RSS",
@@ -589,22 +581,6 @@
       "tieu_de": "Australia's housing crisis pushes would-be home owners overseas",
       "nguon": "ABC News AU (world)",
       "url": "https://www.abc.net.au/news/2026-12-26/exit-generation-housing-crisis-overseas-cost-of-living/107324726"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-25",
-      "tieu_de": "Dramatic footage shows ute ramming police vehicles in escape bid near Darwin",
-      "nguon": "ABC News AU (world)",
-      "url": "https://www.abc.net.au/news/2026-12-25/man-arrested-after-allegedly-ramming-two-police-vehicles-video/107536618"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-25",
-      "tieu_de": "Finland shootdown shows Putin’s risk appetite, Downie warns",
-      "nguon": "**UK Defence Journal**",
-      "url": "https://ukdefencejournal.org.uk/finland-shootdown-shows-putins-risk-appetite-downie-warns/"
     },
     {
       "lop": "RSS",
@@ -673,6 +649,14 @@
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-26",
+      "tieu_de": "Australia makes four changes for Boxing Day",
+      "nguon": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/australia-makes-four-changes-for-boxing-day-20261225-p61orn.html?ref=rss&utm_medium=rss&utm_source=rss_national"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-25",
       "tieu_de": "KPMG global bosses approve bailout of scandal-hit Australia business",
       "nguon": "Australian Financial Review",
@@ -681,10 +665,10 @@
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-25",
-      "tieu_de": "AFP chief visits West Philippine Sea bases on Christmas Eve",
-      "nguon": "Philstar (headlines)",
-      "url": "https://www.philstar.com/headlines/2026/12/26/2579126/afp-chief-visits-west-philippine-sea-bases-christmas-eve"
+      "ngay": "2026-12-26",
+      "tieu_de": "Manila prelate tackles AI and how it lures the lonely",
+      "nguon": "Inquirer",
+      "url": "https://newsinfo.inquirer.net/2363555/manila-prelate-tackles-ai-and-how-it-lures-the-lonely"
     },
     {
       "lop": "RSS",
@@ -701,6 +685,14 @@
       "tieu_de": "Malaysia to issue biometric digital IDs to foreigners using MyNIISe app from Jan 1",
       "nguon": "Channel News Asia — Asia",
       "url": "https://www.channelnewsasia.com/asia/malaysia-issue-biometric-digital-id-foreigners-immigration-app-6736871"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-26",
+      "tieu_de": "5.5-magnitude earthquake strikes Minahasa, Sulawesi in Indonesia",
+      "nguon": "The Straits Times — Asia",
+      "url": "https://www.straitstimes.com/asia/se-asia/5-5-magnitude-earthquake-strikes-minahasa-sulawesi-in-indonesia"
     },
     {
       "lop": "RSS",
@@ -753,14 +745,6 @@
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-26",
-      "tieu_de": "Indonesia thúc đẩy dự án nhà máy điện hạt nhân nổi đầu tiên",
-      "nguon": "VietnamPlus (TTXVN)",
-      "url": "https://www.vietnamplus.vn/indonesia-thuc-day-du-an-nha-may-dien-hat-nhan-noi-dau-tien-post1156792.vnp"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-25",
       "tieu_de": "Động đất mạnh 6 độ xảy ra ở vùng biển của Philippines",
       "nguon": "Nhân Dân",
@@ -775,21 +759,20 @@
       "url": "https://baochinhphu.vn/australia-quan-ly-gia-thuoc-nhu-the-nao-102261201163122171.htm"
     },
     {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-26",
+      "tieu_de": "Iran nói chiến dịch của Mỹ đi vào &amp;apos;ngõ cụt&amp;apos;, gọi hải quân Australia là khủng bố",
+      "nguon": "VietnamNet",
+      "url": "https://vietnamnet.vn/iran-noi-chien-dich-cua-my-di-vao-ngo-cut-2588642.html"
+    },
+    {
       "lop": "HTML",
       "chu_de": "Úc & Biển Đông",
       "ngay": "?",
       "tieu_de": "Allied Maintenance Team Successfully Completes Fourth Submarine Maintenance Period in Western Australia",
       "nguon": "Hải quân Mỹ",
       "url": "https://www.navy.mil/Press-Office/Press-Releases/display-pressreleases/Article/4661708/allied-maintenance-team-successfully-completes-fourth-submarine-maintenance-per/"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "?",
-      "tieu_de": "Tin tức thế giới 24-12: Mỹ, Trung giữ nguyên thuế quan thêm 6 tháng; Liên hợp quốc chọn lãnh đạo tạm quyền",
-      "nguon": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/tin-tuc-the-gioi-24-12-my-trung-giu-nguyen-thue-quan-them-6-thang-lien-hop-quoc-chon-lanh-dao-tam-quyen-100261224060355849.htm",
-      "nhom": 4
     },
     {
       "lop": "RSS",
@@ -844,6 +827,15 @@
       "nguon": "Financial Times — World",
       "url": "https://www.ft.com/content/28b534e2-cd13-4618-a6a2-113a9ec8f872?syn-25a6b1a6=1",
       "nhom": 4
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-25",
+      "tieu_de": "Ông Putin khuyên Ukraine trưng cầu dân ý, phủ nhận Nga can thiệp bầu cử Mỹ",
+      "nguon": "VietnamNet",
+      "url": "https://vietnamnet.vn/ong-putin-khuyen-ukraine-trung-cau-dan-y-ve-lanh-tho-2588437.html",
+      "nhom": 5
     },
     {
       "lop": "HTML",
