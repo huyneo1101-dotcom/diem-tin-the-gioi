@@ -2025,3 +2025,25 @@ Sau vòng bổ sung + nhiều lượt WebSearch trực tiếp của phiên đi�
 - Rào cản công nghệ của Đài Loan đe doạ năng lực quân sự và khả năng phòng thủ liên minh (https://cset.georgetown.edu/article/taiwans-tech-hurdles-threaten-military-capability-and-potential-coalition-defense/) → giữ https://warontherocks.com/cogs-of-war/taiwans-tech-hurdles-threaten-military-capability-and-potential-coalition-defense/. Lý do: trang CSET giới thiệu lại bài đăng ở War on the Rocks, cùng hai tác giả
 - Đổi mới của Úc cần thiết để phá thế kìm kẹp của Trung Quốc với khoáng sản thiết yếu (https://www.ussc.edu.au/australian-innovation-is-needed-to-break-china-s-grip-on-critical-minerals) → giữ https://www.aspistrategist.org.au/australian-innovation-is-needed-to-break-chinas-grip-on-critical-minerals/. Lý do: USSC đăng lại bài ASPI Strategist, đoạn địa chỉ trùng nhau
 - Cập nhật Trung Quốc & Đài Loan, Báo cáo đặc biệt: Các cuộc thanh trừng quân đội của Tập Cận Bình khiến ông ngày càng quyền lực nhưng cô lập (https://www.aei.org/articles/china-taiwan-update-special-report-xi-jinpings-military-purges-leave-him-increasingly-powerful-but-isolated/) → giữ https://understandingwar.org/research/china-taiwan/xi-jinpings-military-purges-leave-him-increasingly-powerful-but-isolated/. Lý do: báo cáo chung ISW/AEI đăng hai nơi
+
+## Kho phân tích, 26/12/2026: xoá 17 bài chỉ có lời giới thiệu
+
+Trang gốc chỉ đăng lời giới thiệu chương trình âm thanh, bản tin thành viên, điều trần, hoặc mẩu trích báo. Đừng nạp lại.
+
+- Cách Ukraine đẩy Nga vào thế bị động (https://warontherocks.com/how-ukraine-put-russia-on-the-backfoot/)
+- Tổng thống Trump dự thượng đỉnh NATO (http://www.hudson.org/security-alliances/president-trump-attends-nato-summit-peter-rough)
+- Liệu Bankova có đủ ý chí chính trị để cải cách thể chế giữa chiến tranh (https://warontherocks.com/can-bankova-muster-political-will-to-make-institutional-reforms-during-war/)
+- Châu Âu, Ấn Độ Dương-Thái Bình Dương và chiến lược của Mỹ (http://www.hudson.org/foreign-policy/europe-indo-pacific-us-strategy-patrick-cronin)
+- Đài Loan, Trung Quốc và chiến lược của Mỹ (http://www.hudson.org/foreign-policy/taiwan-china-us-strategy-patrick-cronin)
+- Hệ thống không người lái và dự án an ninh mới của AUKUS (http://www.hudson.org/security-alliances/aukus-security-project-bryan-clark)
+- Sức ép quanh thỏa thuận Iran tăng lên và cách Ukraine đang định hình lại chiến tranh (http://www.hudson.org/defense-strategy/iran-deal-pressure-grows-how-ukraine-reshaping-warfare-mary-kissel)
+- Tuyến drone tiền tuyến của Ukraine (http://www.hudson.org/defense-strategy/ukraines-forward-drone-line-bryan-clark)
+- Chuyến thăm Ukraine (http://www.hudson.org/security-alliances/visit-ukraine-walter-russel-mead)
+- Không còn đạn cho Đài Loan, Polymarket, tạm biệt Phelan, liệu Driscoll có trụ được (http://www.hudson.org/security-alliances/no-ammo-taiwan-polymarket-bye-phelan-will-driscoll-go-distance-bryan-clark)
+- AUKUS củng cố liên minh Mỹ-Úc, nhưng với cái giá nào? (https://www.ussc.edu.au/aukus-cements-the-us-and-australian-alliance-but-at-what-cost)
+- Dưới thời Trump, Úc chật vật xoay xở một liên minh không thể thay thế (https://www.ussc.edu.au/under-trump-australia-juggles-a-precarious-alliance-it-can-t-replace)
+- Yêu cầu của Trump về Hormuz buộc Nhật nhìn lại bản sắc hòa bình (https://www.ussc.edu.au/trump-s-hormuz-request-forces-a-hard-look-at-japan-s-pacifist-identity)
+- Lầu Năm Góc dự định triển khai tàu ngầm tới một cơ sở đang mở rộng gần Perth (https://www.ussc.edu.au/the-pentagon-plans-to-deploy-submarine-to-an-expanding-facility-near-perth)
+- Ngoại trưởng ASEAN kỳ vọng đột phá để hạ nhiệt Biển Đông và Myanmar tại cuộc gặp Cebu (https://www.ussc.edu.au/asean-top-diplomats-hope-for-breakthrough-to-ease-conflicts-in-scs-and-myanmar-in-cebu-meet)
+- Greenland, Venezuela, Ukraine và nền chính trị toàn cầu điên rồ (http://www.hudson.org/foreign-policy/greenland-venezuela-ukraine-crazy-global-politics-luke-coffey)
+- Chiến lược bố trí lực lượng của Mỹ tại châu Á – Thái Bình Dương: một đánh giá độc lập (https://www.csis.org/analysis/us-force-posture-strategy-asia-pacific-region-independent-assessment)
