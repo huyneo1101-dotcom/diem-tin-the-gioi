@@ -1,14 +1,13 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "session": "sang",
   "topics": [
-    {"name":"Đối ngoại Mỹ","count":6,"target":"5-8","min":5,"thieu":false,"reason":""},
-    {"name":"Nội bộ Mỹ","count":5,"target":"5-10","min":5,"thieu":false,"reason":""},
-    {"name":"Anh","count":3,"target":"5-8","min":3,"thieu":false,"reason":""},
-    {"name":"Australia","count":5,"target":"5-8","min":3,"thieu":false,"reason":""},
-    {"name":"Biển Đông","count":7,"target":"5-8","min":5,"thieu":false,"reason":""},
-    {"name":"Công nghệ quân sự Mỹ","count":6,"target":"5-10","min":5,"thieu":false,"reason":""},
-    {"name":"Tập trận đang diễn ra","count":1,"target":"1-2","min":0,"thieu":false,"reason":""}
+    {"name": "Đối ngoại Mỹ", "count": 6, "target": "5+", "min": 5, "thieu": false, "reason": ""},
+    {"name": "Nội bộ Mỹ", "count": 5, "target": "5+", "min": 5, "thieu": false, "reason": ""},
+    {"name": "Địa bàn: Anh", "count": 6, "target": "5+", "min": 5, "thieu": false, "reason": ""},
+    {"name": "Địa bàn: Australia", "count": 6, "target": "5+", "min": 5, "thieu": false, "reason": ""},
+    {"name": "Địa bàn: Biển Đông", "count": 5, "target": "5+", "min": 5, "thieu": false, "reason": ""},
+    {"name": "Khoa học công nghệ quân sự", "count": 5, "target": "5+", "min": 5, "thieu": false, "reason": ""}
   ],
-  "note": "Ngày lễ Giáng sinh, không thấy điều trần hay bỏ phiếu mới trong khung ngày. Một số tin The Hill và thông báo hợp đồng ngày 23/12 của Lầu Năm Góc bị bỏ vì trang không cho đọc ngày đăng; chi tiết trong logs/loai-tin.md."
+  "note": "Cuối tuần sau Giáng sinh, không thấy phiên điều trần hay bỏ phiếu mới ở Quốc hội Mỹ. Một số bài bị bỏ vì trang không ghi ngày đăng."
 }

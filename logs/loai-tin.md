@@ -2047,3 +2047,9 @@ Trang gốc chỉ đăng lời giới thiệu chương trình âm thanh, bản t
 - Ngoại trưởng ASEAN kỳ vọng đột phá để hạ nhiệt Biển Đông và Myanmar tại cuộc gặp Cebu (https://www.ussc.edu.au/asean-top-diplomats-hope-for-breakthrough-to-ease-conflicts-in-scs-and-myanmar-in-cebu-meet)
 - Greenland, Venezuela, Ukraine và nền chính trị toàn cầu điên rồ (http://www.hudson.org/foreign-policy/greenland-venezuela-ukraine-crazy-global-politics-luke-coffey)
 - Chiến lược bố trí lực lượng của Mỹ tại châu Á – Thái Bình Dương: một đánh giá độc lập (https://www.csis.org/analysis/us-force-posture-strategy-asia-pacific-region-independent-assessment)
+
+27/12/2026 phien sang som:
+- Bao Moi: S-400 Indonesia (trung ban Reuters da nap); tau ngam hat nhan Han Quoc (noi bo Han); F-35 An Do va S-400 Tho Nhi Ky (khong phai khi tai My); Patriot cho Ukraine (trung tin 25/12)
+- CNQS: chien luoc mang (URL da co), laser 500 kW (trung su kien), USS Mustin (khong in ngay), F-35 Block 4 (so lieu cu)
+- The Hill Fed, Roblox, Sanders, El-Sayed, ghe dai su trong, Iran doa ha tang AI: khong in ngay; Dai su Cuba: phong van co the tu 24/12
+- Dai Loan (The Hindu, dang that 25/12), ANI, Rex Patrick (khong co ngay)
