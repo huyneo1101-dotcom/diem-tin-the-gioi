@@ -4,3 +4,4 @@
 [21:02Z] harvest OK (220 ung vien). telegram_harvest va kich bot Telegram bi chan quyen (requires approval), bo qua; tin_jaylam: khong co file. Bat dau giao 4 agent (A,B,C,D). Bao Moi: 3 ung vien khop deu loai.
 [21:15Z] telegram_harvest chay duoc (26 ung vien radar), sua ghi chu 21:02Z; chi lenh kich bot Telegram bi chan quyen. 5 agent (4 + 1 bo sung). add_news OK: 21 tin dia ban + 20 tin My = 41, go 5 tin trung. DONE
 [21:20Z] SUA: commit f99e94b0 de mat du lieu event-scan cf56fbd3 (su kien Mekong - Lan Thuong, cap nhat Guantanamo) va 2 dong log; da lay index.html cua cf56fbd3 lam goc, nap lai bang add_news: 21 dia ban + 19 My. Go 1 bai Axios (khong in ngay). event-scan: SKIP (exit 10, local da xong 04:10).
+[21:40Z] SKIP (CI, moc 04:40 VN): web-scan exit 10, so da gui co dong [sang] 28/12 04:17 (41 tin); event-scan exit 10 (da xong 04:10). Khong quet lai.
