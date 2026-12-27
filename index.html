@@ -704,9 +704,10 @@ function sbReady(){return !!(SB&&SB_USER);}
 function initSupabase(){
   if(!SB_URL||!SB_ANON)return;
   var s=document.createElement('script');
-  s.src='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2';
+  s.src='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0';
   s.onload=function(){try{
-    SB=window.supabase.createClient(SB_URL,SB_ANON);
+    /* chỉ đăng nhập bằng ô email + mật khẩu; giữ nguyên detectSessionInUrl:false */
+    SB=window.supabase.createClient(SB_URL,SB_ANON,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:false}});
     cfLoadDeleted();   // nạp danh sách quán bị xoá GLOBAL (đọc anon, áp cho mọi user)
     cfLoadTags();      // nạp phân loại quán GLOBAL (tag do admin đặt)
     SB.auth.getSession().then(function(r){onAuth(r&&r.data?r.data.session:null);});
