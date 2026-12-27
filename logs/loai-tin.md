@@ -2061,3 +2061,4 @@ Trang gốc chỉ đăng lời giới thiệu chương trình âm thanh, bản t
 - [Nội bộ/Đối ngoại Mỹ] 7 bài The Hill, Axios (27/12: Putin nói về Tổng thống Trump, viện trợ Israel, dự luật chip, nghiên cứu mật Không quân, Ernst, Whitmer, Klobuchar): trang không in ngày đăng, chưa có link đối chứng.
 - [CNQS] Shield AI bắn AIM-120, laser liên quân, chuyển dữ liệu mục tiêu, tàu tự hành Lục quân, chiến lược mạng (25-27/12): trùng tin đã gửi.
 - [CNQS] Tàu ngầm Arkansas (bàn giao 18/12), phi đoàn B-21 (lễ 11/12): sự việc cũ.
+- [Nội bộ Mỹ] Nữ nghị sĩ Cộng hòa sau thất bại giữa nhiệm kỳ (Axios, 27/12): cổng ngày không đọc được ngày ở lượt nạp lại, gỡ khỏi web dù đã có trong bản tin gửi 04:15.
