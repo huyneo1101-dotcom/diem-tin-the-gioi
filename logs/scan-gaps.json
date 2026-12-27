@@ -1,13 +1,63 @@
 {
-  "date": "2026-12-27",
-  "session": "sang",
-  "topics": [
-    {"name": "Đối ngoại Mỹ", "count": 6, "target": "5+", "min": 5, "thieu": false, "reason": ""},
-    {"name": "Nội bộ Mỹ", "count": 5, "target": "5+", "min": 5, "thieu": false, "reason": ""},
-    {"name": "Địa bàn: Anh", "count": 6, "target": "5+", "min": 5, "thieu": false, "reason": ""},
-    {"name": "Địa bàn: Australia", "count": 6, "target": "5+", "min": 5, "thieu": false, "reason": ""},
-    {"name": "Địa bàn: Biển Đông", "count": 5, "target": "5+", "min": 5, "thieu": false, "reason": ""},
-    {"name": "Khoa học công nghệ quân sự", "count": 5, "target": "5+", "min": 5, "thieu": false, "reason": ""}
-  ],
-  "note": "Cuối tuần sau Giáng sinh, không thấy phiên điều trần hay bỏ phiếu mới ở Quốc hội Mỹ. Một số bài bị bỏ vì trang không ghi ngày đăng."
+ "date": "2026-12-28",
+ "session": "sang",
+ "topics": [
+  {
+   "name": "Đối ngoại Mỹ",
+   "count": 8,
+   "target": "5-10",
+   "min": 5,
+   "thieu": false,
+   "reason": ""
+  },
+  {
+   "name": "Nội bộ Mỹ",
+   "count": 6,
+   "target": "5-10",
+   "min": 5,
+   "thieu": false,
+   "reason": ""
+  },
+  {
+   "name": "Địa bàn › Anh",
+   "count": 7,
+   "target": "5-10",
+   "min": 5,
+   "thieu": false,
+   "reason": ""
+  },
+  {
+   "name": "Địa bàn › Australia",
+   "count": 7,
+   "target": "5-10",
+   "min": 5,
+   "thieu": false,
+   "reason": ""
+  },
+  {
+   "name": "Địa bàn › Biển Đông",
+   "count": 7,
+   "target": "5-10",
+   "min": 5,
+   "thieu": false,
+   "reason": ""
+  },
+  {
+   "name": "Công nghệ quân sự Mỹ",
+   "count": 6,
+   "target": "5-10",
+   "min": 5,
+   "thieu": false,
+   "reason": ""
+  },
+  {
+   "name": "Tập trận",
+   "count": 0,
+   "target": "1-2",
+   "min": 0,
+   "thieu": true,
+   "reason": "Không có diễn biến tập trận mới đăng ngày 27-28/12 (đợt huấn luyện quanh Guantanamo chỉ được nhắc lại, Exercise SAWABI không có tin mới)."
+  }
+ ],
+ "note": "Quốc hội Mỹ nghỉ lễ nên không có điều trần, bỏ phiếu trong khung ngày. Một số bài The Hill và Axios bị bỏ vì trang không in ngày đăng. Báo Mới: 3 ứng viên bị loại, xem logs/loai-tin.md."
 }

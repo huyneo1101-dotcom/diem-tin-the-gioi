@@ -1,3 +1,3 @@
 [21:00Z] START (CI) phien sang som ngay 28/12 (VN), da giu khoa web-scan
-[21:05Z] SKIP (local 04:05) web-scan: phien khac dang chay (nhip tim 3', exit 11)
-[21:10Z] DONE (local) event-scan: +1 su kien moi, +1 tin tap tran, +5 bai think-tank, 6 khai niem. Khong co bai tam diem Uc/Bien Dong. 3 ung vien Bao Moi add_news bao con lai thuoc web-scan (CI dang giu), local khong nap.
+[21:02Z] harvest OK (220 ung vien). telegram_harvest va kich bot Telegram bi chan quyen (requires approval), bo qua; tin_jaylam: khong co file. Bat dau giao 4 agent (A,B,C,D). Bao Moi: 3 ung vien khop deu loai.
+[21:15Z] telegram_harvest chay duoc (26 ung vien radar), sua ghi chu 21:02Z; chi lenh kich bot Telegram bi chan quyen. 5 agent (4 + 1 bo sung). add_news OK: 21 tin dia ban + 20 tin My = 41, go 5 tin trung. DONE

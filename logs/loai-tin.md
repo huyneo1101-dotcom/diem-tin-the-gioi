@@ -2053,3 +2053,11 @@ Trang gốc chỉ đăng lời giới thiệu chương trình âm thanh, bản t
 - CNQS: chien luoc mang (URL da co), laser 500 kW (trung su kien), USS Mustin (khong in ngay), F-35 Block 4 (so lieu cu)
 - The Hill Fed, Roblox, Sanders, El-Sayed, ghe dai su trong, Iran doa ha tang AI: khong in ngay; Dai su Cuba: phong van co the tu 24/12
 - Dai Loan (The Hindu, dang that 25/12), ANI, Rex Patrick (khong co ngay)
+
+## 28/12/2026 (sáng sớm, CI)
+- [Báo Mới] Indonesia lên tiếng về mua lại S-400 (Người Đưa Tin, 27/12): trùng tin đã gửi 26/12.
+- [Báo Mới] Thương mại điện tử Việt vượt 37 tỷ USD (Nhân Dân, 27/12): không thuộc chủ đề.
+- [Báo Mới] Malaysia dùng công nghệ địa chấn tìm dầu khí (Petrotimes, 27/12): tin kinh tế, không thuộc tranh chấp Biển Đông.
+- [Nội bộ/Đối ngoại Mỹ] 7 bài The Hill, Axios (27/12: Putin nói về Tổng thống Trump, viện trợ Israel, dự luật chip, nghiên cứu mật Không quân, Ernst, Whitmer, Klobuchar): trang không in ngày đăng, chưa có link đối chứng.
+- [CNQS] Shield AI bắn AIM-120, laser liên quân, chuyển dữ liệu mục tiêu, tàu tự hành Lục quân, chiến lược mạng (25-27/12): trùng tin đã gửi.
+- [CNQS] Tàu ngầm Arkansas (bàn giao 18/12), phi đoàn B-21 (lễ 11/12): sự việc cũ.
