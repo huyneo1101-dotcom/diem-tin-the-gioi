@@ -204,7 +204,7 @@ def cac_ca():
             return r.returncode, r.stdout + r.stderr
     rc, out = do_muc(6100000, DRY_RUN="1")
     ca.append(("[12] 30,5 trieu -> co loi nhan",
-               rc == 0 and "DRY_RUN, không gửi" in out and "30,5 triệu token" in out))
+               rc == 0 and "DRY_RUN, không gửi" in out and "30,5 triệu token quy đổi kiểu cũ" in out))
     rc, out = do_muc(5900000, DRY_RUN="1")
     ca.append(("[13] 29,5 trieu -> im", rc == 0 and "DRY_RUN" not in out and "::warning" not in out))
     rc, out = do_muc(6100000)     # không có khoá nhắn tin
@@ -213,6 +213,43 @@ def cac_ca():
     ca.append(("[15] buoc do co khoa nhan tin",
                "secrets.TELEGRAM_BOT_TOKEN" in _khoi_buoc_do(yml)
                and "secrets.TELEGRAM_CHAT_ID" in _khoi_buoc_do(yml)))
+
+    # [16]-[19] Từ 27/12/2026: một lần trả lời nằm trên nhiều dòng, và bảng từng phiên.
+    with tempfile.TemporaryDirectory() as td:
+        d = Path(td) / BI_MAT / "p" / "subagents"
+        d.mkdir(parents=True)
+
+        def dong(ma, khoi, gio="2026-12-27T21:00:00.000Z", model="claude-sonnet-x"):
+            return json.dumps({"type": "assistant", "timestamp": gio, "message": {
+                "id": ma, "model": model, "content": [khoi],
+                "usage": {"input_tokens": 100, "output_tokens": 200}}}) + "\n"
+
+        def goi(i, ten):
+            return {"type": "tool_use", "id": i, "name": ten, "input": {"q": BI_MAT}}
+        (d.parent.parent / "p.jsonl").write_text(
+            dong("m1", {"type": "text", "text": BI_MAT}) + dong("m1", goi("t1", "Bash")) + dong("m1", goi("t2", BI_MAT)),
+            encoding="utf-8")
+        (d / "agent-1.jsonl").write_text(
+            json.dumps({"type": "user", "message": {"role": "user", "content": BI_MAT}}) + "\n"
+            + dong("m2", goi("t3", "WebFetch")) + dong("m2", goi("t4", "WebFetch"))
+            + json.dumps({"type": "user", "message": {"role": "user", "content": [
+                {"type": "tool_result", "tool_use_id": "t3", "is_error": True, "content": BI_MAT}]}}) + "\n"
+            + dong("m3", {"type": "text", "text": BI_MAT}, "2026-12-27T21:07:00.000Z", BI_MAT),
+            encoding="utf-8")
+        (d / "agent-1.meta.json").write_text(json.dumps(
+            {"description": "Luồng B: Biển Đông " + BI_MAT}, ensure_ascii=False), encoding="utf-8")
+        rc, out = _chay(td)
+    js = next((json.loads(l[5:]) for l in out.splitlines() if l.startswith("JSON ")), {})
+    # 03 lần trả lời thật (m1, m2, m3) nằm trên 06 dòng; mỗi lần 100 + 200×5 = 1100.
+    ca.append(("[16] moi lan tra loi cong dung mot luot",
+               rc == 0 and js.get("luot") == 3 and js.get("quy_doi") == 3300))
+    ca.append(("[17] so kieu cu van giu de so ngay truoc",
+               js.get("luot_cu") == 6 and js.get("quy_doi_cu") == 6600))
+    tl = [l for l in out.splitlines() if "trợ lý 1" in l]
+    ca.append(("[18] bang tung phien dung so",
+               len(tl) == 1 and "[Úc/Biển Đông/Anh]" in tl[0] and "2 lượt" in tl[0]
+               and "7 phút" in tl[0] and "mở trang 2 (hỏng 1)" in tl[0] and "phiên chính · sonnet" in out))
+    ca.append(("[19] bang tung phien khong lo noi dung", bool(tl) and BI_MAT not in out))
 
     return ca
 
@@ -350,6 +387,26 @@ BAN_HONG = [
      "NGUONG_BAO = 30e6",
      "NGUONG_BAO = 20e6",
      ["[13]"]),
+    ("cong trung moi dong mot luot", "py",
+     "                if m['id'] in da_dem:",
+     "                if False:",
+     ["[16]"]),
+    ("bo so kieu cu", "py",
+     "            _them(kq['cu'], u)\n            if m.get('id'):",
+     "            if m.get('id') not in da_dem:\n                _them(kq['cu'], u)\n            if m.get('id'):",
+     ["[17]"]),
+    ("bang khong dem trang hong", "py",
+     "k.get('type') == 'tool_result' and k.get('is_error')",
+     "False",
+     ["[18]"]),
+    ("in mo ta tro ly ra log cong khai", "py",
+     "                viec = _nhan_viec(json.load(f).get('description'))",
+     "                viec = json.load(f).get('description')",
+     ["[18]", "[19]"]),
+    ("in ten cong cu la ra log cong khai", "py",
+     "CONG_CU.get(k.get('name'), 'khác')",
+     "CONG_CU.get(k.get('name'), k.get('name'))",
+     ["[19]"]),
     ("buoc do mat khoa nhan tin", "yml",
      "        env:                      # tốn quá mức thì nhắn riêng người vận hành (từ 27/12/2026)\n"
      "          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}",
