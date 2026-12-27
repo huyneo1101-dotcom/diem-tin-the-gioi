@@ -34,6 +34,10 @@ import sys
 # phải tiền. Cộng token trần thì cache_read (rẻ nhất, đông nhất) sẽ át hết phần còn lại.
 TRONG_SO = {'in': 1.0, 'cc': 1.25, 'cr': 0.1, 'out': 5.0}
 
+# Vượt mức này (token quy đổi) thì nhắn cho người vận hành. Đo 27/12/2026: 10 lượt quét 04:00
+# gần nhất tốn 5,5-16,3 triệu, lượt chỉ vào kiểm rồi thôi tốn 0,1-0,6 triệu.
+NGUONG_BAO = 30e6
+
 
 def goc_mac_dinh():
     return os.path.join(os.path.expanduser('~'), '.claude', 'projects')
@@ -119,6 +123,21 @@ def bao_cao(goc):
     ])
 
 
+def bao_neu_vuot(q):
+    """Tốn quá NGUONG_BAO thì nhắn riêng cho người vận hành (đường gửi của canary, DRY_RUN=1 chỉ in)."""
+    if q <= NGUONG_BAO:
+        return
+    trieu = ('%.1f' % (q / 1e6)).replace('.', ',')
+    print('::warning title=Lượt quét tốn nhiều bất thường::%s triệu token quy đổi, mức báo %d triệu'
+          % (trieu, NGUONG_BAO / 1e6))
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import canary
+    canary.gui('⚠️ Điểm Tin: lượt quét tin vừa xong tốn %s triệu token, ngày thường khoảng 6 đến 16 triệu.\n'
+               'Phần này trừ vào hạn mức gói Claude, hôm nay có thể hết hạn mức sớm hơn mọi ngày.\n'
+               'Bản tin không bị ảnh hưởng. Muốn biết vì sao thì nhắn Claude: '
+               '"xem vì sao lượt quét tin tốn nhiều".' % trieu)
+
+
 def main(argv=None):
     argv = list(sys.argv[1:] if argv is None else argv)
     goc = goc_mac_dinh()
@@ -137,6 +156,10 @@ def main(argv=None):
                 f.write('\n```\n' + bc + '\n```\n')
         except OSError:
             pass
+    try:
+        bao_neu_vuot(quy_doi(cong(tim_ban_ghi(goc))[0]))
+    except Exception as e:                      # không nhắn được thì để lại vết, không làm gãy job
+        print('::warning::Không gửi được lời báo tốn token: %s' % type(e).__name__)
     return 0                                    # LUÔN 0 — bước đo không được làm gãy bản tin
 
 

@@ -353,3 +353,6 @@ chính trị qua lăng kính Úc, ví dụ cùng ngày: *"The UN is an abject fa
 Could Australia help it escape Trump's America?"*). Ba masthead cùng mạng Nine — The Age,
 Brisbane Times, WAtoday — dùng `world.xml` **trùng 100% nội dung** với SMH (đã đối chiếu
 tiêu đề từng bài) nên KHÔNG thêm, tránh nạp trùng vô ích.
+
+## Cảnh báo lượt quét tốn quá nhiều token (27/12/2026)
+Bước «Đo mức tiêu thụ của phiên quét» cuối `claude-web-scan.yml` nhắn Telegram riêng cho người vận hành khi một lượt tốn trên 30 triệu token quy đổi (`do_token_phien.py::NGUONG_BAO`). Mốc so sánh đo 27/12/2026: 10 lượt 04:00 gần nhất tốn 5,5-16,3 triệu. Bước này chạy sau khi bản tin đã đi, luôn thoát mã 0 và có `continue-on-error`, nên hỏng cũng không chạm bản tin. Bộ canh `tests/test-do-token-phien.py` (15 ca, 10 bản hỏng).

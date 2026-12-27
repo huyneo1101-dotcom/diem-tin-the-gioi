@@ -190,6 +190,30 @@ def cac_ca():
     ca.append(("[11] buoc do khong lam gay job",
                "continue-on-error: true" in _khoi_buoc_do(yml)))
 
+    # [12]-[15] Cảnh báo tốn quá 30 triệu. Số token ghi CỐ ĐỊNH, đừng tính từ NGUONG_BAO: bản hỏng
+    # đổi ngưỡng thì ca phải đỏ chứ không được trôi theo. 6.100.000 output × 5 = 30,5 triệu.
+    def do_muc(output, **moi):
+        with tempfile.TemporaryDirectory() as td:
+            d = Path(td) / "p"
+            d.mkdir()
+            (d / "phien.jsonl").write_text(json.dumps({"message": {"usage": {"output_tokens": output}}}) + "\n",
+                                           encoding="utf-8")
+            sach = {k: v for k, v in os.environ.items() if not k.startswith("TELEGRAM_") and k != "DRY_RUN"}
+            r = subprocess.run([sys.executable, str(SCRIPT), "--goc", td], capture_output=True, text=True,
+                               env=dict(sach, **moi))
+            return r.returncode, r.stdout + r.stderr
+    rc, out = do_muc(6100000, DRY_RUN="1")
+    ca.append(("[12] 30,5 trieu -> co loi nhan",
+               rc == 0 and "DRY_RUN, không gửi" in out and "30,5 triệu token" in out))
+    rc, out = do_muc(5900000, DRY_RUN="1")
+    ca.append(("[13] 29,5 trieu -> im", rc == 0 and "DRY_RUN" not in out and "::warning" not in out))
+    rc, out = do_muc(6100000)     # không có khoá nhắn tin
+    ca.append(("[14] khong nhan duoc -> van ma 0 va con vet",
+               rc == 0 and "::warning title=Lượt quét tốn nhiều" in out))
+    ca.append(("[15] buoc do co khoa nhan tin",
+               "secrets.TELEGRAM_BOT_TOKEN" in _khoi_buoc_do(yml)
+               and "secrets.TELEGRAM_CHAT_ID" in _khoi_buoc_do(yml)))
+
     return ca
 
 
@@ -318,6 +342,19 @@ BAN_HONG = [
      "        continue-on-error: true   # bước đo KHÔNG được làm gãy bản tin",
      "        # rao chan da bi go",
      ["[11]"]),
+    ("go loi bao ton token", "py",
+     "    if q <= NGUONG_BAO:",
+     "    if q:",
+     ["[12]", "[14]"]),
+    ("ha nguong xuong 20 trieu (keu oan)", "py",
+     "NGUONG_BAO = 30e6",
+     "NGUONG_BAO = 20e6",
+     ["[13]"]),
+    ("buoc do mat khoa nhan tin", "yml",
+     "        env:                      # tốn quá mức thì nhắn riêng người vận hành (từ 27/12/2026)\n"
+     "          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}",
+     "        env:",
+     ["[15]"]),
 ]
 
 if __name__ == "__main__":

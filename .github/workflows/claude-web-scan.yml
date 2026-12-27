@@ -233,5 +233,8 @@ jobs:
       - name: Đo mức tiêu thụ của phiên quét
         if: always() && steps.gate.outputs.run == 'true'
         continue-on-error: true   # bước đo KHÔNG được làm gãy bản tin
+        env:                      # tốn quá mức thì nhắn riêng người vận hành (từ 27/12/2026)
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
           python3 .github/scripts/do_token_phien.py
