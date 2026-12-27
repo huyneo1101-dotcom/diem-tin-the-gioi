@@ -12,6 +12,8 @@ quét chồng (19/09 và 05/10: ~11 triệu quy đổi, CI dùng chung ví hạn
 hạn mà `gh run list --status in_progress` của `claude-web-scan.yml` còn run (trừ run của mình,
 trần 135 phút) thì vẫn exit 11; không hỏi được GitHub thì kêu ở stderr. Bộ canh:
 `tests/test-cong-ci-song.py` (09 ca · 06 bản hỏng), đã nạp `khoe.py`.
+**Khoá phải NẰM TRÊN MÁY CHỦ (vá 27/12/2026, sự cố 24/12):** `state.py claim` tự đẩy khoá rồi đọc lại; mã 10/11
+của `beat_push.py` = dừng, mã 1 (mất mạng) = quét tiếp. Bộ canh `tests/test-beat-push.py` (17 ca · 14 bản hỏng).
 Cùng ngày: trần agent con cả phiên = 06 lần (05 luồng + 01 bổ sung, hụt sàn thì chốt;
 `tests/test-tran-agent-quet.py`) · `ghi_log_push.py` từ chối file không phải `.log`
 (từng làm hỏng JSON của `state.json` 04:19) · hai file quy trình cắt 134 → ~100 KB, phần cắt

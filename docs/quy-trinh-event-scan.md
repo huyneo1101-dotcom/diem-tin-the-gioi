@@ -36,7 +36,10 @@ python3 /Users/Huy/Claude/diem-tin-the-gioi/scripts/state.py claim event-scan
 SKIP exit 10 = sáng nay đã xong (có thể do CI/local khác vừa chạy) — ghi 1 dòng SKIP vào log, commit +
 push log, DỪNG bước này (phiên vẫn coi là hoàn tất bình thường, vì bản tin 5 chủ đề ở Bước 1-3 đã xong).
 SKIP exit 11 = phiên khác đang giữ khoá `event-scan` — cũng SKIP êm, không chờ, không Monitor.
-RUN exit 0 = giữ khoá, làm tiếp.
+RUN exit 0 = giữ khoá, làm tiếp. Từ 27/12/2026 `claim` tự đẩy khoá lên máy chủ và đọc lại, nên exit 0
+nghĩa là máy kia đã nhìn thấy khoá (trừ khi dòng in ra có chữ `KHOA CHUA LEN MAY CHU`: vẫn quét, gọi
+`beat_push.py event-scan` sớm). Mã 10/11 của `beat_push.py` giữa chừng ⇒ dừng, không nạp; mã 1 ⇒ quét
+tiếp. Bảng mã đầy đủ và cách xử lúc `pull --rebase` xung đột: Bước 1 của `routine-web-scan.md`.
 
 ### 4.2a — Dò cuộc tập trận CÒN THIẾU trong `DATA.exercises` (thêm 07/08/2026)
 ```

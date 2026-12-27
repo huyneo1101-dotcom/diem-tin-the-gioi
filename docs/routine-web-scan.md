@@ -177,7 +177,21 @@ làm dở của phiên khác, stash là giấu mất, commit hộ là ký tên v
 **Bước 3 (khâu push cuối phiên)**; **nó thiếu ở Bước 1 chính là lý do phiên chết ngay dòng đầu.**
 ⚠️ Áp y hệt cho MỌI chỗ khác trong file này gọi `pull --rebase` (trước `add_news.py`, lúc push bị từ chối).
 
-⚠️ **PUSH `logs/state.json` NGAY SAU KHI CLAIM — TRƯỚC khi làm baseline** (sự cố 26/07/2026, phiên local
+⛔ **`pull --rebase` BÁO XUNG ĐỘT (kho kẹt giữa chừng) → CẤM khuyên hoặc chạy lệnh bỏ qua lượt gộp**
+(`rebase` kèm cờ `--skip`): lệnh ấy VỨT đúng lần lưu của phiên này, tức mất tin và bài phân tích chưa
+lên web. Vấp thật 24/12/2026: tin Telegram 04:12 khuyên Huy chạy nó, làm theo là mất 02 tin tập trận
+và 02 bài phân tích. Đúng: `git -C /Users/Huy/Claude/diem-tin-the-gioi rebase --abort` (kho về như trước khi
+gộp, lần lưu còn nguyên trên máy), rồi báo Huy đúng ba ý: phần nào ĐÃ lên web (đọc `origin/main`,
+đừng đoán), phần nào CHƯA, và "mở phiên mới bảo gộp nốt lần lưu còn trên máy". Không đưa lệnh cho
+Huy gõ. `congcu/gui_tele.py` từ chối gửi tin có lệnh ấy.
+⛔ **MÃ THOÁT CỦA `beat_push.py` LÀ LỆNH, KHÔNG PHẢI THÔNG TIN** (vá 27/12/2026, sự cố 24/12: khoá
+máy nhà không lên GitHub mà script vẫn in "đã đẩy", hai máy cùng quét event-scan rồi xung đột, kho
+trên máy kẹt). Từ nay `state.py claim` TỰ đẩy khoá lên máy chủ và đọc lại, `beat_push.py` cũng đọc lại:
+**0** = khoá đang nằm trên máy chủ, quét tiếp · **10** = phiên khác đã xong, **11** = phiên khác đang
+giữ khoá ⇒ DỪNG, không nạp tin, không gọi `state.py skip/fail` (ngoại lệ: phiên đang cố ý quét đè cờ
+đã-xong vì sổ gửi trống thì mã 10 là đúng dự kiến, quét tiếp) · **1** = mạng/GitHub trục trặc, chưa xác
+nhận ⇒ QUÉT TIẾP, nhịp sau tự đẩy lại · **3** = chưa claim. Mất mạng không bao giờ là lý do nhường.
+⚠️ **KHOÁ PHẢI LÊN MÁY CHỦ NGAY LÚC CLAIM** — từ 27/12/2026 `state.py claim` tự làm việc này (sự cố 26/07/2026, phiên local
 21:30): khoá `state.py` đồng bộ QUA GIT, nên phiên nào chưa push khoá thì phiên kia pull về vẫn thấy
 "không ai giữ khoá" và claim tiếp. Local claim 21:41 nhưng để dành push tới cuối bước log → CI pull lúc
 22:09 không thấy khoá → **hai phiên cùng quét**, local phải bỏ hết công baseline để nhường. Push khoá

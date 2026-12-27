@@ -55,6 +55,8 @@ LOCK_STALE_MIN phút -> coi như phiên đã chết, cho phiên mới giành kho
 Dùng:
   python3 scripts/state.py claim web-scan       # GIÀNH khoá + kiểm tra; 0 = quét đi, 10 = xong rồi,
                                                 #   11 = đang chạy, 12 = SAI GIỜ (ngoài khung ca, xem KHUNG_GIO)
+                                                #   (từ 27/12/2026 tự ĐẨY khoá lên máy chủ rồi đọc lại;
+                                                #   web-scan/event-scan, xem scripts/beat_push.py)
   python3 scripts/state.py beat web-scan        # nhịp tim CỤC BỘ — CHỈ dùng nội bộ/để test.
                                                 #   Phiên CI/local dùng `scripts/beat_push.py <pipeline>`
                                                 #   (gộp cứng beat + đẩy git, vá 20/09/2026 — beat trần
@@ -71,6 +73,7 @@ Dùng:
 
 Bộ test canh cổng này: tests/test-cong-phien-test.py (kèm --tu-kiem).
 """
+import hashlib
 import json
 import os
 import subprocess
@@ -235,6 +238,45 @@ CO_DIR_ENV = "DIEMTIN_CO_DIR"  # seam CHỈ dùng cho bộ test; vận hành th�
 CO_TIEN_TO = "diemtin-da-nap-"
 
 
+def ma_phien() -> str:
+    """Tên chủ khoá của phiên đang chạy, ghi vào ô `phien` của state.json (thêm 27/12/2026).
+
+    Không có tên chủ thì không ai phân biệt được "khoá của mình đã lên máy chủ" với "khoá của máy
+    kia" (sự cố 24/12, xem scripts/beat_push.py). Suy từ biến môi trường nên gọi ở lệnh nào trong
+    cùng phiên cũng ra một tên, không cần file phụ. Kho CÔNG KHAI: chỉ ghi mã băm, cấm tên máy.
+    """
+    khai = (os.environ.get("DIEMTIN_MA_PHIEN") or "").strip()  # seam cho bộ test
+    if khai:
+        return khai
+    run = (os.environ.get("GITHUB_RUN_ID") or "").strip()
+    if run:
+        return f"may-chu-{run}"
+    sid = (os.environ.get("CLAUDE_CODE_SESSION_ID") or "").strip()
+    goc = sid or str(LOGS_DIR)
+    return ("may-nha-" if sid else "tay-") + hashlib.sha256(goc.encode()).hexdigest()[:10]
+
+
+def dua_khoa_len_may_chu(pipeline: str, entry: dict, ban_may: dict, force: bool):
+    """Đẩy khoá vừa giành lên máy chủ và đọc lại. Trả (mã, lý do) như beat_push.giu_khoa.
+
+    Trước 27/12/2026 `claim` chỉ ghi file trên máy, việc đẩy là lệnh khác mà quy trình event-scan
+    quên hẳn ⇒ sáng 24/12 và 25/12 hai máy cùng quét. Bộ test ghim STATE_LOGS_DIR (kho giả) thì
+    bỏ qua bước này: đẩy từ đó là đẩy khoá giả lên kho thật.
+    """
+    if os.environ.get("STATE_LOGS_DIR"):
+        return 0, "bo test, khong day"
+    if la_phien_test() or pipeline == "drive-import":
+        return 0, "so rieng hoac khong can khoa chung"
+    try:
+        thu_muc = str(Path(__file__).resolve().parent)
+        if thu_muc not in sys.path:
+            sys.path.insert(0, thu_muc)
+        import beat_push
+        return beat_push.giu_khoa(pipeline, entry, ban_may, force=force)
+    except Exception as loi:  # noqa: BLE001 — hỏng ở đây không được làm mất lượt quét
+        return 1, f"{loi.__class__.__name__}: {loi}"
+
+
 def today() -> str:
     return datetime.now().strftime("%Y-%m-%d")
 
@@ -318,8 +360,10 @@ def record(pipeline: str, status: str, note: str = "", slot: str = None) -> dict
     entry["note"] = note
     if status == "RUNNING":
         entry["heartbeat"] = now_iso()
+        entry["phien"] = ma_phien()
     else:
         entry.pop("heartbeat", None)  # nhả khoá
+        entry.pop("phien", None)
     if status == "DONE":
         success = entry.get("lastSuccess") or {}
         success[slot] = today()
@@ -515,7 +559,27 @@ def main() -> None:
                 )
                 sys.exit(11)
         if cmd == "claim":
-            record(pipeline, "RUNNING", "dang quet", use_slot)
+            truoc = load()
+            moi = record(pipeline, "RUNNING", "dang quet", use_slot)
+            ma, ly_do = dua_khoa_len_may_chu(pipeline, moi, truoc, force)
+            if ma in (10, 11):
+                # beat_push đã để file trên máy đúng bằng bản máy chủ.
+                print(f"SKIP — {pipeline}: gianh khoa TRUOT tren may chu, {ly_do}. "
+                      f"Khong quet chong.")
+                sys.exit(ma)
+            if ma != 0:
+                # CHƯA XÁC NHẬN (mạng/GitHub trục trặc). Chỉ nhường khi có BẰNG CHỨNG máy kia
+                # đang chạy. Phiên CI không bao giờ nhường ở đây: hai run CI cùng nhìn thấy
+                # nhau rồi cùng bỏ là mất bản tin, tệ hơn quét trùng.
+                con_song = None if os.environ.get("GITHUB_RUN_ID") else ci_dang_song()
+                if con_song:
+                    save(truoc)
+                    print(f"SKIP — {pipeline}: khong dua duoc khoa len may chu ({ly_do}) va "
+                          f"run CI {con_song[0][0]} dang chay ({con_song[0][1]}' truoc). Nhuong CI.")
+                    sys.exit(11)
+                print(f"⚠️ {pipeline}: KHOA CHUA LEN MAY CHU ({ly_do}). Khong thay may nao khac "
+                      f"dang quet nen VAN QUET, tha trung con hon mat ban tin. Goi beat_push.py "
+                      f"som de day lai khoa.")
             extra = " (da CUOP khoa bang --force)" if force and is_running(entry) else ""
             print(
                 f"RUN — {pipeline} [{slot_label(pipeline, use_slot)}] ngay {today()} chua xong, "
