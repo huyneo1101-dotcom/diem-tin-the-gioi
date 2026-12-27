@@ -183,7 +183,7 @@ lên web. Vấp thật 24/12/2026: tin Telegram 04:12 khuyên Huy chạy nó, l�
 và 02 bài phân tích. Đúng: `git -C /Users/Huy/Claude/diem-tin-the-gioi rebase --abort` (kho về như trước khi
 gộp, lần lưu còn nguyên trên máy), rồi báo Huy đúng ba ý: phần nào ĐÃ lên web (đọc `origin/main`,
 đừng đoán), phần nào CHƯA, và "mở phiên mới bảo gộp nốt lần lưu còn trên máy". Không đưa lệnh cho
-Huy gõ. `congcu/gui_tele.py` từ chối gửi tin có lệnh ấy.
+Huy gõ. `congcu/gui_tele.py` tự gỡ lệnh ấy khỏi tin trước khi gửi.
 ⛔ **MÃ THOÁT CỦA `beat_push.py` LÀ LỆNH, KHÔNG PHẢI THÔNG TIN** (vá 27/12/2026, sự cố 24/12: khoá
 máy nhà không lên GitHub mà script vẫn in "đã đẩy", hai máy cùng quét event-scan rồi xung đột, kho
 trên máy kẹt). Từ nay `state.py claim` TỰ đẩy khoá lên máy chủ và đọc lại, `beat_push.py` cũng đọc lại:
