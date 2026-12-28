@@ -8,3 +8,4 @@
 [00:19Z] SKIP (CI, fire 07:19 VN): web-scan exit 10, so da gui co dong [sang] 28/12 04:17 (41 tin); event-scan exit 10 (da xong 04:10). Khong quet lai.
 [01:42Z] SKIP (CI, fire 08:42 VN) phien sang som: web-scan exit 10, so da gui co dong [sang] 28/12 04:17 (41 tin); event-scan exit 10 (da xong 04:10). Khong quet lai.
 [13:16Z] START (local, chay tay theo QD Huy de nghiem thu khoa cong cu) phien toi ngay 28/12, da giu khoa web-scan. Khong gui ban tin, khong event-scan.
+[13:27Z] DONE (local, chay tay) web-scan: 4 agent, nap +27 tin (15 My, 12 dia ban), go 1 tin trung Kraken. Tap tran 0. Khong kich duoc bot Telegram (lenh gh workflow run khong nam trong danh sach cua khoa); tin_jaylam ma 10 (khong co file). Khong gui ban tin.

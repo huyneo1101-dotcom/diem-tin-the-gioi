@@ -2062,3 +2062,9 @@ Trang gốc chỉ đăng lời giới thiệu chương trình âm thanh, bản t
 - [CNQS] Shield AI bắn AIM-120, laser liên quân, chuyển dữ liệu mục tiêu, tàu tự hành Lục quân, chiến lược mạng (25-27/12): trùng tin đã gửi.
 - [CNQS] Tàu ngầm Arkansas (bàn giao 18/12), phi đoàn B-21 (lễ 11/12): sự việc cũ.
 - [Nội bộ Mỹ] Nữ nghị sĩ Cộng hòa sau thất bại giữa nhiệm kỳ (Axios, 27/12): cổng ngày không đọc được ngày ở lượt nạp lại, gỡ khỏi web dù đã có trong bản tin gửi 04:15.
+
+## 28/12/2026 (tối, chạy tay)
+- [Báo Mới] Indonesia bác tin đồn sắp nhận S-400 (An Ninh Thủ Đô, 28/12): trùng tin đã đăng 26/12.
+- [Úc & Biển Đông] Kraken mở nhà máy tại Florida (UK Defence Journal, 27/12): trùng tin đã đăng, đã gỡ.
+- [CNQS] USS Higgins, phi đội 394, tàu tự hành Lục quân, tàu bán ngầm ALPV: sự việc ngày 9-18/12, cũ.
+- [CNQS] Thỏa thuận ngư lôi MK 54: trùng tin đã đăng (23/12).
