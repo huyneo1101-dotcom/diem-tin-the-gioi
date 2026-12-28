@@ -31,8 +31,8 @@ Việc chia làm HAI PHA, và thứ tự đó là phần quan trọng nhất c�
   BỎ tin đó** — mất tin, không phải trùng tin.
 
   PHA 1 — ĐẨY DÒNG ĐÓ LÊN, thử lại trên đỉnh mới nếu bị chen. Mỗi vòng bốn việc:
-    1. `fetch` + `reset --mixed FETCH_HEAD` — HEAD về đỉnh remote, **giữ nguyên working
-       tree** (`--mixed` chứ không `--hard`: `--hard` kéo cả `index.html` của lô khác về,
+    1. `fetch`, gộp phần remote vừa đổi vào working tree (`_dong_bo_file_cu`), rồi
+       `reset --mixed FETCH_HEAD` — HEAD về đỉnh remote, **giữ phần đang sửa** (`--mixed` chứ không `--hard`: `--hard` kéo cả `index.html` của lô khác về,
        và commit của mình khi đó không còn chỉ chứa file sổ).
     2. `checkout FETCH_HEAD -- logs/da-gui-email.json` — chỉ RIÊNG sổ lấy bản remote mới
        nhất. Đây là dòng giữ lại dòng của workflow kia; bỏ nó là ghi đè mất dòng đó.
@@ -55,14 +55,17 @@ Bộ test canh: `tests/test-ghi-so-push.py` (có `--tu-kiem` dựng bản hỏng
 """
 import argparse
 import json
+import os
 import pathlib
 import subprocess
 import sys
+import tempfile
 import time
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent.parent
 SO_REL = "logs/da-gui-email.json"
 VONG_MAC_DINH = 5
+DAU_DUNG_NHAU = "MAY CHU MOI HON BAN DANG SUA"
 NGU_GIAY = 3          # vòng i ngủ i * NGU_GIAY giây — giãn dần để hai workflow lệch nhịp
 
 
@@ -116,37 +119,110 @@ def _blob_cua(rev, f):
     return r.stdout.strip() if r.returncode == 0 else ""
 
 
-def _dong_bo_file_cu(cu, rel):
-    """Sau `reset --mixed FETCH_HEAD`: đưa file CHƯA AI SỬA về bản remote.
+def _la_du_lieu(f):
+    """File mà lô bản tin commit cả cụm (`git add index.html data/ logs/`)."""
+    return f == "index.html" or f.startswith(("data/", "logs/"))
+
+
+def _gop_ba_ban(nen, f):
+    """Gộp phần đang sửa dở ở `f` với bản FETCH_HEAD. Trả bytes, hoặc None khi hai bên đụng nhau."""
+    ho = _git("cat-file", "-e", f"FETCH_HEAD:{f}")
+    if ho.returncode != 0:
+        return None                            # remote xoá file mình đang sửa
+    with tempfile.TemporaryDirectory() as t:
+        ds = [str(ROOT / f)]
+        for ten, rev in (("nen", nen), ("ho", "FETCH_HEAD")):
+            r = subprocess.run(["git", "-C", str(ROOT), "cat-file", "blob", f"{rev}:{f}"],
+                               capture_output=True)
+            p = pathlib.Path(t) / ten
+            p.write_bytes(r.stdout if r.returncode == 0 else b"")
+            ds.append(str(p))
+        lenh = ["git", "merge-file", "-p"]
+        r = subprocess.run([*lenh, *ds], capture_output=True)
+        # nhật ký chỉ nối thêm dòng: hai bên cùng nối thì giữ dòng của cả hai
+        if r.returncode != 0 and f.startswith("logs/") and f.endswith((".log", ".md")):
+            r = subprocess.run([*lenh, "--union", *ds], capture_output=True)
+    if r.returncode != 0:
+        return None
+    if f.endswith(".json"):
+        try:
+            json.loads(r.stdout.decode("utf-8"))
+        except ValueError:
+            return None
+    return r.stdout
+
+
+def _dong_bo_file_cu(nen, rel):
+    """TRƯỚC khi HEAD nhảy lên đỉnh remote: đưa mọi file remote vừa đổi theo kịp đỉnh đó.
+    Trả danh sách file DỮ LIỆU hai bên cùng sửa mà không gộp được (khi đó CHƯA đụng file nào).
+
+    `nen` là gốc chung của HEAD và FETCH_HEAD.
 
     VÌ SAO (sự cố 27/11 → 02/12/2026, repo local trên Mac): `reset --mixed` dời HEAD lên
-    đỉnh remote nhưng để nguyên working tree. Trên CI thì vô hại (máy mới mỗi lượt), còn
-    trên Mac mỗi lần HEAD local đi sau remote thì MỌI file remote vừa đổi (index.html,
-    data/analyses.json…) hiện thành "đã sửa" dù không ai sửa. Lượt quét 04:05 hôm sau
-    thấy index.html "bẩn" ⇒ `pull --rebase` bị chặn ⇒ FAIL ⇒ ghi log FAIL lại đi qua đây
-    ⇒ lại reset ⇒ vòng xoáy: quét local chết liên tục từ 27/11, đo bằng reflog.
+    đỉnh remote nhưng để nguyên working tree. Trên Mac mỗi lần HEAD local đi sau remote thì
+    MỌI file remote vừa đổi (index.html, data/analyses.json…) hiện thành "đã sửa" dù không
+    ai sửa ⇒ `pull --rebase` bị chặn ⇒ FAIL ⇒ ghi log FAIL lại đi qua đây ⇒ vòng xoáy: quét
+    local chết liên tục từ 27/11, đo bằng reflog.
 
-    Luật phân biệt: file mà working tree Y HỆT bản ở HEAD CŨ (hoặc vắng mặt ở cả hai) là
-    file chưa ai đụng ⇒ lấy bản FETCH_HEAD. Khác bản HEAD cũ = việc dở của ai đó ⇒ KHÔNG
-    đụng (giữ đúng lý do chọn --mixed thay vì --hard).
+    VÌ SAO PHẢI GỘP (sự cố 28/12/2026 04:14, máy CI): file ĐANG SỬA DỞ trước đây bị bỏ qua,
+    trong khi HEAD vẫn nhảy. Phiên quét vừa nạp 41 tin vào index.html chưa commit thì gửi
+    nhịp tim; máy nhà đã đẩy sự kiện lúc 04:10. Từ đó git coi index.html cũ là bản sửa trên
+    nền MỚI, nên commit bản tin xoá sự kiện của máy nhà mà push vẫn trơn. Luật bất biến:
+    HEAD chỉ được nhảy khi working tree đã mang đủ phần remote vừa đổi.
+
+    File ngoài nhóm dữ liệu (mã nguồn ai đó đang sửa trên Mac) mà đụng thì giữ bản đang sửa
+    và chỉ kêu: chặn HEAD ở đây là quay lại vòng xoáy 27/11.
     """
-    r = _git("diff", "--name-only", "-z", "--no-renames", cu, "FETCH_HEAD")
+    r = _git("diff", "--name-only", "-z", "--no-renames", nen, "FETCH_HEAD", kiem=True)
+    lay, xoa, ghi, dung = [], [], [], []
     for f in filter(None, r.stdout.split("\0")):
         if f == rel:
             continue
         p = ROOT / f
-        blob_cu = _blob_cua(cu, f)
-        if blob_cu:
-            if not p.is_file():
-                continue                       # ai đó xoá/đổi thành thư mục → không đụng
-            if _git("hash-object", "--", f).stdout.strip() != blob_cu:
-                continue                       # đang sửa dở → không đụng
-        elif p.exists():
-            continue                           # file mới chưa track của ai đó → không đụng
-        if _blob_cua("FETCH_HEAD", f):
-            _git("checkout", "-q", "FETCH_HEAD", "--", f)
+        blob_nen, blob_ho = _blob_cua(nen, f), _blob_cua("FETCH_HEAD", f)
+        blob_minh = _git("hash-object", "--", f).stdout.strip() if p.is_file() else ""
+        if blob_minh == blob_ho:
+            continue
+        if blob_minh == blob_nen and not (p.exists() and not p.is_file()):
+            (lay if blob_ho else xoa).append(f)          # chưa ai sửa → theo bản remote
+            continue
+        gop = _gop_ba_ban(nen, f) if p.is_file() else None
+        if gop is not None:
+            ghi.append((p, gop))
+        elif _la_du_lieu(f):
+            dung.append(f)
         else:
-            p.unlink(missing_ok=True)
+            print(f"⚠️ {f}: may chu vua doi, ban dang sua o may nay duoc giu nguyen — "
+                  "gop tay truoc khi commit", file=sys.stderr)
+    if dung:
+        return dung
+    for f in lay:
+        _git("checkout", "-q", "FETCH_HEAD", "--", f, kiem=True)
+    for f in xoa:
+        (ROOT / f).unlink(missing_ok=True)
+    for p, nd in ghi:
+        p.write_bytes(nd)
+        print(f"da gop phan dang sua voi ban may chu: {p.relative_to(ROOT)}")
+    return []
+
+
+def _commit_ngoai_head(rel, tin_nhan):
+    """Dựng commit chỉ chứa `rel` ngay trên FETCH_HEAD, KHÔNG đụng HEAD, index, working tree.
+    Trả sha, hoặc "" khi file không đổi so với remote."""
+    blob = _git("hash-object", "-w", "--path", rel, "--", str(ROOT / rel), kiem=True).stdout.strip()
+    if blob == _blob_cua("FETCH_HEAD", rel):
+        return ""
+    with tempfile.TemporaryDirectory() as t:
+        moi = dict(os.environ, GIT_INDEX_FILE=str(pathlib.Path(t) / "index"))
+
+        def g(*a):
+            r = subprocess.run(["git", "-C", str(ROOT), *a], capture_output=True, text=True, env=moi)
+            if r.returncode != 0:
+                raise RuntimeError(f"git {a[0]} rc={r.returncode}: {r.stderr.strip()[:400]}")
+            return r.stdout.strip()
+        g("read-tree", "FETCH_HEAD")
+        g("update-index", "--add", "--cacheinfo", f"100644,{blob},{rel}")
+        return g("commit-tree", g("write-tree"), "-p", "FETCH_HEAD", "-m", tin_nhan)
 
 
 def day_len_remote(rel, hop_nhat, tin_nhan, vong=VONG_MAC_DINH, ngu=time.sleep,
@@ -165,10 +241,21 @@ def day_len_remote(rel, hop_nhat, tin_nhan, vong=VONG_MAC_DINH, ngu=time.sleep,
         # (1) HEAD về đỉnh remote, GIỮ working tree (xem docstring: vì sao không --hard)
         cu = _git("rev-parse", "-q", "--verify", "HEAD").stdout.strip()
         _git("fetch", "-q", "origin", "main", kiem=True)
-        _git("reset", "-q", "--mixed", "FETCH_HEAD", kiem=True)
-        # (1b) file chỉ CŨ vì HEAD vừa nhảy (không ai sửa) → kéo theo bản remote
+        # (1b) working tree phải mang đủ phần remote vừa đổi TRƯỚC khi HEAD nhảy. Không làm được
+        # (dữ liệu hai bên đụng nhau, hoặc máy này còn commit chưa đẩy) thì để HEAD đứng yên và
+        # đẩy commit dựng riêng: lần push sau của lô bản tin sẽ bị từ chối RA MẶT, không đè câm.
+        dung = []
         if cu:
-            _dong_bo_file_cu(cu, rel)
+            # kho tải nông không có gốc chung thì lấy HEAD làm nền
+            nen = _git("merge-base", cu, "FETCH_HEAD").stdout.strip() or cu
+            chua_day = [f for f in _git("diff", "--name-only", "-z", "--no-renames", nen, cu,
+                                        kiem=True).stdout.split("\0") if f and f != rel]
+            dung = chua_day or _dong_bo_file_cu(nen, rel)
+        if dung:
+            print(f"⚠️ {DAU_DUNG_NHAU}: {', '.join(dung[:5])}. May nay CHUA theo ban do. Truoc khi "
+                  "commit lo tin: lay origin/main lam goc roi chay lai script nap tin.", file=sys.stderr)
+        else:
+            _git("reset", "-q", "--mixed", "FETCH_HEAD", kiem=True)
         # (2) riêng file đó lấy bản remote mới nhất — chỗ giữ phần của phiên kia
         if _git("checkout", "-q", "FETCH_HEAD", "--", rel).returncode != 0:
             # file chưa từng có trên remote: bỏ bản trong working tree để khỏi nhân dòng
@@ -176,12 +263,18 @@ def day_len_remote(rel, hop_nhat, tin_nhan, vong=VONG_MAC_DINH, ngu=time.sleep,
         # (3) ghép phần của PHA 0 vào — idempotent
         hop_nhat(ROOT / rel)
         # (4) commit CHỈ file đó rồi push
-        _git("add", rel, kiem=True)
-        if _git("diff", "--cached", "--quiet").returncode == 0:
+        if dung:
+            _git("reset", "-q", "--", rel)     # bước (2) đưa bản remote vào index, trả lại như cũ
+            dinh = _commit_ngoai_head(rel, tin_nhan)
+        else:
+            _git("add", rel, kiem=True)
+            dinh = "" if _git("diff", "--cached", "--quiet").returncode == 0 else "HEAD"
+        if not dinh:
             print(f"{nhan} khong doi — khong can commit")
             return 0
-        _git("commit", "-q", "-m", tin_nhan, kiem=True)
-        if _git("push", "-q", "origin", "HEAD:main").returncode == 0:
+        if dinh == "HEAD":
+            _git("commit", "-q", "-m", tin_nhan, kiem=True)
+        if _git("push", "-q", "origin", f"{dinh}:refs/heads/main").returncode == 0:
             print(f"da push {nhan} (vong {i}/{vong})")
             return 0
         print(f"push lan {i} bi tu choi (co workflow khac vua push) — "

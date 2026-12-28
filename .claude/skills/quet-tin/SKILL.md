@@ -556,6 +556,8 @@ còn hiệu lực 3 ngày nên bản tin sau vẫn lọc được phần còn l�
 - Commit: `Cap nhat ban tin DD/MM: +N tin (5 chu de)`; `git -C /Users/Huy/Claude/diem-tin-the-gioi add index.html logs/`
   (phải có `logs/state.json`). Push `main` (deploy → GitHub Pages): `git -C /Users/Huy/Claude/diem-tin-the-gioi push origin main`.
   Push bị từ chối → `git -C /Users/Huy/Claude/diem-tin-the-gioi pull --rebase origin main` rồi push lại.
+  ⛔ Gặp dòng `MAY CHU MOI HON BAN DANG SUA` hoặc rebase xung đột: làm đúng khối cùng tên ở bước 4
+  `.github/prompts/web-scan-ci.md` (lấy bản máy chủ làm gốc, chạy lại script nạp), đừng commit đè.
 - **Gửi bản tin + file Word tự động**: GitHub Action `notify-email.yml` bắt commit `Cap nhat ban tin`
   → xuất .docx toàn bộ tin vừa quét (đúng format bản tin mẫu) + gửi **Telegram** (`send_telegram.py`).
   KHÔNG cần làm gì thêm trong skill — chỉ cần commit đúng mẫu `Cap nhat ban tin ...`.

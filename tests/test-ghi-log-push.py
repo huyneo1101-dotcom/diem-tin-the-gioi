@@ -273,6 +273,103 @@ def ca_09_khong_de_file_cu_gia_ban(ma=None):
     return True, "file cũ theo remote, việc dở còn nguyên"
 
 
+def _B_day(B, tep, nd, nhan="Cap nhat su kien"):
+    _git(B, "pull", "-q", "origin", "main")
+    p = pathlib.Path(B) / tep
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(nd, encoding="utf-8")
+    _git(B, "add", tep)
+    _git(B, "commit", "-q", "-m", nhan)
+    _git(B, "push", "-q", "origin", "HEAD:main")
+
+
+def _tren_remote(bare, tep):
+    return subprocess.run(["git", "-C", str(bare), "show", f"main:{tep}"], capture_output=True,
+                          text=True).stdout
+
+
+def ca_10_dung_do_dang_khong_de_cam(ma=None):
+    """CA CHÍNH · sự cố 28/12/2026 04:14: A đang có tin chưa commit trong index.html, B vừa đẩy
+    sự kiện vào cùng chỗ, A ghi log. Lô tin A commit sau đó KHÔNG được đẩy trơn lên đè B."""
+    with tempfile.TemporaryDirectory() as t:
+        bare, A, B = _dung_san(t, ma)
+        _B_day(B, "index.html", "GOC + SU KIEN CUA B")
+        (pathlib.Path(A) / "index.html").write_text("GOC + 41 TIN CUA A", encoding="utf-8")
+        _them_dong(A, "[21:14Z] nhip cua A")
+        rc, out = _chay(A)
+        if rc != 0 or "nhip cua A" not in _log_tren_remote(bare):
+            return False, f"dòng log không lên được remote (rc={rc})\n{out}"
+        if "MAY CHU MOI HON BAN DANG SUA: index.html" not in out:
+            return False, f"không kêu\n{out}"
+        if (pathlib.Path(A) / "index.html").read_text(encoding="utf-8") != "GOC + 41 TIN CUA A":
+            return False, "mất phần A đang sửa"
+        _git(A, "add", "index.html", "logs")
+        _git(A, "commit", "-q", "-m", "Cap nhat ban tin")
+        day = _git(A, "push", "-q", "origin", "HEAD:main", kiem=False)
+        if day.returncode == 0 or "SU KIEN CUA B" not in _tren_remote(bare, "index.html"):
+            return False, "lô tin của A đẩy trơn lên đè mất sự kiện của B"
+    return True, "đẩy bị từ chối ra mặt, sự kiện của B còn nguyên"
+
+
+def ca_11_khac_cho_thi_gop(ma=None):
+    """ĐỐI CHỨNG · hai bên sửa hai chỗ khác nhau: tự gộp, lô tin của A đẩy trơn và giữ cả hai."""
+    with tempfile.TemporaryDirectory() as t:
+        bare, A, B = _dung_san(t, ma)
+        nen = [f"dong {i}" for i in range(12)]
+        _B_day(B, "index.html", "\n".join(nen) + "\n", "nen")
+        _git(A, "pull", "-q", "origin", "main")
+        _B_day(B, "index.html", "\n".join(nen[:-1] + ["CUA B"]) + "\n")
+        (pathlib.Path(A) / "index.html").write_text("\n".join(["CUA A"] + nen[1:]) + "\n", encoding="utf-8")
+        _them_dong(A, "[21:14Z] nhip cua A")
+        rc, out = _chay(A)
+        _git(A, "add", "index.html")
+        _git(A, "commit", "-q", "-m", "Cap nhat ban tin")
+        day = _git(A, "push", "-q", "origin", "HEAD:main", kiem=False)
+        noi = _tren_remote(bare, "index.html")
+        if rc != 0 or day.returncode != 0 or "CUA A" not in noi or "CUA B" not in noi:
+            return False, f"rc={rc} đẩy={day.returncode}\n{noi}\n{out}"
+    return True, "gộp đủ hai bên"
+
+
+def ca_12_nhat_ky_khac_giu_du_dong(ma=None):
+    """PHẢI CHẶN · hai bên cùng nối dòng vào một nhật ký KHÁC file đang ghi: giữ dòng của cả hai
+    (sáng 28/12 mất 02 dòng log của máy nhà)."""
+    with tempfile.TemporaryDirectory() as t:
+        bare, A, B = _dung_san(t, ma)
+        _B_day(B, "logs/loai-tin.md", "nen\n", "nen")
+        _git(A, "pull", "-q", "origin", "main")
+        _B_day(B, "logs/loai-tin.md", "nen\ndong cua B\n")
+        (pathlib.Path(A) / "logs/loai-tin.md").write_text("nen\ndong cua A\n", encoding="utf-8")
+        _them_dong(A, "[21:14Z] nhip cua A")
+        rc, out = _chay(A)
+        _git(A, "add", "logs")
+        _git(A, "commit", "-q", "-m", "log")
+        _git(A, "push", "-q", "origin", "HEAD:main", kiem=False)
+        noi = _tren_remote(bare, "logs/loai-tin.md")
+        if rc != 0 or sorted(noi.splitlines()) != ["dong cua A", "dong cua B", "nen"]:
+            return False, f"rc={rc}\n{noi}\n{out}"
+    return True, "đủ dòng hai bên"
+
+
+def ca_13_lo_tin_da_commit_chua_day(ma=None):
+    """PHẢI CHẶN · A đã commit lô tin nhưng chưa đẩy, B đẩy trước, A ghi log: commit của A phải còn."""
+    with tempfile.TemporaryDirectory() as t:
+        bare, A, B = _dung_san(t, ma)
+        (pathlib.Path(A) / "index.html").write_text("LO TIN CUA A", encoding="utf-8")
+        _git(A, "add", "index.html")
+        _git(A, "commit", "-q", "-m", "Cap nhat ban tin")
+        _B_day(B, "data.txt", "cua B")
+        _them_dong(A, "[21:14Z] nhip cua A")
+        rc, out = _chay(A)
+        if rc != 0 or "nhip cua A" not in _log_tren_remote(bare):
+            return False, f"dòng log không lên được (rc={rc})\n{out}"
+        if "Cap nhat ban tin" not in _git(A, "log", "--format=%s", "-3").stdout:
+            return False, "commit bản tin của A bị gỡ mất"
+        if (pathlib.Path(A) / "index.html").read_text(encoding="utf-8") != "LO TIN CUA A":
+            return False, "nội dung lô tin của A bị đưa về bản cũ"
+    return True, "commit chưa đẩy còn nguyên"
+
+
 CAC_CA = [
     ("[01] CA CHÍNH · hai phiên ghi cùng log → giữ đủ cả hai dòng", ca_01_giu_du_hai_dong),
     ("[02] PHẢI CHẶN · chạy lại không nhân đôi dòng", ca_02_khong_nhan_doi),
@@ -283,6 +380,10 @@ CAC_CA = [
     ("[07] ĐỐI CHỨNG · index.html không bị đè", ca_07_khong_de_index_html),
     ("[08] PHẢI CHẶN · file không phải .log (state.json) bị từ chối", ca_08_tu_choi_file_khong_phai_log),
     ("[09] PHẢI CHẶN · repo đi sau remote không để lại file đã-sửa giả", ca_09_khong_de_file_cu_gia_ban),
+    ("[10] CA CHÍNH · tin chưa commit không đè câm bản máy kia vừa đẩy", ca_10_dung_do_dang_khong_de_cam),
+    ("[11] ĐỐI CHỨNG · sửa khác chỗ thì tự gộp", ca_11_khac_cho_thi_gop),
+    ("[12] PHẢI CHẶN · nhật ký khác giữ đủ dòng hai bên", ca_12_nhat_ky_khac_giu_du_dong),
+    ("[13] PHẢI CHẶN · lô tin đã commit chưa đẩy không bị gỡ", ca_13_lo_tin_da_commit_chua_day),
 ]
 
 
@@ -327,14 +428,36 @@ BAN_HONG = [
 # Bản hỏng của .github/scripts/ghi_so_push.py (hàm dùng chung mà script gọi vào).
 BAN_HONG_GSP = [
     ("bỏ bước kéo file cũ theo remote sau reset --mixed (sự cố 27/11)",
-     "            _dong_bo_file_cu(cu, rel)",
-     "            pass",
-     ["[09] PHẢI CHẶN · repo đi sau remote không để lại file đã-sửa giả"]),
+     "            dung = chua_day or _dong_bo_file_cu(nen, rel)",
+     "            dung = chua_day",
+     ["[09] PHẢI CHẶN · repo đi sau remote không để lại file đã-sửa giả",
+      "[10] CA CHÍNH · tin chưa commit không đè câm bản máy kia vừa đẩy"]),
 
     ("kéo theo remote CẢ file đang sửa dở (thành --hard trá hình)",
-     "                continue                       # đang sửa dở → không đụng",
-     "                pass",
-     ["[09] PHẢI CHẶN · repo đi sau remote không để lại file đã-sửa giả"]),
+     "        if blob_minh == blob_nen and not",
+     "        if True and not",
+     ["[09] PHẢI CHẶN · repo đi sau remote không để lại file đã-sửa giả",
+      "[10] CA CHÍNH · tin chưa commit không đè câm bản máy kia vừa đẩy"]),
+
+    ("bỏ qua file dữ liệu đụng nhau rồi vẫn dời HEAD (hành vi cũ, sự cố 28/12)",
+     "            dung.append(f)",
+     "            pass",
+     ["[10] CA CHÍNH · tin chưa commit không đè câm bản máy kia vừa đẩy"]),
+
+    ("không gộp, gặp file đang sửa là coi như đụng",
+     "gop = _gop_ba_ban(nen, f) if p.is_file() else None",
+     "gop = None",
+     ["[11] ĐỐI CHỨNG · sửa khác chỗ thì tự gộp"]),
+
+    ("nhật ký hai bên cùng nối thì không giữ cả hai",
+     '"--union", *ds]',
+     '"--ours", *ds]',
+     ["[12] PHẢI CHẶN · nhật ký khác giữ đủ dòng hai bên"]),
+
+    ("quên commit chưa đẩy của máy này",
+     "            dung = chua_day or _dong_bo",
+     "            dung = _dong_bo",
+     ["[13] PHẢI CHẶN · lô tin đã commit chưa đẩy không bị gỡ"]),
 ]
 
 

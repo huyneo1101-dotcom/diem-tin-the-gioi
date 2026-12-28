@@ -241,6 +241,16 @@ def ca_khong_keo_index_html_cua_remote():
         return True, con
 
 
+def ca_tin_dang_nap_do_con_nguyen():
+    """PHẢI CHẶN `reset --hard` ở lối HEAD có nhảy: máy kia chỉ đổi sổ, tin đang nạp dở phải còn."""
+    with Sanh() as s:
+        (s.B / "index.html").write_text("TIN DANG NAP DO", encoding="utf-8")
+        s.A_push("sukien")
+        rc, out = s.chay("sang")
+        con = (s.B / "index.html").read_text(encoding="utf-8")
+        return rc == 0 and con == "TIN DANG NAP DO", f"rc={rc}, index.html={con!r}\n{out}"
+
+
 def ca_het_vong_phai_keu():
     """PHẢI KÊU: bị chen mọi vòng → mã ≠ 0 + có `::error::`, KHÔNG được trả 0 cho êm."""
     with Sanh() as s:
@@ -331,6 +341,8 @@ CA = [
      ca_tinh_url_dung_mot_lan),
     ("PHẢI CHẶN · index.html của phiên mình KHÔNG bị bản remote đè (--mixed, không --hard)",
      ca_khong_keo_index_html_cua_remote),
+    ("PHẢI CHẶN · tin đang nạp dở còn nguyên khi HEAD nhảy (--mixed, không --hard)",
+     ca_tin_dang_nap_do_con_nguyen),
     ("PHẢI KÊU · hết vòng vẫn chưa push được → mã ≠ 0 + ::error::",
      ca_het_vong_phai_keu),
     ("ĐỐI CHỨNG · chen 2 vòng đầu thì vòng 3 phải thắng (có retry thật)",
@@ -349,12 +361,11 @@ CA = [
 # gỡ một lớp mà lớp kia gánh thì ca vẫn XANH và mình tưởng ca đó vô dụng.
 BAN_HONG = [
     ("dùng lại `git pull --rebase` như bản cũ (chính sự cố 30/07)",
-     [('_git("fetch", "-q", "origin", "main", kiem=True)\n'
-       '        _git("reset", "-q", "--mixed", "FETCH_HEAD", kiem=True)',
-       '_git("stash", "-q")\n        _git("stash", "-q", "pop", kiem=False)'),
+     [('            _git("reset", "-q", "--mixed", "FETCH_HEAD", kiem=True)',
+       '            pass'),
       ('if _git("checkout", "-q", "FETCH_HEAD", "--", rel).returncode != 0:',
        'if False:'),
-      ('if _git("push", "-q", "origin", "HEAD:main").returncode == 0:',
+      ('if _git("push", "-q", "origin", f"{dinh}:refs/heads/main").returncode == 0:',
        'if _git("pull", "--rebase", "-q", "origin", "main").returncode == 0 '
        'and _git("push", "-q", "origin", "HEAD:main").returncode == 0:')],
      ["CA CHÍNH · workflow kia push trước 7 giây → sổ PHẢI có đủ hai dòng"]),
@@ -372,8 +383,7 @@ BAN_HONG = [
     ("dùng `reset --hard` (kéo cả index.html của lô khác về)",
      [('_git("reset", "-q", "--mixed", "FETCH_HEAD", kiem=True)',
        '_git("reset", "-q", "--hard", "FETCH_HEAD", kiem=True)')],
-     ["PHẢI CHẶN · index.html của phiên mình KHÔNG bị bản remote đè "
-      "(--mixed, không --hard)"]),
+     ["PHẢI CHẶN · tin đang nạp dở còn nguyên khi HEAD nhảy (--mixed, không --hard)"]),
 
     # ⚠️ Neo đổi 02/08/2026: vòng lặp PHA 1 tách ra `day_len_remote()` để `ghi_log_push.py`
     # (log ngày) dùng CHUNG thay vì chép lại logic git. Văn bản in ra KHÔNG đổi.

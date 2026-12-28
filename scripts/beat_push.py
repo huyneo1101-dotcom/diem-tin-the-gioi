@@ -149,7 +149,8 @@ def _go_commit_chua_day() -> None:
     `pull --rebase` kế tiếp phải phát lại và xung đột, đúng kiểu kho kẹt sáng 24/12."""
     cha = gsp._git("rev-parse", "-q", "--verify", "HEAD~1").stdout.strip()
     dinh = gsp._git("rev-parse", "-q", "--verify", "FETCH_HEAD").stdout.strip()
-    if cha and cha == dinh:
+    doi = gsp._git("diff", "--name-only", "HEAD~1", "HEAD").stdout.split()
+    if cha and cha == dinh and doi == [STATE_REL]:   # commit khác (bản tin chưa đẩy) thì không gỡ
         gsp._git("reset", "-q", "--mixed", "FETCH_HEAD")
 
 

@@ -456,6 +456,25 @@ def ca_17_sau_done_khong_mat_dau_xong(ma=None):
         return rc == 10 and may.get("lastStatus") == "DONE", f"rc={rc}, trên máy {may}\n{out}"
 
 
+def ca_18_day_truot_khong_go_ban_tin(ma=None):
+    """PHẢI CHẶN · lô tin đã commit chưa đẩy, máy chủ từ chối nhịp tim: bước dọn commit treo
+    chỉ được gỡ commit nhịp tim, không được gỡ commit bản tin."""
+    with tempfile.TemporaryDirectory() as t:
+        bare, A, _ = _dung_san(t, ma)
+        _claim(A, "web-scan")
+        (A / "index.html").write_text("LO TIN CUA A", encoding="utf-8")
+        _git(A, "add", "index.html")
+        _git(A, "commit", "-q", "-m", "Cap nhat ban tin")
+        moc = bare / "hooks" / "pre-receive"
+        moc.parent.mkdir(exist_ok=True)
+        moc.write_text("#!/bin/sh\nexit 1\n")
+        moc.chmod(0o755)
+        time.sleep(1.1)
+        out = _goi_ham(A, "print('MA', b.beat_and_push('web-scan', vong=1)[0])")
+        con = _git(A, "log", "--format=%s", "-1").stdout.strip()
+        return "MA 1" in out and con == "Cap nhat ban tin", f"commit cuối: {con}\n{out}"
+
+
 CAC_CA = [
     ("[01] CA CHÍNH · hồi quy 19/09 — beat_push phải tới được remote", ca_01_chinh_hoi_quy),
     ("[02] ĐỐI CHỨNG · beat trần (cũ) không tới remote", ca_02_doi_chung_beat_tran_khong_toi_remote),
@@ -474,6 +493,7 @@ CAC_CA = [
     ("[15] PHẢI CHẶN · đẩy bị từ chối không để lại commit treo", ca_15_day_bi_tu_choi_khong_de_lai_rac),
     ("[16] PHẢI CHẶN · khai đẩy xong mà máy chủ không có khoá", ca_16_khai_day_xong_ma_may_chu_khong_co),
     ("[17] PHẢI CHẶN · nhịp sau done không xoá dấu xong", ca_17_sau_done_khong_mat_dau_xong),
+    ("[18] PHẢI CHẶN · đẩy trượt không gỡ commit bản tin", ca_18_day_truot_khong_go_ban_tin),
 ]
 
 
@@ -534,6 +554,8 @@ BAN_HONG = [
      "THU_MANG = 3 ", "THU_MANG = 1 ", ["13"]),
     ("để lại commit chưa đẩy", "beat_push.py",
      "        _go_commit_chua_day()\n        return", "        return", ["15"]),
+    ("dọn commit treo mà không xem commit đó của ai", "beat_push.py",
+     " and doi == [STATE_REL]:", ":", ["18"]),
     ("không đọc lại máy chủ, tin lời khai của bước đẩy", "beat_push.py",
      "        if rc == 0:\n            break\n",
      '        if rc == 0:\n            return MA_GIU, "tin loi khai"\n', ["16"]),
