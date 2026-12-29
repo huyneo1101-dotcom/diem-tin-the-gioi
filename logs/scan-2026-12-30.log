@@ -4,3 +4,5 @@
 [21:12Z] SKIP event-scan exit 11: phien khac dang chay (bat dau 04:05 gio VN). Phien nay khong nap su kien/tap tran/think-tank.
 [21:12Z] DINH CHINH dong truoc: lenh gh workflow run telegram-bot.yml bi tu choi (requires approval), CHUA kich duoc bot Telegram. Loc Jay Lam chi dua tren hang cho Supabase hien co (khong co file).
 [21:14Z] event-scan (local) DONE: +2 su kien ngoai giao, 0 tap tran, +5 bai think-tank (5 khai niem). Lo khong co bai Uc/Bien Dong.
+[21:40Z] SKIP (CI, phien sang som) web-scan exit 10: hom nay da xong luc 04:11 VN, so da gui co dong [sang] 04:13. Khong quet lai.
+[21:40Z] SKIP (CI) event-scan exit 10: da xong luc 04:13 VN. Khong lam lai.
