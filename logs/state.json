@@ -19,15 +19,13 @@
     }
   },
   "event-scan": {
-    "lastRunAt": "2026-12-30T04:05:33+07:00",
+    "lastRunAt": "2026-12-30T04:13:39+07:00",
     "lastSlot": "sang",
-    "lastStatus": "RUNNING",
-    "note": "dang quet",
+    "lastStatus": "DONE",
+    "note": "+2 su kien ngoai giao, 0 tap tran (khong co dien bien xac nhan duoc 29-30/12), +5 bai think-tank",
     "lastSuccess": {
       "toi": "2026-07-24",
-      "sang": "2026-12-29"
-    },
-    "phien": "may-nha-0b4c020d60",
-    "heartbeat": "2026-12-30T04:13:09+07:00"
+      "sang": "2026-12-30"
+    }
   }
 }
