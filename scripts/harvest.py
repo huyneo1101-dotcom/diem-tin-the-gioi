@@ -233,6 +233,8 @@ FORCE_TOPIC_URL = {
     "majorityleader.gov": "Nội bộ Mỹ",
     "jeffries.house.gov/feed": "Nội bộ Mỹ",
     "democrats.org/feed": "Nội bộ Mỹ",
+    "gop.gov/feed": "Nội bộ Mỹ",
+    "democrats-intelligence.house.gov": "Nội bộ Mỹ",
     "democrats-foreignaffairs.house.gov/feed": "Nội bộ Mỹ",
 }
 

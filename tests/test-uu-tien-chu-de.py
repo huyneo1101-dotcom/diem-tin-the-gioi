@@ -373,6 +373,12 @@ def ca_20():
     assert f(u, "Prime Minister Carney speaks with President Trump") == "Nội bộ Mỹ"
     assert f(u, "Join us for Canada Day") is None
     assert f("https://example.com/rss", "Trump speaks") is None
+    # mọi trang của Quốc hội, hai đảng, Bộ Chiến tranh khai "Nội bộ Mỹ" trong bảng phải được gán cứng
+    bang = (pathlib.Path(__file__).resolve().parent.parent / "CLAUDE.md").read_text(encoding="utf-8")
+    khoi = bang[bang.index("TRỌNG TÂM AN NINH MỸ + CHÍNH PHỦ"):bang.index("### Trang CHÍNH THỨC Mỹ có RSS")]
+    hut = [d for d in khoi.split("\n") if d.startswith("| ") and "Nội bộ Mỹ" in d
+           and not HV.forced_topic(d.split("|")[1].strip(), d.split("|")[2].strip())]
+    assert not hut, f"trang khai chủ đề mà chưa gán cứng: {hut}"
 
 
 def ca_21():
@@ -411,6 +417,8 @@ CA = [
 # Mỗi dòng: (nhãn, (chuỗi tìm, chuỗi thay), các ca PHẢI ĐỎ).
 # Neo kèm dòng liền kề để không khớp nhầm chỗ khác trong harvest.py.
 BAN_HONG = [
+    ("quên gán cứng trang của một đảng",
+     ('    "gop.gov/feed": "Nội bộ Mỹ",\n', ''), [20]),
     ("gỡ bước xét trọng tâm an ninh Mỹ khỏi match_topic",
      ("    if nhom_trong_tam(text) and not la_tap_tran and not neo_uc_bien_dong(text):", "    if False:"), [16]),
     ("trọng tâm hút cả địa bàn Úc/Anh/Biển Đông",
