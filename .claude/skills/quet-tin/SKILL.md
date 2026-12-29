@@ -37,6 +37,18 @@ quyết định (Huy nâng 2 → 5 ngày 18/09/2026), vì một chủ đề đ�
 Best-effort ở phần VƯỢT sàn — thiếu thì thôi, KHÔNG bịa; nhưng phần DƯỚI sàn thì chưa được chốt lô,
 phải đi thêm một vòng nguồn nữa (xem "SÀN CỨNG 05 TIN MỖI MỤC" ở Bước 4a):
 
+⭐ **TRỌNG TÂM AN NINH MỸ — Huy chốt 29/12/2026, GHI ĐÈ thứ tự cũ của chủ đề 1:** *"thiếu chiến lược an
+   ninh Mỹ, ưu tiên Bộ chiến tranh, quốc hội Mỹ, đảng cộng hòa, đảng dân chủ"*. HẠNG 1 nay gồm BA làn
+   ngang nhau, làn nào cũng BẮT BUỘC tự tìm, có tin đúng khung ngày thì lấy tối thiểu:
+   - **Quốc hội** (nhóm 1 bên dưới): **≥3 tin** điều trần, bỏ phiếu, quyền chiến tranh, ngân sách quốc phòng.
+   - **Bộ Chiến tranh + chiến lược an ninh** (nhóm 6): **≥3 tin** về chiến lược quốc gia, chỉ thị và phát
+     biểu của Bộ trưởng Chiến tranh, bố trí lực lượng, học thuyết. Category `Chính trị`; tin khí tài và
+     hợp đồng vẫn là chủ đề 3.
+   - **Hai đảng** (nhóm 7): **≥1 tin đảng Cộng hoà và ≥1 tin đảng Dân chủ** về lập trường an ninh, đối
+     ngoại, chia rẽ nội bộ, lãnh đạo hai viện. Đưa cả hai phía, không lấy một bên.
+   Làn nào không có tin thật thì ghi tên làn và lý do vào `scan-gaps.json`, KHÔNG bịa, KHÔNG nới ngày.
+   Các nhóm 2-5 và 8 (đối ngoại, hành động quân sự) lấy sau, nhưng sàn 05 tin mục Đối ngoại Mỹ giữ nguyên.
+
 1. **Nội bộ Mỹ — 5 NHÓM, HAI HẠNG ƯU TIÊN** (chỉ thị Huy 27/07/2026, GHI ĐÈ mức "SIẾT" cũ) — `usNews`,
    category `Chính trị` (nhóm 4 có thể `Kinh tế`). **BẮT BUỘC vét cạn nhóm (1) TRƯỚC; chỉ khi chưa đủ
    chỉ tiêu 12–18 bài mới lấy sang các nhóm còn lại — và (2)(3)(4)(5) NGANG HÀNG, không có thứ tự giữa
@@ -288,7 +300,7 @@ Chỉ **5 luồng** (luồng D chỉ còn tập trận vì Mali đã bỏ 14/11/
 
 | Agent | Chủ đề | Sản lượng (24h, nới 48h nếu thiếu) |
 |---|---|---|
-| A | **Nội bộ Mỹ (5 nhóm, 2 hạng)** → `usNews` cat `Chính trị`/`Kinh tế` | **12–18** (≥5 bài neo đối ngoại) — vét cạn nhóm (1) điều trần + bỏ phiếu TRƯỚC, thiếu mới lấy sang (2) sáng kiến/chiến lược các bộ · (3) biểu tình · (4) kinh tế Mỹ + Nhà Trắng/nội các · (5) bầu cử — bốn nhóm này NGANG HÀNG. Xem PHẠM VI MỚI mục 1. Prompt agent phải nêu RÕ hai hạng này và bắt agent báo lại đã cạn nhóm 1 chưa + số bài mỗi nhóm. ⛔ Nhóm 2 riêng phải nêu RÕ nhánh "đối ngoại/ngoại giao" là mục tiêu chủ động (không phải may rủi) — mục "Đối ngoại Mỹ" có sàn riêng 05 tin, xem PHẠM VI MỚI mục 1 nhóm 2. |
+| A | **Nội bộ Mỹ (5 nhóm, 2 hạng)** → `usNews` cat `Chính trị`/`Kinh tế` | **12–18** (≥5 bài neo đối ngoại) — vét BA LÀN HẠNG 1 trước: Quốc hội ≥3 · Bộ Chiến tranh + chiến lược an ninh ≥3 · đảng Cộng hoà ≥1 và đảng Dân chủ ≥1 (chép nguyên khối ⭐ TRỌNG TÂM AN NINH MỸ vào prompt, bắt agent báo số bài từng làn), thiếu mới lấy sang (2) sáng kiến/chiến lược các bộ · (3) biểu tình · (4) kinh tế Mỹ + Nhà Trắng/nội các · (5) bầu cử — bốn nhóm này NGANG HÀNG. Xem PHẠM VI MỚI mục 1. Prompt agent phải nêu RÕ hai hạng này và bắt agent báo lại đã cạn nhóm 1 chưa + số bài mỗi nhóm. ⛔ Nhóm 2 riêng phải nêu RÕ nhánh "đối ngoại/ngoại giao" là mục tiêu chủ động (không phải may rủi) — mục "Đối ngoại Mỹ" có sàn riêng 05 tin, xem PHẠM VI MỚI mục 1 nhóm 2. |
 | B | **Úc & Biển Đông** → `worldNews` | **15–20** — Úc (region IPAC) + Biển Đông (region Đông Á) + Anh. ⛔ Ba nhánh Anh · Australia · Biển Đông mỗi nhánh **≥5 bài**, vì file Word tách thành 03 tiểu mục có sàn riêng. Đủ tổng mà một nhánh thiếu là HỤT. |
 | C | **CNQS Mỹ** → `usNews` cat `Công nghệ quân sự` | **6–10** — khí tài/hệ thống cụ thể. |
 | D | **Tập trận đang diễn ra** | 1–2 (`exerciseUpdates`). Mali bỏ hẳn 14/11/2026. |

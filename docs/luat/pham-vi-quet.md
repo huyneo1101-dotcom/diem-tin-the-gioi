@@ -42,6 +42,22 @@ bài, khung 24 GIỜ gần nhất — nới 48h nếu chủ đề đó thiếu (
 26 thì chỉ được lấy tin tối đa là ngày 25, không được phép lấy tin ngày 24"*). Tin cũ hơn thì BỎ, ghi
 `logs/loai-tin.md` + nêu lý do trong `scan-gaps.json`, thà chủ đề về 0. Đã cưỡng bức bằng `add_news.py`
 (kiểm ngày 2 lớp — xem mục Guardrail), nên neo lùi `date` batch không lách được nữa.
+⭐ **TRỌNG TÂM AN NINH MỸ (Huy chốt 29/12/2026) — ghi đè thứ tự nhóm của chủ đề 1.** Hạng 1 gồm ba làn
+ngang nhau: nhóm 1 Quốc hội · nhóm 6 Bộ Chiến tranh + chiến lược an ninh · nhóm 7 đảng Cộng hoà và đảng Dân
+chủ. Từ khoá: `topics.TRONG_TAM_AN_NINH_MY`, xét TRƯỚC "CNQS Mỹ"; `harvest.sap_ung_vien` trộn luân phiên ba
+làn với phần còn lại. Chỉ tiêu từng làn: `.claude/skills/quet-tin/SKILL.md`.
+📓 *Nguyên nhân gốc, đo 29/12/2026:* (i) tên nước chủ nhà bị lấy làm từ khoá tập trận ("cuba", "singapore",
+"kenya") nên 254/327 ứng viên rơi vào mục Tập trận, Nội bộ Mỹ còn 08; (ii) 08 cuộc tập trận đã tàn vẫn "đang
+diễn ra" vì ô ngày viết khuôn lạ; (iii) bộ từ khoá không có tên hai đảng, Bộ Chiến tranh, chiến lược. Vá ở
+`tap_tran.DIA_DANH_QUA_RONG`, `tap_tran.doc_dai_ngay` cùng `index.html::evRange`, `topics.py`. Canh:
+`tests/test-uu-tien-chu-de.py` ca 16-21, `tests/test-mali-va-tap-tran.py` ca 32-34.
+⛔ *Nguồn đã thử hỏng 29/12/2026, đừng thử lại:* gop.com · republicanleader, democrats, republican `.senate.gov` ·
+democrats-armedservices.house.gov · dscc.org · dhs.gov · cisa.gov · Washington Examiner · Washington Times ·
+Military.com · CNAS · Brookings · AEI · ISW (không có luồng tin) · mod.go.jp · mofa.go.jp · mea.gov.in ·
+bmvg.de · auswaertiges-amt.de · diplomatie.gouv.fr · mfa.gov.cn · mod.gov.cn · pna.gov.ph · dfa.gov.ph · mindef,
+mfa `.gov.sg` · NATO · EEAS · OSCE. Sống nhưng bài cũ: NRCC (04/11), RAND, CBO, Stimson, DSCA, mofa.go.kr.
+⚠️ Hạ viện đổi đảng nắm quyền đầu tháng 01/2027 (Jeffries là Chủ tịch được chỉ định): soi lại `speaker.gov`,
+`majorityleader.gov` và hai trang "Phe Dân chủ" xem nội dung thuộc đảng nào, có đổi địa chỉ không.
 1. **Nội bộ Mỹ — 5 NHÓM, HAI HẠNG ƯU TIÊN (chỉ thị Huy 27/07/2026, GHI ĐÈ mức "SIẾT" cũ).**
    **BẮT BUỘC tìm cho hết nhóm (1) trước; chỉ khi KHÔNG ĐỦ CHỈ TIÊU mới lấy sang các nhóm còn lại —
    và (2), (3), (4), (5) NGANG HÀNG NHAU, không có thứ tự giữa chúng.**

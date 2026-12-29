@@ -1512,7 +1512,14 @@ function datesChu(d){
   return a.d+'/'+a.mo+'/'+a.y+' - '+b.d+'/'+b.mo+'/'+b.y;
 }
 function evRange(ev){
-  var s=datesChu(ev.dates).replace(/[–—]/g,'-'),m;
+  var s=datesChu(ev.dates).normalize('NFC').replace(/[–—]/g,'-').replace(/(\d{4})-(\d{2})-(\d{2})/g,'$3/$2/$1').replace(/\s*tháng\s*(\d{1,2})\s*,?\s*(?:năm\s*)?(\d{4})/g,'/$1/$2').replace(/\s*tháng\s*(\d{1,2})(?=\s*-)/g,'/$1'),m;
+  // Chưa công bố ngày kết thúc: tính đang chạy 21 ngày kể từ mốc đầu (khớp tap_tran.py::NGAY_MO)
+  if(/chưa công bố|chưa rõ|kéo dài vài tuần/.test(s)&&(m=s.match(/(\d{1,2})\/(\d{1,2})\/(\d{4})/))){
+    var z=new Date(Date.UTC(+m[3],+m[2]-1,+m[1]+21));
+    return {a:{d:+m[1],mo:+m[2],y:+m[3]},b:{d:z.getUTCDate(),mo:z.getUTCMonth()+1,y:z.getUTCFullYear()}};
+  }
+  m=s.match(/(\d{1,2})\/(\d{1,2})\/(\d{4})\s*-\s*(\d{1,2})\/(\d{1,2})\/(\d{4})/);
+  if(m)return {a:{d:+m[1],mo:+m[2],y:+m[3]},b:{d:+m[4],mo:+m[5],y:+m[6]}};
   // "20/7 - 7/8/2026" (ngày/tháng ở cả hai đầu) — thử TRƯỚC để không bị "day-day" bắt nhầm
   m=s.match(/(\d{1,2})\/(\d{1,2})\s*-\s*(\d{1,2})\/(\d{1,2})\/(\d{4})/);
   if(m)return {a:{d:+m[1],mo:+m[2],y:+m[5]},b:{d:+m[3],mo:+m[4],y:+m[5]}};

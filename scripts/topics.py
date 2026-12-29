@@ -104,8 +104,53 @@ WEAK_NEED_US = {
         "redistricting", "gerrymander", "gerrymandering", "early voting", "absentee",
         "mail-in", "senate race", "house race", "caucus",
         "bầu cử", "cử tri", "tranh cử", "ứng cử viên", "kiểm phiếu", "phiếu bầu",
+        # nhóm 8 ĐỐI NGOẠI + HÀNH ĐỘNG QUÂN SỰ của Mỹ (29/12/2026) — trước đó tin Mỹ đánh nước
+        # khác không khớp chủ đề nào, chỉ lọt nhờ lỗi từ khoá tập trận.
+        "airstrike", "airstrikes", "strikes on", "strike on", "strikes", "military action",
+        "military operation", "troops", "foreign policy", "diplomatic ties", "ceasefire",
+        "war on", "state department", "rubio", "tập kích", "không kích", "tấn công",
+        "động binh", "đối ngoại",
+        # hai đảng viết tiếng Việt: Hàn, Nhật, Đài Loan cũng có "đảng Dân chủ" nên phải kèm Mỹ
+        "đảng cộng hòa", "đảng cộng hoà", "đảng dân chủ", "phe cộng hòa", "phe dân chủ",
+        "nghị sĩ", "chiến lược an ninh", "chiến lược quốc phòng",
     ],
 }
+
+# ⭐ TRỌNG TÂM AN NINH MỸ (Huy chốt 29/12/2026: *"thiếu chiến lược an ninh Mỹ, ưu tiên Bộ chiến
+# tranh, quốc hội Mỹ, đảng cộng hòa, đảng dân chủ"*). `match_topic` xét bảng này TRƯỚC "CNQS Mỹ":
+# để sau thì chữ "pentagon" kéo tin chính sách sang mục khí tài. Từ nào cũng phải tự neo vào Mỹ.
+# ⛔ Không thêm "joint chiefs" (Hàn Quốc cũng có) và "congress" trần (đảng Quốc đại Ấn Độ).
+TRONG_TAM_AN_NINH_MY = {
+    1: ["u.s. congress", "us congress", "u.s. senate", "us senate", "u.s. house", "us house",
+        "u.s. lawmakers", "us lawmakers", "u.s. senators", "us senators", "capitol hill",
+        "war powers", "gang of 8", "gang of eight", "senate foreign relations",
+        "house foreign affairs", "senate intelligence", "house intelligence",
+        "quốc hội mỹ", "hạ viện mỹ", "thượng viện mỹ", "nghị sĩ mỹ"],
+    6: ["national security strategy", "national defense strategy", "national military strategy",
+        "nuclear posture review", "department of war", "war department", "secretary of war",
+        "war secretary", "defense secretary", "hegseth", "elbridge colby", "pentagon chief",
+        "u.s. strategy", "us strategy", "u.s. force posture", "us force posture",
+        "u.s. military strategy", "monroe doctrine", "bộ chiến tranh", "bộ trưởng chiến tranh"],
+    7: ["republican", "republicans", "gop", "democrat", "democrats", "democratic lawmakers",
+        "dems", "schumer", "jeffries", "thune", "mike johnson", "speaker johnson", "scalise",
+        "rnc", "dnc"],
+}
+_RE_TRONG_TAM = {g: [re.compile(r"(?<!\w)" + re.escape(k) + r"(?!\w)", re.IGNORECASE) for k in kws]
+                 for g, kws in TRONG_TAM_AN_NINH_MY.items()}
+# Tin mua sắm, khí tài vẫn thuộc CNQS Mỹ; "Liberal Democrats" là đảng của Anh/Nhật.
+_RE_KHONG_TRONG_TAM = re.compile(
+    r"(?<!\w)(contracts?|awarded|awards|prototypes?|liberal democrat(?:s|ic)?|"
+    r"sweden democrats)(?!\w)", re.IGNORECASE)
+
+
+def nhom_trong_tam(text: str) -> int:
+    """1 = Quốc hội · 6 = Bộ Chiến tranh/chiến lược · 7 = hai đảng · 0 = không thuộc trọng tâm."""
+    if _RE_KHONG_TRONG_TAM.search(text):
+        return 0
+    for g in (1, 6, 7):
+        if any(p.search(text) for p in _RE_TRONG_TAM[g]):
+            return g
+    return 0
 
 # Khớp theo ranh giới từ nên phải liệt kê CẢ dạng số nhiều: "midterm" không khớp "midterms"
 # (thực tế lọt: "Trump administration ... ahead of midterms" bị bỏ sót ở bản đầu).
@@ -406,12 +451,16 @@ US_SUBGROUPS = {
         "candidates", "redistricting", "gerrymander", "gerrymandering", "early voting",
         "absentee", "mail-in", "polling place", "senate race", "house race", "governor race",
         "dnc", "rnc", "caucus"],
+    # 8 — đối ngoại + hành động quân sự (29/12/2026). Nhóm 6, 7 khai ở TRONG_TAM_AN_NINH_MY.
+    8: ["airstrike", "airstrikes", "strikes on", "strike on", "strikes", "military action",
+        "military operation", "troops", "foreign policy", "diplomatic ties", "ceasefire",
+        "state department", "rubio", "tập kích", "không kích", "đối ngoại"],
 }
 _RE_SUB = {g: [re.compile(r"(?<!\w)" + re.escape(k) + r"(?!\w)", re.IGNORECASE) for k in kws]
            for g, kws in US_SUBGROUPS.items()}
 
 # Hạng ưu tiên: chỉ nhóm 1 được ưu tiên tuyệt đối; 2/3/4/5 ngang nhau.
-US_RANK = {1: 1, 2: 2, 3: 2, 4: 2, 5: 2, 9: 3}
+US_RANK = {1: 1, 6: 1, 7: 1, 2: 2, 3: 2, 4: 2, 5: 2, 8: 2, 9: 3}
 
 
 def us_subgroup(text: str) -> int:
@@ -419,14 +468,19 @@ def us_subgroup(text: str) -> int:
 
     Nhãn KHÁC hạng ưu tiên — dùng `us_rank()` để xếp thứ tự.
     """
-    for g in (1, 2, 3, 4, 5):
+    if any(p.search(text) for p in _RE_SUB[1]):
+        return 1
+    tt = nhom_trong_tam(text)
+    if tt:
+        return tt
+    for g in (2, 3, 4, 5, 8):
         if any(p.search(text) for p in _RE_SUB[g]):
             return g
     return 9
 
 
 def us_rank(subgroup: int) -> int:
-    """Hạng ưu tiên để XẾP: 1 = điều trần/bỏ phiếu (vét trước), 2 = bốn nhóm còn lại (ngang nhau)."""
+    """Hạng để XẾP: 1 = Quốc hội · Bộ Chiến tranh/chiến lược · hai đảng, 2 = các nhóm còn lại."""
     return US_RANK.get(subgroup, 3)
 
 
@@ -441,6 +495,10 @@ def match_topic(text: str, lang: str = "both"):
         tables.append(_RE_VI)
     if lang in ("en", "both"):
         tables.append(_RE_EN)
+    la_tap_tran = any(p.search(text) for t in tables for p in t.get(CHU_DE_TAP_TRAN, []))
+    # Trọng tâm an ninh Mỹ giành trước CNQS, nhưng nhường địa bàn Úc/Anh/Biển Đông (hai nhánh thưa).
+    if nhom_trong_tam(text) and not la_tap_tran and not neo_uc_bien_dong(text):
+        return "Nội bộ Mỹ"
     for table in tables:
         for topic, pats in table.items():
             if any(p.search(text) for p in pats):

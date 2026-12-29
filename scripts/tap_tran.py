@@ -116,12 +116,43 @@ def dates_chu(d):
     return "%d/%d/%d - %d/%d/%d" % (a + b)
 
 
+# ⛔ VÁ 29/12/2026: lượt quét sự kiện ghi ô `dates` theo 03 khuôn mà bản cũ không đọc được
+# ("2026-11-09 - 2026-11-13" · "05 - 18 tháng 10 năm 2026" · "Khai mạc ngày 04 tháng 12 năm 2026;
+# ngày kết thúc chưa công bố") nên rơi về `status` cũ: 08 cuộc đã tàn từ tháng 9-11 vẫn "đang
+# diễn ra" cuối tháng 12. Bản JS ở `index.html::evRange` phải sửa CÙNG LÚC (ca 34 so hai bên).
+NGAY_MO = 21
+_RE_NGAY_MO = re.compile(r"chưa công bố|chưa rõ|kéo dài vài tuần")
+
+
+def _chuan_ngay(s):
+    """Đưa ngày ISO và ngày viết chữ "tháng … năm …" về dạng dd/mm/yyyy."""
+    s = re.sub(r"[–—]", "-", unicodedata.normalize("NFC", s))
+    s = re.sub(r"(\d{4})-(\d{2})-(\d{2})", r"\3/\2/\1", s)
+    s = re.sub(r"\s*tháng\s*(\d{1,2})\s*,?\s*(?:năm\s*)?(\d{4})", r"/\1/\2", s)
+    return re.sub(r"\s*tháng\s*(\d{1,2})(?=\s*-)", r"/\1", s)
+
+
 def doc_dai_ngay(dates):
     """Bản Python của `index.html::evRange`. Trả (a, b) dạng số YYYYMMDD, hoặc None.
 
     THỨ TỰ 03 MẪU PHẢI GIỮ NGUYÊN — xem cảnh báo ở docstring đầu file.
     """
-    s = re.sub(r"[–—]", "-", dates_chu(dates))
+    s = _chuan_ngay(dates_chu(dates))
+    # Cuộc CHƯA công bố ngày kết thúc: tính đang chạy `NGAY_MO` ngày kể từ mốc đầu tiên đọc được.
+    if _RE_NGAY_MO.search(s):
+        m = re.search(r"(\d{1,2})/(\d{1,2})/(\d{4})", s)
+        if m:
+            import datetime
+            try:
+                a = datetime.date(int(m.group(3)), int(m.group(2)), int(m.group(1)))
+            except ValueError:
+                return None
+            b = a + datetime.timedelta(days=NGAY_MO)
+            return (int(a.strftime("%Y%m%d")), int(b.strftime("%Y%m%d")))
+    m = re.search(r"(\d{1,2})/(\d{1,2})/(\d{4})\s*-\s*(\d{1,2})/(\d{1,2})/(\d{4})", s)
+    if m:
+        d1, mo1, y1, d2, mo2, y2 = (int(x) for x in m.groups())
+        return (y1 * 10000 + mo1 * 100 + d1, y2 * 10000 + mo2 * 100 + d2)
     m = re.search(r"(\d{1,2})/(\d{1,2})\s*-\s*(\d{1,2})/(\d{1,2})/(\d{4})", s)
     if m:
         d1, mo1, d2, mo2, y = (int(x) for x in m.groups())
@@ -308,6 +339,33 @@ def nuoc_chu_nha(ex):
     return ds[0] if ds else ""
 
 
+# ⛔ TÊN NƯỚC, THỦ ĐÔ, VÙNG BIỂN LỚN KHÔNG ĐƯỢC LÀM TỪ KHOÁ TẬP TRẬN — vá 29/12/2026. Cuộc huấn
+# luyện ở Guantanamo có `location` "…, Cuba" nên "cuba" thành từ khoá, mà chủ đề Tập trận giành
+# bài trước mọi chủ đề khác: 254/327 ứng viên ngày 29/12 (cả loạt tin Quốc hội Mỹ, hai đảng, Lầu
+# Năm Góc về vụ đánh Cuba) rơi vào mục chỉ nhận 1-2 tin. Kèm "singapore", "kenya", "oman" và mảnh
+# chữ Việt "giai" ("Giai đoạn…"). Căn cứ, thành phố nhỏ (Darwin, Tindal, Yokosuka) VẪN giữ.
+DIA_DANH_QUA_RONG = frozenset("""
+afghanistan albania algeria angola argentina armenia australia austria azerbaijan bahrain
+bangladesh belarus belgium benin bolivia botswana brazil brunei bulgaria burundi cambodia
+cameroon canada chad chile china colombia congo croatia cuba cyprus czechia denmark djibouti
+ecuador egypt eritrea estonia ethiopia fiji finland france gabon georgia germany ghana greece
+greenland guam guatemala guinea guyana haiti honduras hungary iceland india indonesia iran iraq
+ireland israel italy jamaica japan jordan kazakhstan kenya korea kosovo kuwait kyrgyzstan laos
+latvia lebanon liberia libya lithuania luxembourg madagascar malawi malaysia maldives mali malta
+mauritania mauritius mexico moldova mongolia montenegro morocco mozambique myanmar namibia nepal
+netherlands nicaragua niger nigeria norway oman pakistan palau palestine panama paraguay peru
+philippines poland portugal qatar romania russia rwanda samoa senegal serbia singapore slovakia
+slovenia somalia spain sudan suriname sweden switzerland syria taiwan tajikistan tanzania
+thailand togo tonga tunisia turkey turkmenistan uganda ukraine uruguay uzbekistan vanuatu
+venezuela vietnam yemen zambia zimbabwe
+america britain england scotland wales europe africa asia arab emirates zealand
+washington london paris berlin moscow beijing tokyo seoul manila jakarta canberra delhi kyiv
+stockholm muscat hanoi taipei
+baltic pacific atlantic arctic mediterranean caribbean indian
+giai trung vinh quanh ngoai trong bang trên khoi
+""".split())
+
+
 def tu_khoa(ex):
     """Từ khoá nhận diện tin của cuộc này — bơm vào `topics.py` lúc chạy.
 
@@ -352,6 +410,8 @@ def tu_khoa(ex):
                 _manh_nuoc.update(p for p in phan if len(p) >= 3)
     for cum in re.findall(r"\b[A-Z][a-z]{3,}\b", str(ex.get("location") or "")):
         k = _khong_dau(cum)
+        if k in DIA_DANH_QUA_RONG:
+            continue
         if k not in _manh_nuoc:
             ra.append(k)
     # khử trùng, giữ thứ tự

@@ -108,3 +108,62 @@ CENTCOM 46.728B. Ở local, Navy (114.451B) và Marines (65.170B) cũng lấy đ
   mục) thay vì byte gốc đã lưu — đã vá tại nguồn (thêm `id_` vào URL), nghiệm thu chéo trên 8 domain
   khác đang dùng wayback trong `bang-tra-web.json`: không domain nào mất rescue, chỉ nhẹ hơn (không
   dính banner Wayback). Ca test `ca_26` trong `congcu/test-lay-trang.py` canh đúng chỗ này.
+
+## Dời nguyên văn từ `CLAUDE.md` ngày 29/12/2026: Tin nước Anh rỗng câm (05/09/2026)
+
+⛔ **TIN NƯỚC ANH TỪNG RỖNG CÂM VÌ HAI LỖI CHỒNG NHAU — vá 05/09/2026, đừng gỡ.** Huy hỏi
+*"sao điểm tin sáng nay không có tin của Anh vậy?"*: bản tin sáng 05/09 mục chủ đề 2 có 02 tin,
+không tin nào về Anh, trong khi cùng lúc đo được 06 ứng viên Anh ngày 04/09 hợp khung.
+(i) `harvest.parse_date` cắt chuỗi theo độ dài cố định 24 ký tự theo mẫu `+0000`, nên múi giờ
+Atom viết có dấu hai chấm (`+01:00`, dài 25) bị cụt và `%z` trượt — **20/20 item của feed Bộ
+Quốc phòng Anh ra ngày `?`** rồi bị agent loại vì không rõ ngày, phiên nào cũng vậy. Vá bằng
+`fromisoformat` đứng trước, `strptime` lùi xuống làm lưới hứng. (ii) Gán cứng chủ đề chỉ tra
+theo TÊN feed nên 12/20 item gov.uk không tự nhắc "UK"/"British" trong tiêu đề thì rơi hẳn
+(*"Key milestone reached for future Navy support ship"*, *"CDLS Industry Commendations 2026"*)
+— vá bằng `FORCE_TOPIC_URL` tra theo URL cho 03 nguồn chuyên tin Anh (gov.uk MoD · UK Defence
+Journal · Navy Lookout). ⚠️ **BBC News UK và Guardian Politics CỐ Ý đứng ngoài bảng gán cứng**
+— hai feed đó trộn thể thao, tội phạm địa phương, giải trí; gán cứng là kéo rác vào chủ đề.
+Bộ canh: `tests/test-ngay-feed-va-gan-chu-de.py` — **14 ca (07 ca PHẢI CHẶN) · `--tu-kiem` bắt
+6/6 bản hỏng**, đã nạp `BO_TEST` của `HeThong/khoe.py`.
+
+## Dời nguyên văn từ `CLAUDE.md` ngày 29/12/2026: Domain đã thử không dùng được 21/09/2026
+
+⛔ **Domain đã thử KHÔNG dùng được ngày 21/09/2026 — đừng thử lại:**
+- Úc: The New Daily (403) · Australian Defence Magazine (404) · Australian Institute of
+  International Affairs (301) · Parliament of Australia `aph.gov.au` (302, cần đăng nhập) ·
+  PM.gov.au `/rss/media-releases` (404) · Home Affairs (404) · Australian Federal Police
+  (404) · DFAT `rss.xml` (sống nhưng là danh mục tĩnh "Heads of Government" theo từng nước,
+  bài mới nhất 28/10/2025 — không phải feed tin) · 7NEWS `/rss` (sống, 100 item nhưng gần
+  hết thể thao/tội phạm/giải trí, mật độ tin chính trường quá thấp để đáng thêm) · SBS News
+  (timeout) · AAP (404) · Canberra Times mọi biến thể `/rss/*.xml` (404, trang đổi cấu trúc).
+- Biển Đông: Malay Mail (sống nhưng thuần tin nội địa Malaysia) · Bangkok Post topstories
+  (sống nhưng thuần tin nội địa Thái — Thái không phải bên tranh chấp) · Jakarta Post/
+  Jakarta Globe (404) · New Straits Times (404) · BenarNews (400) · Nikkei Asia
+  `asia.nikkei.com/rss/feed/nar` (200 nhưng 0 item, rỗng) · USNI News (403) · Naval News
+  (503, chặn bằng trang kiểm tra Cloudflare) · East Asia Forum (403) · Stimson Center (sống
+  nhưng đứng, bài mới nhất 13 ngày trước lúc đo) · Splash247 (sống nhưng thuần tin thương
+  mại hàng hải, không phải tin an ninh/tranh chấp) · Breaking Defense, Defense News (sống,
+  chất lượng cao nhưng thuộc hẳn chủ đề CNQS Mỹ, không lệch Úc/Biển Đông — chủ đề đó đã đủ
+  nguồn, không thêm để tránh phình bảng).
+- Anh: RUSI (301/404) · IISS (403) · Chatham House (403) · Royal Navy `royalnavy.mod.uk`
+  (403) · UK Parliament Commons Library (sống nhưng thuần chính sách nội địa — thuế, visa,
+  không đụng quốc phòng/đối ngoại) · The Telegraph (402, tường phí) · Reuters UK (401) ·
+  Politico Europe (403) · Sky News Politics (sống nhưng thuần chính trường nội địa Anh,
+  trùng vùng phủ với Guardian Politics đã có).
+
+## Dời nguyên văn từ `CLAUDE.md` ngày 29/12/2026: Chẩn đoán trang .mil 30/07/2026
+
+⛔ **Câu cũ "máy Mac không phân giải nổi DNS zone `.mil`" ĐÚNG VỚI `af.mil`, SAI VỚI `army.mil`.**
+Đo lại 30/07: `socket.getaddrinfo('www.army.mil')` trả **118.69.17.187** (node Akamai đặt trong hạ tầng
+FPT), TLS bắt tay xong xuôi, rồi server trả **403 Access Denied** — tức bị chặn **vân tay TLS**, không
+phải DNS. Đi bằng `impersonate="chrome"` thì ra 200 và 45 item nội dung THẬT (đã đọc tận nơi: bài
+"21st Theater Signal Brigade holds change of command ceremony", pubDate 29/07/2026).
+- **`dig` NÓI DỐI ở đây, `getaddrinfo` mới là thứ ứng dụng dùng.** `dig www.army.mil` trả *"connection
+  timed out; no servers could be reached"* (nó hỏi thẳng authority của zone `.mil`, vướng DNSSEC) trong
+  khi resolver hệ thống trả IP bình thường. Chẩn đoán DNS bằng `dig` rồi kết luận "không phân giải được"
+  là cách sinh ra ghi chú sai này. Kiểm bằng `python3 -c "import socket;print(socket.getaddrinfo(h,443))"`.
+- **Đo đa luồng cho ra kết quả SAI ở đây.** Vòng dò 8 luồng chấm cả `af.mil` lẫn `army.mil` là `000`;
+  đo lẻ tuần tự thì `af.mil` ra **200/20 item** còn `army.mil` ra **403**. Cùng bẫy đã ghi ở mục "Kết quả
+  dò TOÀN BỘ nguồn": thấy nguồn đang dùng bỗng báo hỏng thì **kiểm lại lẻ** trước khi gạch tên.
+- `af.mil` vẫn thuộc nhóm chập chờn (getaddrinfo lúc được lúc không) → cứ để trong bảng, `kiem_nguon.py`
+  xếp nó vào nhóm VÀNG "chỉ CI lấy được ổn định", không kêu ĐỎ mỗi sáng.

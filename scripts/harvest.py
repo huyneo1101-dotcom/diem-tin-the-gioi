@@ -118,6 +118,11 @@ GNEWS_QUERIES = {
     topics.CHU_DE_TAP_TRAN: [],
     # 4 NHÓM theo thứ tự ưu tiên Huy chốt 27/07/2026 — nhóm 1 trước, thiếu mới tới 2/3/4.
     "Nội bộ Mỹ": [
+        # (6) CHIẾN LƯỢC AN NINH + BỘ CHIẾN TRANH, (7) HAI ĐẢNG — trọng tâm từ 29/12/2026
+        '"National Security Strategy" OR "National Defense Strategy" OR "force posture" U.S.',
+        'Hegseth OR "Department of War" OR "Secretary of War" OR "Elbridge Colby"',
+        'Republicans Congress "national security" OR defense OR "war powers"',
+        'Democrats Congress "national security" OR defense OR "war powers"',
         # (1) điều trần + bỏ phiếu thông qua dự luật  ← BẮT BUỘC, tìm trước
         '"Senate Armed Services" hearing OR "House Armed Services" markup OR testimony',
         '"House passes" OR "Senate passes" OR "committee approves" bill',
@@ -217,7 +222,33 @@ FORCE_TOPIC_URL = {
     "homeland.house.gov/feed": "Nội bộ Mỹ",
     "waysandmeans.house.gov/feed": "Nội bộ Mỹ",
     "breakingdefense.com/category/congress": "Nội bộ Mỹ",
+    # ── Trọng tâm an ninh Mỹ, thêm 29/12/2026: mỗi luồng chỉ đăng việc của đúng một cơ quan
+    # hoặc một đảng, tiêu đề hay thiếu tên nước ("Hegseth Speaks at…", "2026 Cyber Strategy").
+    "whitehouse.gov/news/feed": "Nội bộ Mỹ",
+    "state.gov/rss-feed": "Nội bộ Mỹ",
+    "ContentType=5&Site=945": "Nội bộ Mỹ",
+    "ContentType=11&Site=945": "Nội bộ Mỹ",
+    "ContentType=13&Site=945": "Nội bộ Mỹ",
+    "speaker.gov/feed": "Nội bộ Mỹ",
+    "majorityleader.gov": "Nội bộ Mỹ",
+    "jeffries.house.gov/feed": "Nội bộ Mỹ",
+    "democrats.org/feed": "Nội bộ Mỹ",
+    "democrats-foreignaffairs.house.gov/feed": "Nội bộ Mỹ",
 }
+
+# Trang CHÍNH PHỦ NƯỚC KHÁC (29/12/2026): chỉ lấy bài nói tới Mỹ, vào nhánh đối ngoại của chủ đề 1.
+# Phân biệt hoa thường có chủ ý: "US" là nước Mỹ, "us" là đại từ.
+CHINH_PHU_NUOC_KHAC = ("api.io.canada.ca", "pm.gc.ca", "consilium.europa.eu", "ec.europa.eu",
+                       "president.gov.ua", "kremlin.ru", "beehive.govt.nz", "kantei.go.jp",
+                       "mofa.go.kr", "elysee.fr", "press.un.org")
+_RE_NHAC_MY = re.compile(r"\b(?:US|U\.S\.|USA|United States|Trump|Rubio|Hegseth|Washington|"
+                         r"American?|États-Unis)(?!\w)")
+
+
+def chu_de_chinh_phu(url: str, tieu_de: str):
+    if any(m in (url or "") for m in CHINH_PHU_NUOC_KHAC) and _RE_NHAC_MY.search(tieu_de or ""):
+        return "Nội bộ Mỹ"
+    return None
 
 
 def forced_topic(name: str, url: str):
@@ -703,7 +734,7 @@ def harvest_rss(window):
             VET_NGUON.setdefault("feed_rong", []).append((name, url))
         for title, link, pub, _ in raw:
             d = parse_date(pub)
-            topic = forced or match_topic(title, "both")
+            topic = forced or match_topic(title, "both") or chu_de_chinh_phu(url, title)
             if not topic:
                 continue
             if d is not None and d not in window_for(topic, window):
@@ -996,10 +1027,22 @@ def sap_ung_vien(topic: str, lst: list) -> list:
         # (2 sáng kiến/chiến lược · 3 biểu tình · 4 kinh tế+nội các · 5 bầu cử), nên xếp
         # theo `us_rank` chứ KHÔNG theo số nhóm; xếp theo số nhóm sẽ dìm bầu cử xuống cuối.
         # Xếp thuần theo ngày cũng hỏng: nhóm đăng dày (biểu tình/bầu cử/thuế quan) chiếm hết chỗ.
+        # ⭐ 29/12/2026 (Huy: ưu tiên Bộ Chiến tranh, Quốc hội, hai đảng): hạng 1 nay có BA làn
+        # (1 Quốc hội · 6 Bộ Chiến tranh/chiến lược · 7 hai đảng). Trộn LUÂN PHIÊN ba làn đó với
+        # làn "còn lại", vì ngày nóng một làn đủ sức chiếm hết trần in và dìm mục Đối ngoại Mỹ.
         for h in lst:
             h["nhom"] = us_subgroup(h["tieu_de"])
-        return sorted(lst, key=lambda x: (us_rank(x["nhom"]), x["ngay"] == "?",
-                                          -_daykey(x["ngay"])))
+        lan = {1: [], 6: [], 7: [], 0: []}
+        for h in sorted(lst, key=lambda x: (us_rank(x["nhom"]), x["ngay"] == "?",
+                                            -_daykey(x["ngay"]))):
+            lan[h["nhom"] if h["nhom"] in lan else 0].append(h)
+        # tin ngày "?" của mọi làn xuống cuối, đừng để chiếm chỗ tin có ngày thật
+        ra, cuoi = [], []
+        for i in range(max(len(v) for v in lan.values())):
+            for v in lan.values():
+                if i < len(v):
+                    (cuoi if v[i]["ngay"] == "?" else ra).append(v[i])
+        return ra + cuoi
     if topic == CHU_DE_DIA_BAN:
         theo_nhanh = {n: [] for n in NHANH_DIA_BAN}
         for h in sorted(lst, key=lambda x: (x["ngay"] == "?", -_daykey(x["ngay"]))):
@@ -1097,8 +1140,8 @@ def main():
             print("   (không có ứng viên nào trong khung hôm nay + hôm qua)")
         ordered = sap_ung_vien(topic, lst)
         if topic == "Nội bộ Mỹ":
-            print("   (hạng 1 = nhóm 1 điều trần+bỏ phiếu, vét trước; "
-                  "nhóm 2/3/4/5 NGANG NHAU, xếp theo ngày)")
+            print("   (hạng 1, trộn luân phiên: nhóm 1 Quốc hội · nhóm 6 Bộ Chiến tranh + chiến "
+                  "lược an ninh · nhóm 7 đảng Cộng hoà/Dân chủ; nhóm 2/3/4/5/8 NGANG NHAU)")
         elif topic == CHU_DE_DIA_BAN:
             print("   (trộn LUÂN PHIÊN 03 nhánh Australia · Anh · Biển Đông để nhánh thưa "
                   "không bị nhánh đăng dày dìm khỏi trần in — sàn 05 tin mỗi mục)")

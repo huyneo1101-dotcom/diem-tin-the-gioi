@@ -481,6 +481,50 @@ def ca_31():
         shutil.rmtree(d, ignore_errors=True)
 
 
+_KHUON_NGAY = [("2026-11-09 - 2026-11-13", (20261109, 20261113)),
+               ("05 - 18 tháng 10 năm 2026", (20261005, 20261018)),
+               ("07 - 08 tháng 10, 2026", (20261007, 20261008)),
+               ("28 tháng 12 năm 2026 - 05 tháng 1 năm 2027", (20261228, 20270105)),
+               ("Khai mạc ngày 04 tháng 12 năm 2026; ngày kết thúc chưa công bố", (20261204, 20261225)),
+               ("20/7 – 7/8/2026", (20260720, 20260807)), ("24/7/2026", (20260724, 20260724)),
+               ("Tháng 9/2026", None)]
+
+
+def ca_32():
+    """PHẢI CHẶN — "cuba" từng kéo 254/327 ứng viên vào mục Tập trận (29/12/2026)."""
+    ks = TT.tu_khoa({"name": "Huấn luyện của Mỹ (Cuba)", "location": "Vịnh Guantanamo, Cuba; Kenya; "
+                     "Muscat, Oman; Giai đoạn hai tại Singapore"})
+    xau = {"cuba", "kenya", "oman", "muscat", "giai", "singapore"} & set(ks)
+    assert not xau, f"địa danh quá rộng thành từ khoá: {xau}"
+    assert "guantanamo" in ks, f"mất luôn tên căn cứ: {ks}"
+
+
+def ca_33():
+    for s, mong in _KHUON_NGAY:
+        assert TT.doc_dai_ngay(s) == mong, f"parse sai {s!r}: {TT.doc_dai_ngay(s)} (mong {mong})"
+    tan = {"name": "X", "status": "ongoing", "dates": "2026-11-09 - 2026-11-13"}
+    assert TT.dang_dien_ra([tan], "2026-12-29") == [], "cuộc tàn từ tháng 11 vẫn được bám"
+
+
+def ca_34():
+    jsc = "/System/Library/Frameworks/JavaScriptCore.framework/Versions/A/Helpers/jsc"
+    if not os.path.exists(jsc):
+        return
+    html = (REPO_THU / "index.html").read_text(encoding="utf-8")
+    src = html[html.index("function datesChu("):html.index("function effStatus(")]
+    thu = src + "\nvar f=function(x){return x.y*10000+x.mo*100+x.d;};\n" + "".join(
+        "var r=evRange({dates:%s});print(r?f(r.a)+','+f(r.b):'null');\n" % json.dumps(s, ensure_ascii=False)
+        for s, _ in _KHUON_NGAY)
+    d = pathlib.Path(tempfile.mkdtemp())
+    try:
+        (d / "thu.js").write_text(thu, encoding="utf-8")
+        ra = subprocess.run([jsc, str(d / "thu.js")], capture_output=True, text=True).stdout.split()
+    finally:
+        shutil.rmtree(d, ignore_errors=True)
+    mong = ["%d,%d" % m if m else "null" for _, m in _KHUON_NGAY]
+    assert ra == mong, f"JS lệch Python: {ra} (mong {mong})"
+
+
 CA = [
     ("[01] PHẢI CHẶN: .docx KHÔNG còn mục Mỹ – Mali", ca_01),
     ("[02] PHẢI CHẶN: tin Mali không rơi sang mục khác của .docx", ca_02),
@@ -513,13 +557,22 @@ CA = [
     ("[29] đối chứng: laTinMali phía JS cũng theo biên từ (jsc thật)", ca_29),
     ("[30] PHẢI CHẶN: ô dates dạng {start,end} đọc ra đúng dải", ca_30),
     ("[31] đối chứng: datesChu JS khớp dates_chu Python (jsc thật)", ca_31),
+    ("[32] PHẢI CHẶN: tên nước, thủ đô không thành từ khoá tập trận", ca_32),
+    ("[33] PHẢI CHẶN: 03 khuôn ngày lạ đọc được, cuộc đã tàn không còn 'đang diễn ra'", ca_33),
+    ("[34] PHẢI CHẶN: evRange JS khớp doc_dai_ngay Python (jsc thật)", ca_34),
 ]
 
 # (nhãn, (tìm, thay), các ca PHẢI ĐỎ)
 BAN_HONG = [
+    ("tên nước lại thành từ khoá tập trận (lỗi Cuba 29/12/2026)",
+     ("        if k in DIA_DANH_QUA_RONG:\n            continue\n", ""), [32]),
+    ("gỡ phép chuẩn ngày ISO và ngày viết chữ",
+     ("    s = _chuan_ngay(dates_chu(dates))", '    s = re.sub(r"[–—]", "-", dates_chu(dates))'), [33]),
+    ("bản JS thôi nhận cuộc chưa công bố ngày kết thúc",
+     ("  if(/chưa công bố|chưa rõ|kéo dài vài tuần/.test(s)&&(", "  if(false&&("), [34]),
     ("trả lại mục Mali vào .docx",
-     ('        (MUC_GHI_NGAY, sec3 + list(events)),\n    ]',
-      '        (MUC_GHI_NGAY, sec3 + list(events)),\n        ("Mỹ – Mali", mali),\n    ]'),
+     ('        (MUC_KHCN, sec4 + list(events)),\n    ]',
+      '        (MUC_KHCN, sec4 + list(events)),\n        ("Mỹ – Mali", mali),\n    ]'),
      [1]),
     ("bỏ mục Mali NHƯNG gỡ luôn phép lọc (tin Sahel dồn vào mục 1)",
      ("    mali = [it for it in us + world if la_tin_mali(it)]",
@@ -620,7 +673,11 @@ def _dung_ban_sao(dich, tim, thay):
             (dich / thu_muc / ten).write_text(noi_dung, encoding="utf-8")
     for ten in ("index.html",):
         if (REPO / ten).exists():
-            shutil.copy2(REPO / ten, dich / ten)
+            noi_dung = (REPO / ten).read_text(encoding="utf-8")
+            if tim in noi_dung:
+                noi_dung = noi_dung.replace(tim, thay)
+                da_thay += 1
+            (dich / ten).write_text(noi_dung, encoding="utf-8")
     return da_thay
 
 
@@ -646,6 +703,7 @@ def tu_kiem():
     goc = "\n".join(
         (REPO / tm / t).read_text(encoding="utf-8")
         for tm, tens in _FILE_CHEP for t in tens if (REPO / tm / t).exists())
+    goc += "\n" + (REPO / "index.html").read_text(encoding="utf-8")
     hong = 0
     for nhan, (tim, thay), ca_phai_do in BAN_HONG:
         if goc.count(tim) != 1:

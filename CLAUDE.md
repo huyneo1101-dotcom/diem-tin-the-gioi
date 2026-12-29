@@ -102,7 +102,7 @@ vòng thử lại 60 giây. Gặp nhãn đó thì đi tìm phiên nào mở khun
 
 | # | Chủ đề | Nạp vào | Khung ngày |
 |---|---|---|---|
-| 1 | **Nội bộ Mỹ** — hạng 1: **toàn bộ điều trần + toàn bộ kết quả bỏ phiếu**; hạng 2 (ngang hàng nhau, chỉ lấy khi hạng 1 đã cạn): sáng kiến và chiến lược chính quyền trên kênh chính thống của các bộ · biểu tình · kinh tế Mỹ và động thái bộ sậu · bầu cử | `usNews`, cat `Chính trị` (nhóm kinh tế có thể là `Kinh tế`) | hôm nay + hôm qua |
+| 1 | **Nội bộ Mỹ** — hạng 1 (29/12/2026): **Quốc hội (điều trần, bỏ phiếu) · Bộ Chiến tranh và chiến lược an ninh · đảng Cộng hoà, đảng Dân chủ**; hạng 2 (ngang nhau, lấy khi hạng 1 đã cạn): sáng kiến và chiến lược chính quyền trên kênh chính thống của các bộ · biểu tình · kinh tế Mỹ và động thái bộ sậu · bầu cử | `usNews`, cat `Chính trị` (nhóm kinh tế có thể là `Kinh tế`) | hôm nay + hôm qua |
 | 2 | **Úc, ANH & Biển Đông** — mọi tin quân sự liên quan tới Úc, cả ba quân chủng; **tin đáng chú ý về nước Anh: quốc phòng, kinh tế, chính trường, đối ngoại (mở phạm vi 01/09/2026, `region: "Châu Âu/NATO"` — mở sang ANH chứ KHÔNG mở sang châu Âu)**; hoạt động quân sự và chiến tranh vùng xám ở Biển Đông; các nước ven vùng biển đó | `worldNews` | hôm nay + hôm qua |
 | 3 | **CNQS Mỹ** — khí tài, hệ thống, hợp đồng | `usNews`, cat `Công nghệ quân sự` | **lùi tới 3 ngày** |
 | 4 | ~~Mỹ – Mali~~ — **BỎ HẲN 14/11/2026** (Huy chốt: *"Bỏ chủ đề Mali"*): không quét, đã gỡ truy vấn, từ khoá và 02 nguồn chuyên Sahel (Long War Journal · AllAfrica). Giữ số 4 để các chỗ gọi «chủ đề 5» không lệch | — | — |
@@ -306,7 +306,6 @@ này (server trả gzip, parse ra nhị phân). Đừng gạch một nguồn khi
 |---|---|
 | NATO | `news.rss`, `rss/rss_newsroom.xml`, `rss.xml` đều 404 → `WebSearch site:nato.int` |
 | USNI News | 403 với **cả `curl` LẪN WebFetch** (Cloudflare) — agent cũng không đọc được |
-| Politico | Cloudflare "Just a moment"; WebFetch báo thẳng không fetch được domain này |
 | Al Arabiya | 403, trả HTML tiếng Ả Rập. Thử `/tools/rss`, `/rss.xml`, `/feed/rss2/en.xml` đều hỏng |
 | Reuters / AP / AFP | Không có RSS công khai ổn định — WebSearch (site:reuters.com / apnews.com) |
 | Báo Mới | Đã có `baomoi_sync.py` + `baomoi_topics.py` |
@@ -335,20 +334,7 @@ nguồn xem Phụ lục trong `.claude/skills/quet-tin/SKILL.md`.
 | **BBC News UK** | https://feeds.bbci.co.uk/news/uk/rss.xml | 28 item, mới 7h (đo 01/09/2026) |
 | **The Guardian — Politics (Anh)** | https://www.theguardian.com/politics/rss | 21 item, mới 7h (đo 01/09/2026) |
 
-⛔ **TIN NƯỚC ANH TỪNG RỖNG CÂM VÌ HAI LỖI CHỒNG NHAU — vá 05/09/2026, đừng gỡ.** Huy hỏi
-*"sao điểm tin sáng nay không có tin của Anh vậy?"*: bản tin sáng 05/09 mục chủ đề 2 có 02 tin,
-không tin nào về Anh, trong khi cùng lúc đo được 06 ứng viên Anh ngày 04/09 hợp khung.
-(i) `harvest.parse_date` cắt chuỗi theo độ dài cố định 24 ký tự theo mẫu `+0000`, nên múi giờ
-Atom viết có dấu hai chấm (`+01:00`, dài 25) bị cụt và `%z` trượt — **20/20 item của feed Bộ
-Quốc phòng Anh ra ngày `?`** rồi bị agent loại vì không rõ ngày, phiên nào cũng vậy. Vá bằng
-`fromisoformat` đứng trước, `strptime` lùi xuống làm lưới hứng. (ii) Gán cứng chủ đề chỉ tra
-theo TÊN feed nên 12/20 item gov.uk không tự nhắc "UK"/"British" trong tiêu đề thì rơi hẳn
-(*"Key milestone reached for future Navy support ship"*, *"CDLS Industry Commendations 2026"*)
-— vá bằng `FORCE_TOPIC_URL` tra theo URL cho 03 nguồn chuyên tin Anh (gov.uk MoD · UK Defence
-Journal · Navy Lookout). ⚠️ **BBC News UK và Guardian Politics CỐ Ý đứng ngoài bảng gán cứng**
-— hai feed đó trộn thể thao, tội phạm địa phương, giải trí; gán cứng là kéo rác vào chủ đề.
-Bộ canh: `tests/test-ngay-feed-va-gan-chu-de.py` — **14 ca (07 ca PHẢI CHẶN) · `--tu-kiem` bắt
-6/6 bản hỏng**, đã nạp `BO_TEST` của `HeThong/khoe.py`.
+⛔ Tin Anh từng rỗng vì đọc sai múi giờ Atom và thiếu gán cứng `FORCE_TOPIC_URL`; BBC News UK, Guardian Politics cố ý không gán cứng. Canh: `tests/test-ngay-feed-va-gan-chu-de.py`. Số đo: `DIEMTIN-nhat-ky-va.md`.
 
 **Nguồn MỚI cho Anh & Australia — thêm 18/09/2026** (Huy chốt "tìm thêm nguồn Anh–Úc trước
 khi nới khung ngày"; Anh và Australia là hai nhánh mỏng nhất, chưa ngày nào chạm sàn 05
@@ -406,7 +392,7 @@ ANTARA News hợp **Biển Đông** (Indonesia đã có sẵn trong `NEO_UC_BIEN
 ANTARA News tầng 2 (hãng tin quốc gia có phóng viên) — 03 tên mới, 116→119 hãng. Domain
 đã thử KHÔNG dùng được: CFR (`cfr.org` — RSS đã bỏ, mọi URL đoán 404/308), Focus Taiwan
 (403, nghi vân tay TLS như `.mil`), Taiwan News/Taipei Times (SPA không có RSS), Bernama
-(404), Lawfare (403), `state.gov` (URL RSS đoán ra redirect về ảnh PNG, không phải feed).
+(404), Lawfare (403).
 
 **Nguồn MỚI cho Úc & Biển Đông — thêm 21/09/2026** (Huy chỉ định: hai nhánh này hay hụt
 sàn nhiều ngày liền, tìm thêm nguồn mới, không lặp domain đã thử 18/09). Verify fetch thật
@@ -438,30 +424,60 @@ time"*, *"Gulf states urge reset with Iran as conflict drags on"*. Sky News Worl
 cho Sky News UK đã có (18/09, chỉ tin nội bộ Anh qua `uk.xml`) một lát cắt quốc tế cùng
 thương hiệu.
 
-⛔ **Domain đã thử KHÔNG dùng được ngày 21/09/2026 — đừng thử lại:**
-- Úc: The New Daily (403) · Australian Defence Magazine (404) · Australian Institute of
-  International Affairs (301) · Parliament of Australia `aph.gov.au` (302, cần đăng nhập) ·
-  PM.gov.au `/rss/media-releases` (404) · Home Affairs (404) · Australian Federal Police
-  (404) · DFAT `rss.xml` (sống nhưng là danh mục tĩnh "Heads of Government" theo từng nước,
-  bài mới nhất 28/10/2025 — không phải feed tin) · 7NEWS `/rss` (sống, 100 item nhưng gần
-  hết thể thao/tội phạm/giải trí, mật độ tin chính trường quá thấp để đáng thêm) · SBS News
-  (timeout) · AAP (404) · Canberra Times mọi biến thể `/rss/*.xml` (404, trang đổi cấu trúc).
-- Biển Đông: Malay Mail (sống nhưng thuần tin nội địa Malaysia) · Bangkok Post topstories
-  (sống nhưng thuần tin nội địa Thái — Thái không phải bên tranh chấp) · Jakarta Post/
-  Jakarta Globe (404) · New Straits Times (404) · BenarNews (400) · Nikkei Asia
-  `asia.nikkei.com/rss/feed/nar` (200 nhưng 0 item, rỗng) · USNI News (403) · Naval News
-  (503, chặn bằng trang kiểm tra Cloudflare) · East Asia Forum (403) · Stimson Center (sống
-  nhưng đứng, bài mới nhất 13 ngày trước lúc đo) · Splash247 (sống nhưng thuần tin thương
-  mại hàng hải, không phải tin an ninh/tranh chấp) · Breaking Defense, Defense News (sống,
-  chất lượng cao nhưng thuộc hẳn chủ đề CNQS Mỹ, không lệch Úc/Biển Đông — chủ đề đó đã đủ
-  nguồn, không thêm để tránh phình bảng).
-- Anh: RUSI (301/404) · IISS (403) · Chatham House (403) · Royal Navy `royalnavy.mod.uk`
-  (403) · UK Parliament Commons Library (sống nhưng thuần chính sách nội địa — thuế, visa,
-  không đụng quốc phòng/đối ngoại) · The Telegraph (402, tường phí) · Reuters UK (401) ·
-  Politico Europe (403) · Sky News Politics (sống nhưng thuần chính trường nội địa Anh,
-  trùng vùng phủ với Guardian Politics đã có).
+⛔ Domain Úc, Biển Đông, Anh đã thử hỏng ngày 21/09/2026: tra `DIEMTIN-nhat-ky-va.md` trước khi thử lại.
 
 📓 *Đối chiếu tên với `du-lieu/nguon.json` lượt 21/09/2026 (05 tên hãng mới chưa đồng bộ vào `data/do-gan-nguon.json`): `DIEMTIN-nhat-ky-va.md` khối 05.*
+
+**⭐ TRỌNG TÂM AN NINH MỸ + CHÍNH PHỦ CÁC NƯỚC — thêm 29/12/2026** (Huy: *"thiếu chiến lược an ninh Mỹ,
+ưu tiên Bộ chiến tranh, quốc hội Mỹ, đảng cộng hòa, đảng dân chủ"*). Đo fetch thật cùng ngày:
+| Nhà Trắng — News | https://www.whitehouse.gov/news/feed/ | sống | Nội bộ Mỹ |
+| Bộ Ngoại giao Mỹ — thông cáo | https://www.state.gov/rss-feed/press-releases/feed/ | sống | Nội bộ Mỹ |
+| Bộ Ngoại giao Mỹ — Ngoại trưởng | https://www.state.gov/rss-feed/secretarys-remarks/feed/ | sống | Nội bộ Mỹ |
+| Bộ Chiến tranh — văn kiện, chiến lược | https://www.war.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=5&Site=945&max=20 | sống | Nội bộ Mỹ |
+| Bộ Chiến tranh — phát biểu | https://www.war.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=11&Site=945&max=20 | sống | Nội bộ Mỹ |
+| Bộ Chiến tranh — biên bản họp báo | https://www.war.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=13&Site=945&max=20 | sống | Nội bộ Mỹ |
+| Chủ tịch Hạ viện | https://www.speaker.gov/feed/ | sống | Nội bộ Mỹ |
+| Lãnh đạo đa số Hạ viện | https://www.majorityleader.gov/news/rss.aspx | sống | Nội bộ Mỹ |
+| Đảng Cộng hoà Hạ viện | https://www.gop.gov/feed/ | sống | Nội bộ Mỹ |
+| Hakeem Jeffries (Dân chủ) | https://jeffries.house.gov/feed/ | sống | Nội bộ Mỹ |
+| Uỷ ban Quốc gia Đảng Dân chủ | https://democrats.org/feed/ | sống | Nội bộ Mỹ |
+| Phe Dân chủ UB Đối ngoại Hạ viện | https://democrats-foreignaffairs.house.gov/feed/ | sống | Nội bộ Mỹ |
+| Phe Dân chủ UB Tình báo Hạ viện | https://democrats-intelligence.house.gov/news/rss.aspx | sống | Nội bộ Mỹ |
+| CRS (nghiên cứu Quốc hội) | https://www.everycrsreport.com/rss.xml | sống |
+| Politico — Defense | https://rss.politico.com/defense.xml | sống |
+| Politico — Congress | https://rss.politico.com/congress.xml | sống |
+| Politico — Politics | https://rss.politico.com/politics-news.xml | sống |
+| New York Times — Politics | https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml | sống |
+| Wall Street Journal — Politics | https://feeds.content.dowjones.io/public/rss/socialpoliticsfeed | sống |
+| Washington Post — Politics | https://feeds.washingtonpost.com/rss/politics | sống |
+| CBS News — Politics | https://www.cbsnews.com/latest/rss/politics | sống |
+| NBC News — Politics | https://feeds.nbcnews.com/nbcnews/public/politics | sống |
+| ABC News (Mỹ) — Politics | https://abcnews.go.com/abcnews/politicsheadlines | sống |
+| PBS — Politics | https://www.pbs.org/newshour/feeds/rss/politics | sống |
+| NPR — Politics | https://feeds.npr.org/1014/rss.xml | sống |
+| Fox News — Politics | https://moxie.foxnews.com/google-publisher/politics.xml | sống |
+| The Guardian — US Politics | https://www.theguardian.com/us-news/us-politics/rss | sống |
+| The Guardian — US Military | https://www.theguardian.com/us-news/us-military/rss | sống |
+| War on the Rocks | https://warontherocks.com/feed/ | sống |
+| Defense Priorities | https://www.defensepriorities.org/feed/ | sống |
+| Responsible Statecraft | https://responsiblestatecraft.org/feeds/feed.rss | sống |
+| National Interest | https://nationalinterest.org/feed | sống |
+| Hudson Institute | https://www.hudson.org/rss.xml | sống |
+| FDD | https://www.fdd.org/feed/ | sống |
+| Bộ Ngoại giao Anh | https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=foreign-commonwealth-development-office | sống |
+| Bộ Ngoại giao Canada | https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentofforeignaffairstradeanddevelopment&sort=publishedDate&orderBy=desc&pick=20&format=atom | sống |
+| Thủ tướng Canada | https://www.pm.gc.ca/en/news.rss | sống |
+| Hội đồng châu Âu | https://www.consilium.europa.eu/en/rss/pressreleases.ashx | sống |
+| Uỷ ban châu Âu | https://ec.europa.eu/commission/presscorner/api/rss?language=en | sống |
+| Điện Élysée (Pháp) | https://www.elysee.fr/en/feed | sống |
+| Tổng thống Ukraine | https://www.president.gov.ua/en/rss/news/all.rss | sống |
+| Điện Kremlin | http://en.kremlin.ru/events/president/news/feed | sống |
+| Thủ tướng Nhật | https://japan.kantei.go.jp/index-e2.rdf | sống |
+| Chính phủ New Zealand | https://www.beehive.govt.nz/rss.xml | sống |
+| Liên Hợp Quốc — họp báo | https://press.un.org/en/rss.xml | sống |
+
+⛔ Trang đảng phái, Điện Kremlin chỉ dùng cho phát ngôn CỦA CHÍNH HỌ. Trang chính phủ nước khác chỉ lấy
+bài nói tới Mỹ (`harvest.chu_de_chinh_phu`). Luật xếp hạng, nguồn hỏng: `docs/luat/pham-vi-quet.md`.
 
 ### Trang CHÍNH THỨC Mỹ có RSS — verify fetch thật 27/07/2026 (đưa `docs/nguon-chinh-thuc-my.md` vào đường quét)
 📓 *Bối cảnh lượt đối chiếu file nguồn chính thức Mỹ Huy gửi 27/07/2026: `DIEMTIN-nhat-ky-va.md` khối 06.*
@@ -492,27 +508,14 @@ thương hiệu.
 
 ⚠️ **KHÔNG có RSS dùng được — đừng thử lại, dùng WebSearch `site:domain`** (kiểm 27/07): các uỷ ban
 Thượng viện (armed-services, foreign, appropriations, intelligence — đều 403) · armedservices.house.gov
-· state.gov · commerce.gov · justice.gov · dhs.gov · home.treasury.gov · bls.gov · dni.gov · stripes.com.
+· commerce.gov · justice.gov · dhs.gov · home.treasury.gov · bls.gov · dni.gov · stripes.com.
 ### 🪖 Trang .mil — chẩn đoán 27/07 SAI MỘT NỬA, đo lại 30/07/2026
 | Nguồn | RSS URL | Kiểm 30/07 từ LOCAL |
 |---|---|---|
 | Lục quân Mỹ | https://www.army.mil/rss/static/1.xml | **43–45 item** — lấy được, phải đi bằng vân tay TLS |
 | Không quân Mỹ — Air Force Link News | https://www.af.mil/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=1&max=20 | chập chờn: có lượt 20 item, phần lớn không phân giải nổi tên miền |
 
-⛔ **Câu cũ "máy Mac không phân giải nổi DNS zone `.mil`" ĐÚNG VỚI `af.mil`, SAI VỚI `army.mil`.**
-Đo lại 30/07: `socket.getaddrinfo('www.army.mil')` trả **118.69.17.187** (node Akamai đặt trong hạ tầng
-FPT), TLS bắt tay xong xuôi, rồi server trả **403 Access Denied** — tức bị chặn **vân tay TLS**, không
-phải DNS. Đi bằng `impersonate="chrome"` thì ra 200 và 45 item nội dung THẬT (đã đọc tận nơi: bài
-"21st Theater Signal Brigade holds change of command ceremony", pubDate 29/07/2026).
-- **`dig` NÓI DỐI ở đây, `getaddrinfo` mới là thứ ứng dụng dùng.** `dig www.army.mil` trả *"connection
-  timed out; no servers could be reached"* (nó hỏi thẳng authority của zone `.mil`, vướng DNSSEC) trong
-  khi resolver hệ thống trả IP bình thường. Chẩn đoán DNS bằng `dig` rồi kết luận "không phân giải được"
-  là cách sinh ra ghi chú sai này. Kiểm bằng `python3 -c "import socket;print(socket.getaddrinfo(h,443))"`.
-- **Đo đa luồng cho ra kết quả SAI ở đây.** Vòng dò 8 luồng chấm cả `af.mil` lẫn `army.mil` là `000`;
-  đo lẻ tuần tự thì `af.mil` ra **200/20 item** còn `army.mil` ra **403**. Cùng bẫy đã ghi ở mục "Kết quả
-  dò TOÀN BỘ nguồn": thấy nguồn đang dùng bỗng báo hỏng thì **kiểm lại lẻ** trước khi gạch tên.
-- `af.mil` vẫn thuộc nhóm chập chờn (getaddrinfo lúc được lúc không) → cứ để trong bảng, `kiem_nguon.py`
-  xếp nó vào nhóm VÀNG "chỉ CI lấy được ổn định", không kêu ĐỎ mỗi sáng.
+⛔ `army.mil` bị chặn vân tay TLS chứ không phải DNS; kiểm tên miền bằng `getaddrinfo`, đừng dùng `dig`, và đo lẻ từng trang. Số đo: `DIEMTIN-nhat-ky-va.md`.
 ⚠️ **BẪY `Site=1`:** tham số này trả **feed của Air Force bất kể domain** — thử `marines.mil` và
 `news.uscg.mil` với `Site=1` đều ra y hệt "Air Force Link News". Thêm cả ba vào bảng là nạp trùng nội
 dung ba lần. Phải kiểm tiêu đề thật trước khi tin một feed `DesktopModules`.
@@ -740,7 +743,7 @@ có URL sẵn khi cần góc nhìn trong nước / tin Biển Đông, KHÔNG ph�
 **Kho tư liệu đã kiểm nhưng KHÔNG dùng được (đừng thử lại):** CSIS `csis.org/rss.xml` — parse được 10
 item nhưng bài mới nhất **tháng 3/2016**, feed bỏ hoang 10 năm (bản dò 09/07 chấm "10 ✓" vì chỉ đếm
 item, không đo tuổi bài) → `WebSearch site:csis.org`, riêng Biển Đông đã có `amti.csis.org/feed/` ·
-War on the Rocks `warontherocks.com/feed/` — 403 · DARPA `darpa.mil/rss.xml` — không phân giải được
+DARPA `darpa.mil/rss.xml` — không phân giải được
 tên miền (thử 2 lần) → `WebSearch site:darpa.mil`.
 
 ## 🔚 Hết bản thi hành — phần luật còn lại nằm ở `docs/luat/`

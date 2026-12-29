@@ -324,6 +324,64 @@ def ca_15():
     assert not dinh, f"chủ đề Mali quay lại harvest.py: {dinh}"
 
 
+def ca_16():
+    """PHẢI CHẶN — tin Bộ Chiến tranh, Quốc hội, hai đảng phải về Nội bộ Mỹ, kể cả khi có "Pentagon"."""
+    T = HV.topics
+    for s in ("Hegseth unveils new National Defense Strategy at Pentagon",
+              "Cuba strikes spur US Democrats to seek limits on Trump’s war powers",
+              "Trump's Cuba strikes draw Republican cheers and rebukes",
+              "Schumer calls for Rubio, Hegseth to testify under oath over Cuba strikes",
+              "US lawmakers question Pentagon claim of deadly threat"):
+        assert T.match_topic(s) == "Nội bộ Mỹ", f"{s!r} rơi vào {T.match_topic(s)!r}"
+
+
+def ca_17():
+    """Đối chứng — khí tài, hợp đồng, đảng nước khác, địa bàn thưa KHÔNG bị trọng tâm hút mất."""
+    T = HV.topics
+    for s, mong in (("Department of War awards contract for hypersonic missile", "CNQS Mỹ"),
+                    ("U.S. Navy tests hypersonic missile from destroyer", "CNQS Mỹ"),
+                    ("Hegseth visits Philippines for South China Sea talks", "Úc & Biển Đông"),
+                    ("Liberal Democrats urge Downing Street to act", "Úc & Biển Đông"),
+                    ("Congress party wins Kerala local seats", None)):
+        assert T.match_topic(s) == mong, f"{s!r} → {T.match_topic(s)!r}, mong {mong!r}"
+
+
+def ca_18():
+    """PHẢI CHẶN — một làn đăng dày (hai đảng) không được dìm Bộ Chiến tranh và Quốc hội."""
+    U = "Nội bộ Mỹ"
+    lo = [_uv_ngay(U, "2026-12-29", f"Democrats criticize plan {i}") for i in range(HV.PER_TOPIC_CAP + 10)]
+    lo += [_uv_ngay(U, "2026-12-28", "Hegseth outlines force changes"),
+           _uv_ngay(U, "2026-12-28", "Senate passes defense bill"),
+           _uv_ngay(U, "2026-12-28", "Trump tariff plan hits United States importers")]
+    dau = [h["tieu_de"] for h in HV.sap_ung_vien(U, lo)[:8]]
+    for can in ("Hegseth", "Senate passes", "tariff"):
+        assert any(can in t for t in dau), f"làn {can!r} bị dìm khỏi 8 dòng đầu: {dau}"
+
+
+def ca_19():
+    """PHẢI CHẶN — tin ngày '?' của mục Nội bộ Mỹ không leo lên trước tin có ngày."""
+    U = "Nội bộ Mỹ"
+    od = HV.sap_ung_vien(U, [_uv_ngay(U, "?", "Senate passes old bill"),
+                             _uv_ngay(U, "2026-12-29", "Trump tariff on United States cars")])
+    assert od[0]["ngay"] != "?" and len(od) == 2, od
+
+
+def ca_20():
+    """PHẢI CHẶN — trang chính phủ nước khác: chỉ nhận bài nói tới Mỹ, 'us' đại từ không tính."""
+    f = HV.chu_de_chinh_phu
+    u = "https://www.pm.gc.ca/en/news.rss"
+    assert f(u, "Prime Minister Carney speaks with President Trump") == "Nội bộ Mỹ"
+    assert f(u, "Join us for Canada Day") is None
+    assert f("https://example.com/rss", "Trump speaks") is None
+
+
+def ca_21():
+    """Đối chứng — tin Mỹ đánh nước khác vẫn có chủ đề sau khi "cuba" thôi là từ khoá tập trận."""
+    T = HV.topics
+    for s in ("World reacts to US strikes on Cuba", "Loạt nước chỉ trích Mỹ tấn công Cuba"):
+        assert T.match_topic(s) == "Nội bộ Mỹ", f"{s!r} → {T.match_topic(s)!r}"
+
+
 CA = [
     ("[01] PHẢI CHẶN: tin Pitch Black không bị chủ đề 02 ăn mất", ca_01),
     ("[02] sort ổn định trong cùng chủ đề", ca_02),
@@ -340,6 +398,12 @@ CA = [
     ("[13] đối chứng: nhánh cạn bài tự nhường slot, không cấp phát cứng", ca_13),
     ("[14] nhánh địa bàn dùng chung phép neo với tầng xuất bản", ca_14),
     ("[15] PHẢI CHẶN: chủ đề Mali đã bỏ hẳn, không quay lại", ca_15),
+    ("[16] PHẢI CHẶN: Bộ Chiến tranh, Quốc hội, hai đảng về Nội bộ Mỹ", ca_16),
+    ("[17] đối chứng: khí tài, đảng nước khác, địa bàn thưa giữ nguyên chỗ", ca_17),
+    ("[18] PHẢI CHẶN: làn đăng dày không dìm hai làn kia", ca_18),
+    ("[19] PHẢI CHẶN: tin ngày '?' của Nội bộ Mỹ xuống cuối", ca_19),
+    ("[20] PHẢI CHẶN: trang chính phủ nước khác chỉ nhận bài nói tới Mỹ", ca_20),
+    ("[21] đối chứng: tin Mỹ đánh nước khác vẫn có chủ đề", ca_21),
 ]
 
 
@@ -347,6 +411,20 @@ CA = [
 # Mỗi dòng: (nhãn, (chuỗi tìm, chuỗi thay), các ca PHẢI ĐỎ).
 # Neo kèm dòng liền kề để không khớp nhầm chỗ khác trong harvest.py.
 BAN_HONG = [
+    ("gỡ bước xét trọng tâm an ninh Mỹ khỏi match_topic",
+     ("    if nhom_trong_tam(text) and not la_tap_tran and not neo_uc_bien_dong(text):", "    if False:"), [16]),
+    ("trọng tâm hút cả địa bàn Úc/Anh/Biển Đông",
+     ("    if nhom_trong_tam(text) and not la_tap_tran and not neo_uc_bien_dong(text):", "    if nhom_trong_tam(text):"), [17]),
+    ("dồn mọi tin Nội bộ Mỹ vào một làn (xếp thuần theo ngày)",
+     ('lan[h["nhom"] if h["nhom"] in lan else 0].append(h)', 'lan[0].append(h)'), [18]),
+    ("tin ngày '?' không bị đẩy xuống cuối",
+     ('(cuoi if v[i]["ngay"] == "?" else ra).append(v[i])', 'ra.append(v[i])'), [19]),
+    ("phép dò nhắc tới Mỹ không phân biệt hoa thường",
+     ('r"American?|États-Unis)(?!\\w)")', 'r"American?|États-Unis)(?!\\w)", re.I)'), [20]),
+    ("gỡ từ khoá hành động quân sự của Mỹ",
+     ('        "airstrike", "airstrikes", "strikes on", "strike on", "strikes", "military action",\n'
+      '        "military operation", "troops", "foreign policy", "diplomatic ties", "ceasefire",\n'
+      '        "war on"', '        "war on"'), [21]),
     ("sắp ứng viên theo CHUỖI ngày như bản cũ (tin ngày '?' leo lên đầu)",
      ('    return sorted(lst, key=lambda x: (x["ngay"] == "?", -_daykey(x["ngay"])))',
       '    return sorted(lst, key=lambda x: x["ngay"], reverse=True)'),
