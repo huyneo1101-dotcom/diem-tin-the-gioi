@@ -21,13 +21,15 @@
     "heartbeat": "2026-12-30T04:03:17+07:00"
   },
   "event-scan": {
-    "lastRunAt": "2026-12-29T04:12:22+07:00",
+    "lastRunAt": "2026-12-30T04:05:33+07:00",
     "lastSlot": "sang",
-    "lastStatus": "DONE",
-    "note": "+1 tin tap tran (Guantanamo), +3 tin su kien ngoai giao (Mekong - Lan Thuong), +6 bai think-tank; khong co cuoc tap tran moi",
+    "lastStatus": "RUNNING",
+    "note": "dang quet",
     "lastSuccess": {
       "toi": "2026-07-24",
       "sang": "2026-12-29"
-    }
+    },
+    "phien": "may-nha-0b4c020d60",
+    "heartbeat": "2026-12-30T04:05:36+07:00"
   }
 }
