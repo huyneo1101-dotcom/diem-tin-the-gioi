@@ -1,14 +1,14 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "session": "sang",
  "topics": [
-  {"name": "Đối ngoại Mỹ", "count": 8, "target": "5-10", "min": 5, "thieu": false, "reason": ""},
-  {"name": "Nội bộ Mỹ", "count": 6, "target": "5-10", "min": 5, "thieu": false, "reason": ""},
-  {"name": "Địa bàn › Anh", "count": 8, "target": "3-10", "min": 3, "thieu": false, "reason": ""},
-  {"name": "Địa bàn › Australia", "count": 8, "target": "3-10", "min": 3, "thieu": false, "reason": ""},
-  {"name": "Địa bàn › Biển Đông", "count": 7, "target": "5-10", "min": 5, "thieu": false, "reason": ""},
-  {"name": "Công nghệ quân sự Mỹ", "count": 7, "target": "5-10", "min": 5, "thieu": false, "reason": ""},
-  {"name": "Tập trận", "count": 1, "target": "1-2", "min": 0, "thieu": false, "reason": ""}
+  {"name": "Đối ngoại Mỹ", "count": 5, "target": "5-10", "min": 5, "thieu": false, "reason": ""},
+  {"name": "Nội bộ Mỹ", "count": 12, "target": "5-10", "min": 5, "thieu": false, "reason": ""},
+  {"name": "Địa bàn › Anh", "count": 5, "target": "3-10", "min": 3, "thieu": false, "reason": ""},
+  {"name": "Địa bàn › Australia", "count": 5, "target": "3-10", "min": 3, "thieu": false, "reason": ""},
+  {"name": "Địa bàn › Biển Đông", "count": 5, "target": "5-10", "min": 5, "thieu": false, "reason": ""},
+  {"name": "Công nghệ quân sự Mỹ", "count": 5, "target": "5-10", "min": 5, "thieu": false, "reason": ""},
+  {"name": "Tập trận", "count": 0, "target": "1-2", "min": 0, "thieu": true, "reason": "Chưa có diễn biến mới đăng ngày 29 hoặc 30/12 về huấn luyện tại căn cứ Guantanamo."}
  ],
- "note": "Ba mục địa bàn và công nghệ quân sự tính cả tin quét tối qua chưa gửi. Lượt sáng này riêng Australia có 4 tin, Biển Đông có 2 tin. Một số tin Mỹ mất vì trang không in ngày đăng. Tin Indonesia bác nhận S-400 (Báo Mới) bỏ vì trùng tin đã đăng 26/12."
+ "note": "Trong mảng Mỹ, Quốc hội và Bộ Chiến tranh mỗi nhóm chỉ có ít hơn 3 tin. Nhiều bài của The Hill và trang hợp đồng Bộ Chiến tranh bị bỏ vì không ghi ngày đăng."
 }

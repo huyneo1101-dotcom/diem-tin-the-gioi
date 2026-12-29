@@ -2068,3 +2068,13 @@ Trang gốc chỉ đăng lời giới thiệu chương trình âm thanh, bản t
 - [Úc & Biển Đông] Kraken mở nhà máy tại Florida (UK Defence Journal, 27/12): trùng tin đã đăng, đã gỡ.
 - [CNQS] USS Higgins, phi đội 394, tàu tự hành Lục quân, tàu bán ngầm ALPV: sự việc ngày 9-18/12, cũ.
 - [CNQS] Thỏa thuận ngư lôi MK 54: trùng tin đã đăng (23/12).
+
+## 30/12/2026 (sáng sớm, CI)
+- [Báo Mới] Biểu tình phản đối Mỹ đánh Cuba khắp châu Âu (TTXVN, 29/12): ngoài 5 chủ đề, biểu tình ở Mỹ đã có tin riêng.
+- [Báo Mới] Quân sự thế giới hôm nay 29-12 (QĐND): bài tổng hợp, trùng sự kiện.
+- [Báo Mới] Hàn Quốc và nhiên liệu tàu ngầm hạt nhân (TTXVN): chuyện nội bộ Hàn Quốc.
+- [Báo Mới] Mỹ gỡ CXMT khỏi danh sách đen (TTXVN): trùng tin SCMP đã nạp.
+- [Báo Mới] Nga sản xuất tên lửa Kamerton (VietnamNet): khí tài Nga, ngoài CNQS Mỹ.
+- [Trùng tin đã đăng] HMS St Albans bắn Sea Ceptor (12/12), ngư lôi MK 54 (23/12), khung xuồng 3,5 tỷ USD (22/12), Tổng thống Trump không ký luật chip (28/12), Đài Loan phản bác phát biểu (28/12): đã gỡ.
+- [Cổng ngày] The Hill (thư Coons, 18 thượng nghị sĩ, Adam Smith, Schiff, Greene, xuồng Iran, cảnh báo đi lại Cuba), war.gov Contracts 28/12: trang không in ngày. CBS (Cộng hoà chia rẽ) đăng 28/12, Phi đội 394 đăng 26/12: quá cũ.
+- [Chưa xác nhận đủ] Thủ tướng Australia về Cuba (Straits Times), Rappler video Philippines, CNA trẻ em Indonesia: chỉ có tiêu đề.
