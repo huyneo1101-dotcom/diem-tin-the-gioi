@@ -44,10 +44,9 @@ TRONG_SO = {'in': 1.0, 'cc': 1.25, 'cr': 0.1, 'out': 5.0}
 # Nay cộng theo `message.id`, mỗi lần trả lời đúng một lượt. Số KIỂU CŨ vẫn in kèm để so với
 # các lượt trước 28/12/2026.
 
-# Vượt mức này (token quy đổi, tính KIỂU CŨ) thì nhắn cho người vận hành. Đo 27/12/2026: 10 lượt
-# quét 04:00 gần nhất tốn 5,5-16,3 triệu kiểu cũ, lượt chỉ vào kiểm rồi thôi tốn 0,1-0,6 triệu.
-# Có vài ngày số kiểu mới thì chuyển ngưỡng sang kiểu mới.
-NGUONG_BAO = 30e6
+# Vượt mức này (token quy đổi, đếm mỗi lần trả lời một lượt) thì nhắn cho người vận hành.
+# Đo 30/12/2026: 03 lượt quét 04:00 ngày 28-30/12 tốn 3,0-3,5 triệu (kiểu cũ 10,6-12,1 triệu).
+NGUONG_BAO = 8e6
 
 # Danh sách cố định: chỉ những chữ ở vế trái mới được in ra log công khai.
 NHAN_VIEC = [
@@ -102,6 +101,7 @@ def doc_phien(p, da_dem):
           'viec': 'khác', 'dinh': 0, 'dau': '', 'cuoi': '', 'dung': {}, 'hong': {}}
     mo_ta = ''
     ten_goi = {}                                # id lần gọi công cụ -> nhãn trong CONG_CU
+    da_hong = set()                             # kết quả hỏng cũng chép lặp: mỗi lần gọi đếm một lần
     with open(p, encoding='utf-8', errors='replace') as f:
         for line in f:
             try:
@@ -127,6 +127,9 @@ def doc_phien(p, da_dem):
                     ten_goi[k.get('id')] = ten
                     kq['dung'][ten] = kq['dung'].get(ten, 0) + 1
                 elif k.get('type') == 'tool_result' and k.get('is_error'):
+                    if k.get('tool_use_id') in da_hong:
+                        continue
+                    da_hong.add(k.get('tool_use_id'))
                     ten = ten_goi.get(k.get('tool_use_id'), 'khác')
                     kq['hong'][ten] = kq['hong'].get(ten, 0) + 1
             u = m.get('usage')
@@ -246,11 +249,11 @@ def bao_neu_vuot(q):
     if q <= NGUONG_BAO:
         return
     trieu = ('%.1f' % (q / 1e6)).replace('.', ',')
-    print('::warning title=Lượt quét tốn nhiều bất thường::%s triệu token quy đổi kiểu cũ, mức báo %d triệu'
+    print('::warning title=Lượt quét tốn nhiều bất thường::%s triệu token quy đổi, mức báo %d triệu'
           % (trieu, NGUONG_BAO / 1e6))
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import canary
-    canary.gui('⚠️ Điểm Tin: lượt quét tin vừa xong tốn nhiều bất thường, gần gấp đôi ngày tốn nhất từng đo.\n'
+    canary.gui('⚠️ Điểm Tin: lượt quét tin vừa xong tốn nhiều bất thường, hơn gấp đôi mức thường ngày.\n'
                'Phần này trừ vào hạn mức gói Claude, hôm nay có thể hết hạn mức sớm hơn mọi ngày.\n'
                'Bản tin không bị ảnh hưởng. Muốn biết vì sao thì nhắn Claude: '
                '"xem vì sao lượt quét tin tốn nhiều".')
@@ -275,7 +278,7 @@ def main(argv=None):
         except OSError:
             pass
     try:
-        bao_neu_vuot(quy_doi(cong(do_het(goc), 'cu')))
+        bao_neu_vuot(quy_doi(cong(do_het(goc))))
     except Exception as e:                      # không nhắn được thì để lại vết, không làm gãy job
         print('::warning::Không gửi được lời báo tốn token: %s' % type(e).__name__)
     return 0                                    # LUÔN 0 — bước đo không được làm gãy bản tin

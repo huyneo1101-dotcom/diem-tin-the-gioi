@@ -190,8 +190,8 @@ def cac_ca():
     ca.append(("[11] buoc do khong lam gay job",
                "continue-on-error: true" in _khoi_buoc_do(yml)))
 
-    # [12]-[15] Cảnh báo tốn quá 30 triệu. Số token ghi CỐ ĐỊNH, đừng tính từ NGUONG_BAO: bản hỏng
-    # đổi ngưỡng thì ca phải đỏ chứ không được trôi theo. 6.100.000 output × 5 = 30,5 triệu.
+    # [12]-[15] Cảnh báo tốn quá 8 triệu. Số token ghi CỐ ĐỊNH, đừng tính từ NGUONG_BAO: bản hỏng
+    # đổi ngưỡng thì ca phải đỏ chứ không được trôi theo. 1.700.000 output × 5 = 8,5 triệu.
     def do_muc(output, **moi):
         with tempfile.TemporaryDirectory() as td:
             d = Path(td) / "p"
@@ -202,12 +202,12 @@ def cac_ca():
             r = subprocess.run([sys.executable, str(SCRIPT), "--goc", td], capture_output=True, text=True,
                                env=dict(sach, **moi))
             return r.returncode, r.stdout + r.stderr
-    rc, out = do_muc(6100000, DRY_RUN="1")
-    ca.append(("[12] 30,5 trieu -> co loi nhan",
-               rc == 0 and "DRY_RUN, không gửi" in out and "30,5 triệu token quy đổi kiểu cũ" in out))
-    rc, out = do_muc(5900000, DRY_RUN="1")
-    ca.append(("[13] 29,5 trieu -> im", rc == 0 and "DRY_RUN" not in out and "::warning" not in out))
-    rc, out = do_muc(6100000)     # không có khoá nhắn tin
+    rc, out = do_muc(1700000, DRY_RUN="1")
+    ca.append(("[12] 8,5 trieu -> co loi nhan",
+               rc == 0 and "DRY_RUN, không gửi" in out and "8,5 triệu token quy đổi" in out))
+    rc, out = do_muc(1500000, DRY_RUN="1")
+    ca.append(("[13] 7,5 trieu -> im", rc == 0 and "DRY_RUN" not in out and "::warning" not in out))
+    rc, out = do_muc(1700000)     # không có khoá nhắn tin
     ca.append(("[14] khong nhan duoc -> van ma 0 va con vet",
                rc == 0 and "::warning title=Lượt quét tốn nhiều" in out))
     ca.append(("[15] buoc do co khoa nhan tin",
@@ -250,6 +250,23 @@ def cac_ca():
                len(tl) == 1 and "[Úc/Biển Đông/Anh]" in tl[0] and "2 lượt" in tl[0]
                and "7 phút" in tl[0] and "mở trang 2 (hỏng 1)" in tl[0] and "phiên chính · sonnet" in out))
     ca.append(("[19] bang tung phien khong lo noi dung", bool(tl) and BI_MAT not in out))
+
+    # [20]-[21] Một lần gọi hỏng chép 03 dòng, mỗi dòng 3 triệu: thật là 3 triệu, 1 lần hỏng.
+    with tempfile.TemporaryDirectory() as td:
+        d = Path(td) / "p"
+        d.mkdir()
+        goi = json.dumps({"message": {"id": "m", "content": [
+            {"type": "tool_use", "id": "t", "name": "WebFetch"}],
+            "usage": {"output_tokens": 600000}}}) + "\n"
+        lap = json.dumps({"message": {"id": "m", "usage": {"output_tokens": 600000}}}) + "\n"
+        loi = json.dumps({"type": "user", "message": {"content": [
+            {"type": "tool_result", "tool_use_id": "t", "is_error": True}]}}) + "\n"
+        (d / "phien.jsonl").write_text(goi + lap * 2 + loi * 3, encoding="utf-8")
+        sach = {k: v for k, v in os.environ.items() if not k.startswith("TELEGRAM_")}
+        r = subprocess.run([sys.executable, str(SCRIPT), "--goc", td], capture_output=True, text=True,
+                           env=dict(sach, DRY_RUN="1"))
+    ca.append(("[20] nguong so theo so da khu trung", r.returncode == 0 and "::warning" not in r.stdout))
+    ca.append(("[21] trang hong khong dem lap", "mở trang 1 (hỏng 1)" in r.stdout))
 
     return ca
 
@@ -383,9 +400,9 @@ BAN_HONG = [
      "    if q <= NGUONG_BAO:",
      "    if q:",
      ["[12]", "[14]"]),
-    ("ha nguong xuong 20 trieu (keu oan)", "py",
-     "NGUONG_BAO = 30e6",
-     "NGUONG_BAO = 20e6",
+    ("ha nguong xuong 5 trieu (keu oan)", "py",
+     "NGUONG_BAO = 8e6",
+     "NGUONG_BAO = 5e6",
      ["[13]"]),
     ("cong trung moi dong mot luot", "py",
      "                if m['id'] in da_dem:",
@@ -407,6 +424,14 @@ BAN_HONG = [
      "CONG_CU.get(k.get('name'), 'khác')",
      "CONG_CU.get(k.get('name'), k.get('name'))",
      ["[19]"]),
+    ("nguong so theo so kieu cu", "py",
+     "bao_neu_vuot(quy_doi(cong(do_het(goc))))",
+     "bao_neu_vuot(quy_doi(cong(do_het(goc), 'cu')))",
+     ["[20]"]),
+    ("dem lap ket qua hong", "py",
+     "                    if k.get('tool_use_id') in da_hong:",
+     "                    if False:",
+     ["[21]"]),
     ("buoc do mat khoa nhan tin", "yml",
      "        env:                      # tốn quá mức thì nhắn riêng người vận hành (từ 27/12/2026)\n"
      "          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}",
