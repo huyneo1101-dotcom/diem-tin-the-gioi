@@ -7,3 +7,4 @@
 [21:40Z] SKIP (CI, phien sang som) web-scan exit 10: hom nay da xong luc 04:11 VN, so da gui co dong [sang] 04:13. Khong quet lai.
 [21:40Z] SKIP (CI) event-scan exit 10: da xong luc 04:13 VN. Khong lam lai.
 [01:39Z] SKIP (CI, 08:39 VN) web-scan exit 10: da xong luc 04:11 VN, so da gui co dong [sang] 2026-12-30 04:13. event-scan exit 10: da xong luc 04:13 VN. Khong quet lai.
+[02:14Z] SKIP (CI, 09:14 VN) web-scan exit 12: "SKIP — 09:14 nam NGOAI khung cua o "sang" (03:00-09:00 gio VN). Cron GitHub tre bat dinh 2-4h nen phien nay khong phai ca that; KHONG claim, KHONG quet. Moc dung gio se lam. Chay bu tay: them --bo-cong-gio "<ly do>"." Ban tin va event-scan 30/12 da xong luc 04:11 va 04:13 VN.
