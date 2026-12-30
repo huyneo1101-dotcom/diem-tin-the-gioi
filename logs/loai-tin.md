@@ -2078,3 +2078,11 @@ Trang gốc chỉ đăng lời giới thiệu chương trình âm thanh, bản t
 - [Trùng tin đã đăng] HMS St Albans bắn Sea Ceptor (12/12), ngư lôi MK 54 (23/12), khung xuồng 3,5 tỷ USD (22/12), Tổng thống Trump không ký luật chip (28/12), Đài Loan phản bác phát biểu (28/12): đã gỡ.
 - [Cổng ngày] The Hill (thư Coons, 18 thượng nghị sĩ, Adam Smith, Schiff, Greene, xuồng Iran, cảnh báo đi lại Cuba), war.gov Contracts 28/12: trang không in ngày. CBS (Cộng hoà chia rẽ) đăng 28/12, Phi đội 394 đăng 26/12: quá cũ.
 - [Chưa xác nhận đủ] Thủ tướng Australia về Cuba (Straits Times), Rappler video Philippines, CNA trẻ em Indonesia: chỉ có tiêu đề.
+
+## 31/12/2026 (sáng sớm, CI)
+- [Báo Mới] Thổ Nhĩ Kỳ đưa S-400 ra khỏi nước (Nhà báo và Công luận, 30/12): trùng tin Defense News đã nạp.
+- [Báo Mới] Quốc hội Mỹ siết giám sát AI (Đài Hà Nội; Báo Thanh Hóa, 30/12): trùng tin CNBC về phiên điều trần AI đã nạp.
+- [Báo Mới] Hội đồng Bảo an chưa có tiếng nói chung về Cuba (CAND, 30/12): trùng tin phiên họp khẩn đã đăng.
+- [Trùng tin đã đăng] Nguyên mẫu xe tăng M1E3 (Military Times, 30/12) và giải thưởng đánh chặn UAV của DIU (C4ISRNet, 28/12): đã gỡ.
+- [Quá cũ] Roll Call (phân ghế uỷ ban, 29/12), SBS (Thủ tướng Australia về Cuba, 29/12).
+- [Giá trị thấp] Tai nạn giao thông Australia, UMNO hoãn quyết định nội các, bài ASPI đăng lại về tàu ngầm Trung Quốc và luật ngoài lãnh thổ.

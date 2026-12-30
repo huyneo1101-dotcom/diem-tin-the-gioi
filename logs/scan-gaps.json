@@ -1,14 +1,14 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "session": "sang",
  "topics": [
-  {"name": "Đối ngoại Mỹ", "count": 5, "target": "5-10", "min": 5, "thieu": false, "reason": ""},
-  {"name": "Nội bộ Mỹ", "count": 7, "target": "5-10", "min": 5, "thieu": false, "reason": ""},
-  {"name": "Địa bàn › Anh", "count": 5, "target": "3-10", "min": 3, "thieu": false, "reason": ""},
-  {"name": "Địa bàn › Australia", "count": 5, "target": "3-10", "min": 3, "thieu": false, "reason": ""},
+  {"name": "Đối ngoại Mỹ", "count": 6, "target": "5-10", "min": 5, "thieu": false, "reason": ""},
+  {"name": "Nội bộ Mỹ", "count": 9, "target": "5-10", "min": 5, "thieu": false, "reason": ""},
+  {"name": "Địa bàn › Anh", "count": 8, "target": "3-10", "min": 3, "thieu": false, "reason": ""},
+  {"name": "Địa bàn › Australia", "count": 4, "target": "3-10", "min": 3, "thieu": false, "reason": ""},
   {"name": "Địa bàn › Biển Đông", "count": 5, "target": "5-10", "min": 5, "thieu": false, "reason": ""},
-  {"name": "Công nghệ quân sự Mỹ", "count": 5, "target": "5-10", "min": 5, "thieu": false, "reason": ""},
-  {"name": "Tập trận", "count": 0, "target": "1-2", "min": 0, "thieu": true, "reason": "Chưa có diễn biến mới đăng ngày 29 hoặc 30/12 về huấn luyện tại căn cứ Guantanamo."}
+  {"name": "Công nghệ quân sự Mỹ", "count": 8, "target": "5-10", "min": 5, "thieu": false, "reason": ""},
+  {"name": "Tập trận", "count": 0, "target": "1-2", "min": 0, "thieu": true, "reason": "Chưa có diễn biến mới đăng ngày 30 hoặc 31/12 về huấn luyện tại căn cứ Guantanamo."}
  ],
- "note": "Trong mảng Mỹ, Quốc hội và Bộ Chiến tranh mỗi nhóm chỉ có ít hơn 3 tin. Nhiều bài của The Hill và trang hợp đồng Bộ Chiến tranh bị bỏ vì không ghi ngày đăng."
+ "note": "Một số bài trùng tin đã gửi và bài đăng trước ngày 30/12 đã được bỏ."
 }
