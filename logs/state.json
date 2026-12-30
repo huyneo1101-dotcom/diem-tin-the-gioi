@@ -9,14 +9,16 @@
     }
   },
   "web-scan": {
-    "lastRunAt": "2026-12-30T04:11:41+07:00",
+    "lastRunAt": "2026-12-31T04:00:39+07:00",
     "lastSlot": "sang",
-    "lastStatus": "DONE",
-    "note": "+32 tin (5 chu de)",
+    "lastStatus": "RUNNING",
+    "note": "dang quet",
     "lastSuccess": {
       "toi": "2026-12-28",
       "sang": "2026-12-30"
-    }
+    },
+    "phien": "may-chu-52838911989",
+    "heartbeat": "2026-12-31T04:00:39+07:00"
   },
   "event-scan": {
     "lastRunAt": "2026-12-30T04:13:39+07:00",
