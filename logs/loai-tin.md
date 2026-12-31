@@ -2086,3 +2086,9 @@ Trang gốc chỉ đăng lời giới thiệu chương trình âm thanh, bản t
 - [Trùng tin đã đăng] Nguyên mẫu xe tăng M1E3 (Military Times, 30/12) và giải thưởng đánh chặn UAV của DIU (C4ISRNet, 28/12): đã gỡ.
 - [Quá cũ] Roll Call (phân ghế uỷ ban, 29/12), SBS (Thủ tướng Australia về Cuba, 29/12).
 - [Giá trị thấp] Tai nạn giao thông Australia, UMNO hoãn quyết định nội các, bài ASPI đăng lại về tàu ngầm Trung Quốc và luật ngoài lãnh thổ.
+
+01/01/2027 phien sang (CI):
+- [trung su kien ban hom qua, da go bang prune_news.py] M1E3 Abrams; drone Bandit; tap khong kich dao Garvie; du bao cua Bo truong QP Philippines; so tau Trung Quoc tang gan gap doi
+- [trung URL da dang] M-SHORAD; drone X-quang; drone Fury
+- [khong kiem duoc ngay dang] USTR tong ket 2026; war.gov Contracts 30/12; Jeffries va uy ban Trung Quoc
+- [ngoai khung ngay] SMH: nha cung cap NDIS xin hoan cat gia (dang 30/12)
