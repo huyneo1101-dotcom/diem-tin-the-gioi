@@ -1,15 +1,15 @@
 {
  "_doc": "SINH TỰ ĐỘNG — ĐỪNG SỬA TAY. Sửa bản gốc rồi chạy `python3 scripts/dong_bo_do_gan.py --sinh`.",
- "_ban_goc": "/Users/Huy/Claude/App/RenPhanTich/du-lieu/nguon.json",
+ "_ban_goc": "/Users/Huy/Claude/App/RenPhanTich/rut-du-lieu.py",
  "_sinh_boi": "scripts/dong_bo_do_gan.py",
- "_dau_van_tay": "af2bb7713a29aaeaf86fec71f124dd88af21a561",
+ "_dau_van_tay": "983d14b8812e249af028d3424c79921b85d14870",
  "_thang": {
   "1": "nguồn gốc chính thức",
   "2": "hãng tin có phóng viên tại chỗ",
   "3": "trang tổng hợp / dẫn lại",
   "4": "kênh tuyên truyền"
  },
- "so_hang": 119,
+ "so_hang": 120,
  "hang": [
   {
    "ten": "@CENTCOM",
@@ -670,6 +670,12 @@
    "do_gan": 3,
    "kenh": "web",
    "luu_y": "Tổng hợp tin quốc phòng từ nguồn khác."
+  },
+  {
+   "ten": "VietnamNet",
+   "do_gan": 3,
+   "kenh": "web",
+   "luu_y": "Phần quốc tế chủ yếu dịch và tổng hợp lại."
   },
   {
    "ten": "VietTimes",

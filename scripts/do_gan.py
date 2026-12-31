@@ -11,7 +11,7 @@ CỦA CHÍNH HỌ; sự kiện tranh chấp/thương vong phải có nguồn th�
 tại — thứ thiếu là **chỗ tra**: nó gọi tên LOẠI nguồn chứ không gọi tên HÃNG, nên mỗi lượt
 quét lại phải xếp loại bằng phán đoán ("Zona Militar thuộc loại nào?", "The Epoch Times thì
 sao?"), phán đoán đó không được ghi lại, và không cổng nào đo được nó đã xảy ra hay chưa.
-Bảng `data/do-gan-nguon.json` (109 hãng, đồng bộ từ app Rèn Phân Tích) biến phán đoán ấy
+Bảng `data/do-gan-nguon.json` (đồng bộ từ app Rèn Phân Tích) biến phán đoán ấy
 thành một phép tra, và file này biến dòng luật ấy thành một cổng chặn.
 
 Đo trên dữ liệu đang sống ngày 06/08/2026: bảng khớp 61% số tin (388/638), và độ gần 4 xuất

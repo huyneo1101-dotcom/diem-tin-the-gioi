@@ -31,6 +31,7 @@ THANG ĐỘ GẦN
   4 = kênh tuyên truyền
 """
 import argparse
+import ast
 import hashlib
 import json
 import pathlib
@@ -40,8 +41,15 @@ import unicodedata
 REPO = pathlib.Path(__file__).resolve().parent.parent
 BAN_TRONG_REPO = REPO / "data" / "do-gan-nguon.json"
 
-# Bản gốc nằm ngoài repo, CỐ Ý: nó thuộc app Rèn Phân Tích và được sửa ở đó.
-BAN_GOC = pathlib.Path("/Users/Huy/Claude/App/RenPhanTich/du-lieu/nguon.json")
+# Bản gốc nằm ngoài repo, CỐ Ý: nó thuộc app Rèn Phân Tích và được sửa ở đó. Gốc là bảng soạn
+# tay `BANG_TANG`, KHÔNG phải `du-lieu/nguon.json`: tệp ấy chỉ giữ hãng đang có tin trong kho,
+# chép từ đó thì hãng tạm vắng tin bị mất độ gần.
+BAN_GOC = pathlib.Path("/Users/Huy/Claude/App/RenPhanTich/rut-du-lieu.py")
+TEN_BANG = "BANG_TANG"
+
+
+class LoiBanGoc(Exception):
+    """Bản gốc có mặt mà không bóc được bảng — coi là KHÔNG ĐO ĐƯỢC, không phải khớp."""
 
 DO_GAN_HOP_LE = {1, 2, 3, 4}
 
@@ -55,6 +63,27 @@ def chuan_ten(ten: str) -> str:
     """
     t = unicodedata.normalize("NFC", ten or "")
     return " ".join(t.split()).lower()
+
+
+def _doc_bang(duong: pathlib.Path) -> dict:
+    """Bóc `BANG_TANG` bằng `ast`, KHÔNG chạy file kia (nó có việc riêng khi chạy)."""
+    try:
+        cay = ast.parse(duong.read_text(encoding="utf-8"))
+        for nut in cay.body:
+            if isinstance(nut, ast.Assign) and any(
+                    getattr(t, "id", None) == TEN_BANG for t in nut.targets):
+                hang = [
+                    {"ten": ten, "tang": tang, "kenh": kenh, "luu_y": luu_y}
+                    for ten, tang, _nuoc, kenh, _ro, luu_y in ast.literal_eval(nut.value)
+                ]
+                if not hang:
+                    raise LoiBanGoc(f"{TEN_BANG} rỗng")
+                return {"hang": hang}
+    except LoiBanGoc:
+        raise
+    except Exception as e:
+        raise LoiBanGoc(f"không bóc được {TEN_BANG}: {e}") from e
+    raise LoiBanGoc(f"không thấy {TEN_BANG}")
 
 
 def _rut_gon(goc: dict) -> list:
@@ -88,13 +117,16 @@ def doc_ban_goc():
     """Trả (hang_rut_gon, dau_van_tay) hoặc None nếu bản gốc vắng mặt."""
     if not BAN_GOC.exists():
         return None
-    goc = json.loads(BAN_GOC.read_text(encoding="utf-8"))
-    hang = _rut_gon(goc)
+    hang = _rut_gon(_doc_bang(BAN_GOC))
     return hang, _dau_van_tay(hang)
 
 
 def sinh() -> int:
-    kq = doc_ban_goc()
+    try:
+        kq = doc_ban_goc()
+    except LoiBanGoc as e:
+        print(f"[LỖI] {e} — {BAN_GOC}; giữ nguyên bản trong repo", file=sys.stderr)
+        return 2
     if kq is None:
         print(f"[LỖI] không thấy bản gốc: {BAN_GOC}", file=sys.stderr)
         return 2
@@ -122,7 +154,7 @@ def sinh() -> int:
     dem = {}
     for h in hang:
         dem[h["do_gan"]] = dem.get(h["do_gan"], 0) + 1
-    print(f"Đã sinh {BAN_TRONG_REPO.relative_to(REPO)} — {len(hang)} hãng "
+    print(f"Đã sinh {BAN_TRONG_REPO.name} — {len(hang)} hãng "
           f"(độ gần 1:{dem.get(1,0)} · 2:{dem.get(2,0)} · 3:{dem.get(3,0)} · 4:{dem.get(4,0)})")
     print(f"  dấu vân tay: {dau}")
     return 0
@@ -135,7 +167,11 @@ def kiem() -> int:
     trong_repo = json.loads(BAN_TRONG_REPO.read_text(encoding="utf-8"))
     dau_repo = trong_repo.get("_dau_van_tay")
 
-    kq = doc_ban_goc()
+    try:
+        kq = doc_ban_goc()
+    except LoiBanGoc as e:
+        print(f"[KHÔNG ĐO ĐƯỢC] {e} — {BAN_GOC}", file=sys.stderr)
+        return 2
     if kq is None:
         # Không đo được — KHÔNG được báo khớp. Trên máy chạy GitHub thì đây là ca bình
         # thường; ở máy Huy thì nghĩa là bản gốc bị dời/xoá, phải biết ngay.

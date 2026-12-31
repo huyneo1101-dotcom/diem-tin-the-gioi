@@ -147,8 +147,8 @@ tin từ thông cáo riêng của nhà thầu để có URL khác. Đừng bỏ 
 ## 🎯 BẢNG ĐỘ GẦN NGUỒN — cổng chặn tin kênh tuyên truyền đứng một mình (dựng 06/08/2026)
 
 **Dòng khai hiện hành — SỬA ĐÚNG DÒNG NÀY khi bảng đổi, đừng sửa phần nhật ký phía dưới:**
-bảng độ gần đang canh **119 hãng**, dấu vân tay `af2bb7713a29aaeaf86fec71f124dd88af21a561`
-(độ gần 1: 20 · 2: 50 · 3: 43 · 4: 6).
+bảng độ gần đang canh **120 hãng**, dấu vân tay `983d14b8812e249af028d3424c79921b85d14870`
+(độ gần 1: 20 · 2: 50 · 3: 44 · 4: 6).
 
 ⚠️ **CHỮ "ĐỘ GẦN" LÀ CỐ Ý, KHÔNG PHẢI "TẦNG".** Mục *"Nguồn theo 3 tầng"* ngay bên dưới xếp
 nguồn theo **công dụng** — ở đó tầng 3 là viện nghiên cứu, dùng để neo nhận định, tức vị trí
@@ -194,7 +194,7 @@ số tin đang sống mang tên nguồn chưa xếp loại, chặn cả nhóm đ
 python3 scripts/add_news.py /tmp/new_items.json --bo-cong-do-gan="lý do cụ thể"
 ```
 
-⚠️ **BẢNG TRONG REPO LÀ BẢN CHÉP — bản gốc ở `App/RenPhanTich/du-lieu/nguon.json`.** Buộc
+⚠️ **BẢNG TRONG REPO LÀ BẢN CHÉP — bản gốc là `BANG_TANG` ở `App/RenPhanTich/rut-du-lieu.py`.** Buộc
 phải chép vì `add_news.py` chạy **cả trên máy chạy của GitHub Actions**
 (`import-news-from-drive.yml`, `claude-web-scan.yml`), nơi `/Users/Huy/Claude/App/` không tồn
 tại — trỏ đường dẫn tuyệt đối là cổng chết câm trên CI: không tra được thì không chặn được,
@@ -202,11 +202,12 @@ và không có lỗi nào phát ra. Đã có hai bản thì phải có phép đo
 **Sửa bảng thì sửa BẢN GỐC rồi chạy `python3 scripts/dong_bo_do_gan.py --sinh`**, đừng sửa tay
 bản trong repo (`--kiem` tính lại dấu vân tay từ chính nội dung nên sửa tay là lộ ngay).
 
-**Chuỗi canh — 03 mắt, mỗi mắt một phép đo khác nhau:**
+**Chuỗi canh — 04 mắt, mỗi mắt một phép đo khác nhau:**
 | Mắt | Đo gì | Chạy ở đâu |
 |---|---|---|
 | `scripts/dong_bo_do_gan.py --kiem` | bản gốc ↔ bản chép trong repo | `khoe.py` mỗi sáng |
 | `tests/test-cong-do-gan.py --tu-kiem` | bản chép ↔ hành vi cổng (16 ca · 10 bản hỏng) | `khoe.py` mỗi sáng |
+| `tests/test-dong-bo-do-gan.py --tu-kiem` | phép đo lệch còn chặn được | `khoe.py` |
 | `HeThong/dong-bo-luat.py --kiem` | bản chép ↔ dòng khai hiện hành ở đầu mục này | `khoe.py` lớp 8 |
 
 📓 *Số đo lúc dựng bảng độ gần (06/08/2026): `DIEMTIN-nhat-ky-va.md` khối 03.*
