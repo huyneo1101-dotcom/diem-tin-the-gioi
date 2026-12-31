@@ -1,11 +1,27 @@
 {
-  "tao_luc": "2026-12-31T08:53:53+07:00",
+  "tao_luc": "2027-01-01T03:47:14+07:00",
   "moi_truong": "CI",
   "khung_ngay": [
-    "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
   ],
   "ung_vien": [
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-31",
+      "tieu_de": "China pursues ‘launch-on-warning’ nuclear posture, new Pentagon report says",
+      "nguon": "Defense News",
+      "url": "https://www.defensenews.com/global/asia-pacific/2026/12/31/china-pursues-launch-on-warning-nuclear-posture-new-pentagon-report-says/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-31",
+      "tieu_de": "U.S. Marine Corps F-35B Loads LRASM in Japan",
+      "nguon": "Naval News",
+      "url": "https://www.navalnews.com/naval-news/2026/12/u-s-marine-corps-f-35b-loads-lrasm-in-japan/"
+    },
     {
       "lop": "RSS",
       "chu_de": "CNQS Mỹ",
@@ -13,6 +29,14 @@
       "tieu_de": "US Navy eyes Silent Anvil for airborne stand-off ASW weapon delivery",
       "nguon": "Naval News",
       "url": "https://www.navalnews.com/naval-news/2026/12/us-navy-eyes-silent-anvil-for-airborne-stand-off-asw-weapon-delivery/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-31",
+      "tieu_de": "Space Force braces for congressional scrutiny and turbulence abroad: 2027 preview",
+      "nguon": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/12/space-force-braces-for-congressional-scrutiny-and-turbulence-abroad-2027-preview/"
     },
     {
       "lop": "RSS",
@@ -57,6 +81,14 @@
     {
       "lop": "RSS",
       "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-31",
+      "tieu_de": "DARPA explores mining asteroids for rocket propellant",
+      "nguon": "C4ISRNet",
+      "url": "https://www.c4isrnet.com/battlefield-tech/space/2026/12/31/darpa-explores-mining-asteroids-for-rocket-propellant/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
       "ngay": "2026-12-29",
       "tieu_de": "Pentagon offers $300K prize for interceptors to destroy jet-powered drones",
       "nguon": "C4ISRNet",
@@ -65,10 +97,26 @@
     {
       "lop": "RSS",
       "chu_de": "CNQS Mỹ",
+      "ngay": "2027-01-01",
+      "tieu_de": "Pentagon directs military to ‘refine’ contingency plans in case Cuba retaliates",
+      "nguon": "The Hill",
+      "url": "https://thehill.com/policy/defense/6310173-pentagon-orders-southcom-contingency-plans/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
       "ngay": "2026-12-31",
-      "tieu_de": "Pentagon says China has advanced its military capabilities",
-      "nguon": "Inquirer",
-      "url": "https://globalnation.inquirer.net/354263/pentagon-says-china-has-advanced-its-military-capabilities"
+      "tieu_de": "Howard cabinet minister Minchin questions 9/11 Pentagon terror attack",
+      "nguon": "ABC News AU (world)",
+      "url": "https://www.abc.net.au/news/2027-01-01/nick-minchin-questions-september-11-pentagon-attack/107511332"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-31",
+      "tieu_de": "Pentagon warns of rapid build-up of Chinese spy facilities in Cuba",
+      "nguon": "Australian Financial Review",
+      "url": "https://www.afr.com/world/asia/pentagon-alleges-rapid-build-up-of-chinese-spy-facilities-in-cuba-20261231-p61pir?ref=rss&utm_medium=rss&utm_source=rss_feed"
     },
     {
       "lop": "RSS",
@@ -77,6 +125,22 @@
       "tieu_de": "U.S. Navy Assesses Threat to Merchant Shipping Near Cuba as ‘Low’",
       "nguon": "gCaptain",
       "url": "https://gcaptain.com/u-s-navy-assesses-threat-to-merchant-shipping-near-cuba-as-low/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
+      "ngay": "2027-01-01",
+      "tieu_de": "Trump Mulls New Iran Strikes While Pentagon Reworks Contingency Plans For A Retaliation From Cuba",
+      "nguon": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/news-features/trump-mulls-new-iran-strikes-while-pentagon-reworks-contingency-plans-for-a-retaliation-from-cuba"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
+      "ngay": "2027-01-01",
+      "tieu_de": "China’s Nuclear Warhead Production Has Slowed And The Pentagon Isn’t Sure Why",
+      "nguon": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/news-features/chinas-nuclear-warhead-production-has-slowed-and-the-pentagon-isnt-sure-why"
     },
     {
       "lop": "RSS",
@@ -97,10 +161,42 @@
     {
       "lop": "RSS",
       "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Turkey removes Russian missiles in bid to secure US F-35 jets",
-      "nguon": "Financial Times — World",
-      "url": "https://www.ft.com/content/dbfcb8c8-cc6e-4e2b-8559-e4dfa7d7841e?syn-25a6b1a6=1"
+      "ngay": "2027-01-01",
+      "tieu_de": "Beyond the Aircraft: Patriot Wing Airmen introduce Scouts to strategic airlift mission",
+      "nguon": "DVIDS news (tập trận)",
+      "url": "https://www.dvidshub.net/news/582340/beyond-aircraft-patriot-wing-airmen-introduce-scouts-strategic-airlift-mission"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-31",
+      "tieu_de": "Former Howard minister Nick Minchin has doubts about 9/11 Pentagon plane attack",
+      "nguon": "Sydney Morning Herald — Politics/Federal",
+      "url": "https://www.smh.com.au/politics/federal/former-howard-minister-nick-minchin-has-doubts-about-9-11-pentagon-plane-attack-20270101-p61nzd.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-29",
+      "tieu_de": "Defense Primer: U.S. Air Force",
+      "nguon": "CRS (nghiên cứu Quốc hội)",
+      "url": "https://www.EveryCRSReport.com/reports/IF12622.html"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
+      "ngay": "2027-01-01",
+      "tieu_de": "The US Navy Needs More Surgeons—and Is Paying Handsomely for Them",
+      "nguon": "National Interest",
+      "url": "https://nationalinterest.org/blog/buzz/us-navy-needs-more-surgeons-paying-handsomely-for-them-ps-123126"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-31",
+      "tieu_de": "The Pentagon Just Released Its Annual China Military Report—Here’s What’s in It",
+      "nguon": "National Interest",
+      "url": "https://nationalinterest.org/blog/buzz/pentagon-just-released-annual-china-military-report-heres-whats-in-it-ps-123126"
     },
     {
       "lop": "RSS",
@@ -113,34 +209,10 @@
     {
       "lop": "RSS",
       "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "A US Navy Flattop and Its Escorts Just Spent Christmas in Thailand",
-      "nguon": "National Interest",
-      "url": "https://nationalinterest.org/blog/buzz/us-navy-flattop-escorts-just-spent-christmas-thailand-ps-122926"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-29",
-      "tieu_de": "U.S. Army, Italian communities honor fallen WWII B-24 crew at Lago di Fimon",
-      "nguon": "Lục quân Mỹ",
-      "url": "https://www.army.mil/article/297674/u_s_army_italian_communities_honor_fallen_wwii_b_24_crew_at_lago_di_fimon"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "94th Army Air and Missile Defense Command releases name of Soldier killed from a non-combat vehicle accident in Jordan",
-      "nguon": "Lục quân Mỹ",
-      "url": "https://www.army.mil/article/297681/94th_army_air_and_missile_defense_command_releases_name_of_soldier_killed_from_a_non_combat_vehicle_accident_in_jordan"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "U.S. Army Garrison Hawaii hosts legislators to strengthen partnerships, shared understanding",
-      "nguon": "Lục quân Mỹ",
-      "url": "https://www.army.mil/article/297682/u_s_army_garrison_hawaii_hosts_legislators_to_strengthen_partnerships_shared_understanding"
+      "ngay": "2027-01-01",
+      "tieu_de": "Space Force Year in Photos",
+      "nguon": "Lực lượng Không gian Mỹ",
+      "url": "https://www.spaceforce.mil/News/Article-Display/Article/4685011/space-force-year-in-photos/"
     },
     {
       "lop": "RSS",
@@ -153,10 +225,10 @@
     {
       "lop": "RSS",
       "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "What’s Ahead for the Pentagon’s Workforce in 2027",
+      "ngay": "2026-12-31",
+      "tieu_de": "Marine Corps F-35B in Japan Seen Carrying Live AGM-158C LRASM",
       "nguon": "RealClearDefense",
-      "url": "https://www.realcleardefense.com/pentagon/links/whats-ahead-for-the-pentagons-workforce-in-2027-2026-12-30"
+      "url": "https://www.realcleardefense.com/us-marine-corps/links/marine-corps-f-35b-in-japan-seen-carrying-live-agm-158c-lrasm-2026-12-31"
     },
     {
       "lop": "RSS",
@@ -177,18 +249,34 @@
     {
       "lop": "RSS",
       "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-31",
-      "tieu_de": "US Army accepts first M1E3 Abrams prototype",
-      "nguon": "Military Times",
-      "url": "https://www.militarytimes.com/industry/techwatch/2026/12/30/us-army-accepts-first-m1e3-abrams-prototype/"
+      "ngay": "2027-01-01",
+      "tieu_de": "Hades Range Case",
+      "nguon": "Soldier Systems Daily",
+      "url": "https://soldiersystems.net/2026/12/31/hades-range-case/?utm_source=rss&utm_medium=rss&utm_campaign=hades-range-case"
     },
     {
       "lop": "RSS",
       "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Turkey confirms departure of Russian air-defense system at heart of F-35 dispute",
-      "nguon": "Military Times",
-      "url": "https://www.militarytimes.com/news/pentagon-congress/2026/12/30/turkey-confirms-departure-of-russian-air-defense-system-at-heart-of-f-35-dispute/"
+      "ngay": "2027-01-01",
+      "tieu_de": "ZeroTech Optics Introduces Thrive 1x Micro Prism",
+      "nguon": "Soldier Systems Daily",
+      "url": "https://soldiersystems.net/2026/12/31/zerotech-optics-introduces-thrive-1x-micro-prism/?utm_source=rss&utm_medium=rss&utm_campaign=zerotech-optics-introduces-thrive-1x-micro-prism"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-31",
+      "tieu_de": "Don’t Miss AFSPECWAR Industry Night at WEPTAC",
+      "nguon": "Soldier Systems Daily",
+      "url": "https://soldiersystems.net/2026/12/31/dont-miss-afspecwar-industry-night-at-weptac/?utm_source=rss&utm_medium=rss&utm_campaign=dont-miss-afspecwar-industry-night-at-weptac"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-31",
+      "tieu_de": "Tomahawk Performance Agent Uniform Now Available in MultiCam Black",
+      "nguon": "Soldier Systems Daily",
+      "url": "https://soldiersystems.net/2026/12/31/tomahawk-performance-agent-uniform-now-available-in-multicam-black/?utm_source=rss&utm_medium=rss&utm_campaign=tomahawk-performance-agent-uniform-now-available-in-multicam-black"
     },
     {
       "lop": "RSS",
@@ -210,33 +298,25 @@
       "lop": "RSS",
       "chu_de": "CNQS Mỹ",
       "ngay": "2026-12-31",
-      "tieu_de": "GotFOD Custom Kitted Cases Show a Missing Item Before the Lid Closes",
-      "nguon": "Soldier Systems Daily",
-      "url": "https://soldiersystems.net/2026/12/30/gotfod-custom-kitted-cases-show-a-missing-item-before-the-lid-closes/?utm_source=rss&utm_medium=rss&utm_campaign=gotfod-custom-kitted-cases-show-a-missing-item-before-the-lid-closes"
+      "tieu_de": "Day in the Life of a Marine Corps Food Service Specialist aboard USS Portland",
+      "nguon": "DVIDS (toàn bộ)",
+      "url": "https://www.dvidshub.net/video/1034555/day-life-marine-corps-food-service-specialist-aboard-uss-portland"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-30",
+      "tieu_de": "94th Army Air and Missile Defense Command releases name of Soldier killed from a non-combat vehicle accident in Jordan",
+      "nguon": "DVIDS (toàn bộ)",
+      "url": "https://www.dvidshub.net/news/582250/94th-army-air-and-missile-defense-command-releases-name-soldier-killed-non-combat-vehicle-accident-jordan"
     },
     {
       "lop": "RSS",
       "chu_de": "CNQS Mỹ",
       "ngay": "2026-12-31",
-      "tieu_de": "Sling Steady Rear Shooting Rest: Shots Landed 28% Closer to the Bullseye in 105-Yard Test",
-      "nguon": "Soldier Systems Daily",
-      "url": "https://soldiersystems.net/2026/12/30/sling-steady-rear-shooting-rest-shots-landed-28-closer-to-the-bullseye-in-105-yard-test/?utm_source=rss&utm_medium=rss&utm_campaign=sling-steady-rear-shooting-rest-shots-landed-28-closer-to-the-bullseye-in-105-yard-test"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Dillon Rifle Company – Range Tote",
-      "nguon": "Soldier Systems Daily",
-      "url": "https://soldiersystems.net/2026/12/30/dillon-rifle-company-range-tote/?utm_source=rss&utm_medium=rss&utm_campaign=dillon-rifle-company-range-tote"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Beez Combat Systems – Tactical Shotgun Shell Chest Rig",
-      "nguon": "Soldier Systems Daily",
-      "url": "https://soldiersystems.net/2026/12/30/beez-combat-systems-tactical-shotgun-shell-chest-rig/?utm_source=rss&utm_medium=rss&utm_campaign=beez-combat-systems-tactical-shotgun-shell-chest-rig"
+      "tieu_de": "Marine Corps retakes operational control of key unit from Army in push to restore its standing",
+      "nguon": "Yonhap (Hàn Quốc)",
+      "url": "https://en.yna.co.kr/view/AEN20261231004300315"
     },
     {
       "lop": "RSS",
@@ -249,18 +329,26 @@
     {
       "lop": "RSS",
       "chu_de": "CNQS Mỹ",
-      "ngay": "2026-12-28",
-      "tieu_de": "State arms agency inks deal with Hyundai Rotem to develop K2 tanks for Marine Corps",
-      "nguon": "Yonhap (Hàn Quốc)",
-      "url": "https://en.yna.co.kr/view/AEN20261228002200315"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "CNQS Mỹ",
       "ngay": "2026-12-31",
       "tieu_de": "Pentagon’s new myPay app gets mixed reviews",
       "nguon": "Federal News Network — Defense",
       "url": "https://federalnewsnetwork.com/defense-main/2026/12/pentagons-new-mypay-app-gets-mixed-reviews/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-30",
+      "tieu_de": "What’s ahead for the Pentagon’s workforce in 2027",
+      "nguon": "Federal News Network — Defense",
+      "url": "https://federalnewsnetwork.com/defense-main/2026/12/whats-ahead-for-the-pentagons-workforce-in-2027/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "CNQS Mỹ",
+      "ngay": "2026-12-29",
+      "tieu_de": "Nga sản xuất hàng loạt tên lửa siêu vượt âm Kamerton tầm bắn 1.000km",
+      "nguon": "VietnamNet",
+      "url": "https://vietnamnet.vn/nga-san-xuat-hang-loat-ten-lua-kamerton-tam-ban-1-000km-2589438.html"
     },
     {
       "lop": "HTML",
@@ -274,41 +362,105 @@
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-31",
-      "tieu_de": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
-      "nguon": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-30",
-      "tieu_de": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+      "tieu_de": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
       "nguon": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
     },
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-31",
-      "tieu_de": "Wallace and Gromit creator and F1 champion star Lando Norris in Britain New Year honours",
+      "tieu_de": "Wallace and Gromit creator and F1 star Lando Norris in Britain New Year honours",
       "nguon": "The Straits Times",
       "url": "https://www.straitstimes.com/world/europe/wallace-and-gromit-creator-and-f1-champion-star-in-uk-new-year-honours"
     },
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-30",
-      "tieu_de": "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan",
-      "nguon": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan/article71873582.ece"
+      "ngay": "2027-01-01",
+      "tieu_de": "Fireworks in Australia and New Zealand, as the world welcomes 2027",
+      "nguon": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/article/3379995/fireworks-australia-and-new-zealand-world-welcomes-2027"
     },
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-30",
-      "tieu_de": "China blames Taiwan for betraying its own interests over U.S. chip bill",
+      "ngay": "2027-01-01",
+      "tieu_de": "Xi calls on more people in Taiwan to join ’reunification’ cause in New Year message",
       "nguon": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill/article71871361.ece"
+      "url": "https://www.thehindu.com/news/international/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message/article71877677.ece"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-31",
+      "tieu_de": "Magnitude 6 earthquake strikes off Indonesia's Java island",
+      "nguon": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/magnitude-6-earthquake-strikes-off-indonesias-java-island/article71875295.ece"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2027-01-01",
+      "tieu_de": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+      "nguon": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-31",
+      "tieu_de": "What the US Strike on Cuba Means for Taiwan",
+      "nguon": "The Diplomat",
+      "url": "https://thediplomat.com/2027/01/what-the-us-strike-on-cuba-means-for-taiwan/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-31",
+      "tieu_de": "Australia Wakes to Middle Power Potential",
+      "nguon": "The Diplomat",
+      "url": "https://thediplomat.com/2026/12/australia-wakes-to-middle-power-potential/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-31",
+      "tieu_de": "Can Indonesia Learn From Its Nickel Experience as It Enters the AI Era?",
+      "nguon": "The Diplomat",
+      "url": "https://thediplomat.com/2026/12/can-indonesia-learn-from-its-nickel-experience-as-it-enters-the-ai-era/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-31",
+      "tieu_de": "In Malaysia, Anwar and Zahid’s Uneasy Political Marriage Dissolves",
+      "nguon": "The Diplomat",
+      "url": "https://thediplomat.com/2026/12/in-malaysia-anwar-and-zahids-uneasy-political-marriage-dissolves/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-31",
+      "tieu_de": "Nuclear Power Alone Won’t Solve Taiwan’s Energy Security Woes",
+      "nguon": "The Diplomat",
+      "url": "https://thediplomat.com/2026/12/nuclear-power-alone-wont-solve-taiwans-energy-security-woes/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-31",
+      "tieu_de": "B&agrave; Sara Duterte tuy&ecirc;n bố vẫn l&agrave; Ph&oacute; tổng thống Philippines",
+      "nguon": "Thanh Niên",
+      "url": "https://thanhnien.vn/ba-sara-duterte-tuyen-bo-van-la-pho-tong-thong-philippines-18526123115423768.htm"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "?",
+      "tieu_de": "Tổng lãnh sự Malaysia tiết lộ điều nhớ nhất khi rời TP.HCM",
+      "nguon": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/tong-lanh-su-malaysia-tiet-lo-dieu-nho-nhat-khi-roi-tphcm-100261231151017665.htm"
     },
     {
       "lop": "RSS",
@@ -317,6 +469,14 @@
       "tieu_de": "Trung Quốc chỉ trích Đài Loan vì dự luật chip Mỹ",
       "nguon": "Tuổi Trẻ",
       "url": "https://tuoitre.vn/trung-quoc-chi-trich-dai-loan-vi-du-luat-chip-my-100261230144119574.htm"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "?",
+      "tieu_de": "Indonesia imposes new mining levies and export controls: 5 things to know",
+      "nguon": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/markets/commodities/indonesia-imposes-new-mining-levies-and-export-controls-5-things-to-know"
     },
     {
       "lop": "RSS",
@@ -345,114 +505,106 @@
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
-      "ngay": "?",
-      "tieu_de": "Taiwan's Europe diplomacy faces test as Lithuania ties sour",
-      "nguon": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/politics/international-relations/taiwan-s-europe-diplomacy-faces-test-as-lithuania-ties-sour"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "?",
-      "tieu_de": "Japan tech's corporate gender balance trails South Korea and Taiwan",
-      "nguon": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/spotlight/gender/japan-tech-s-corporate-gender-balance-trails-south-korea-and-taiwan"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "?",
-      "tieu_de": "US strike on Cuba tests China's support, raises Taiwan questions",
-      "nguon": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-strike-on-cuba-tests-china-s-support-raises-taiwan-questions"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "?",
-      "tieu_de": "Australia must quickly resolve its gas paradox",
-      "nguon": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/opinion/australia-must-quickly-resolve-its-gas-paradox"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-31",
-      "tieu_de": "Stunning pictures reveal a year of triumph and tragedy in Western Australia",
+      "ngay": "2027-01-01",
+      "tieu_de": "Australia's 'native cat' needs more appreciation — and territory",
       "nguon": "ABC News AU (world)",
-      "url": "https://www.abc.net.au/news/2026-12-31/2026-pictures-stories-perth-western-australia-abc-news/107464290"
+      "url": "https://www.abc.net.au/news/science/2027-01-01/what-you-should-know-about-australias-quoll/107418360"
     },
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-31",
-      "tieu_de": "After 178 years, oldest lighthouse on Australian mainland gets restoration",
+      "tieu_de": "How Australia celebrated New Year's Eve and welcomed 2027",
       "nguon": "ABC News AU (world)",
-      "url": "https://www.abc.net.au/news/2026-12-31/cape-otway-lighthouse-renovation-oldest-light-station/107507604"
+      "url": "https://www.abc.net.au/news/2027-01-01/how-australia-celebrated-nye-2027/107527760"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2027-01-01",
+      "tieu_de": "American aircraft disables tanker running Iran blockade",
+      "nguon": "**UK Defence Journal**",
+      "url": "https://ukdefencejournal.org.uk/american-aircraft-disables-tanker-running-iran-blockade/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2027-01-01",
+      "tieu_de": "American destroyer downs twelve drones and four missiles",
+      "nguon": "**UK Defence Journal**",
+      "url": "https://ukdefencejournal.org.uk/american-destroyer-downs-twelve-drones-and-four-missiles/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2027-01-01",
+      "tieu_de": "Sweden receives first of new generation combat boats",
+      "nguon": "**UK Defence Journal**",
+      "url": "https://ukdefencejournal.org.uk/sweden-receives-first-of-new-generation-combat-boats/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2027-01-01",
+      "tieu_de": "US special forces call in air strike on British island",
+      "nguon": "**UK Defence Journal**",
+      "url": "https://ukdefencejournal.org.uk/us-special-forces-call-in-air-strike-on-british-island/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2027-01-01",
+      "tieu_de": "Submarine sinks American warship in Pacific",
+      "nguon": "**UK Defence Journal**",
+      "url": "https://ukdefencejournal.org.uk/submarine-sinks-american-warship-in-pacific/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2027-01-01",
+      "tieu_de": "Dutch marines order armed landing craft for the High North",
+      "nguon": "**UK Defence Journal**",
+      "url": "https://ukdefencejournal.org.uk/dutch-marines-order-armed-landing-craft-for-the-high-north/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2027-01-01",
+      "tieu_de": "American aircraft destroys second Iranian drone boat",
+      "nguon": "**UK Defence Journal**",
+      "url": "https://ukdefencejournal.org.uk/american-aircraft-destroys-second-iranian-drone-boat/"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2027-01-01",
+      "tieu_de": "Balderton backs British start-up building defensive cyber AI",
+      "nguon": "**UK Defence Journal**",
+      "url": "https://ukdefencejournal.org.uk/balderton-backs-british-start-up-building-defensive-cyber-ai/"
     },
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-31",
-      "tieu_de": "Cubans in Australia experiencing anger and hope over US strikes",
-      "nguon": "ABC News AU (world)",
-      "url": "https://www.abc.net.au/news/2026-12-31/mixed-feelings-for-cuban-diaspora-in-australia-following-strikes/107545392"
+      "tieu_de": "NATO agency orders Patriot interceptors for four Allies",
+      "nguon": "**UK Defence Journal**",
+      "url": "https://ukdefencejournal.org.uk/nato-agency-orders-patriot-interceptors-for-four-allies/"
     },
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-31",
-      "tieu_de": "Sweden and Finland turn joint planning into operations",
+      "tieu_de": "American aircraft blows up Iranian drone boat in Hormuz",
       "nguon": "**UK Defence Journal**",
-      "url": "https://ukdefencejournal.org.uk/sweden-and-finland-turn-joint-planning-into-operations/"
+      "url": "https://ukdefencejournal.org.uk/american-aircraft-blows-up-iranian-drone-boat-in-hormuz-2/"
     },
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-31",
-      "tieu_de": "NATO jets intercept Russian spy planes over Baltic Sea",
-      "nguon": "**UK Defence Journal**",
-      "url": "https://ukdefencejournal.org.uk/nato-jets-intercept-russian-spy-planes-over-baltic-sea/"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-31",
-      "tieu_de": "American aircraft strikes cargo ship fleeing Iran blockade",
-      "nguon": "**UK Defence Journal**",
-      "url": "https://ukdefencejournal.org.uk/american-aircraft-strikes-cargo-ship-fleeing-iran-blockade/"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-31",
-      "tieu_de": "American nuclear missile flies four thousand miles in test",
-      "nguon": "**UK Defence Journal**",
-      "url": "https://ukdefencejournal.org.uk/american-nuclear-missile-flies-four-thousand-miles-in-test/"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-31",
-      "tieu_de": "Turkish fighter’s bomb turns around to hit target behind it",
-      "nguon": "**UK Defence Journal**",
-      "url": "https://ukdefencejournal.org.uk/turkish-fighters-bomb-turns-around-to-hit-target-behind-it/"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-31",
-      "tieu_de": "Belgium hands over Baltic air defence role to Italy",
-      "nguon": "**UK Defence Journal**",
-      "url": "https://ukdefencejournal.org.uk/belgium-hands-over-baltic-air-defence-role-to-italy/"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-30",
-      "tieu_de": "Canada picks Kongsberg sonar for uncrewed minehunting boat",
-      "nguon": "**UK Defence Journal**",
-      "url": "https://ukdefencejournal.org.uk/canada-picks-kongsberg-sonar-for-uncrewed-minehunting-boat/"
+      "tieu_de": "HMS Glasgow flooding incident more serious than initially reported",
+      "nguon": "**Navy Lookout (Hải quân Anh)**",
+      "url": "https://www.navylookout.com/hms-glasgow-flooding-incident-more-serious-than-initially-reported/"
     },
     {
       "lop": "RSS",
@@ -466,9 +618,25 @@
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-31",
+      "tieu_de": "'Sabotage' ruled out after HMS Glasgow warship flooded",
+      "nguon": "**BBC News UK**",
+      "url": "https://www.bbc.co.uk/news/articles/cm0445v9v4r0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-31",
       "tieu_de": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
       "nguon": "**BBC News UK**",
       "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-31",
+      "tieu_de": "Epstein 'trafficked woman from Britain to New Mexico ranch', new report claims",
+      "nguon": "Sky News",
+      "url": "https://news.sky.com/story/epstein-trafficked-woman-from-britain-to-new-mexico-ranch-new-report-claims-13628863"
     },
     {
       "lop": "RSS",
@@ -481,42 +649,18 @@
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-30",
-      "tieu_de": "Editors’ picks for 2026: ‘Even in Australia, China is after you. Its new law criminalises what happens abroad’",
-      "nguon": "ASPI Strategist",
-      "url": "https://www.aspistrategist.org.au/editors-picks-for-2026-even-in-australia-china-is-after-you-its-new-law-criminalises-what-happens-abroad/"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-31",
-      "tieu_de": "Australia prepares for NYE celebrations",
-      "nguon": "Sydney Morning Herald",
-      "url": "https://www.smh.com.au/national/australia-prepares-for-nye-celebrations-20261231-p61pfw.html?ref=rss&utm_medium=rss&utm_source=rss_national"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-31",
-      "tieu_de": "Royal Australian Mint records 10-year high coin making profit, even as cost of smaller coins exceeds value",
+      "tieu_de": "Royal Australian Mint records 10-year high coin making profit",
       "nguon": "ABC News Australia",
       "url": "https://www.abc.net.au/news/2026-12-31/mint-profit-from-making-coins-jumps-to-ten-year-high/107529296"
     },
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-31",
-      "tieu_de": "Waiting to cut rates could push Australia into a recession",
+      "ngay": "2027-01-01",
+      "tieu_de": "Australia is getting AI wrong. We don’t even have driverless cars yet",
       "nguon": "Australian Financial Review",
-      "url": "https://www.afr.com/policy/economy/waiting-to-cut-rates-could-push-australia-into-a-recession-20261231-p61ovd?ref=rss&utm_medium=rss&utm_source=rss_feed"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-30",
-      "tieu_de": "Trump’s Cuba Strike Raises Taiwan Fears",
-      "nguon": "Foreign Policy",
-      "url": "https://foreignpolicy.com/2026/12/29/trump-cuba-strike-taiwan-china/"
+      "url": "https://www.afr.com/policy/economy/australia-is-getting-ai-wrong-we-don-t-even-have-driverless-cars-yet-20270101-p61o6j?ref=rss&utm_medium=rss&utm_source=rss_feed"
     },
     {
       "lop": "RSS",
@@ -530,6 +674,38 @@
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-31",
+      "tieu_de": "Indonesia reaffirms commitment to global peace through UN role",
+      "nguon": "ANTARA News — World",
+      "url": "https://en.antaranews.com/news/452231/indonesia-reaffirms-commitment-to-global-peace-through-un-role"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-31",
+      "tieu_de": "Indonesia elected to UN Peacebuilding Commission for 2027-2028 term",
+      "nguon": "ANTARA News — World",
+      "url": "https://en.antaranews.com/news/452223/indonesia-elected-to-un-peacebuilding-commission-for-2027-2028-term"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-31",
+      "tieu_de": "Operation mission creep: the cabinet debates about the wars Australia could not escape",
+      "nguon": "Sydney Morning Herald — Politics/Federal",
+      "url": "https://www.smh.com.au/politics/federal/operation-mission-creep-the-cabinet-debates-about-the-wars-australia-could-not-escape-20270101-p61oys.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2027-01-01",
+      "tieu_de": "Australia’s first bushranger was a Black convict. Why isn’t he part of the legend?",
+      "nguon": "The Conversation (Úc)",
+      "url": "https://theconversation.com/australias-first-bushranger-was-a-black-convict-why-isnt-he-part-of-the-legend-288395"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-31",
       "tieu_de": "Australia’s forgotten Jewish pearl traders who helped transform a dusty colonial outpost into a boomtown",
       "nguon": "The Conversation (Úc)",
       "url": "https://theconversation.com/australias-forgotten-jewish-pearl-traders-who-helped-transform-a-dusty-colonial-outpost-into-a-boomtown-297743"
@@ -537,26 +713,26 @@
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-30",
-      "tieu_de": "Malaysia’s UMNO defers decision on Cabinet positions offered by PM Anwar to Jan 9",
+      "ngay": "2026-12-31",
+      "tieu_de": "Nvidia deepens Taiwan presence with US$45 million office investment",
       "nguon": "Channel News Asia — Asia",
-      "url": "https://www.channelnewsasia.com/asia/umno-zahid-hamidi-anwar-cabinet-reshuffle-malaysia-6742451"
+      "url": "https://www.channelnewsasia.com/east-asia/nvidia-taiwan-investment-headquarters-office-jensen-huang-6744016"
     },
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-30",
-      "tieu_de": "Indonesia says it does not re-export Nvidia chips",
-      "nguon": "Channel News Asia — Asia",
-      "url": "https://www.channelnewsasia.com/asia/indonesia-says-does-not-re-export-nvidia-chips-6742836"
+      "ngay": "2026-12-31",
+      "tieu_de": "Malaysia’s Immigration Department dismantles 46 syndicates, collects $1.56 billion in 2026",
+      "nguon": "The Straits Times — Asia",
+      "url": "https://www.straitstimes.com/asia/se-asia/malaysias-immigration-department-dismantles-46-syndicates-collects-1-56-billion-in-2026"
     },
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-30",
-      "tieu_de": "From personal assistants to bag-minding: How BTS concerts are spawning new businesses in Indonesia",
-      "nguon": "Channel News Asia — Asia",
-      "url": "https://www.channelnewsasia.com/asia/indonesia-bts-concert-economy-side-hustles-entrepreneurs-6742691"
+      "ngay": "2026-12-31",
+      "tieu_de": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern",
+      "nguon": "The Straits Times — Asia",
+      "url": "https://www.straitstimes.com/asia/trumps-taiwan-comments-become-backdrop-to-annual-speech-by-chinas-xi"
     },
     {
       "lop": "RSS",
@@ -578,7 +754,7 @@
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-31",
-      "tieu_de": "Australia’s Woolworths loses $842.9 million in sales to cyberattacks, recovery underway",
+      "tieu_de": "Australia’s Woolworths loses $843 million in sales to cyberattacks, recovery under way",
       "nguon": "The Straits Times — Asia",
       "url": "https://www.straitstimes.com/asia/australianz/australias-woolworths-loses-842-9-million-in-sales-to-cyberattacks-recovery-underway"
     },
@@ -593,66 +769,34 @@
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-30",
-      "tieu_de": "Malaysia’s financial system remains secure despite cyberattacks, says finance minister",
-      "nguon": "The Straits Times — Asia",
-      "url": "https://www.straitstimes.com/asia/se-asia/financial-system-remains-secure-despite-cyberattacks-says-malaysias-finance-minister"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-30",
-      "tieu_de": "China holds naval, air patrols around disputed Scarborough Shoal",
-      "nguon": "The Straits Times — Asia",
-      "url": "https://www.straitstimes.com/asia/east-asia/china-holds-naval-air-patrols-around-disputed-scarborough-shoal"
+      "ngay": "2026-12-31",
+      "tieu_de": "Australia’s biggest retailer takes $650mn Christmas sales hit after hacks",
+      "nguon": "Financial Times — World",
+      "url": "https://www.ft.com/content/0ca29f2d-4e5d-4edb-8482-a0557559afbf"
     },
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-31",
-      "tieu_de": "Top nickel producer Indonesia facing ‘difficult’ choice over output curbs",
-      "nguon": "Financial Times — World",
-      "url": "https://www.ft.com/content/74505bc9-c973-489b-803c-5b6fa9fcb57a?syn-25a6b1a6=1"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-30",
-      "tieu_de": "China advanced options to assault Taiwan, says Pentagon",
-      "nguon": "Financial Times — World",
-      "url": "https://www.ft.com/content/552872be-eb20-4701-b502-966645aa9b8d?syn-25a6b1a6=1"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-30",
-      "tieu_de": "British indie films miss out on £1bn cinema revival",
-      "nguon": "Financial Times — World",
-      "url": "https://www.ft.com/content/e2ae6b2b-227f-4280-964f-a90ed652b7c6"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-30",
-      "tieu_de": "Pentagon warns China is gearing up for Taiwan",
-      "nguon": "Politico — Defense",
-      "url": "https://www.politico.com/news/2026/12/30/pentagon-warns-china-is-gearing-up-for-taiwan-01230603"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-31",
-      "tieu_de": "No, China is not taking Cuba strikes as a cue to attack Taiwan",
+      "tieu_de": "Is China taking Cuba strikes as a cue to attack Taiwan?",
       "nguon": "Responsible Statecraft",
       "url": "https://responsiblestatecraft.org/china-taiwan-cuba/"
     },
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-30",
-      "tieu_de": "UK Government position on US strikes on Cuba: 29 December",
-      "nguon": "Bộ Ngoại giao Anh",
-      "url": "https://www.gov.uk/government/news/uk-government-position-on-us-strikes-on-cuba-29-december"
+      "ngay": "2026-12-31",
+      "tieu_de": "Why China’s Aircraft Carrier Sailed Through the Philippines – Twice",
+      "nguon": "RealClearDefense",
+      "url": "https://www.realcleardefense.com/indo-pacific-asia/links/why-chinas-aircraft-carrier-sailed-through-the-philippines-twice-2026-12-31"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2026-12-31",
+      "tieu_de": "Pentagon Warns China Is Gearing Up for Taiwan",
+      "nguon": "RealClearDefense",
+      "url": "https://www.realcleardefense.com/china/links/pentagon-warns-china-is-gearing-up-for-taiwan-2026-12-31"
     },
     {
       "lop": "RSS",
@@ -665,18 +809,26 @@
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
-      "ngay": "2026-12-30",
-      "tieu_de": "Alcaraz and Rybakina eye more success as tennis season begins in Australia",
-      "nguon": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/sports/2026/12/30/tennis/australian-tennis-season/"
+      "ngay": "2026-12-31",
+      "tieu_de": "Pentagon warns Chinese military buildup increases risk of Taiwan conflict",
+      "nguon": "Semafor",
+      "url": "https://www.semafor.com/article/12/30/2026/pentagon-warns-chinese-military-buildup-increases-risk-of-taiwan-conflict"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2027-01-01",
+      "tieu_de": "Indonesia: Nơi “Mặt Trăng” 2.000 năm tuổi ngự giữa lòng Bali",
+      "nguon": "VietnamPlus (TTXVN)",
+      "url": "https://www.vietnamplus.vn/indonesia-noi-mat-trang-2000-nam-tuoi-ngu-giua-long-bali-post1157781.vnp"
     },
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
       "ngay": "2026-12-31",
-      "tieu_de": "Pentagon warns Chinese military buildup increases risk of Taiwan conflict",
-      "nguon": "Semafor",
-      "url": "https://www.semafor.com/article/12/30/2026/pentagon-warns-chinese-military-buildup-increases-risk-of-taiwan-conflict"
+      "tieu_de": "Australia: Sydney sẵn sàng rực sáng đón năm 2027 với \"thác pháo hoa\" kép",
+      "nguon": "VietnamPlus (TTXVN)",
+      "url": "https://www.vietnamplus.vn/australia-sydney-san-sang-ruc-sang-don-nam-2027-voi-thac-phao-hoa-kep-post1157649.vnp"
     },
     {
       "lop": "RSS",
@@ -698,11 +850,29 @@
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-31",
-      "tieu_de": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
-      "nguon": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
+      "ngay": "2027-01-01",
+      "tieu_de": "Democrats take the defense budget reins: 2027 preview",
+      "nguon": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/12/democrats-take-the-defense-budget-reins-2027-preview/",
       "nhom": 7
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-31",
+      "tieu_de": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "nguon": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "nhom": 8
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-31",
+      "tieu_de": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "nguon": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "nhom": 8
     },
     {
       "lop": "RSS",
@@ -716,46 +886,82 @@
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "What reasons are US leaders giving for Cuba strikes?",
-      "nguon": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "nhom": 8
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "African states condemn US strikes on Cuba",
+      "ngay": "2026-12-31",
+      "tieu_de": "After US airstrikes, an uneasy calm in Havana",
       "nguon": "Deutsche Welle",
-      "url": "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339?maca=en-rss-en-world-4025-rdf",
+      "url": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-world-4025-rdf",
       "nhom": 8
     },
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
       "ngay": "2026-12-31",
-      "tieu_de": "South Africans voice solidarity after US strikes on Cuba",
+      "tieu_de": "US intelligence contradicts Trump's justification for Cuba strikes",
       "nguon": "France 24",
-      "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261230-south-africans-voice-solidarity-after-us-strikes-on-cuba",
+      "url": "https://www.france24.com/en/video/20261231-us-intelligence-contradicts-trump-s-justification-for-cuba-strikes",
       "nhom": 8
     },
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Legal experts say US strikes on Cuba may be unconstitutional",
+      "ngay": "2026-12-31",
+      "tieu_de": "Cuba strikes: Trump's military action faces backlash at home",
       "nguon": "France 24",
-      "url": "https://www.france24.com/en/legal-experts-say-us-strikes-on-cuba-may-be-unconstitutional",
+      "url": "https://www.france24.com/en/video/20261231-cuba-strikes-trump-s-military-action-faces-backlash-at-home",
       "nhom": 8
     },
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Cuba: Trump defends strikes and hails \"extremely good\" talks",
+      "ngay": "2026-12-31",
+      "tieu_de": "Iran 'loaded, locked' as Trump reportedly mulls new strikes",
       "nguon": "France 24",
-      "url": "https://www.france24.com/en/cuba-trump-defends-strikes-and-hails-extremely-good-talks",
+      "url": "https://www.france24.com/en/video/20261231-iran-loaded-locked-as-trump-reportedly-mulls-new-strikes",
+      "nhom": 8
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-31",
+      "tieu_de": "US strikes on Cuba: Trump sets his sights on regime change",
+      "nguon": "France 24",
+      "url": "https://www.france24.com/en/video/20261231-us-strikes-on-cuba-trump-sets-his-sights-on-regime-change",
+      "nhom": 8
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-31",
+      "tieu_de": "Trump hits refined copper imports with 15% import tariff",
+      "nguon": "The Straits Times",
+      "url": "https://www.straitstimes.com/world/trump-imposes-15-import-duty-on-refined-copper-from-january-1",
+      "nhom": 4
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-31",
+      "tieu_de": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
+      "nguon": "The Straits Times",
+      "url": "https://www.straitstimes.com/world/middle-east/iran-says-new-us-attack-would-threaten-the-whole-region",
+      "nhom": 8
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-31",
+      "tieu_de": "Key panel set to approve Trump’s Washington projects days before Democrats take over Congress",
+      "nguon": "The Straits Times",
+      "url": "https://www.straitstimes.com/world/united-states/key-panel-set-to-approve-trumps-washington-projects-days-before-democrats-take-over-congress",
+      "nhom": 7
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-31",
+      "tieu_de": "Trump's Cuba strikes open new chapter with no clear endgame",
+      "nguon": "The Straits Times",
+      "url": "https://www.straitstimes.com/world/trumps-cuba-strikes-open-new-chapter-with-no-clear-endgame",
       "nhom": 8
     },
     {
@@ -770,47 +976,20 @@
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Austrian police investigate suspected arson attack on Social Democrat headquarters",
-      "nguon": "The Straits Times",
-      "url": "https://www.straitstimes.com/world/europe/austrian-police-investigate-suspected-arson-attack-on-social-democrat-headquarters",
-      "nhom": 7
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Some cargo, charter flights return to Havana after US military strikes",
-      "nguon": "The Straits Times",
-      "url": "https://www.straitstimes.com/world/europe/american-commercial-jets-fly-over-cuba-en-route-to-jamaica-first-since-military-strikes",
-      "nhom": 8
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Several Cuban dissidents detained after US strike on Havana, rights groups say",
+      "ngay": "2026-12-31",
+      "tieu_de": "Trump slaps 15% tariff on copper imports",
       "nguon": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/americas/article/3379730/several-cuban-dissidents-detained-after-us-strike-havana-rights-groups-say",
-      "nhom": 8
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379962/trump-slaps-15-tariff-copper-imports",
+      "nhom": 4
     },
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Air China’s Cuba flight will not take off after all following US strikes on Havana",
-      "nguon": "South China Morning Post",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3379728/air-chinas-cuba-flight-will-not-take-after-all-following-us-strikes-havana",
-      "nhom": 8
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "US and China clash at UN Security Council over strikes on Cuba",
-      "nguon": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379725/world-powers-urge-us-halt-cuba-strikes-emergency-un-security-council-session",
-      "nhom": 8
+      "ngay": "2026-12-31",
+      "tieu_de": "U.S. widens Section 232 tariffs to include refined copper, experts say Indian exports won’t be hit",
+      "nguon": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/us-widens-section-232-tariffs-to-include-refined-copper-experts-say-indian-exports-wont-be-hit/article71876190.ece",
+      "nhom": 4
     },
     {
       "lop": "RSS",
@@ -833,28 +1012,10 @@
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "U.S. President Donald Trump says Rubio having ‘extremely good talks’ with Cuba",
-      "nguon": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/us-strikes-on-cuba-donald-trump-marco-rubio/article71871118.ece",
-      "nhom": 8
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "U.S. attack on Cuba updates on December 29, 2026: Top U.S., Cuban diplomats spar over airstrikes at emergency UN Security Council meeting",
-      "nguon": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/us-attacks-cuba-strikes-protest-donald-trump-news-december-29-2026-live-updates/article71867271.ece",
-      "nhom": 8
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Trump faces mounting questions over Cuba strikes as U.S. considers next moves",
-      "nguon": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/trump-faces-mounting-questions-over-cuba-strikes-as-us-considers-next-moves/article71870434.ece",
+      "ngay": "2026-12-31",
+      "tieu_de": "Cuba: Some flights to Havana resume after US military strikes",
+      "nguon": "Africanews",
+      "url": "http://www.africanews.com/2026/12/31/cuba-some-flights-to-havana-resume-after-us-military-strikes/",
       "nhom": 8
     },
     {
@@ -869,17 +1030,26 @@
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Cuba strikes spark UN showdown as Russia, China and Iran condemn Washington",
-      "nguon": "Africanews",
-      "url": "http://www.africanews.com/2026/12/29/cuba-strikes-spark-un-showdown-as-russia-china-and-iran-condemn-washington/",
+      "ngay": "2027-01-01",
+      "tieu_de": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes",
+      "nguon": "Axios",
+      "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision",
       "nhom": 8
     },
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
       "ngay": "2026-12-31",
-      "tieu_de": "Trump convenes Iran meeting as he considers fresh strikes",
+      "tieu_de": "Democrats and Republicans are looking to 2027 with surprisingly similar hope",
+      "nguon": "Axios",
+      "url": "https://www.axios.com/2026/12/31/american-optimism-2027-polling",
+      "nhom": 7
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-31",
+      "tieu_de": "Trump meets with national security team to weigh fresh strikes on Iran",
       "nguon": "Axios",
       "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team",
       "nhom": 8
@@ -887,38 +1057,38 @@
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Medicare for All faces an uncertain 2028 fate among Democrats",
-      "nguon": "Axios",
-      "url": "https://www.axios.com/2026/12/30/medicare-for-all-democrats-2028-presidential-primary",
-      "nhom": 7
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "U.S. allies and foes unite at UN against Trump's Cuba strikes",
-      "nguon": "Axios",
-      "url": "https://www.axios.com/2026/12/29/trump-cuba-strikes-un-security-council-mike-waltz",
+      "ngay": "2027-01-01",
+      "tieu_de": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+      "nguon": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
       "nhom": 8
     },
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Ông Kim tuyên bố củng cố năng lực hạt nhân sau khi Mỹ tập kích Cuba",
+      "ngay": "2026-12-31",
+      "tieu_de": "Ông Trump 'xem xét nghiêm túc' khả năng tập kích lớn vào Iran",
       "nguon": "VnExpress",
-      "url": "https://vnexpress.net/ong-kim-tuyen-bo-cung-co-nang-luc-hat-nhan-sau-khi-my-tap-kich-cuba-5161993.html",
+      "url": "https://vnexpress.net/ong-trump-xem-xet-nghiem-tuc-kha-nang-tap-kich-lon-vao-iran-5162138.html",
       "nhom": 8
     },
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Phe Dân chủ vạch lại kế hoạch hành động sau vụ Mỹ tập kích Cuba",
-      "nguon": "VnExpress",
-      "url": "https://vnexpress.net/phe-dan-chu-vach-lai-ke-hoach-hanh-dong-sau-vu-my-tap-kich-cuba-5161654.html",
-      "nhom": 8
+      "ngay": "?",
+      "tieu_de": "Rộ tin Tổng thống Trump cân nhắc nối lại tấn công Iran, Israel báo động cao",
+      "nguon": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/ro-tin-tong-thong-trump-can-nhac-noi-lai-tan-cong-iran-israel-bao-dong-cao-100261231140141463.htm",
+      "nhom": 9
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "?",
+      "tieu_de": "Tổng thống Trump chính thức thông báo tới Quốc hội vụ tấn công Cuba, Havana tuyên bố không khuất phục",
+      "nguon": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/tong-thong-trump-chinh-thuc-thong-bao-toi-quoc-hoi-vu-tan-cong-cuba-havana-tuyen-bo-khong-khuat-phuc-100261231070856128.htm",
+      "nhom": 9
     },
     {
       "lop": "RSS",
@@ -969,15 +1139,6 @@
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
       "ngay": "?",
-      "tieu_de": "Truyền thông Israel: Tổng thống Trump cân nhắc tấn công Iran trở lại",
-      "nguon": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/truyen-thong-israel-tong-thong-trump-can-nhac-tan-cong-iran-tro-lai-100261230095746516.htm",
-      "nhom": 9
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "?",
       "tieu_de": "Điện Kremlin: Tổng thống Trump không trao đổi trước với Tổng thống Putin về việc tấn công Cuba",
       "nguon": "Tuổi Trẻ",
       "url": "https://tuoitre.vn/dien-kremlin-tong-thong-trump-khong-trao-doi-truoc-voi-tong-thong-putin-ve-viec-tan-cong-cuba-100261230100940711.htm",
@@ -995,46 +1156,127 @@
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "?",
-      "tieu_de": "Tin tức thế giới 30-12: Mỹ dỡ lệnh cấm bay qua không phận Cuba; Các cường quốc kêu gọi Mỹ không tấn công Cuba lần nữa",
-      "nguon": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/tin-tuc-the-gioi-30-12-my-do-lenh-cam-bay-qua-khong-phan-cuba-cac-cuong-quoc-keu-goi-my-khong-tan-cong-cuba-lan-nua-100261230052356982.htm",
-      "nhom": 9
+      "ngay": "2026-12-31",
+      "tieu_de": "Mỹ áp thuế quan 15% lên đồng tinh luyện từ ngày 1/1/2027",
+      "nguon": "VnEconomy",
+      "url": "https://vneconomy.vn/my-ap-thue-quan-15-len-dong-tinh-luyen-tu-ngay-112027.htm",
+      "nhom": 4
     },
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "?",
-      "tieu_de": "Làn sóng phản đối trong Quốc hội Mỹ sau khi Tổng thống Trump tuyên bố tấn công Cuba",
-      "nguon": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/lan-song-phan-doi-trong-quoc-hoi-my-sau-khi-tong-thong-trump-tuyen-bo-tan-cong-cuba-100261229091125692.htm",
-      "nhom": 1
+      "ngay": "2026-12-31",
+      "tieu_de": "Mối lo về thuế quan đẩy lượng hàng hóa từ châu Á qua cảng trọng điểm của Mỹ lên mức kỷ lục",
+      "nguon": "VnEconomy",
+      "url": "https://vneconomy.vn/moi-lo-ve-thue-quan-day-luong-hang-hoa-tu-chau-a-qua-cang-trong-diem-cua-my-len-muc-ky-luc.htm",
+      "nhom": 4
     },
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Lãnh đạo Triều Tiên chỉ trích cuộc tấn công của Mỹ vào Cuba",
-      "nguon": "Dân Trí",
-      "url": "https://dantri.com.vn/the-gioi/lanh-dao-trieu-tien-chi-trich-cuoc-tan-cong-cua-my-vao-cuba-20261230104055159.htm",
-      "nhom": 9
+      "ngay": "2027-01-01",
+      "tieu_de": "Senate Democrat questions Polymarket over ‘suspicious’ Cuba attack bets",
+      "nguon": "The Hill",
+      "url": "https://thehill.com/homenews/senate/6310622-blumenthal-polymarket-cuba-strikes/",
+      "nhom": 7
     },
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Tuần hành tại hơn 70 thành phố của Mỹ phản đối tấn công Cuba",
-      "nguon": "Dân Trí",
-      "url": "https://dantri.com.vn/the-gioi/tuan-hanh-tai-hon-70-thanh-pho-cua-my-phan-doi-tan-cong-cuba-20261230092617742.htm",
-      "nhom": 3
+      "ngay": "2027-01-01",
+      "tieu_de": "Hassett calls Trump’s economic opinions ‘interesting’ after president labels Fed a US enemy",
+      "nguon": "The Hill",
+      "url": "https://thehill.com/homenews/administration/6310210-hassett-calls-trumps-economic-opinions-interesting-fed-us-enemy/",
+      "nhom": 4
     },
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Nga - Trung chỉ trích Mỹ không kích Cuba trong cuộc họp của Hội đồng Bảo an",
-      "nguon": "Dân Trí",
-      "url": "https://dantri.com.vn/the-gioi/nga-trung-chi-trich-my-khong-kich-cuba-trong-cuoc-hop-cua-hoi-dong-bao-an-20261230061331854.htm",
+      "ngay": "2027-01-01",
+      "tieu_de": "Tucker Carlson blasts Hegseth over alleged push for renewed Iran strikes",
+      "nguon": "The Hill",
+      "url": "https://thehill.com/policy/defense/6310205-carlson-attacks-hegseth-iran-strikes/",
+      "nhom": 6
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2027-01-01",
+      "tieu_de": "Jeffries won’t commit to China select panel in new Congress",
+      "nguon": "The Hill",
+      "url": "https://thehill.com/homenews/house/6310255-jeffries-evaluates-china-select-committee-future/",
+      "nhom": 7
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-31",
+      "tieu_de": "Lutnick says Commerce Department never received TikTok settlement funds",
+      "nguon": "The Hill",
+      "url": "https://thehill.com/homenews/administration/6309811-lutnick-denies-tiktok-settlement-funds-received/",
+      "nhom": 2
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-31",
+      "tieu_de": "Iran warns US against renewed strikes as oil prices jump",
+      "nguon": "The Hill",
+      "url": "https://thehill.com/policy/international/6309563-iran-warning-renewed-strikes-retaliation-oil-prices/",
+      "nhom": 8
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-31",
+      "tieu_de": "Trump levels 15 percent tariffs on refined copper imports",
+      "nguon": "The Hill",
+      "url": "https://thehill.com/homenews/administration/6309784-us-imposes-refined-copper-tariffs/",
+      "nhom": 4
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-31",
+      "tieu_de": "House Democrat: Republican’s claim that Cuba poses threat ‘absolutely ridiculous’",
+      "nguon": "The Hill",
+      "url": "https://thehill.com/homenews/house/6309702-meeks-slams-mast-cuba/",
+      "nhom": 7
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-31",
+      "tieu_de": "Senate Democrat: ‘It’s always the Epstein files and we attack’",
+      "nguon": "The Hill",
+      "url": "https://thehill.com/homenews/senate/6309453-john-hickenlooper-senate-democrats-epstein-files-trump-administration-cuba-strikes/",
+      "nhom": 7
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-31",
+      "tieu_de": "Former Trump staffer: Vance needs to weigh in on Cuba strikes or resign",
+      "nguon": "The Hill",
+      "url": "https://thehill.com/homenews/administration/6309476-caroline-sunshine-jd-vance-cuba-strikes-silence/",
+      "nhom": 8
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-31",
+      "tieu_de": "New US tariffs on Canadian autos, steel set to go into effect on New Year’s Day",
+      "nguon": "The Hill",
+      "url": "https://thehill.com/homenews/administration/6308812-newyear-tariffs-us-canada-trade-war/",
+      "nhom": 4
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-31",
+      "tieu_de": "Trump weighing resumption of major military strikes on Iran: Report",
+      "nguon": "The Hill",
+      "url": "https://thehill.com/homenews/administration/6309246-trump-weighing-iran-strikes/",
       "nhom": 8
     },
     {
@@ -1059,7 +1301,7 @@
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
       "ngay": "2026-12-31",
-      "tieu_de": "Trump’s drug czar: Military action against Mexican cartels ‘can come at any time’",
+      "tieu_de": "Trump’s drug czar threatens military action against cartels ‘at any time’ if Mexico doesn’t cooperate",
       "nguon": "The Hill",
       "url": "https://thehill.com/homenews/administration/6308945-trump-ondcp-vows-mexico-cartel-strikes/",
       "nhom": 8
@@ -1139,272 +1381,56 @@
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "DSA calls Cuba an ‘example of alternative’ to US imperialism in statement on strikes",
-      "nguon": "The Hill",
-      "url": "https://thehill.com/policy/international/6307693-dsa-trump-cuba-military-strikes/",
-      "nhom": 8
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Florida Republican: ‘I don’t think we should be so shy about advocating for regime change’",
-      "nguon": "The Hill",
-      "url": "https://thehill.com/homenews/house/6307891-mario-diaz-balart-florida-cuba-regime-change-us-strikes-trump-administration/",
-      "nhom": 7
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "US strikes in Cuba echo a costly history of interventions in Guatemala, El Salvador",
-      "nguon": "The Hill",
-      "url": "https://thehill.com/opinion/international/6306128-us-cuba-intervention-risks/",
-      "nhom": 8
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Castor lays out Democrats’ healthcare agenda in new Congress",
-      "nguon": "The Hill",
-      "url": "https://thehill.com/policy/healthcare/6291654-castor-house-health-subcommittee-plans/",
-      "nhom": 7
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Haley criticizes President Trump for military strikes against Cuba",
-      "nguon": "The Hill",
-      "url": "https://thehill.com/homenews/administration/6307217-nikki-haley-criticizes-trump-cuba-strike/",
-      "nhom": 8
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Trump says Rubio and Cuban government having ‘extremely good talks’",
-      "nguon": "The Hill",
-      "url": "https://thehill.com/homenews/administration/6307201-trump-rubio-cuba-talks/",
-      "nhom": 8
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Cuba strikes raise questions for possible Rubio White House bid",
-      "nguon": "The Hill",
-      "url": "https://thehill.com/homenews/administration/6306985-rubio-trump-cuba-strikes/",
-      "nhom": 8
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "FAA loosens flight restrictions over Cuba following US military strikes",
-      "nguon": "The Hill",
-      "url": "https://thehill.com/policy/transportation/6306956-faa-eases-cuba-flight-restrictions/",
-      "nhom": 8
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "El-Sayed, other incoming Democrats pose for Vanity Fair spread",
-      "nguon": "The Hill",
-      "url": "https://thehill.com/media/6306893-vanity-fair-historic-lawmakers-spread/",
-      "nhom": 7
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "House Judiciary Democrat: Trump ‘trying to provoke’ impeachment over Cuba strikes",
-      "nguon": "The Hill",
-      "url": "https://thehill.com/homenews/house/6306866-democrats-impeach-trump-cuba/",
-      "nhom": 7
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Which committee assignments did new Senate Democrats land?",
-      "nguon": "The Hill",
-      "url": "https://thehill.com/the-120/6306695-schumer-unveils-senate-committee-assignments/",
-      "nhom": 7
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Fetterman nabs seat on Senate Foreign Relations panel",
-      "nguon": "The Hill",
-      "url": "https://thehill.com/homenews/senate/6306766-fetterman-senate-foreign-relations-committee/",
-      "nhom": 1
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Former Trump Defense secretary calls claims of imminent Cuba threat ‘dubious’",
-      "nguon": "The Hill",
-      "url": "https://thehill.com/policy/defense/6306734-esper-dubious-cuba-drone-threat/",
-      "nhom": 6
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Hegseth’s father criticizes Fox News reporter",
-      "nguon": "The Hill",
-      "url": "https://thehill.com/homenews/media/6306614-pete-hegseth-father-criticizes-fox-news-reporter/",
-      "nhom": 6
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Greene rips Trump over Cuba strikes: ‘We didn’t vote for imperialism’",
-      "nguon": "The Hill",
-      "url": "https://thehill.com/policy/defense/6306541-greene-criticizes-trump-cuba-strikes/",
-      "nhom": 8
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Senate Foreign Relations panel loses all Dem women",
-      "nguon": "The Hill",
-      "url": "https://thehill.com/homenews/senate/6306501-senate-foreign-relations-no-dem-women/",
-      "nhom": 1
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Adam Schiff to join Senate Intelligence panel",
-      "nguon": "The Hill",
-      "url": "https://thehill.com/homenews/senate/6306498-schiff-joins-senate-intel-committee/",
-      "nhom": 1
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "House to vote next week on Cuba war powers resolution limiting Trump",
-      "nguon": "The Hill",
-      "url": "https://thehill.com/homenews/house/6306450-house-democrats-plan-cuba-war-powers-resolution/",
-      "nhom": 1
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "State Department heightens travel warning for Cuba after US strikes",
-      "nguon": "The Hill",
-      "url": "https://thehill.com/policy/international/6306371-state-department-heightens-travel-warning-cuba-us-strikes/",
-      "nhom": 8
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Cuban president speaks with Putin following US strikes, discusses strengthening ties",
-      "nguon": "The Hill",
-      "url": "https://thehill.com/policy/international/6306346-cuba-russia-miguel-diaz-canel-vladimir-putin/",
-      "nhom": 8
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Cuba strikes spark debate over Trump’s war power authority",
-      "nguon": "The Hill — Defense",
-      "url": "https://thehill.com/newsletters/the-gavel/the-gavel-live-briefing/6308111-cuba-strikes-legal-questions-trump-war-powers-live-discussion/",
-      "nhom": 8
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Martin Frost remembered as a trailblazing Texas Democrat",
+      "ngay": "2026-12-31",
+      "tieu_de": "Jeffries navigates Democratic divides as he prepares to make history",
       "nguon": "Roll Call",
-      "url": "https://rollcall.com/2026/12/30/martin-frost-died-texas-democrat-trailblazer",
-      "nhom": 7
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "LGBTQ Democrats celebrate record class, with eyes on protecting hard-won rights",
-      "nguon": "Roll Call",
-      "url": "https://rollcall.com/2026/12/30/lgbtq-democrats-congress-record-class",
-      "nhom": 7
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Senate Democrats make history with Appropriations, Finance picks",
-      "nguon": "Roll Call",
-      "url": "https://rollcall.com/2026/12/29/senate-democrats-make-history-with-appropriations-finance-picks",
+      "url": "https://rollcall.com/2026/12/31/jeffries-navigates-democratic-divides-as-he-prepares-to-make-history",
       "nhom": 7
     },
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
       "ngay": "2026-12-31",
-      "tieu_de": "Trump contemplating fresh strikes on Iran",
-      "nguon": "Australian Financial Review",
-      "url": "https://www.afr.com/politics/federal/pope-leo-urges-us-cuba-talks-to-spare-island-s-population-20261231-p61pfh?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "tieu_de": "Jim Jordan set to lead a diminished GOP in defense of Trump",
+      "nguon": "Roll Call",
+      "url": "https://rollcall.com/2026/12/31/jim-jordan-set-to-lead-a-diminished-gop-in-defense-of-trump",
+      "nhom": 7
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2027-01-01",
+      "tieu_de": "Iran 'ready for war' as Trump weighs fresh military action",
+      "nguon": "ABC News AU (world)",
+      "url": "https://www.abc.net.au/news/2027-01-01/iran-ready-for-war-trump-strikes/107548990",
+      "nhom": 8
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2027-01-01",
+      "tieu_de": "Friday news quiz: US strikes Cuba, a pull-up record and an 11yo spiritual leader",
+      "nguon": "ABC News AU (world)",
+      "url": "https://www.abc.net.au/news/2027-01-01/news-quiz-january-1/107546742",
       "nhom": 8
     },
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
       "ngay": "2026-12-31",
-      "tieu_de": "Cuba opens door to democracy after US strikes",
+      "tieu_de": "Trump considers new round of strikes against Iran",
       "nguon": "Australian Financial Review",
-      "url": "https://www.afr.com/world/central-america/cuba-opens-door-to-democracy-after-us-strikes-20261231-p61pga?ref=rss&utm_medium=rss&utm_source=rss_feed",
+      "url": "https://www.afr.com/world/north-america/trump-considers-new-round-of-strikes-against-iran-20261231-p61pij?ref=rss&utm_medium=rss&utm_source=rss_feed",
       "nhom": 8
     },
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Pope Leo calls for ‘sincere and constructive’ US-Cuba talks after airstrikes",
+      "ngay": "2026-12-31",
+      "tieu_de": "Activists protest at US embassy on New Year’s Eve, decry strike vs Cuba",
       "nguon": "Rappler",
-      "url": "https://www.rappler.com/world/global-affairs/pope-leo-calls-sincere-constructive-united-states-cuba-talks/",
-      "nhom": 8
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Trump Administration Increasingly Invokes Shipping Security to Justify Cuba Strikes, but Where Was the Threat?",
-      "nguon": "gCaptain",
-      "url": "https://gcaptain.com/trump-administration-increasingly-invokes-shipping-security-to-justify-cuba-strikes-but-where-was-the-threat/",
-      "nhom": 8
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Two LNG Tankers Divert Away From Florida Straits After U.S. Strikes on Cuba",
-      "nguon": "gCaptain",
-      "url": "https://gcaptain.com/two-lng-tankers-divert-away-from-florida-straits-after-u-s-strikes-on-cuba/",
-      "nhom": 8
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-31",
-      "tieu_de": "ACC hosts the Department of War’s SOSA Plugfest 2026",
-      "nguon": "DVIDS news (tập trận)",
-      "url": "https://www.dvidshub.net/news/582292/acc-hosts-department-wars-sosa-plugfest-2026",
-      "nhom": 6
+      "url": "https://www.rappler.com/philippines/activists-protest-us-embassy-new-year-eve-decry-strike-cuba/",
+      "nhom": 3
     },
     {
       "lop": "RSS",
@@ -1418,19 +1444,10 @@
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Republicans Will Pay a Price for Trump’s Legacy Obsession",
-      "nguon": "Foreign Policy",
-      "url": "https://foreignpolicy.com/2026/12/29/trump-united-states-cuba-strike-drones-rubio-vance-republicans/",
-      "nhom": 7
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-31",
-      "tieu_de": "Trump weighing new round of major strikes against Iran",
+      "ngay": "2027-01-01",
+      "tieu_de": "‘We are ready for war’: Iran warns of Middle East-wide conflict as Trump mulls new strikes",
       "nguon": "Sydney Morning Herald — World",
-      "url": "https://www.smh.com.au/world/middle-east/trump-weighing-new-round-of-major-strikes-against-iran-20261231-p61pii.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+      "url": "https://www.smh.com.au/world/north-america/we-are-ready-for-war-iran-warns-of-middle-east-wide-conflict-as-trump-mulls-new-strikes-20270101-p61plc.html?ref=rss&utm_medium=rss&utm_source=rss_world",
       "nhom": 8
     },
     {
@@ -1454,83 +1471,101 @@
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "North Korea's Kim calls US strike on Cuba 'barbaric' but he has 'good feelings' toward Trump",
-      "nguon": "Channel News Asia — Asia",
-      "url": "https://www.channelnewsasia.com/east-asia/north-korea-kim-jong-un-condemns-us-cuba-strike-trump-good-feelings-6742111",
+      "ngay": "2026-12-31",
+      "tieu_de": "From solar power to alleged spying: Trump strikes threaten China-Cuba ties",
+      "nguon": "The Straits Times — Asia",
+      "url": "https://www.straitstimes.com/asia/from-solar-power-to-alleged-spying-trump-strikes-threaten-china-cuba-ties",
       "nhom": 8
     },
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-31",
-      "tieu_de": "US stocks slip after Fed minutes hint at further rate rises",
+      "ngay": "2027-01-01",
+      "tieu_de": "Copper surges after Trump imposes new tariff",
       "nguon": "Financial Times — World",
-      "url": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1",
+      "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
       "nhom": 4
     },
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-31",
-      "tieu_de": "Cuba’s president says he will not ‘kneel before the empire’ after US strikes",
+      "ngay": "2027-01-01",
+      "tieu_de": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
       "nguon": "Financial Times — World",
-      "url": "https://www.ft.com/content/aa5e67e8-2f99-41c6-a0a2-dbecb10d1413?syn-25a6b1a6=1",
+      "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
       "nhom": 8
     },
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "US strikes won’t deliver a brighter future for Cuba",
+      "ngay": "2027-01-01",
+      "tieu_de": "Canada faces looming Trump tariff deadline",
       "nguon": "Financial Times — World",
-      "url": "https://www.ft.com/content/ebb38f9d-05be-4d36-a44c-45fff3ea6fde",
-      "nhom": 8
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Trump tracker: the latest data on US tariffs, trade and economy",
-      "nguon": "Financial Times — World",
-      "url": "https://www.ft.com/content/2c473393-35fb-479d-8bba-236a1a98087c?syn-25a6b1a6=1",
+      "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
       "nhom": 4
     },
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "FirstFT: 2028 campaign impact of Trump’s Cuba strikes",
-      "nguon": "Financial Times — World",
-      "url": "https://www.ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481?syn-25a6b1a6=1",
-      "nhom": 8
+      "ngay": "2027-01-01",
+      "tieu_de": "Democrats Defend Communist Cuba — a State Sponsor of Terrorism 90 Miles from Our Shores",
+      "nguon": "Nhà Trắng — News",
+      "url": "https://www.whitehouse.gov/releases/2026/12/democrats-defend-communist-cuba-a-state-sponsor-of-terrorism-90-miles-from-our-shores/",
+      "nhom": 7
     },
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
       "ngay": "2026-12-31",
-      "tieu_de": "President Trump Signed 65 Congressional Bills Into Law",
+      "tieu_de": "President Trump Signed 7 Congressional Bills Into Law",
       "nguon": "Nhà Trắng — News",
-      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/",
       "nhom": 9
     },
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Latin American Leaders Rally Behind President Trump’s Decisive Strike on Cuba",
+      "ngay": "2026-12-31",
+      "tieu_de": "To Take Certain Actions Under the African Growth and Opportunity Act and for Other Purposes",
       "nguon": "Nhà Trắng — News",
-      "url": "https://www.whitehouse.gov/releases/2026/12/latin-american-leaders-rally-behind-president-trumps-decisive-strike-on-cuba/",
-      "nhom": 3
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/",
+      "nhom": 9
     },
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "White House Christmas 2026: Volunteer Decorators and Performers",
+      "ngay": "2026-12-31",
+      "tieu_de": "Fact Sheet: President Donald J. Trump Addresses National Security Risks by Protecting the American Copper Refining Industry",
       "nguon": "Nhà Trắng — News",
-      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/white-house-christmas-2026-volunteer-decorators-and-performers/",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+      "nhom": 2
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-31",
+      "tieu_de": "Further Strengthening Actions Taken to Adjust Imports of Copper into the United States",
+      "nguon": "Nhà Trắng — News",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
       "nhom": 9
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-31",
+      "tieu_de": "Addressing Threats to the United States Posed by the Situation in Somalia",
+      "nguon": "Nhà Trắng — News",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/",
+      "nhom": 9
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-31",
+      "tieu_de": "Fact Sheet: President Donald J. Trump Protects U.S. National Security by Ending Money Transfers to Somalia",
+      "nguon": "Nhà Trắng — News",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-u-s-national-security-by-ending-money-transfers-to-somalia/",
+      "nhom": 2
     },
     {
       "lop": "RSS",
@@ -1544,11 +1579,20 @@
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "2026 China Military Power Report",
-      "nguon": "Bộ Chiến tranh — văn kiện, chiến lược",
-      "url": "https://media.defense.gov/2026/Dec/29/2004050646/-1/-1/1/2026-CHINA-MILITARY-POWER-REPORT.PDF",
-      "nhom": 9
+      "ngay": "2026-12-31",
+      "tieu_de": "Office of Speaker-Designate Jeffries Announces that Decision on the Select Committee on Strategic Competition Between the U.S. and the Chinese Communist Party to be Made in January",
+      "nguon": "Hakeem Jeffries (Dân chủ)",
+      "url": "https://jeffries.house.gov/2026/12/31/office-of-speaker-designate-jeffries-announces-that-decision-on-the-select-committee-on-strategic-competition-between-the-u-s-and-the-chinese-communist-party-to-be-made-in-january/",
+      "nhom": 7
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2027-01-01",
+      "tieu_de": "Jeffries remains noncommittal on preserving China select committee",
+      "nguon": "Politico — Congress",
+      "url": "https://www.politico.com/news/2026/12/31/jeffries-china-select-committee-decision-01231784",
+      "nhom": 7
     },
     {
       "lop": "RSS",
@@ -1571,11 +1615,11 @@
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "The D.S.A. Extols the Cuban Government, and Some Democrats Wince",
+      "ngay": "2026-12-31",
+      "tieu_de": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
       "nguon": "New York Times — Politics",
-      "url": "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html",
-      "nhom": 7
+      "url": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
+      "nhom": 4
     },
     {
       "lop": "RSS",
@@ -1584,24 +1628,6 @@
       "tieu_de": "Rubio Spoke on Phone to Castro’s Grandson After U.S. Attack on Cuba",
       "nguon": "New York Times — Politics",
       "url": "https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html",
-      "nhom": 8
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "U.S. Public Grapples With Trump’s Latest Military Action in Cuba",
-      "nguon": "New York Times — Politics",
-      "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-us-attack-war-reactions.html",
-      "nhom": 8
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
-      "nguon": "New York Times — Politics",
-      "url": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
       "nhom": 8
     },
     {
@@ -1617,6 +1643,24 @@
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
       "ngay": "2026-12-31",
+      "tieu_de": "The Democrats are planning a host of aggressive investigations into the Trump administration. Here’s why the Supreme Court could make that challenging.",
+      "nguon": "Wall Street Journal — Politics",
+      "url": "https://www.wsj.com/politics/policy/the-legal-roadblocks-looming-over-democrats-plans-to-investigate-trump-e5ae15f8?mod=rss_socialpoliticsfeed",
+      "nhom": 7
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-31",
+      "tieu_de": "Vice President JD Vance and Secretary of State Marco Rubio are navigating a 2028 tightrope after the U.S. strike on Cuba, as they consider presidential runs",
+      "nguon": "Wall Street Journal — Politics",
+      "url": "https://www.wsj.com/world/vance-and-rubio-are-navigating-a-2028-tightrope-after-u-s-strike-on-cuba-67baf742?mod=rss_socialpoliticsfeed",
+      "nhom": 8
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-31",
       "tieu_de": "President Trump unexpectedly vetoed a bipartisan set of changes to a landmark permitting-overhaul law, flexing his power over lawmakers just days before Democrats take over on Capitol Hill",
       "nguon": "Wall Street Journal — Politics",
       "url": "https://www.wsj.com/politics/policy/trump-issues-surprise-vetoes-in-new-challenge-to-congress-53c483c3?mod=rss_socialpoliticsfeed",
@@ -1625,20 +1669,38 @@
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Democrats rework their Congressional agenda after attack on Cuba, and Google says its Gemini AI model was hacked last week. Read more in today’s What’s News newsletter.",
-      "nguon": "Wall Street Journal — Politics",
-      "url": "https://www.wsj.com/tech/ai/democrats-rework-their-congressional-agenda-after-attack-on-cuba-fb0e69ef?mod=rss_socialpoliticsfeed",
-      "nhom": 7
+      "ngay": "2026-12-31",
+      "tieu_de": "Trump notifies Congress of Cuba strikes, says attack was limited and planned",
+      "nguon": "Washington Post — Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/31/trump-notifies-congress-cuba-strikes-says-attack-was-limited-planned/",
+      "nhom": 8
     },
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "The U.S. strike on Cuba upends Democrats’ plans to focus on lowering costs, as lawmakers move to curb President Trump’s military powers and investigate the attack",
-      "nguon": "Wall Street Journal — Politics",
-      "url": "https://www.wsj.com/politics/democrats-rewrite-plans-for-new-congress-after-cuba-attack-756b3469?mod=rss_socialpoliticsfeed",
-      "nhom": 7
+      "ngay": "2026-12-31",
+      "tieu_de": "Strikes on Havana spotlight Trump’s long alliance with Florida Cubans",
+      "nguon": "Washington Post — Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/31/strikes-havana-spotlight-trumps-long-alliance-with-florida-cubans/",
+      "nhom": 8
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2027-01-01",
+      "tieu_de": "Trump's 50% tariffs on Canadian cars, steel to take effect Jan. 1",
+      "nguon": "CBS News — Politics",
+      "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/",
+      "nhom": 4
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2027-01-01",
+      "tieu_de": "Trump bans U.S. money transfers to Somalia with executive order",
+      "nguon": "CBS News — Politics",
+      "url": "https://www.cbsnews.com/news/trump-executive-order-bans-us-money-transfers-to-somalia/",
+      "nhom": 2
     },
     {
       "lop": "RSS",
@@ -1661,20 +1723,11 @@
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "At Miami’s Our Lady of Charity shrine, cheers for US strikes mix with fears for relatives in Cuba",
-      "nguon": "ABC News (Mỹ) — Politics",
-      "url": "https://abcnews.com/Politics/wireStory/miamis-lady-charity-shrine-cheers-us-strikes-mix-139253735",
-      "nhom": 8
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere",
-      "nguon": "ABC News (Mỹ) — Politics",
-      "url": "https://abcnews.com/Politics/wireStory/cuba-strikes-trump-seeks-assert-dominance-western-hemisphere-139228228",
-      "nhom": 8
+      "ngay": "2026-12-31",
+      "tieu_de": "Trump sends formal war powers notification on Cuba to Congress",
+      "nguon": "NBC News — Politics",
+      "url": "https://www.nbcnews.com/politics/trump-administration/trump-sends-formal-war-powers-notification-cuba-congress-rcna617175",
+      "nhom": 1
     },
     {
       "lop": "RSS",
@@ -1715,74 +1768,20 @@
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Colorado's lone GOP congressional win could offer insight for future campaigns",
-      "nguon": "NPR — Politics",
-      "url": "https://www.npr.org/2026/12/30/nx-s1-6085580/colorados-lone-gop-congressional-win-could-offer-insight-for-future-campaigns",
-      "nhom": 7
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Schumer snubs El-Sayed, gives Fetterman key position the incoming Dem wanted",
-      "nguon": "Fox News — Politics",
-      "url": "https://www.foxnews.com/politics/schumer-snubs-el-sayed-gives-fetterman-key-position-incoming-dem-wanted",
-      "nhom": 7
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "China’s closest spy foothold to US soil comes into focus after Trump's Cuba strikes",
-      "nguon": "Fox News — Politics",
-      "url": "https://www.foxnews.com/politics/chinas-closest-spy-foothold-us-soil-comes-focus-after-trumps-cuba-strikes",
+      "ngay": "2026-12-31",
+      "tieu_de": "Readout of Minister Anand's call with U.S. Secretary of State Marco Rubio",
+      "nguon": "Bộ Ngoại giao Canada",
+      "url": "https://www.canada.ca/en/global-affairs/news/2026/12/readout-of-minister-anands-call-with-us-secretary-of-state-marco-rubio.html",
       "nhom": 8
     },
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Democrats attack Trump over Cuba strike after Clinton, Obama, Biden also bypassed Congress",
-      "nguon": "Fox News — Politics",
-      "url": "https://www.foxnews.com/politics/democrats-attack-trump-cuba-strike-clinton-obama-biden-bypassed-congress",
-      "nhom": 7
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "DNC picks ex-director of Harris' dark money group for 2028 debates despite new restrictions",
-      "nguon": "Fox News — Politics",
-      "url": "https://www.foxnews.com/politics/dnc-picks-ex-director-harris-dark-money-group-2028-debates-despite-new-restrictions",
-      "nhom": 7
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "UN chief condemns US strikes against Cuba, Waltz responds with sharp defense",
-      "nguon": "Fox News — Politics",
-      "url": "https://www.foxnews.com/politics/un-chief-condemns-us-strikes-against-cuba-waltz-responds-sharp-defense",
-      "nhom": 8
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "United States Strike on Cuba Draws Sharp Condemnation in Security Council as Washington Targets ‘Houthis of Caribbean’ in Its ‘Backyard’",
-      "nguon": "Liên Hợp Quốc — họp báo",
-      "url": "https://press.un.org/en/2026/sc16560.doc.htm",
-      "nhom": 8
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Condemning United States Military Strikes on Cuba, Secretary-General Urges Security Council to Create Space for Restraint, Peaceful Resolution",
-      "nguon": "Liên Hợp Quốc — họp báo",
-      "url": "https://press.un.org/en/2026/sgsm23424.doc.htm",
-      "nhom": 8
+      "ngay": "2026-12-31",
+      "tieu_de": "Year Two of Trade Wins: President Trump Delivers Historic Trade Deals and Results for American Farmers, Workers, and Manufacturers in 2026",
+      "nguon": "USTR",
+      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/year-two-trade-wins-president-trump-delivers-historic-trade-deals-and-results-american-farmers",
+      "nhom": 9
     },
     {
       "lop": "RSS",
@@ -1791,6 +1790,15 @@
       "tieu_de": "Aviation Industry Applauds Signing of Strong’s SAFEGUARDS Act",
       "nguon": "Uỷ ban An ninh Nội địa Hạ viện",
       "url": "https://homeland.house.gov/2026/12/30/aviation-industry-applauds-signing-of-strongs-safeguards-act/",
+      "nhom": 9
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2027-01-01",
+      "tieu_de": "Ways and Means Committee Secured Multiple Victories on Behalf of Workers, Families, Farmers, and Small Businesses in 2026",
+      "nguon": "Uỷ ban Thuế vụ Hạ viện",
+      "url": "https://waysandmeans.house.gov/2026/12/31/ways-and-means-committee-secured-multiple-victories-on-behalf-of-workers-families-farmers-and-small-businesses-in-2026/",
       "nhom": 9
     },
     {
@@ -1805,43 +1813,43 @@
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Ways and Means Delivers Better Access to Care for Rural America, Health Care Price Transparency in Newly Signed Law",
-      "nguon": "Uỷ ban Thuế vụ Hạ viện",
-      "url": "https://waysandmeans.house.gov/2026/12/30/ways-and-means-delivers-better-access-to-care-for-rural-america-health-care-price-transparency-in-newly-signed-law/",
-      "nhom": 9
+      "ngay": "2026-12-31",
+      "tieu_de": "Turkey wants US to end sanctions ‘as soon as possible’",
+      "nguon": "Euractiv",
+      "url": "https://www.rapporteur.com/news/turkey-wants-us-to-end-sanctions-as-soon-as-possible/",
+      "nhom": 4
     },
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "New House power dynamic puts Jeffries, Jordan on collision course",
-      "nguon": "The Hill — Hạ viện",
-      "url": "https://thehill.com/homenews/house/6307024-jeffries-jordan-120th-congress-house-leadership/",
-      "nhom": 7
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
-      "nguon": "RealClearDefense",
-      "url": "https://www.realcleardefense.com/western-hemisphere/links/congress-plans-to-vote-next-week-on-halting-military-action-in-cuba-2026-12-30",
+      "ngay": "2026-12-31",
+      "tieu_de": "‘This is in Trump’s hands’: Israel on alert, poised to join US strikes on Iran",
+      "nguon": "Al-Monitor",
+      "url": "https://www.al-monitor.com/originals/2026/12/trumps-hands-israel-alert-poised-join-us-strikes-iran",
       "nhom": 8
     },
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Trump's Self-Defeating War on Cuba",
-      "nguon": "RealClearWorld",
-      "url": "https://www.realclearworld.com/2026/12/30/trumps_self-defeating_war_on_cuba_1227911.html",
-      "nhom": 9
+      "ngay": "2026-12-31",
+      "tieu_de": "Turkey expects US to start lifting sanctions, restrictions as Russian-made S-400s removed",
+      "nguon": "Al-Monitor",
+      "url": "https://www.al-monitor.com/originals/2026/12/turkey-expects-us-start-lifting-sanctions-restrictions-russian-made-s-400s",
+      "nhom": 4
     },
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
+      "ngay": "2026-12-31",
+      "tieu_de": "Russian attacks kill at least 2, injure 37 across Ukraine over past day as US-monitored New Year's ceasefire begins",
+      "nguon": "Kyiv Independent",
+      "url": "https://kyivindependent.com/russian-attacks-kill-at-least-2-injure-37-across-ukraine-as-us-monitored-new-years-ceasefire-begins/",
+      "nhom": 8
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-31",
       "tieu_de": "Iran-Led Axis Groups Condemn U.S. Strikes on Cuba",
       "nguon": "RealClearWorld",
       "url": "https://www.realclearworld.com/2026/12/29/iran-led_axis_groups_condemn_us_strikes_on_cuba_1227824.html",
@@ -1850,38 +1858,11 @@
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Cubans crave change but fear upheaval after U.S. strikes",
-      "nguon": "The Japan Times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/cubans-change-fear-us-strikes/",
-      "nhom": 8
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "S. Korea voices hope for peaceful resolution after U.S. strikes on Cuba",
-      "nguon": "Yonhap (Hàn Quốc)",
-      "url": "https://en.yna.co.kr/view/AEN20261230005500315",
-      "nhom": 8
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Democrats divided over how to oppose Trump’s Cuba strike",
-      "nguon": "Semafor",
-      "url": "https://www.semafor.com/article/12/28/2026/democrats-divided-over-how-to-oppose-trumps-cuba-strike",
-      "nhom": 7
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "UN Condemns U.S. Strikes while Miami cheers",
-      "nguon": "NPR — World",
-      "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
-      "nhom": 8
+      "ngay": "2026-12-31",
+      "tieu_de": "Mỹ cân nhắc nối lại tấn công quân sự nhằm vào Iran?",
+      "nguon": "VietnamPlus (TTXVN)",
+      "url": "https://www.vietnamplus.vn/my-can-nhac-noi-lai-tan-cong-quan-su-nham-vao-iran-post1157743.vnp",
+      "nhom": 9
     },
     {
       "lop": "RSS",
@@ -1895,29 +1876,20 @@
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Phong trào Không liên kết họp khẩn, phản đối Mỹ tấn công Cuba",
-      "nguon": "VietnamPlus (TTXVN)",
-      "url": "https://www.vietnamplus.vn/phong-trao-khong-lien-ket-hop-khan-phan-doi-my-tan-cong-cuba-post1157467.vnp",
-      "nhom": 9
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2026-12-30",
-      "tieu_de": "Hội đồng Bảo an Liên hợp quốc họp khẩn, nhiều ý kiến trái chiều vụ Mỹ không kích Cuba",
-      "nguon": "VietnamPlus (TTXVN)",
-      "url": "https://www.vietnamplus.vn/hoi-dong-bao-an-lien-hop-quoc-hop-khan-nhieu-y-kien-trai-chieu-vu-my-khong-kich-cuba-post1157460.vnp",
-      "nhom": 8
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
       "ngay": "?",
       "tieu_de": "Những diễn biến mới xung quanh việc Mỹ tấn công Cuba",
       "nguon": "Báo Chính phủ",
       "url": "https://baochinhphu.vn/nhung-dien-bien-moi-xung-quanh-viec-my-tan-cong-cuba-102261229092347894.htm",
       "nhom": 9
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2026-12-31",
+      "tieu_de": "Mỹ cân nhắc không kích Iran trở lại, Israel báo động cao",
+      "nguon": "VietnamNet",
+      "url": "https://vietnamnet.vn/my-can-nhac-khong-kich-iran-tro-lai-israel-bao-dong-cao-2590180.html",
+      "nhom": 8
     },
     {
       "lop": "HTML",
