@@ -2092,3 +2092,13 @@ Trang gốc chỉ đăng lời giới thiệu chương trình âm thanh, bản t
 - [trung URL da dang] M-SHORAD; drone X-quang; drone Fury
 - [khong kiem duoc ngay dang] USTR tong ket 2026; war.gov Contracts 30/12; Jeffries va uy ban Trung Quoc
 - [ngoai khung ngay] SMH: nha cung cap NDIS xin hoan cat gia (dang 30/12)
+
+[02/01/2027 phiên sáng sớm, CI]
+- [Báo Mới] Hầm phóng Minuteman III (An Ninh Thủ Đô 02/01): bài giới thiệu, không có sự việc mới.
+- [Báo Mới] Tên lửa Kinzhal của Nga (An Ninh Thủ Đô 02/01): khí tài Nga, ngoài chủ đề.
+- [Báo Mới] Tổng thống Trump chưa có kế hoạch tấn công Iran (VTC News, An Ninh Thủ Đô), ngoại trưởng 5 nước tới Iran (Tin Tức), thách thức tại Quốc hội sau vụ Cuba (Tin Tức), thuế ô tô Canada 35% (VnEconomy): trùng tin đã nạp.
+- [Báo Mới] Miễn nhiệm Đại sứ Ukraine tại Anh (Người Đưa Tin 01/01): nhân sự của Ukraine, không phải chuyện nước Anh.
+- [Úc] Cựu bộ trưởng Australia nghi ngờ vụ 11/9 (ABC): ngày đăng thật 31/12/2026, ngoài khung.
+- [Biển Đông] Philippines bác cáo buộc ngư dân làm tình báo (BusinessMirror): trang không in ngày đăng.
+- [Biển Đông] Hiệp định EU-Indonesia (Uỷ ban châu Âu): trang không in ngày đăng.
+- [CNQS Mỹ] Khoản vay Forge Nano (war.gov): trang không in ngày đăng.

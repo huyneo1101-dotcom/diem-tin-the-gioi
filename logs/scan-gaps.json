@@ -1,14 +1,14 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "session": "sang",
  "topics": [
-  {"name": "Đối ngoại Mỹ", "count": 11, "target": "5-10", "min": 5, "thieu": false, "reason": ""},
-  {"name": "Nội bộ Mỹ", "count": 5, "target": "5-10", "min": 5, "thieu": false, "reason": ""},
-  {"name": "Địa bàn › Anh", "count": 6, "target": "3-10", "min": 3, "thieu": false, "reason": ""},
-  {"name": "Địa bàn › Australia", "count": 4, "target": "3-10", "min": 3, "thieu": false, "reason": ""},
-  {"name": "Địa bàn › Biển Đông", "count": 7, "target": "5-10", "min": 5, "thieu": false, "reason": ""},
-  {"name": "Công nghệ quân sự Mỹ", "count": 7, "target": "5-10", "min": 5, "thieu": false, "reason": ""},
-  {"name": "Tập trận", "count": 0, "target": "1-2", "min": 0, "thieu": true, "reason": "Không thấy diễn biến huấn luyện mới tại căn cứ Guantanamo đăng ngày 31/12 hoặc 01/01."}
+  {"name": "Đối ngoại Mỹ", "count": 6, "target": "5-10", "min": 5, "thieu": false, "reason": ""},
+  {"name": "Nội bộ Mỹ", "count": 6, "target": "5-10", "min": 5, "thieu": false, "reason": ""},
+  {"name": "Anh", "count": 6, "target": "5-10", "min": 3, "thieu": false, "reason": ""},
+  {"name": "Australia", "count": 4, "target": "5-10", "min": 3, "thieu": false, "reason": ""},
+  {"name": "Biển Đông", "count": 5, "target": "5-10", "min": 5, "thieu": false, "reason": ""},
+  {"name": "Công nghệ quân sự Mỹ", "count": 8, "target": "5-10", "min": 5, "thieu": false, "reason": ""},
+  {"name": "Bộ Chiến tranh Mỹ và chiến lược an ninh", "count": 1, "target": "3", "min": 3, "thieu": true, "reason": "Đúng ngày lễ năm mới nên Bộ Chiến tranh gần như không ra thông báo; đã tìm thêm một lượt mà không có bài mới trong hôm nay và hôm qua."}
  ],
- "note": "Một số tin trùng với bản hôm trước và bài không kiểm được ngày đăng đã được bỏ. Chưa lấy được thông báo quốc phòng mới nào của Australia."
+ "note": "Australia ít tin vì nghỉ năm mới. Bốn bài bị bỏ do đăng ngoài khung ngày hoặc trang không ghi ngày đăng, xem logs/loai-tin.md."
 }
