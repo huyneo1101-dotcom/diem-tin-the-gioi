@@ -28,6 +28,11 @@ LOG_REL = "logs/scan-2026-08-02.log"
 GSP_THAT = ROOT / ".github" / "scripts" / "ghi_so_push.py"
 _MA_GSP = None   # tự kiểm: mã ghi_so_push.py bản hỏng (None = bản thật)
 
+# Dấu hiệu SẬP: traceback lọt ra stderr của script đang đo. Mã 1 của Python khi sập trùng mã
+# «trượt» nên không phân biệt được bằng mã. `list.append` an toàn khi các ca chạy song song.
+SAP = []
+DAU_SAP = "Traceback (most recent call last)"
+
 
 def _git(d, *a, kiem=True):
     r = subprocess.run(["git", "-C", str(d), *a], capture_output=True, text=True)
@@ -81,6 +86,8 @@ def _chay(d, nhan="log: thu"):
     r = subprocess.run([sys.executable, str(pathlib.Path(d) / "scripts" / "ghi_log_push.py"),
                         "--file", LOG_REL, "--nhan", nhan],
                        cwd=str(d), capture_output=True, text=True)
+    if DAU_SAP in (r.stderr or ""):
+        SAP.append(r.stderr.strip().splitlines()[-1])
     return r.returncode, (r.stdout or "") + (r.stderr or "")
 
 
@@ -461,6 +468,44 @@ BAN_HONG_GSP = [
 ]
 
 
+# Ca PHẢI CHẶN của chính phép chấm: bản hỏng làm SẬP bộ ca không được tính là «bắt được».
+_CHAN = "\nif __name__ == "
+BAN_SAP = [
+    ("lỗi cú pháp", "log", lambda s: s + "\n(\n"),
+    ("nạp module ném lỗi", "log",
+     lambda s: s.replace(_CHAN, "\nraise RuntimeError('sap gia')\n" + _CHAN, 1)),
+    ("hàm dùng chung ném lỗi", "gsp",
+     lambda s: s.replace(_CHAN, "\ndef day_len_remote(*a, **k):\n    raise RuntimeError('sap gia')\n"
+                         + _CHAN, 1)),
+]
+
+
+def _cham(dich, ma_nguon, phai_do):
+    """«BAT» chỉ khi script chạy được, các ca phải đỏ đều đỏ và KHÔNG phải mọi ca đều đỏ."""
+    global _MA_GSP
+    try:
+        compile(ma_nguon, dich, "exec")
+    except SyntaxError as e:
+        return "SAP", f"BỘ CA SẬP: {e!r}"
+    del SAP[:]
+    try:
+        if dich == "gsp":
+            _MA_GSP = ma_nguon
+            do = chay(None, im=True)
+        else:
+            do = chay(ma_nguon, im=True)
+    finally:
+        _MA_GSP = None
+    if SAP:
+        return "SAP", f"BỘ CA SẬP: {SAP[0]}"
+    if len(do) == len(CAC_CA):
+        return "SAP", "BỘ CA SẬP: MỌI ca đều đỏ, phép thay phá hỏng nền"
+    thieu = [c for c in phai_do if c not in do]
+    if thieu:
+        return "LOT", f"VẪN XANH: {thieu}\n      (đỏ thực tế: {do})"
+    return "BAT", f"{len(do)} ca đỏ"
+
+
 def tu_kiem():
     goc = SCRIPT_THAT.read_text(encoding="utf-8")
     print("Bản ĐÚNG:")
@@ -470,7 +515,6 @@ def tu_kiem():
         return 1
 
     print("\nBản HỎNG (mỗi bản gỡ đúng một lớp vá):")
-    global _MA_GSP
     goc_gsp = GSP_THAT.read_text(encoding="utf-8")
     hong = 0
     tat_ca = [(x, "log") for x in BAN_HONG] + [(x, "gsp") for x in BAN_HONG_GSP]
@@ -482,26 +526,20 @@ def tu_kiem():
             continue
         ma = nguon.replace(tim, thay)
         sha = hashlib.sha1(ma.encode("utf-8")).hexdigest()[:8]
-        try:
-            if dich == "gsp":
-                _MA_GSP = ma
-                do = chay(None, im=True)
-            else:
-                do = chay(ma, im=True)
-        finally:
-            _MA_GSP = None
-        if len(do) == len(CAC_CA):
-            print(f"  ✗ {ten} [{sha}] — MỌI ca đều đỏ: phép thay phá hỏng nền")
-            hong += 1
-            continue
-        thieu = [c for c in phai_do if c not in do]
-        if thieu:
-            print(f"  ✗ {ten} [{sha}] — VẪN XANH: {thieu}\n      (đỏ thực tế: {do})")
+        ket, chi_tiet = _cham(dich, ma, phai_do)
+        if ket != "BAT":
+            print(f"  ✗ {ten} [{sha}] — {chi_tiet}")
             hong += 1
         else:
-            print(f"  ✓ {ten} [{sha}] — bắt được ({len(do)} ca đỏ)")
-    if hong:
-        print(f"\n✗ TỰ KIỂM TRƯỢT: {hong}/{len(tat_ca)} bản hỏng không bị bắt")
+            print(f"  ✓ {ten} [{sha}] — bắt được ({chi_tiet})")
+    sap_lot = 0
+    for ten, dich, be in BAN_SAP:
+        ket, _ = _cham(dich, be(goc if dich == "log" else goc_gsp), BAN_HONG[0][3])
+        sap_lot += ket != "SAP"
+        print(f"  {'✓' if ket == 'SAP' else '✗'} PHẢI CHẶN · {ten} ⇒ chấm {ket}, mong SAP")
+    if hong or sap_lot:
+        print(f"\n✗ TỰ KIỂM TRƯỢT: {hong}/{len(tat_ca)} bản hỏng không bị bắt, "
+              f"{sap_lot} bản sập bị tính nhầm")
         return 1
     print(f"\n✅ TỰ KIỂM ĐẠT: {len(tat_ca)}/{len(tat_ca)} bản hỏng đều bị bắt")
     return 0

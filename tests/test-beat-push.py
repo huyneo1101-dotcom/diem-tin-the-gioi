@@ -48,6 +48,11 @@ STATE_THAT = ROOT / "scripts" / "state.py"
 GSP_THAT = ROOT / ".github" / "scripts" / "ghi_so_push.py"
 STATE_REL = "logs/state.json"
 
+# Dấu hiệu SẬP: traceback lọt ra stderr của script đang đo. Mã 1 của Python khi sập trùng mã
+# «trượt» nên không phân biệt được bằng mã. `list.append` an toàn khi các ca chạy song song.
+SAP = []
+DAU_SAP = "Traceback (most recent call last)"
+
 
 def _git(d, *a, kiem=True):
     r = subprocess.run(["git", "-C", str(d), *a], capture_output=True, text=True)
@@ -123,6 +128,8 @@ def _env(d, gio="04:00", ci=(), **them):
 def _chay(d, *lenh, env=None):
     r = subprocess.run([sys.executable, *map(str, lenh)], cwd=str(d), capture_output=True,
                        text=True, env=env or _env(d), timeout=150)
+    if DAU_SAP in (r.stderr or ""):
+        SAP.append(r.stderr.strip().splitlines()[-1])
     return r.returncode, (r.stdout or "") + (r.stderr or "")
 
 
@@ -566,8 +573,39 @@ BAN_HONG = [
 ]
 
 
+# Ca PHẢI CHẶN của chính phép chấm: bản hỏng làm SẬP bộ ca không được tính là «bắt được».
+_CHAN = "\nif __name__ == "
+BAN_SAP = [
+    ("lỗi cú pháp", "beat_push.py", lambda s: s + "\n(\n"),
+    ("nạp module ném lỗi", "state.py",
+     lambda s: s.replace(_CHAN, "\nraise RuntimeError('sap gia')\n" + _CHAN, 1)),
+    ("hàm được đo ném lỗi", "beat_push.py",
+     lambda s: s.replace(_CHAN, "\ndef beat_and_push(*a, **k):\n    raise RuntimeError('sap gia')\n"
+                         + _CHAN, 1)),
+]
+
+
+def _cham(tep, ma_nguon, phai_do):
+    """«BAT» chỉ khi script chạy được, các ca phải đỏ đều đỏ và KHÔNG phải mọi ca đều đỏ."""
+    try:
+        compile(ma_nguon, tep, "exec")
+    except SyntaxError as e:
+        return "SAP", f"BỘ CA SẬP: {e!r}"
+    del SAP[:]
+    do = chay((tep, ma_nguon), im=True)
+    if SAP:
+        return "SAP", f"BỘ CA SẬP: {SAP[0]}"
+    if len(do) == len(CAC_CA):
+        return "SAP", "BỘ CA SẬP: MỌI ca đều đỏ, phép thay phá hỏng nền"
+    thieu = [c for c in phai_do if c not in do]
+    if thieu:
+        return "LOT", f"VẪN XANH: {thieu}"
+    return "BAT", f"{len(do)} ca đỏ"
+
+
 def tu_kiem():
     print("Bản ĐÚNG:")
+    del SAP[:]
     do = chay()
     if do:
         print(f"\n✗ bản đúng đã có {len(do)} ca không đạt — sửa trước khi tự kiểm")
@@ -582,16 +620,21 @@ def tu_kiem():
                   f"đã đổi, sửa lại test)")
             hong += 1
             continue
-        phai_do = [_C[c] for c in phai_do]
-        do_hong = chay((tep, goc.replace(tim, thay)), im=True, chi=phai_do)
-        thieu = [c for c in phai_do if c not in do_hong]
-        if thieu:
-            print(f"  ✗ {ten} — VẪN XANH: {thieu}")
+        ket, chi_tiet = _cham(tep, goc.replace(tim, thay), [_C[c] for c in phai_do])
+        if ket != "BAT":
+            print(f"  ✗ {ten} — {chi_tiet}")
             hong += 1
         else:
-            print(f"  ✓ {ten} — bắt được ({len(do_hong)} ca đỏ)")
-    if hong:
-        print(f"\n✗ TỰ KIỂM TRƯỢT: {hong}/{len(BAN_HONG)} bản hỏng không bị bắt")
+            print(f"  ✓ {ten} — bắt được ({chi_tiet})")
+    sap_lot = 0
+    for ten, tep, be in BAN_SAP:
+        goc = (ROOT / "scripts" / tep).read_text(encoding="utf-8")
+        ket, _ = _cham(tep, be(goc), [_C[c] for c in BAN_HONG[0][4]])
+        sap_lot += ket != "SAP"
+        print(f"  {'✓' if ket == 'SAP' else '✗'} PHẢI CHẶN · {ten} ⇒ chấm {ket}, mong SAP")
+    if hong or sap_lot:
+        print(f"\n✗ TỰ KIỂM TRƯỢT: {hong}/{len(BAN_HONG)} bản hỏng không bị bắt, "
+              f"{sap_lot} bản sập bị tính nhầm")
         return 1
     print(f"\n✅ TỰ KIỂM ĐẠT: {len(BAN_HONG)}/{len(BAN_HONG)} bản hỏng đều bị bắt")
     return 0

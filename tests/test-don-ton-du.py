@@ -309,13 +309,39 @@ def _dung_ban_hong(khoa):
     if goc.count(info['tim']) != 1:
         raise RuntimeError(
             'chuỗi neo của %s khớp %d chỗ (phải đúng 1)' % (khoa, goc.count(info['tim'])))
-    hong = goc.replace(info['tim'], info['thay'])
-    sha = hashlib.sha1(hong.encode('utf-8')).hexdigest()[:8]
+    return goc.replace(info['tim'], info['thay'])
+
+
+# Ca PHẢI CHẶN của chính phép chấm: bản hỏng làm SẬP bộ ca không được tính là «bắt được».
+_CHAN = "\nif __name__ == "
+BAN_SAP = (
+    ('lỗi cú pháp', lambda s: s + '\n(\n'),
+    ('nạp module ném lỗi', lambda s: s.replace(_CHAN, "\nraise RuntimeError('sap gia')\n" + _CHAN, 1)),
+    ('hàm được đo ném lỗi', lambda s: s.replace(
+        _CHAN, "\ndef don(*a, **k):\n    raise RuntimeError('sap gia')\n" + _CHAN, 1)),
+)
+
+
+def _cham(ma_nguon, khoa, ca_do):
+    """«BAT» chỉ khi bộ ca chạy tới nơi và đỏ ĐÚNG các ca phải đỏ; nạp hay ca nào ném lỗi là «SAP»."""
+    sha = hashlib.sha1(ma_nguon.encode('utf-8')).hexdigest()[:8]
     ten_file = '_thu-hong-%d-%s-%s.py' % (os.getpid(), sha, khoa)
     duong = os.path.join(REPO, 'scripts', ten_file)
-    with open(duong, 'w', encoding='utf-8') as f:
-        f.write(hong)
-    return duong
+    try:
+        with open(duong, 'w', encoding='utf-8') as f:
+            f.write(ma_nguon)
+        try:
+            kq = chay_bo_ca(nap_module(duong, ten='don_ton_du_hong_' + khoa))
+        except (Exception, SystemExit) as e:  # noqa: BLE001
+            return 'SAP', 'BỘ CA SẬP: %r' % e
+    finally:
+        if os.path.exists(duong):
+            os.unlink(duong)
+    loi = [v for t, v in kq.items() if t.endswith('__loi')]
+    if loi:
+        return 'SAP', 'BỘ CA SẬP: %s' % loi[0]
+    do = sorted(t for t, v in kq.items() if not v)
+    return ('BAT' if do == sorted(ca_do) else 'LOT'), 'ca đỏ %s, phải đỏ %s' % (do, sorted(ca_do))
 
 
 def tu_kiem():
@@ -331,33 +357,26 @@ def tu_kiem():
 
     tong_bat = 0
     for khoa, info in BAN_HONG.items():
-        duong = None
         try:
-            duong = _dung_ban_hong(khoa)
-            mod_hong = nap_module(duong, ten='don_ton_du_hong_' + khoa)
-        except Exception as e:  # noqa: BLE001
-            print('  ⚠ %s: bản hỏng không NẠP được (%s) — coi là bắt được '
-                  '(fail-closed)' % (khoa, e))
+            ket, chi_tiet = _cham(_dung_ban_hong(khoa), khoa, info['ca_do'])
+        except RuntimeError as e:
+            ket, chi_tiet = 'LOT', str(e)
+        if ket == 'BAT':
+            print('  ✔ %-24s bắt được — %s' % (khoa, chi_tiet))
             tong_bat += 1
-            if duong and os.path.exists(duong):
-                os.unlink(duong)
-            continue
-        try:
-            kq = chay_bo_ca(mod_hong, chi=info['ca_do'])
-            do = [t for t in info['ca_do'] if not kq.get(t)]
-            if len(do) == len(info['ca_do']):
-                print('  ✔ %-24s bắt được (%s đỏ)' % (khoa, ', '.join(sorted(do))))
-                tong_bat += 1
-            else:
-                thieu = info['ca_do'] - set(do)
-                print('  ✗ %-24s KHÔNG bắt được — ca %s vẫn xanh trên bản hỏng'
-                      % (khoa, sorted(thieu)))
-        finally:
-            if os.path.exists(duong):
-                os.unlink(duong)
+        else:
+            print('  ✗ %-24s KHÔNG bắt được — %s' % (khoa, chi_tiet))
+
+    sap_lot = 0
+    with open(SRC, encoding='utf-8') as f:
+        goc = f.read()
+    for i, (ten, be) in enumerate(BAN_SAP):
+        ket, _ = _cham(be(goc), 'sap%d' % i, BAN_HONG['bo_chan_nong']['ca_do'])
+        sap_lot += ket != 'SAP'
+        print('  %s PHẢI CHẶN · %s ⇒ chấm %s, mong SAP' % ('✔' if ket == 'SAP' else '✗', ten, ket))
 
     print('=== Tổng: %d/%d bản hỏng bị bắt ===' % (tong_bat, len(BAN_HONG)))
-    return 0 if tong_bat == len(BAN_HONG) else 1
+    return 0 if tong_bat == len(BAN_HONG) and not sap_lot else 1
 
 
 def main():
