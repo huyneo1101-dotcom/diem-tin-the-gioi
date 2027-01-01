@@ -305,7 +305,7 @@ phê, bản tuần, ngoại giao, tin bị loại để rỗng. Đo bằng `--ki
   `/opt/homebrew/bin`, gọi `"node"` trần là 02 ca đỏ oan dù mã không đổi). Thiếu node hẳn thì ca ĐỎ.
 - ⚖️ **Phép cân trang: `HeThong/khoe.py::trang_diemtin_phinh()`** (nạp 21/08/2026). Kích thước
   `index.html` trên đĩa KHÔNG nói gì về thứ người đọc tải, nên phép đo dựng lại đúng bản đã
-  cắt rồi cân byte gzip của **lát đầu**: hiện **109.127 / trần `TRAN_TRANG_DT_NEN` = 125.000**.
+  cắt rồi cân byte gzip của **lát đầu**: đo 01/01/2027 **99.398 / trần `TRAN_TRANG_DT_NEN` = 115.000** (hạ từ 125.000).
   Vượt trần ⇒ VÀNG; **bước cắt mất tác dụng ⇒ ĐỎ** — `cat_nhe()` trượt vẫn trả HTML hợp lệ nên
   `pages.yml` vẫn xanh và trang lại nặng 1,7 MB, không dấu hiệu nào. Trần là **ratchet, chỉ hạ**:
   nới lên quá 25% so với số đo hiện tại thì chính phép đo kêu VÀNG. 05 ca trong `khoe.py --tu-kiem`.
