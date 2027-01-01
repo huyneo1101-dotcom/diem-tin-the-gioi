@@ -3,3 +3,4 @@
 [21:12Z] add_news OK: +15 the gioi, +20 My; Jay Lam: khong co file (chua kich duoc bot: lenh gh bi chan quyen); khu_mui: khong co may cham, tu soat; 04 lan giao agent
 [21:13Z] DONE web-scan (+35 tin) da push. SKIP event-scan: phien khac dang chay (exit 11, bat dau 04:05 VN)
 [21:12Z] DONE event-scan (local): +1 su kien ngoai giao, +1 tap tran (Shaheen Al Jazeera), +5 think-tank; do tap tran thieu 3/28 truy van khong ra ket qua; cong Bao Moi con 8 ung vien chua xu ly
+[21:40Z] SKIP (CI, moc 04:40 VN) web-scan exit 10 (so da gui co dong [sang] 04:10 VN, 35 tin); event-scan exit 10 (xong 04:12 VN). Khong quet lai.
