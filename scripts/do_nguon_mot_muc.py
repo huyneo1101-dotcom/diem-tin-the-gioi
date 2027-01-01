@@ -162,6 +162,13 @@ DA_DUYET = {
         "`ISEAS Perspective` 7 + `Trends in Southeast Asia` 3 — tức feed đã chở mảng NGHIÊN CỨU "
         "của viện. Kho 7/7 bài `articles-commentaries/iseas-perspective` (01/10-02/12/2026). "
         "⚠ Feed trả XML bọc thẻ <script> chèn đầu trang; phép bóc của kho vẫn ra bài.",
+    "gmfus.org":
+        "SOI 01/01/2027, KHÔNG phải lỗ — viện đặt MỌI bài viết dưới `/news/`, cả bình luận lẫn "
+        "nghiên cứu (trang mục `/insights-research` cũng chỉ trỏ bài về `/news/`; bài nghiên cứu "
+        "`russias-near-term-power-projection-capacity-…` đã vào kho từ `/news/`). Fetch thật feed "
+        "đang khai `/rss.xml`: 200 · 10 item · bài mới 23/12/2026, là feed gốc của toàn trang "
+        "(lẫn cả `/event/`, `/find-experts/`, `/node/`). Trang chủ không khai feed nào khác; thử "
+        "`/insights-research/rss.xml`, `/publications/rss.xml`, `/reports/rss.xml` đều 404.",
 }
 
 

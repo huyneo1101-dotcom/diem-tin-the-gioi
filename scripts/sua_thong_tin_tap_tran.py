@@ -348,7 +348,7 @@ def bo_ca():
                                      "một mốc lẻ")))
     ok.append(_ca("[02] PHẢI CHẶN: ngày lẫn trong CHÚ THÍCH (bẫy 'tính tới 7/8/2026')",
                   lambda: _phai_chan([{"name": U, "status": "upcoming",
-                                       "dates": "Tháng 8/2026; chưa công bố tính tới 7/8/2026"}],
+                                       "dates": "Tháng 8/2026; cập nhật tính tới 7/8/2026"}],
                                      "một mốc lẻ")))
     ok.append(_ca("[03] PHẢI CHẶN: sửa dates mà không khai status",
                   lambda: _phai_chan([{"name": U, "dates": "17 - 27/8/2026"}],
@@ -416,6 +416,14 @@ def bo_ca():
         assert "re.search" not in than, "có regex ngày viết lại trong file này"
     ok.append(_ca("[21] PHẢI CHẶN: không chép luật ngày, phải gọi tap_tran", _ca21))
 
+    # Từ 29/12/2026 `doc_dai_ngay` đọc chuỗi có "chưa công bố" thành dải mở 21 ngày kể từ ngày
+    # đầu tiên, nên ngày lẫn trong chú thích kiểu này không còn là một mốc lẻ: lớp bắt được nó
+    # là phép kiểm chéo với status khai.
+    ok.append(_ca("[22] PHẢI CHẶN: ngày trong chú thích 'chưa công bố tính tới …' thành dải mở",
+                  lambda: _phai_chan([{"name": U, "status": "upcoming",
+                                       "dates": "Tháng 8/2026; chưa công bố tính tới 7/8/2026"}],
+                                     "payload khai status")))
+
     print("─" * 78)
     print("%d/%d ca đạt" % (sum(ok), len(ok)))
     return 0 if all(ok) else 1
@@ -444,7 +452,7 @@ BAN_HONG = [
         "ten": "bỏ phép kiểm chéo nhãn suy ra với status khai",
         "tim": "    if suy != status:",
         "thay": "    if False:",
-        "do": ["[04]"],
+        "do": ["[04]", "[22]"],
     },
     {
         "ten": "sửa dates không còn bắt buộc khai status",
@@ -494,7 +502,7 @@ def tu_kiem():
         return 1
     than, duoi = goc.split(_cat, 1)
     duoi = _cat + duoi
-    tong_ca = len(_re.findall(r"^  [✓✗] \[", bo_ca_stdout(goc), _re.M)) or 21
+    tong_ca = len(_re.findall(r"^  [✓✗] \[", bo_ca_stdout(goc), _re.M)) or 22
     print("\nĐO BẢN HỎNG — %d bản:" % len(BAN_HONG))
     hong = 0
     for b in BAN_HONG:
