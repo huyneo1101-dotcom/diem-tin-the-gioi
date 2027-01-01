@@ -296,15 +296,14 @@ THINKTANK_FEEDS = [
     # ASPI chạy WordPress với KIỂU BÀI RIÊNG, mà `/feed/` của WordPress theo mặc định CHỈ trả
     # kiểu `post` — ở đây `post` chính là `/report/`. Nên feed đã khai chạy tốt, ra bài đều,
     # 200 mọi lượt, mà mảng `/opinions/` thì chưa từng có đường vào nào.
-    # ⚠️ THAM SỐ PHẢI LÀ SỐ NHIỀU `opinions`, đúng `slug` trong `/wp-json/wp/v2/types`. Thử
-    # `?post_type=opinion` (số ít) thì WordPress **lặng lẽ bỏ qua tham số và trả feed mặc
-    # định** — 200, 10 item, nhìn y hệt feed đúng, chỉ là vẫn đủ 10 bài `/report/` cũ. Đây là
-    # kiểu trượt tệ nhất khi dò feed: không lỗi, không rỗng, chỉ sai. Dò kiểu bài thì đọc
-    # `/wp-json/wp/v2/types` rồi lấy `slug`, đừng đoán từ tên mục trên thanh điều hướng.
-    # ⚠️ Đã fetch thật 07/08: 200 · 10 item · bài mới 16/07/2026 · cả 10 đều `/opinions/`.
-    # ⚠️ KHÔNG khai `?post_type=news` (cũng 200 · 10 item · mới 30/07): đó là thông cáo nội bộ
-    # của viện (ra mắt chương trình, cập nhật bộ dữ liệu), không phải bài phân tích.
-    ("ASPI [BL]", "https://www.aspi.org.au/feed/?post_type=opinions",
+    # ⛔ Đo 01/01/2027: `/feed/?post_type=opinions` nay bị máy chủ BỎ THAM SỐ, trả đúng 10 bài
+    # `/report/` của `[NC]` (mọi `post_type` đều vậy), không lỗi nào phát ra. Đường công khai còn
+    # lại là REST của WordPress (`/wp-json/wp/v2/opinions`): tải thường được 200, bài thật, mới
+    # nhất 17/11/2026, đăng thưa. `feed_items` đọc được thân JSON này.
+    # ⚠️ Trang bài `aspi.org.au` trả 403 cho curl (cả `/report/`), người chọn bài đọc bằng đường khác.
+    # ⚠️ KHÔNG khai kiểu `news`: đó là thông cáo nội bộ của viện, không phải bài phân tích.
+    ("ASPI [BL]",
+     "https://www.aspi.org.au/wp-json/wp/v2/opinions?per_page=10&_fields=date_gmt,link,title",
      "Úc · Ấn Độ Dương - TBD · bình luận"),
     ("Fulcrum (ISEAS)", "https://fulcrum.sg/feed/", "Đông Nam Á"),
     ("MERICS", "https://merics.org/en/rss", "Trung Quốc"),
@@ -1242,8 +1241,29 @@ def parse_feed(xml_bytes: bytes):
     return None
 
 
+def wp_json_items(than: bytes):
+    """[(title, link, ngày)] từ mảng bài của REST WordPress; thân không đúng dạng thì []."""
+    try:
+        ds = json.loads(than)
+    except ValueError:
+        return []
+    out = []
+    for it in ds if isinstance(ds, list) else []:
+        try:
+            title = html_mod.unescape(it["title"]["rendered"]).strip()
+            link = it["link"].strip()
+        except (KeyError, TypeError, AttributeError):
+            continue
+        gio = it.get("date_gmt")
+        if title and link:
+            out.append((title, link, parse_feed_date(f"{gio}+00:00") if gio else None))
+    return out
+
+
 def feed_items(xml_bytes: bytes):
-    """[(title, link, ngày)] cho cả RSS 2.0, RDF lẫn Atom."""
+    """[(title, link, ngày)] cho cả RSS 2.0, RDF, Atom lẫn mảng bài JSON của WordPress."""
+    if xml_bytes.lstrip().startswith(b"["):
+        return wp_json_items(xml_bytes)
     root = parse_feed(xml_bytes)
     if root is None:
         return []

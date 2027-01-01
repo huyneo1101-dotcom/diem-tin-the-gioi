@@ -681,6 +681,11 @@ dựa vào `_addedDate == generatedAt`). Quy trình phiên sáng: `docs/routine-
 
 ## DÒ FEED CÒN THIẾU — 03 bẫy đúc 07/08/2026
 
+⛔ **01/01/2027: ASPI bỏ tham số `?post_type=` trên `/feed/`** (opinions, news, podcast đều trả đúng 10
+bài `/report/`, mã 200). Mục bình luận nay quét bằng `/wp-json/wp/v2/opinions`, `feed_items` đọc được
+JSON đó. Gạch đầu dòng về `?post_type=opinion` bên dưới là số đo cũ. Hai dòng bảng nguồn trả cùng một
+danh sách bài là dấu hiệu duy nhất của kiểu hỏng này.
+
 Đợt triage 05 tên miền mà `scripts/do_nguon_mot_muc.py` nêu. Kết quả: **02 lỗ thật**
 (`aspi.org.au` mục `/opinions/` · `cacianalyst.org` mục Feature Articles), 03 còn lại là
 phép đo không áp được cho lối đặt URL của viện.

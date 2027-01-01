@@ -662,7 +662,33 @@ def ca_chen_script_kem_trang_loi_van_bi_loai(mod):
     return None
 
 
+_WP_JSON = (b'[{"date_gmt":"2026-11-16T20:07:10","link":"https://vien-gia.example.org/opinions/mot/",'
+            b'"title":{"rendered":"Bai binh luan &#8217;mot&#8217; ve an ninh"}}]')
+
+
+def ca_feed_wp_json_doc_duoc(mod):
+    """PHẢI ĐỌC ĐƯỢC: mảng bài REST của WordPress (mục bình luận ASPI, 01/01/2027)."""
+    muc = mod.feed_items(_WP_JSON)
+    if len(muc) != 1:
+        return "mảng bài JSON của WordPress bị đọc thành 0 mục"
+    tit, _link, ngay = muc[0]
+    if "\u2019mot\u2019" not in tit or str(ngay) != "2026-11-17":
+        return f"tiêu đề hoặc ngày giờ VN đọc sai: {tit!r} {ngay}"
+    return None
+
+
+def ca_json_loi_khong_thanh_bai(mod):
+    """ĐỐI CHỨNG: JSON lỗi, trang chặn hoặc mảng sai dạng thì 0 mục, không được nổ."""
+    for than in (b'{"code":"rest_forbidden"}', b'[{"id":1}]', b"[1,2]", b"[dut giua chung",
+                 b'[{"link":"x","title":"y"}]'):
+        if mod.feed_items(than):
+            return f"thân {than[:30]!r} vẫn được đọc thành bài"
+    return None
+
+
 CA = [
+    ("mảng bài JSON của WordPress đọc được tiêu đề, link, ngày giờ VN", ca_feed_wp_json_doc_duoc),
+    ("JSON lỗi hoặc sai dạng không thành bài, không nổ (đối chứng)", ca_json_loi_khong_thanh_bai),
     ("lấy được bài mới trong khung 7 ngày", ca_lay_duoc_bai_moi),
     ("feed bị chèn khối script/style trước <?xml vẫn đọc được item", ca_feed_bi_chen_script_style),
     ("khối script rồi tới trang lỗi vẫn bị loại (đối chứng)", ca_chen_script_kem_trang_loi_van_bi_loai),
@@ -725,6 +751,9 @@ def chay(mod=None, im=False) -> int:
 # mình: `--tu-kiem` sẽ báo trượt vì lý do sai (bài học 29/07).
 _CA_403 = "nguồn trả 403/trang chặn PHẢI báo hỏng kèm mã và quay lại WebSearch"
 BAN_HONG = [
+    ("bỏ đường đọc mảng bài JSON của WordPress",
+     lambda s: s.replace("        return wp_json_items(xml_bytes)\n", "        pass\n", 1),
+     "mảng bài JSON của WordPress đọc được tiêu đề, link, ngày giờ VN"),
     ("gỡ dòng ghi mã HTTP lỗi trong curl",
      lambda s: s.replace('        LOI_TAI[url] = f"HTTP {ma}"\n', "        pass\n", 1), _CA_403),
     ("gỡ nhóm NGUỒN HỎNG khỏi danh sách bù bằng WebSearch",
