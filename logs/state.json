@@ -9,14 +9,16 @@
     }
   },
   "web-scan": {
-    "lastRunAt": "2027-01-01T04:15:33+07:00",
+    "lastRunAt": "2027-01-02T04:00:34+07:00",
     "lastSlot": "sang",
-    "lastStatus": "DONE",
-    "note": "+40 tin (5 chu de), du san 6 muc",
+    "lastStatus": "RUNNING",
+    "note": "dang quet",
     "lastSuccess": {
       "toi": "2026-12-28",
       "sang": "2027-01-01"
-    }
+    },
+    "phien": "may-chu-53198892104",
+    "heartbeat": "2027-01-02T04:00:35+07:00"
   },
   "event-scan": {
     "lastRunAt": "2027-01-01T04:12:54+07:00",
