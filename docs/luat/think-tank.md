@@ -366,7 +366,7 @@ lại: `logs/loi-cong-nguon-nghien-cuu.md`.
 
 | Bước | Lệnh | Ghi chú |
 |---|---|---|
-| Liệt kê ứng viên | `python3 scripts/add_analyses.py --candidates` | Fetch RSS **24 viện đã verify fetch thật 27/07**, xếp theo KHU VỰC (xem `THINKTANK_FEEDS`). Tự bỏ bài đã có trong DATA, đường dẫn rác (`/in-the-news/`, `/media-citations/`, `/event/`…) và tham số `utm_*`. Dòng cuối in **vùng không có RSS + domain** để bù bằng WebSearch |
+| Liệt kê ứng viên | `python3 scripts/add_analyses.py --candidates` | Fetch RSS **24 viện đã verify fetch thật 27/07**, xếp theo KHU VỰC (xem `THINKTANK_FEEDS`). Tự bỏ bài đã có trong DATA, đường dẫn rác (`/in-the-news/`, `/media-citations/`, `/event/`…) và tham số `utm_*`. Dòng cuối in **vùng không có RSS + domain** để bù bằng WebSearch, kèm nhóm `⛔ NGUỒN HỎNG lượt này` |
 | Nạp | `python3 scripts/add_analyses.py /tmp/analyses.json` | Guardrail: xem docstring đầu file |
 
 ⚠️ **War on the Rocks KHÔNG chết** — bảng "BỎ HẲN" phía trên ghi 403 là do curl trần; thêm `-A <UA>`
@@ -507,6 +507,13 @@ không chốt là nạp rác.
 rồi tới lúc NẠP mới bị guardrail chặn. Đã có ca test canh đúng chỗ này.
 ⚠️ **Trang ra 0 link ≠ hôm nay viện không ra bài.** `--kiem-html` phân biệt hai ca đó (thoát mã 3 kèm
 tên trang), còn `--candidates` in dòng cảnh báo riêng. Đừng gộp hai thông điệp lại.
+⛔ **Nguồn bị từ chối ≠ viện đăng thưa (vá 01/01/2027, áp cả RSS lẫn HTML).** `curl` trước đó vứt mã
+trạng thái nên nguồn trả 403 nằm chung dòng *"không ra bài trong khung ngày"*, lại bị trừ khỏi danh
+sách bù vì có tên trong bảng: theo nhật ký lượt quét còn giữ,
+FDD, 38 North, ECFR, USIP vắng ở mọi lượt từ 23/11, Jamestown từ 16/12. Lượt
+quét thật chạy ở **máy Mac** (CI là lưới), nên số đo "sống" từ CI không bảo đảm gì. Nay nhóm
+**`⛔ NGUỒN HỎNG lượt này`** ở cuối danh sách WebSearch nêu tên miền kèm mã; thấy tên ở đó thì
+`WebSearch site:<domain>`, không tìm cách vượt lớp chặn. Nguồn tải lại được thì tự rời nhóm.
 
 **Đã thử và BỎ, đừng dựng lại:** `stimson.org` (chỉ trang chủ đọc được, 0/16 bài trong khung, trang
 bài 573KB/5,4 giây — chiếm quá nửa thời lượng cả bảng để đổi lấy không gì) · `issafrica.org`,

@@ -205,6 +205,7 @@ THINKTANK_DOMAINS = {
     "ispionline.it", "ui.se", "nupi.no", "prif.org", "giga-hamburg.de", "pism.pl",
     "icds.ee", "fiia.fi",
     # Ấn Độ Dương - Thái Bình Dương
+    "pacforum.org", "maritimeindia.org", "claws.co.in", "perthusasia.edu.au",
     "lowyinstitute.org", "aspi.org.au", "aspistrategist.org.au", "iseas.edu.sg",
     "rsis.edu.sg", "orfonline.org", "merics.org", "eastasiaforum.org",
     # United States Studies Centre (ĐH Sydney) — thêm 29/07/2026 khi nạp bài nền tập trận.
@@ -322,6 +323,16 @@ THINKTANK_FEEDS = [
     # sẽ chặn lúc nạp — chặn đúng, đó là trang bảng số liệu chứ không phải bài phân tích.
     ("ChinaPower (CSIS)", "https://chinapower.csis.org/feed/", "Trung Quốc"),
     ("AMTI/CSIS", "https://amti.csis.org/feed/", "Biển Đông"),
+    # ══ 04 viện thêm 01/01/2027, trước đó chưa có bài nào trong kho. Đo từ máy Mac: mỗi luồng 200,
+    # 10 mục, mọi mục có ngày; bài mới nhất 31/12 · 31/12 · 28/12 · 14/12. ══
+    # ⚠️ Pacific Forum: phải là `/publications/feed/`. `/feed/` gốc cũng 200 và 10 mục nhưng bài
+    # mới nhất 04/03/2026, mục kế tiếp đã là 2024.
+    ("Pacific Forum", "https://pacforum.org/publications/feed/", "Ấn Độ Dương - Thái Bình Dương"),
+    ("National Maritime Foundation", "https://maritimeindia.org/feed/",
+     "Ấn Độ Dương - Thái Bình Dương"),
+    ("CLAWS", "https://claws.co.in/feed/", "Nam Á"),
+    # Perth USAsia lẫn `/events/` (4/10 mục), NOISE_PATHS lọc được.
+    ("Perth USAsia Centre", "https://perthusasia.edu.au/feed/", "Ấn Độ Dương - Thái Bình Dương"),
     # — Nga · Đông Âu · châu Âu
     ("CEPA", "https://cepa.org/feed/", "Nga · Đông Âu"),
     ("Riddle Russia", "https://ridl.io/feed/", "Nga (nội tình)"),
@@ -533,6 +544,8 @@ NOISE_PATHS = (
     # Hai mục bản ghi sự kiện của RUSI KHÔNG khớp `/event/` hay `/events/` ở trên (đường dẫn là
     # `/members-event-recordings/`, không có dấu `/` trước chữ `event`) — đây mới là chỗ hở thật.
     "event-recordings",
+    # Bản điểm tin nửa tháng của National Maritime Foundation, không phải nghiên cứu.
+    "/making-waves-",
 )
 
 # KHÔNG có RSS dùng được — đã thử ÍT NHẤT 2 biến thể URL mỗi nơi (27/07/2026).
@@ -1124,17 +1137,69 @@ def check_date(item_date: str, batch_date: datetime.date, today_vn: datetime.dat
         die(f"date='{item_date}' ở TƯƠNG LAI so với HÔM NAY ({today_vn.isoformat()}, giờ VN)")
 
 
+# url -> lý do lượt tải GẦN NHẤT của url đó hỏng («HTTP 403», «không tải được, mã curl 28»).
+LOI_TAI = {}
+# url trong bảng nguồn -> lý do nguồn hỏng ở lượt quét này.
+# ⚠️ Vì sao có (01/01/2027): `curl` trước đây vứt mã trạng thái, nên FDD, 38 North, ECFR, USIP,
+# Jamestown trả 403 mà vẫn in chung dòng «không ra bài trong khung ngày» với viện đăng thưa, và
+# vì nằm trong bảng nguồn nên bị trừ khỏi danh sách bù bằng WebSearch: đứt hàng tuần không tiếng.
+NGUON_HONG = {}
+_DAU_TRANG_CHAN = (b"just a moment", b"attention required", b"access denied", b"403 forbidden",
+                   b"checking your browser", b"cf-chl-")
+
+
 def curl(url: str) -> bytes:
     UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
           "(KHTML, like Gecko) Chrome/126.0 Safari/537.36")
     try:
         r = subprocess.run(
-            ["curl", "-sL", "--compressed", "--max-time", "20", "-A", UA, url],
+            ["curl", "-sL", "--compressed", "--max-time", "20", "-A", UA,
+             "-w", "\n%{http_code}", url],
             capture_output=True,
         )
-        return r.stdout
-    except Exception:
+    except Exception as ex:
+        LOI_TAI[url] = f"không chạy được curl ({type(ex).__name__})"
         return b""
+    than, _, ma = r.stdout.rpartition(b"\n")
+    ma = ma.decode("ascii", "replace").strip()
+    if ma.isdigit() and int(ma) >= 400:
+        LOI_TAI[url] = f"HTTP {ma}"
+    elif r.returncode or not ma.isdigit() or int(ma) == 0:
+        LOI_TAI[url] = f"không tải được, mã curl {r.returncode}"
+    else:
+        LOI_TAI.pop(url, None)
+    return than
+
+
+def ly_do_hong(url: str, than: bytes, co_bai: bool) -> str:
+    """Vì sao nguồn `url` bị coi là HỎNG ở lượt này; "" nghĩa là tải được bình thường.
+
+    `co_bai` = thân đọc ra mục tin/link bài. Mã HTTP lỗi thì luôn là hỏng; các dấu hiệu còn lại
+    chỉ xét khi không có bài, vì bài viết bình thường cũng có thể chứa chữ «access denied».
+    """
+    loi = LOI_TAI.get(url, "")
+    if loi.startswith("HTTP") or (loi and not co_bai):
+        return loi
+    if co_bai:
+        return ""
+    if not than.strip():
+        return "thân rỗng"
+    if any(d in than[:20000].lower() for d in _DAU_TRANG_CHAN):
+        return "trang chặn"
+    return ""
+
+
+def dong_nguon_hong(bang) -> list:
+    """['fdd.org (HTTP 403 · Trung Đông · Iran)', …] cho các nguồn trong `bang` đang hỏng.
+
+    `bang` = [(tên, url, khu vực)]. Gộp theo tên miền: một mục hỏng là cả tên miền phải được bù.
+    """
+    ra = {}
+    for _ten, url, khu in bang:
+        if url in NGUON_HONG:
+            dom = urllib.parse.urlparse(url).netloc.replace("www.", "")
+            ra.setdefault(dom, f"{dom} ({NGUON_HONG[url]} · {khu})")
+    return list(ra.values())
 
 
 _RAC_CHEN_DAU = re.compile(
@@ -1381,11 +1446,18 @@ def harvest_html_site(site, existing: set, today_vn: datetime.date):
     """
     name, page_url, path_re, _area = site
     body = curl(page_url).decode("utf-8", "replace")
-    st = {"trang_byte": len(body), "link": 0, "da_co": 0, "khong_ngay": 0, "ngoai_khung": 0}
+    st = {"trang_byte": len(body), "link": 0, "da_co": 0, "khong_ngay": 0, "ngoai_khung": 0,
+          "loi": ""}
+    NGUON_HONG.pop(page_url, None)
     if len(body) < 2000:                 # 403/challenge trả trang lỗi vài KB
+        st["loi"] = NGUON_HONG[page_url] = (ly_do_hong(page_url, body.encode(), False)
+                                            or "trang quá ngắn")
         return [], st
     links = html_article_links(page_url, path_re, body)
     st["link"] = len(links)
+    st["loi"] = ly_do_hong(page_url, body.encode(), bool(links))
+    if st["loi"] or not links:
+        NGUON_HONG[page_url] = st["loi"] or "0 link bài"
     can_mo = [(t, u) for t, u, d in links if d is None and u not in existing]
     ngay_mo = {}
     if can_mo:
@@ -1407,6 +1479,12 @@ def harvest_html_site(site, existing: set, today_vn: datetime.date):
             continue
         rows.append((d, title, link))
     rows.sort(reverse=True)
+    # Trang danh sách mở được nhưng mọi trang BÀI cần mở đều bị từ chối: bài rơi hết vì không có
+    # ngày, mà số link vẫn đẹp.
+    if not rows and not st["loi"] and st["khong_ngay"] and all(
+            u in LOI_TAI for u, d in ngay_mo.items() if d is None):
+        st["loi"] = NGUON_HONG[page_url] = "trang bài: " + LOI_TAI[
+            next(u for u, d in ngay_mo.items() if d is None)]
     return rows, st
 
 
@@ -1432,9 +1510,10 @@ def kiem_html() -> None:
         co = "OK " if st["link"] else "CHẾT"
         print(f"[{co}] {name:22s} trang={st['trang_byte']//1024:4d}KB link={st['link']:3d} "
               f"trong-khung={len(rows):2d} không-ngày={st['khong_ngay']:2d} "
-              f"ngoài-khung={st['ngoai_khung']:2d}  ({area})")
+              f"ngoài-khung={st['ngoai_khung']:2d}  ({area})"
+              + (f"  ⛔ {st['loi']}" if st["loi"] else ""))
         if not st["link"]:
-            chet.append(name)
+            chet.append(f"{name} ({st['loi']})" if st["loi"] else name)
     # Đo luôn hỏng câm ở tầng DANH SÁCH — domain nằm trong guardrail mà không đường nào quét.
     # Đặt ở đây vì `--kiem-html` là chỗ duy nhất người ta mở ra khi nghi lớp quét có vấn đề.
     mo_coi = sorted(domain_chua_co_duong_quet())
@@ -1443,7 +1522,8 @@ def kiem_html() -> None:
               f"(không feed, không HTML, không cả WebSearch) — bài của họ không bao giờ tới:\n   "
               + " · ".join(mo_coi))
     if chet:
-        print("\n⚠️ Trang KHÔNG ra link bài nào — sửa biểu thức path hoặc bỏ khỏi bảng: "
+        print("\n⚠️ Trang KHÔNG ra link bài nào — có mã lỗi thì là nguồn từ chối, không có thì "
+              "sửa biểu thức path: "
               + " · ".join(chet))
         raise SystemExit(3)
     if mo_coi:
@@ -1459,7 +1539,16 @@ def loc_ung_vien_feed(url: str, khung: int, existing: set, today_vn: datetime.da
     thầm — đường này bỏ bài trùng, đường kia không.
     """
     rows = []
-    for title, link, d in feed_items(curl(url)):
+    than = curl(url)
+    muc = feed_items(than)
+    loi = ly_do_hong(url, than, bool(muc))
+    if not loi and not any(d for _, _, d in muc):
+        loi = "luồng tin không có mục nào đọc được ngày"
+    if loi:
+        NGUON_HONG[url] = loi
+    else:
+        NGUON_HONG.pop(url, None)
+    for title, link, d in muc:
         if d is None or (today_vn - d).days > khung or d > today_vn:
             continue
         link = clean_url(link)
@@ -1491,7 +1580,8 @@ def list_candidates_dai() -> None:
     for name, url, area in feeds:
         rows = loc_ung_vien_feed(url, MAX_AGE_DAYS_DAI, existing, today_vn)
         if not rows:
-            trong.append(f"{name} ({area})")
+            if url not in NGUON_HONG:
+                trong.append(f"{name} ({area})")
             continue
         print(f"\n## {name} — {area} ({len(rows)} bài)")
         for d, title, link in rows[:PER_FEED_CAP]:
@@ -1504,6 +1594,9 @@ def list_candidates_dai() -> None:
         # Feed nghiên cứu ra bài theo tháng nên "không có bài mới" là chuyện thường — in ra để
         # phân biệt với ca feed đã chết, đừng đọc thành lỗi.
         print("Feed không ra bài nào trong khung: " + " · ".join(trong))
+    hong = dong_nguon_hong(feeds)
+    if hong:
+        print("⛔ NGUỒN HỎNG lượt này, bù bằng `WebSearch site:<domain>`: " + " · ".join(hong))
 
 
 def list_candidates() -> None:
@@ -1522,12 +1615,14 @@ def list_candidates() -> None:
     today_vn = datetime.datetime.now(VN).date()
     total = 0
     empty = []
+    NGUON_HONG.clear()
     print(f"=== ỨNG VIÊN THINK-TANK ({len(THINKTANK_FEEDS)} viện · đăng trong {MAX_AGE_DAYS} ngày, "
           f"tính tới {today_vn.isoformat()}) ===")
     for name, url, area in THINKTANK_FEEDS:
         rows = loc_ung_vien_feed(url, MAX_AGE_DAYS, existing, today_vn)
         if not rows:
-            empty.append(f"{name} ({area})")
+            if url not in NGUON_HONG:
+                empty.append(f"{name} ({area})")
             continue
         rows.sort(reverse=True)
         print(f"\n## {name} — {area} ({len(rows)} bài)")
@@ -1541,6 +1636,8 @@ def list_candidates() -> None:
     print(f"\n=== ỨNG VIÊN [HTML] — {len(THINKTANK_HTML)} viện KHÔNG có RSS ===")
     html_total, html_empty, html_chet = 0, [], []
     for name, area, rows, st in harvest_thinktank_html(existing, today_vn):
+        if st["loi"] and not rows:
+            continue                     # nguồn từ chối — in kèm mã ở nhóm NGUỒN HỎNG bên dưới
         if not st["link"]:
             # Trang không ra LINK NÀO khác hẳn "hôm nay không có bài mới": biểu thức path đã
             # chết hoặc trang bị chặn. Phải kêu, không thì lớp này mục ruỗng trong im lặng.
@@ -1576,6 +1673,11 @@ def list_candidates() -> None:
         con = [d for d in doms if d not in da_phu]
         if con:
             print(f"  {area}: " + " · ".join(con))
+    # Nguồn CÓ trong bảng quét nhưng lượt này hỏng: `da_phu` đã trừ nó ở trên, nên phải nêu lại.
+    hong = dong_nguon_hong([(t, u, k) for t, u, k in THINKTANK_FEEDS]
+                           + [(t, u, k) for t, u, _, k in THINKTANK_HTML])
+    if hong:
+        print("  ⛔ NGUỒN HỎNG lượt này (KHÔNG phải viện đăng thưa): " + " · ".join(hong))
 
 
 def soi_bai(i: int, it: dict, batch_date, today_vn, seen_batch: set, existing_urls: set,

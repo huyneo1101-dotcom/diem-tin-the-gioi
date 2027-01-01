@@ -329,15 +329,121 @@ def ca_domain_phai_qua_duoc_guardrail(mod):
 
 def ca_khong_giuc_websearch_nguon_da_quet(mod):
     """Nguồn đã có feed/HTML thì không được nằm trong dòng 'phải bù bằng WebSearch'."""
+    # Mọi nguồn ở đây SỐNG mà không có bài mới; nguồn hỏng thì ngược lại, phải bị giục (ca 403).
+    goc_curl, goc_quet = mod.curl, mod.harvest_thinktank_html
+    mod.curl = lambda url: FEED_CU
+    mod.harvest_thinktank_html = lambda kho, nay: [
+        (t, k, [], {"link": 5, "loi": ""}) for t, _u, _re, k in mod.THINKTANK_HTML]
     buf = io.StringIO()
-    with contextlib.redirect_stdout(buf):
-        mod.list_candidates()
+    try:
+        with contextlib.redirect_stdout(buf):
+            mod.list_candidates()
+    finally:
+        mod.curl, mod.harvest_thinktank_html = goc_curl, goc_quet
     duoi = buf.getvalue().split("phải bù bằng")[-1]
     thua = [d for d in ("csis.org", "cnas.org", "wilsoncenter.org", "belfercenter.org",
                         "fpri.org", "orfonline.org", "spf.org", "eastasiaforum.org",
                         "agsi.org", "fas.org", "usip.org", "cacianalyst.org") if d in duoi]
     if thua:
         return ("giục WebSearch chính nguồn vừa quét xong: " + " · ".join(thua))
+    return None
+
+
+FEED_CU = (b"<?xml version='1.0'?><rss><channel><item><title>Bai cu</title>"
+           b"<link>https://vien-gia.example.org/bai-cu/</link>"
+           b"<pubDate>Mon, 05 Jan 2026 08:00:00 GMT</pubDate></item></channel></rss>")
+TRANG_403 = b"<html><head><title>Error 403 Forbidden</title></head><body>no</body></html>"
+TRANG_THACH_DO = b"<!DOCTYPE html><html><head><title>Just a moment...</title></head></html>"
+
+
+def _chay_that_qua_curl(mod, tra_loi):
+    """Chạy `list_candidates` với hàm `curl` THẬT, chỉ tráo tiến trình con: `tra_loi(url)` trả
+    (thân, mã HTTP, mã thoát). Tráo thẳng `mod.curl` thì không đo được khâu đọc mã trạng thái."""
+    import types
+    spec = importlib.util.spec_from_file_location(f"{mod.__name__}_that", mod.__file__)
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    m.THINKTANK_FEEDS = [("Viện từ chối", "https://www.tu-choi.example/feed/", "Nam Á"),
+                         ("Viện thách đố", "https://thach-do.example/feed/", "Nam Á"),
+                         ("Viện mất mạng", "https://mat-mang.example/feed/", "Nam Á"),
+                         ("Viện đăng thưa", "https://dang-thua.example/feed/", "Nam Á")]
+    m.THINKTANK_HTML = [("Trang từ chối", "https://www.html-tu-choi.example/ds/",
+                         r"^/analysis/[^/]{15,}", "Đông Á"),
+                        ("Trang từ chối dài", "https://html-403-dai.example/ds/",
+                         r"^/analysis/[^/]{15,}", "Đông Á"),
+                        ("Trang đổi giao diện", "https://doi-giao-dien.example/ds/",
+                         r"^/khong-khop/[^/]{15,}", "Đông Á")]
+    # Một viện vừa có trong bảng quét vừa có trong WEBSEARCH_ONLY, như East Asia Forum và CSIS.
+    m.WEBSEARCH_ONLY = {"Đông Á": ["html-tu-choi.example"]}
+
+    def gia_run(lenh, **_kw):
+        than, ma, thoat = tra_loi(lenh[-1])
+        duoi = f"\n{ma:03d}".encode() if "-w" in lenh else b""
+        return types.SimpleNamespace(stdout=than + duoi, returncode=thoat, stderr=b"")
+    m.subprocess = types.SimpleNamespace(run=gia_run)
+    buf = io.StringIO()
+    with contextlib.redirect_stdout(buf):
+        m.list_candidates()
+    return buf.getvalue()
+
+
+def _tra_loi_lan_lon(url):
+    if "tu-choi" in url:
+        return TRANG_403, 403, 0
+    if "html-403-dai" in url:
+        return TRANG.encode(), 403, 0
+    if "thach-do" in url:
+        return TRANG_THACH_DO, 200, 0
+    if "mat-mang" in url:
+        return b"", 0, 28
+    if "doi-giao-dien" in url:
+        return TRANG.encode(), 200, 0
+    return FEED_CU, 200, 0
+
+
+def _dong(ra, dau):
+    return next((d for d in ra.splitlines() if dau in d), "")
+
+
+def ca_nguon_403_phai_bao_hong_va_bu(mod):
+    """PHẢI CHẶN: nguồn bị từ chối không được nằm chung dòng với viện đăng thưa, và tên miền
+    phải quay lại danh sách bù bằng WebSearch kèm mã."""
+    ra = _chay_that_qua_curl(mod, _tra_loi_lan_lon)
+    bu = ra.split("Vùng vẫn phải bù bằng")[-1]
+    for can in ("tu-choi.example (HTTP 403", "html-tu-choi.example (HTTP 403",
+                "html-403-dai.example (HTTP 403", "thach-do.example (trang chặn",
+                "mat-mang.example (không tải được, mã curl 28",
+                "doi-giao-dien.example (0 link bài"):
+        if " " + can not in bu:
+            return f"danh sách bù bằng WebSearch thiếu «{can}»"
+    thua = _dong(ra, "Feed không ra bài nào trong khung ngày")
+    for ten in ("Viện từ chối", "Viện thách đố", "Viện mất mạng"):
+        if ten in thua:
+            return f"«{ten}» hỏng mà vẫn in là viện không có bài mới"
+    if "Trang từ chối" in _dong(ra, "KHÔNG ra link bài nào"):
+        return "trang trả 403 bị đổ cho biểu thức path chết"
+    return None
+
+
+def ca_vien_dang_thua_khong_bi_bao_hong(mod):
+    """ĐỐI CHỨNG: luồng 200, có mục, chỉ không có bài mới thì không được kêu hỏng."""
+    ra = _chay_that_qua_curl(mod, _tra_loi_lan_lon)
+    if "Viện đăng thưa" not in _dong(ra, "Feed không ra bài nào trong khung ngày"):
+        return "viện đăng thưa biến mất khỏi dòng «không ra bài nào trong khung ngày»"
+    if "dang-thua.example" in ra.split("Vùng vẫn phải bù bằng")[-1]:
+        return "viện đăng thưa bị báo hỏng"
+    return None
+
+
+def ca_trang_bai_bi_tu_choi_het(mod):
+    """PHẢI CHẶN: trang danh sách mở được nhưng mọi trang bài đều 403 thì nguồn là hỏng."""
+    def tra(url):
+        if url.endswith("/ds/"):
+            return (DON + '<a href="/analysis/bai-khong-in-ngay-nao-ca/">Bai khong in ngay canh '
+                    'tieu de phai mo ra doc</a>').encode(), 200, 0
+        return (TRANG_403, 403, 0) if "/analysis/" in url else (FEED_CU, 200, 0)
+    if "html-403-dai.example (trang bài: HTTP 403" not in _chay_that_qua_curl(mod, tra):
+        return "mọi trang bài bị từ chối mà không báo nguồn hỏng"
     return None
 
 
@@ -589,6 +695,10 @@ CA = [
     ("trang sống thì --kiem-html KHÔNG kêu oan (đối chứng)", ca_trang_song_thi_khong_keu_oan),
     ("mọi domain quét về đều qua được guardrail nạp", ca_domain_phai_qua_duoc_guardrail),
     ("không giục WebSearch nguồn đã quét tự động", ca_khong_giuc_websearch_nguon_da_quet),
+    ("nguồn trả 403/trang chặn PHẢI báo hỏng kèm mã và quay lại WebSearch",
+     ca_nguon_403_phai_bao_hong_va_bu),
+    ("viện đăng thưa KHÔNG bị báo hỏng (đối chứng)", ca_vien_dang_thua_khong_bi_bao_hong),
+    ("mọi trang bài bị từ chối thì báo nguồn hỏng", ca_trang_bai_bi_tu_choi_het),
 ]
 
 
@@ -613,7 +723,26 @@ def chay(mod=None, im=False) -> int:
 # --------------------------------------------------------------- tự kiểm
 # Mỗi bản hỏng gỡ đúng MỘT lớp bảo vệ và khai ca nào PHẢI đỏ theo. Khai thừa ca là tự bịt mắt
 # mình: `--tu-kiem` sẽ báo trượt vì lý do sai (bài học 29/07).
+_CA_403 = "nguồn trả 403/trang chặn PHẢI báo hỏng kèm mã và quay lại WebSearch"
 BAN_HONG = [
+    ("gỡ dòng ghi mã HTTP lỗi trong curl",
+     lambda s: s.replace('        LOI_TAI[url] = f"HTTP {ma}"\n', "        pass\n", 1), _CA_403),
+    ("gỡ nhóm NGUỒN HỎNG khỏi danh sách bù bằng WebSearch",
+     lambda s: s.replace('        print("  ⛔ NGUỒN HỎNG lượt này (KHÔNG phải',
+                         '        str("  ⛔ NGUỒN HỎNG lượt này (KHÔNG phải', 1), _CA_403),
+    ("nguồn hỏng lại in chung với viện đăng thưa",
+     lambda s: s.replace("            if url not in NGUON_HONG:\n                empty.append",
+                         "            if True:\n                empty.append", 1), _CA_403),
+    ("bỏ nhận diện trang chặn trả mã 200",
+     lambda s: s.replace('        return "trang chặn"\n', '        return ""\n', 1), _CA_403),
+    ("coi mọi luồng không có bài mới là hỏng",
+     lambda s: s.replace("    if loi:\n        NGUON_HONG[url] = loi",
+                         "    if True:\n        NGUON_HONG[url] = loi", 1),
+     "viện đăng thưa KHÔNG bị báo hỏng (đối chứng)"),
+    ("bỏ kêu khi mọi trang bài bị từ chối",
+     lambda s: s.replace('    if not rows and not st["loi"] and st["khong_ngay"] and all(',
+                         "    if False and all(", 1),
+     "mọi trang bài bị từ chối thì báo nguồn hỏng"),
     ("bỏ lọc NOISE_PATHS",
      lambda s: s.replace("        if any(p in link.lower() for p in NOISE_PATHS):\n"
                          "            continue\n", "", 1),

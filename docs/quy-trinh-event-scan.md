@@ -96,6 +96,8 @@ Mục 🧠 Phân tích → 🏛️ Think-tank (`DATA.analyses`).
    - Thấy dòng ⚠️ *"Trang HTML KHÔNG ra link bài nào"* → viện đó đổi giao diện, biểu thức đường dẫn
      đã chết. Chạy `add_analyses.py --kiem-html` để soi rồi sửa `THINKTANK_HTML`; **đừng đọc thành
      "hôm nay viện không ra bài"**, hai ca đó khác nhau và script đã tách riêng thông điệp.
+   - Nhóm `⛔ NGUỒN HỎNG lượt này` ở cuối danh sách WebSearch → viện từ chối tải tự động (403, trang
+     chặn) chứ không phải không có bài; tìm bài của họ bằng `WebSearch site:<domain>`.
    - Ứng viên `[HTML]` có ngày lấy từ trang danh sách hoặc từ meta trang bài. Vẫn phải MỞ ĐỌC như
      mọi ứng viên khác ở bước 2 — bước đó tự xác nhận lại ngày.
 2. Giao agent Sonnet chọn **4–6 bài**, phủ **ít nhất 2–3 khu vực khác nhau** (1–2 bài trọng tâm cũ:
