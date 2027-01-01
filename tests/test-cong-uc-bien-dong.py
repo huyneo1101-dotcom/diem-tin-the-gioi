@@ -484,6 +484,11 @@ def _dung_ban_sao(dich: pathlib.Path, file_hong=None, tim="", thay=""):
     shutil.copy2(REPO / "index.html", dich / "index.html")
 
 
+# Ca đỏ vì mã SẬP khác ca đỏ vì cổng không chặn: bản hỏng làm mã nổ không được đếm là «bắt được».
+LOI_SAP = (SyntaxError, NameError, TypeError, AttributeError, ImportError)
+DAU_SAP = "  ‼ BỘ CA SẬP: "
+
+
 def tu_kiem() -> int:
     print("TỰ KIỂM — dựng bản repo đã gỡ dòng bảo vệ, các ca đã khai PHẢI ĐỎ")
     print("═" * 78)
@@ -510,6 +515,11 @@ def tu_kiem() -> int:
             shutil.rmtree(d, ignore_errors=True)
         do = {int(dong[4:].split(".")[0])
               for dong in r.stdout.splitlines() if dong.startswith("  ✗ ")}
+        sap = [d for d in r.stdout.splitlines() if d.startswith(DAU_SAP)]
+        if sap:
+            print(f"  ✗ {nhan}\n        │ BỘ CA SẬP, không tính là bắt được: {sap[0][len(DAU_SAP):][:150]}")
+            hong += 1
+            continue
         # Bản hỏng làm ĐỎ HẾT = phép thay làm vỡ cú pháp, không chứng minh được ca nào có
         # răng — nó chỉ chứng minh Python biết báo lỗi.
         if len(do) == len(CA):
@@ -544,6 +554,19 @@ def tu_kiem() -> int:
         if not ok:
             hong += 1
             print(f"        │ ⚠ ca {sorted(thieu)} VẪN XANH trên bản hỏng → test không bắt được lỗi này.")
+    # PHẢI CHẶN cho phép chấm: một hàm của add_news ném NameError thì phải ra «sập».
+    goc_an = (REPO / "scripts" / "add_news.py").read_text(encoding="utf-8")
+    moc = "def validate_news_items(items: list, label: str, ref: datetime.date) -> None:\n"
+    d = pathlib.Path(tempfile.mkdtemp(prefix=f"ucbd-{os.getpid()}-sap-"))
+    try:
+        _dung_ban_sao(d, "add_news", moc, moc + "    khong_ton_tai()\n")
+        r = subprocess.run([sys.executable, str(pathlib.Path(__file__).resolve())],
+                           capture_output=True, text=True, env=dict(os.environ, UCBD_REPO=str(d)))
+    finally:
+        shutil.rmtree(d, ignore_errors=True)
+    ra_sap = goc_an.count(moc) == 1 and any(x.startswith(DAU_SAP) for x in r.stdout.splitlines())
+    print(f"  {'✓' if ra_sap else '✗'} PHẢI CHẶN · bản mã sập không bị đếm là «bắt được»")
+    hong += not ra_sap
     print("═" * 78)
     if hong:
         print(f"✗ {hong}/{len(BAN_HONG)} phép thử tự kiểm THẤT BẠI — bộ test chưa chứng minh "
@@ -565,7 +588,11 @@ def main() -> int:
             ok, out = f()
         except Exception as e:                                   # noqa: BLE001
             ok, out = False, f"LỖI CHẠY: {e.__class__.__name__}: {e}"
+            if isinstance(e, LOI_SAP):
+                print(DAU_SAP + out)
         print(f"  {'✓' if ok else '✗'} {ten}")
+        if not ok and any(x.__name__ + ":" in str(out) for x in LOI_SAP) and "Traceback" in str(out):
+            print(DAU_SAP + str(out).strip().split("\n")[-1])
         if not ok:
             hong += 1
             for dong in (str(out) or "(không có đầu ra)").strip().split("\n")[:6]:

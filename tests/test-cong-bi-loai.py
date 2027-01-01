@@ -289,6 +289,11 @@ BAN_HONG = [
 ]
 
 
+# Ca đỏ vì mã SẬP khác ca đỏ vì cổng không chặn: bản hỏng làm mã nổ không được đếm là «bắt được».
+LOI_SAP = (SyntaxError, NameError, TypeError, AttributeError, ImportError)
+DAU_SAP = "  ‼ BỘ CA SẬP: "
+
+
 def tu_kiem() -> int:
     goc = (SCRIPTS / "add_news.py").read_text(encoding="utf-8")
     print("TỰ KIỂM — dựng bản add_news.py đã gỡ dòng bảo vệ, các ca đã khai PHẢI ĐỎ")
@@ -310,13 +315,31 @@ def tu_kiem() -> int:
             f.unlink(missing_ok=True)
         do = {int(d[4:].split(".")[0]) for d in r.stdout.splitlines() if d.startswith("  ✗ ")}
         thieu = set(ca_phai_do) - do
-        ok = not thieu
+        sap = [d for d in r.stdout.splitlines() if d.startswith(DAU_SAP)]
+        ok = not thieu and not sap
+        if sap:
+            print("  ✗ %s — BỘ CA SẬP, không tính là bắt được: %s" % (nhan, sap[0][len(DAU_SAP):][:150]))
+            hong += 1
+            continue
         print("  %s %s" % ("✓" if ok else "✗", nhan))
         print("        │ ca đỏ: %s · cần đỏ: %s"
               % (sorted(do) or "KHÔNG CÓ CA NÀO ĐỎ", ca_phai_do))
         if not ok:
             hong += 1
             print("        │ ⚠ ca %s VẪN XANH trên bản hỏng." % sorted(thieu))
+    # PHẢI CHẶN cho phép chấm: hàm của cổng ném NameError thì phải ra «sập».
+    import re
+    ban_sap = re.sub(r"(?ms)^(def bi_loai_duoc_thich\(.*?:\n)", r"\1    khong_ton_tai()\n", goc, count=1)
+    f = SCRIPTS / ".add_news_tu_kiem_bi_loai.py"
+    try:
+        f.write_text(ban_sap, encoding="utf-8")
+        r = subprocess.run([sys.executable, str(pathlib.Path(__file__).resolve())],
+                           capture_output=True, text=True, env=dict(os.environ, ADDNEWS_MOD=str(f)))
+    finally:
+        f.unlink(missing_ok=True)
+    ra_sap = ban_sap != goc and any(x.startswith(DAU_SAP) for x in r.stdout.splitlines())
+    print("  %s PHẢI CHẶN · bản mã sập không bị đếm là «bắt được»" % ("✓" if ra_sap else "✗"))
+    hong += not ra_sap
     print("═" * 78)
     if hong:
         print("✗ %d/%d phép thử tự kiểm THẤT BẠI." % (hong, len(BAN_HONG)))
@@ -336,6 +359,8 @@ def main() -> int:
             ok, mota = f()
         except Exception as e:
             ok, mota = False, "nổ: %r" % e
+            if isinstance(e, LOI_SAP):
+                print(DAU_SAP + repr(e))
         print("  %s %s%s" % ("✓" if ok else "✗", ten, "" if ok else "\n        │ " + mota))
         if not ok:
             hong += 1
