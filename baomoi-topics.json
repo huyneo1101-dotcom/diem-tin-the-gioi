@@ -1,548 +1,608 @@
 {
- "generatedAt": "2027-01-02T03:09:15+0700",
- "count": 54,
+ "generatedAt": "2027-01-02T13:50:50+0700",
+ "count": 60,
  "source": "Bao Moi - quet chuyen muc the-gioi, kinh-te, khoa-hoc-cong-nghe (24h gan nhat, loc 4 chu de cua web)",
  "note": "KHO UNG VIEN — phien quet chon loc theo bo loc so thich roi moi dang, khong dang het.",
  "items": [
   {
    "date": "2027-01-02",
    "category": "Công nghệ quân sự",
-   "title": "Hệ thống hầm phóng ngầm của tên lửa hạt nhân Minuteman III trên lãnh thổ Mỹ",
-   "summary": "",
-   "sourceName": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
-   "sourceUrl": "https://baomoi.com/he-thong-ham-phong-ngam-cua-ten-lua-hat-nhan-minuteman-iii-tren-lanh-tho-my-c56903012.epi",
-   "region": "",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2027-01-02",
-   "category": "Công nghệ quân sự",
-   "title": "'Bản sao Pantsir-S1' do Trung Quốc chế tạo bị UAV Akinci bắn hạ bằng tên lửa Eren",
-   "summary": "",
-   "sourceName": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
-   "sourceUrl": "https://baomoi.com/ban-sao-pantsir-s1-do-trung-quoc-che-tao-bi-uav-akinci-ban-ha-bang-ten-lua-eren-c56903016.epi",
-   "region": "Đông Á",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2027-01-02",
-   "category": "Công nghệ quân sự",
-   "title": "Tầm bắn và đầu đạn của tên lửa Kh-47M2 Kinzhal",
-   "summary": "",
-   "sourceName": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
-   "sourceUrl": "https://baomoi.com/tam-ban-va-dau-dan-cua-ten-lua-kh-47m2-kinzhal-c56903013.epi",
-   "region": "",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2027-01-02",
-   "category": "Công nghệ quân sự",
-   "title": "Tên lửa siêu vượt âm Kh-47M2 Kinzhal được Nga phát triển như thế nào?",
-   "summary": "",
-   "sourceName": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
-   "sourceUrl": "https://baomoi.com/ten-lua-sieu-vuot-am-kh-47m2-kinzhal-duoc-nga-phat-trien-nhu-the-nao-c56903015.epi",
-   "region": "Châu Âu/NATO",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2027-01-02",
-   "category": "Chính trị",
-   "title": "Tổng thống Trump khẳng định chưa có kế hoạch tấn công Iran",
-   "summary": "",
-   "sourceName": "Báo VTC News",
-   "sourceUrl": "https://baomoi.com/tong-thong-trump-khang-dinh-chua-co-ke-hoach-tan-cong-iran-c56902966.epi",
-   "region": "Trung Đông",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2027-01-02",
-   "category": "Kinh tế",
-   "title": "Khoa học công nghệ ngành Công Thương: Động lực nâng cao năng suất, chất lượng tăng trưởng",
-   "summary": "",
-   "sourceName": "Tạp chí Công thương",
-   "sourceUrl": "https://baomoi.com/khoa-hoc-cong-nghe-nganh-cong-thuong-dong-luc-nang-cao-nang-suat-chat-luong-tang-truong-c56903018.epi",
-   "region": "",
-   "topic": "kinh-te"
-  },
-  {
-   "date": "2027-01-02",
-   "category": "Công nghệ quân sự",
-   "title": "Tháp pháo không người lái có thể thay đổi xe tăng M1E3",
-   "summary": "",
-   "sourceName": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
-   "sourceUrl": "https://baomoi.com/thap-phao-khong-nguoi-lai-co-the-thay-doi-xe-tang-m1e3-c56903014.epi",
-   "region": "",
-   "topic": "khoa-hoc-cong-nghe"
-  },
-  {
-   "date": "2027-01-01",
-   "category": "Chính trị",
-   "title": "Sau cuộc tấn công Cuba, Tổng thống Trump đối mặt thách thức mới tại Quốc hội",
-   "summary": "",
-   "sourceName": "Báo Tin Tức TTXVN",
-   "sourceUrl": "https://baomoi.com/sau-cuoc-tan-cong-cuba-tong-thong-trump-doi-mat-thach-thuc-moi-tai-quoc-hoi-c56902589.epi",
-   "region": "",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2027-01-01",
-   "category": "Công nghệ quân sự",
-   "title": "Vì sao hệ thống phòng không S-400 khiến Mỹ và phương Tây đặc biệt lo ngại?",
-   "summary": "",
-   "sourceName": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
-   "sourceUrl": "https://baomoi.com/vi-sao-he-thong-phong-khong-s-400-khien-my-va-phuong-tay-dac-biet-lo-ngai-c56902912.epi",
-   "region": "",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2027-01-01",
-   "category": "Kinh tế",
-   "title": "Lịch sử phát triển dòng máy bay tiếp dầu Il-78 của Nga",
-   "summary": "",
-   "sourceName": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
-   "sourceUrl": "https://baomoi.com/lich-su-phat-trien-dong-may-bay-tiep-dau-il-78-cua-nga-c56902713.epi",
-   "region": "Châu Âu/NATO",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2027-01-01",
-   "category": "Công nghệ quân sự",
-   "title": "Triều Tiên lần đầu tuyên bố đánh chặn thành công tên lửa đạn đạo",
-   "summary": "",
-   "sourceName": "Báo VietnamPlus",
-   "sourceUrl": "https://baomoi.com/trieu-tien-lan-dau-tuyen-bo-danh-chan-thanh-cong-ten-lua-dan-dao-c56902480.epi",
-   "region": "Đông Á",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2027-01-01",
-   "category": "Ngoại giao",
-   "title": "Ông Zelensky chính thức miễn nhiệm ông Zaluzhnyi khỏi vị trí Đại sứ Ukraine tại Vương quốc Anh",
-   "summary": "",
-   "sourceName": "Tạp chí Người Đưa Tin",
-   "sourceUrl": "https://baomoi.com/ong-zelensky-chinh-thuc-mien-nhiem-ong-zaluzhnyi-khoi-vi-tri-dai-su-ukraine-tai-vuong-quoc-anh-c56902433.epi",
-   "region": "Châu Âu/NATO",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2027-01-01",
-   "category": "Chính trị",
-   "title": "Thủ tướng Israel phải ở khách sạn vì ông Netanyahu không bàn giao nhà công vụ",
-   "summary": "",
-   "sourceName": "Báo VietnamNet",
-   "sourceUrl": "https://baomoi.com/thu-tuong-israel-phai-o-khach-san-vi-ong-netanyahu-khong-ban-giao-nha-cong-vu-c56902364.epi",
-   "region": "Trung Đông",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2027-01-01",
-   "category": "Kinh tế",
-   "title": "Vì sao Trung Quốc cần mua máy bay tiếp dầu Il-78MK-90A của Nga?",
-   "summary": "",
-   "sourceName": "VietTimes",
-   "sourceUrl": "https://baomoi.com/vi-sao-trung-quoc-can-mua-may-bay-tiep-dau-il-78mk-90a-cua-nga-c56902222.epi",
-   "region": "Châu Âu/NATO",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2027-01-01",
-   "category": "Chính trị",
-   "title": "Tổng thống Putin gửi thông điệp năm mới 2027 tới người dân Nga",
-   "summary": "",
-   "sourceName": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
-   "sourceUrl": "https://baomoi.com/tong-thong-putin-gui-thong-diep-nam-moi-2027-toi-nguoi-dan-nga-c56902261.epi",
-   "region": "Châu Âu/NATO",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2027-01-01",
-   "category": "Kinh tế",
-   "title": "Các ngân hàng ứng phó trước làn sóng tấn công mạng",
-   "summary": "",
-   "sourceName": "Đài Phát thanh và truyền hình Hà Nội",
-   "sourceUrl": "https://baomoi.com/cac-ngan-hang-ung-pho-truoc-lan-song-tan-cong-mang-c56902172.epi",
-   "region": "",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2027-01-01",
-   "category": "Kinh tế",
-   "title": "Tổng thống Trump tăng thuế quan đối với ô tô Canada lên 35%",
-   "summary": "",
-   "sourceName": "Tạp chí VnEconomy",
-   "sourceUrl": "https://baomoi.com/tong-thong-trump-tang-thue-quan-doi-voi-o-to-canada-len-35-c56902018.epi",
-   "region": "Châu Mỹ",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2027-01-01",
-   "category": "Kinh tế",
-   "title": "Châu Âu ngừng nhập khẩu khí đốt hóa lỏng của Nga từ ngày 1-1-2027",
-   "summary": "",
-   "sourceName": "Báo Gia Lai",
-   "sourceUrl": "https://baomoi.com/chau-au-ngung-nhap-khau-khi-dot-hoa-long-cua-nga-tu-ngay-1-1-2027-c56901797.epi",
-   "region": "Châu Âu/NATO",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2027-01-01",
-   "category": "Công nghệ quân sự",
-   "title": "Ngoại trưởng 5 nước tới Iran, ông Trump bác khả năng tấn công quân sự",
-   "summary": "",
-   "sourceName": "Báo Tin Tức TTXVN",
-   "sourceUrl": "https://baomoi.com/ngoai-truong-5-nuoc-toi-iran-ong-trump-bac-kha-nang-tan-cong-quan-su-c56901585.epi",
-   "region": "Trung Đông",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2027-01-01",
-   "category": "Công nghệ quân sự",
-   "title": "Ông Zelensky thừa nhận Ukraine bất lực trước tên lửa đạn đạo Nga",
-   "summary": "",
-   "sourceName": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
-   "sourceUrl": "https://baomoi.com/ong-zelensky-thua-nhan-ukraine-bat-luc-truoc-ten-lua-dan-dao-nga-c56901546.epi",
-   "region": "Châu Âu/NATO",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2027-01-01",
-   "category": "Ngoại giao",
-   "title": "Mỹ bổ nhiệm quyền đại sứ tại Liên Hợp quốc",
-   "summary": "",
-   "sourceName": "Đài Phát thanh và truyền hình Hà Nội",
-   "sourceUrl": "https://baomoi.com/my-bo-nhiem-quyen-dai-su-tai-lien-hop-quoc-c56901365.epi",
-   "region": "",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2027-01-01",
-   "category": "Công nghệ quân sự",
-   "title": "Tổng thống Mỹ: Chưa có kế hoạch không kích Iran trong thời gian tới",
-   "summary": "",
-   "sourceName": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
-   "sourceUrl": "https://baomoi.com/tong-thong-my-chua-co-ke-hoach-khong-kich-iran-trong-thoi-gian-toi-c56901373.epi",
-   "region": "Trung Đông",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2027-01-01",
-   "category": "Công nghệ quân sự",
-   "title": "Nga cáo buộc Ukraine tập kích tỉnh Kursk trước giờ ngừng bắn, 19 người chết",
-   "summary": "",
-   "sourceName": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
-   "sourceUrl": "https://baomoi.com/nga-cao-buoc-ukraine-tap-kich-tinh-kursk-truoc-gio-ngung-ban-19-nguoi-chet-c56901247.epi",
-   "region": "Châu Âu/NATO",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2027-01-01",
-   "category": "Công nghệ quân sự",
-   "title": "Sự thật vụ nổ xảy ra ngay gần Trung tâm An toàn hạt nhân Ukraine",
-   "summary": "",
-   "sourceName": "Báo VTC News",
-   "sourceUrl": "https://baomoi.com/su-that-vu-no-xay-ra-ngay-gan-trung-tam-an-toan-hat-nhan-ukraine-c56902150.epi",
-   "region": "Châu Âu/NATO",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2027-01-01",
-   "category": "Công nghệ quân sự",
-   "title": "Hàn Quốc tiến hành tập trận bắn đạn thật pháo binh đầu tiên trong năm 2027",
-   "summary": "",
-   "sourceName": "Báo VietnamPlus",
-   "sourceUrl": "https://baomoi.com/han-quoc-tien-hanh-tap-tran-ban-dan-that-phao-binh-dau-tien-trong-nam-2027-c56901121.epi",
-   "region": "Đông Á",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2027-01-01",
-   "category": "Chính trị",
-   "title": "Tổng thống Trump ký luật cấm bán ô tô Trung Quốc tại Mỹ trong 15 năm",
-   "summary": "",
-   "sourceName": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
-   "sourceUrl": "https://baomoi.com/tong-thong-trump-ky-luat-cam-ban-o-to-trung-quoc-tai-my-trong-15-nam-c56901137.epi",
-   "region": "Đông Á",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2027-01-01",
-   "category": "Ngoại giao",
-   "title": "Ukraine đàm phán với Mỹ về khả năng tiếp nhận 100 máy bay chiến đấu F-16",
-   "summary": "",
-   "sourceName": "Báo Thanh Hóa",
-   "sourceUrl": "https://baomoi.com/ukraine-dam-phan-voi-my-ve-kha-nang-tiep-nhan-100-may-bay-chien-dau-f-16-c56901076.epi",
-   "region": "Châu Âu/NATO",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2027-01-01",
-   "category": "Công nghệ quân sự",
-   "title": "Ông Kim Jong-un khép lại năm 2026 bằng các hoạt động thị sát cơ sở quân sự",
-   "summary": "",
-   "sourceName": "Báo Thanh Hóa",
-   "sourceUrl": "https://baomoi.com/ong-kim-jong-un-khep-lai-nam-2026-bang-cac-hoat-dong-thi-sat-co-so-quan-su-c56901077.epi",
-   "region": "",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2027-01-01",
-   "category": "Kinh tế",
-   "title": "EU cắt nguồn LNG từ Nga, tiến thêm một bước trong lộ trình tự chủ năng lượng",
-   "summary": "",
-   "sourceName": "Báo Thế Giới & Việt Nam",
-   "sourceUrl": "https://baomoi.com/eu-cat-nguon-lng-tu-nga-tien-them-mot-buoc-trong-lo-trinh-tu-chu-nang-luong-c56900890.epi",
-   "region": "Châu Âu/NATO",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2027-01-01",
-   "category": "Kinh tế",
-   "title": "EU chấm dứt nhập khẩu khí tự nhiên hóa lỏng từ Nga",
-   "summary": "",
-   "sourceName": "Báo Sài Gòn Giải Phóng",
-   "sourceUrl": "https://baomoi.com/eu-cham-dut-nhap-khau-khi-tu-nhien-hoa-long-tu-nga-c56900802.epi",
-   "region": "Châu Âu/NATO",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2027-01-01",
-   "category": "Chính trị",
-   "title": "Tổng thống Mỹ Trump nói Iran 'hành xử không đúng mực'",
+   "title": "Quan chức cấp cao Iran cùng vợ con thiệt mạng trong đòn không kích Mỹ-Israel",
    "summary": "",
    "sourceName": "Báo Tiền Phong",
-   "sourceUrl": "https://baomoi.com/tong-thong-my-trump-noi-iran-hanh-xu-khong-dung-muc-c56900342.epi",
+   "sourceUrl": "https://baomoi.com/quan-chuc-cap-cao-iran-cung-vo-con-thiet-mang-trong-don-khong-kich-my-israel-c56904625.epi",
    "region": "Trung Đông",
    "topic": "the-gioi"
   },
   {
-   "date": "2027-01-01",
-   "category": "Chính trị",
-   "title": "Thông điệp năm mới cuối cùng của Tổng thống Macron trước khi rời nhiệm sở",
-   "summary": "",
-   "sourceName": "Báo Tin Tức TTXVN",
-   "sourceUrl": "https://baomoi.com/thong-diep-nam-moi-cuoi-cung-cua-tong-thong-macron-truoc-khi-roi-nhiem-so-c56901612.epi",
-   "region": "",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2027-01-01",
-   "category": "Ngoại giao",
-   "title": "Iran cam kết theo đuổi giải pháp ngoại giao",
-   "summary": "",
-   "sourceName": "Đài Phát thanh và truyền hình Hà Nội",
-   "sourceUrl": "https://baomoi.com/iran-cam-ket-theo-duoi-giai-phap-ngoai-giao-c56900155.epi",
-   "region": "Trung Đông",
-   "topic": "the-gioi"
-  },
-  {
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "category": "Công nghệ quân sự",
-   "title": "Khoảnh khắc phi công thoát khỏi tiêm kích F-16V đang bốc cháy dữ dội",
+   "title": "Iran tuyên bố phá hủy Bộ Quốc phòng Israel, oanh kích căn cứ Mỹ khắp vùng Vịnh",
    "summary": "",
-   "sourceName": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
-   "sourceUrl": "https://baomoi.com/khoanh-khac-phi-cong-thoat-khoi-tiem-kich-f-16v-dang-boc-chay-du-doi-c56900072.epi",
+   "sourceName": "Báo Tiền Phong",
+   "sourceUrl": "https://baomoi.com/iran-tuyen-bo-pha-huy-bo-quoc-phong-israel-oanh-kich-can-cu-my-khap-vung-vinh-c56905204.epi",
+   "region": "Trung Đông",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Công nghệ quân sự",
+   "title": "27 tỉnh Iran hứng đòn không kích khủng khiếp của Mỹ - Israel",
+   "summary": "",
+   "sourceName": "Báo VTC News",
+   "sourceUrl": "https://baomoi.com/27-tinh-iran-hung-don-khong-kich-khung-khiep-cua-my-israel-c56905334.epi",
+   "region": "Trung Đông",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Kinh tế",
+   "title": "Israel tuyên bố tấn công hàng trăm mục tiêu ở Iran, Tehran ban bố lệnh cấm mới với tàu chở dầu",
+   "summary": "",
+   "sourceName": "Báo Tin Tức TTXVN",
+   "sourceUrl": "https://baomoi.com/israel-tuyen-bo-tan-cong-hang-tram-muc-tieu-o-iran-tehran-ban-bo-lenh-cam-moi-voi-tau-cho-dau-c56905428.epi",
+   "region": "Trung Đông",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Kinh tế",
+   "title": "Giá dầu biến động mạnh, Bitcoin thủng mốc 47.000",
+   "summary": "",
+   "sourceName": "Báo Tin Tức TTXVN",
+   "sourceUrl": "https://baomoi.com/gia-dau-bien-dong-manh-bitcoin-thung-moc-47-000-c56905427.epi",
    "region": "",
    "topic": "the-gioi"
   },
   {
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "category": "Kinh tế",
-   "title": "EU chính thức cấm nhập khẩu khí tự nhiên hóa lỏng của Nga",
+   "title": "Rủi ro kinh tế năm 2027 khi xung đột Trung Đông leo thang trở lại",
    "summary": "",
    "sourceName": "Báo Tin Tức TTXVN",
-   "sourceUrl": "https://baomoi.com/eu-chinh-thuc-cam-nhap-khau-khi-tu-nhien-hoa-long-cua-nga-c56899826.epi",
+   "sourceUrl": "https://baomoi.com/rui-ro-kinh-te-nam-2027-khi-xung-dot-trung-dong-leo-thang-tro-lai-c56905310.epi",
+   "region": "Trung Đông",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Chính trị",
+   "title": "Tổng thống Mỹ Donald Trump xác nhận Mỹ tấn công địa điểm nghi có lãnh tụ tối cao Iran",
+   "summary": "",
+   "sourceName": "Báo Sài Gòn Giải Phóng",
+   "sourceUrl": "https://baomoi.com/tong-thong-my-donald-trump-xac-nhan-my-tan-cong-dia-diem-nghi-co-lanh-tu-toi-cao-iran-c56905303.epi",
+   "region": "Trung Đông",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Ngoại giao",
+   "title": "Anh tạm thời rút nhân viên ngoại giao khỏi Iran",
+   "summary": "",
+   "sourceName": "Đài Phát thanh và truyền hình Hà Nội",
+   "sourceUrl": "https://baomoi.com/anh-tam-thoi-rut-nhan-vien-ngoai-giao-khoi-iran-c56905573.epi",
+   "region": "Trung Đông",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Công nghệ quân sự",
+   "title": "Cảnh báo tên lửa vang lên tại Kiev ngay sau khi lệnh ngừng bắn hết hiệu lực",
+   "summary": "",
+   "sourceName": "Báo Công An Nhân Dân",
+   "sourceUrl": "https://baomoi.com/canh-bao-ten-lua-vang-len-tai-kiev-ngay-sau-khi-lenh-ngung-ban-het-hieu-luc-c56905219.epi",
    "region": "Châu Âu/NATO",
    "topic": "the-gioi"
   },
   {
-   "date": "2027-01-01",
-   "category": "Kinh tế",
-   "title": "Ấn Độ miễn thuế lợi nhuận bất thường đối với dầu diesel xuất khẩu",
+   "date": "2027-01-02",
+   "category": "Công nghệ quân sự",
+   "title": "Thêm quan chức an ninh cấp cao Iran tử vong, Mỹ tấn công cơ sở hạt nhân Fordow",
    "summary": "",
-   "sourceName": "Báo VietnamPlus",
-   "sourceUrl": "https://baomoi.com/an-do-mien-thue-loi-nhuan-bat-thuong-doi-voi-dau-diesel-xuat-khau-c56902879.epi",
-   "region": "Ấn Độ Dương - Thái Bình Dương",
-   "topic": "kinh-te"
+   "sourceName": "Báo VTC News",
+   "sourceUrl": "https://baomoi.com/them-quan-chuc-an-ninh-cap-cao-iran-tu-vong-my-tan-cong-co-so-hat-nhan-fordow-c56905193.epi",
+   "region": "Trung Đông",
+   "topic": "the-gioi"
   },
   {
-   "date": "2027-01-01",
-   "category": "Kinh tế",
-   "title": "RCEP: Động lực thương mại khu vực giữa sóng gió kinh tế toàn cầu",
+   "date": "2027-01-02",
+   "category": "Chính trị",
+   "title": "Tổng thống Mỹ Trump nói về khả năng Lãnh tụ Tối cao Iran đã thiệt mạng",
    "summary": "",
-   "sourceName": "Báo VietnamPlus",
-   "sourceUrl": "https://baomoi.com/rcep-dong-luc-thuong-mai-khu-vuc-giua-song-gio-kinh-te-toan-cau-c56902910.epi",
-   "region": "",
-   "topic": "kinh-te"
+   "sourceName": "Báo Tiền Phong",
+   "sourceUrl": "https://baomoi.com/tong-thong-my-trump-noi-ve-kha-nang-lanh-tu-toi-cao-iran-da-thiet-mang-c56905205.epi",
+   "region": "Trung Đông",
+   "topic": "the-gioi"
   },
   {
-   "date": "2027-01-01",
-   "category": "Kinh tế",
-   "title": "Hải Phòng: Tiếp tục dẫn đầu cả nước về chỉ số phục vụ người dân, doanh nghiệp",
+   "date": "2027-01-02",
+   "category": "Công nghệ quân sự",
+   "title": "Ả Rập Xê Út tuyên bố đánh chặn 5 tên lửa Iran",
    "summary": "",
-   "sourceName": "Báo Đại Đoàn Kết",
-   "sourceUrl": "https://baomoi.com/hai-phong-tiep-tuc-dan-dau-ca-nuoc-ve-chi-so-phuc-vu-nguoi-dan-doanh-nghiep-c56902909.epi",
-   "region": "",
-   "topic": "kinh-te"
+   "sourceName": "Báo Nhà báo và Công luận",
+   "sourceUrl": "https://baomoi.com/a-rap-xe-ut-tuyen-bo-danh-chan-5-ten-lua-iran-c56905117.epi",
+   "region": "Trung Đông",
+   "topic": "the-gioi"
   },
   {
-   "date": "2027-01-01",
-   "category": "Kinh tế",
-   "title": "[Video] Ngân hàng Nhà nước yêu cầu bảo đảm thanh toán an toàn, thông suốt dịp Tết",
-   "summary": "",
-   "sourceName": "Báo Nhân Dân",
-   "sourceUrl": "https://baomoi.com/video-ngan-hang-nha-nuoc-yeu-cau-bao-dam-thanh-toan-an-toan-thong-suot-dip-tet-c56902872.epi",
-   "region": "",
-   "topic": "kinh-te"
-  },
-  {
-   "date": "2027-01-01",
-   "category": "Kinh tế",
-   "title": "10 thành tựu kinh tế nổi bật của Thủ đô Hà Nội năm 2026",
-   "summary": "",
-   "sourceName": "Đài Phát thanh và truyền hình Hà Nội",
-   "sourceUrl": "https://baomoi.com/10-thanh-tuu-kinh-te-noi-bat-cua-thu-do-ha-noi-nam-2026-c56902864.epi",
-   "region": "",
-   "topic": "kinh-te"
-  },
-  {
-   "date": "2027-01-01",
-   "category": "Kinh tế",
-   "title": "Kinh tế Việt Nam 2026 – Dấu ấn tăng trưởng và bài toán nội lực",
-   "summary": "",
-   "sourceName": "Đài Phát thanh và truyền hình Hà Nội",
-   "sourceUrl": "https://baomoi.com/kinh-te-viet-nam-2026-dau-an-tang-truong-va-bai-toan-noi-luc-c56902866.epi",
-   "region": "Ấn Độ Dương - Thái Bình Dương",
-   "topic": "kinh-te"
-  },
-  {
-   "date": "2027-01-01",
-   "category": "Kinh tế",
-   "title": "Dự báo 2027: Những rủi ro có thể làm đảo chiều thị trường tài chính",
-   "summary": "",
-   "sourceName": "Báo Tin Tức TTXVN",
-   "sourceUrl": "https://baomoi.com/du-bao-2027-nhung-rui-ro-co-the-lam-dao-chieu-thi-truong-tai-chinh-c56902822.epi",
-   "region": "",
-   "topic": "kinh-te"
-  },
-  {
-   "date": "2027-01-01",
-   "category": "Kinh tế",
-   "title": "Trung Quốc bỏ trợ cấp mua xe chạy xăng: Thị trường dầu mỏ sẽ ra sao?",
-   "summary": "",
-   "sourceName": "Tạp chí Petrotimes",
-   "sourceUrl": "https://baomoi.com/trung-quoc-bo-tro-cap-mua-xe-chay-xang-thi-truong-dau-mo-se-ra-sao-c56902794.epi",
-   "region": "Đông Á",
-   "topic": "kinh-te"
-  },
-  {
-   "date": "2027-01-01",
-   "category": "Kinh tế",
-   "title": "Bài toán lạm phát dành cho tân Chủ tịch Ngân hàng Trung ương châu Âu",
-   "summary": "",
-   "sourceName": "Báo VietnamPlus",
-   "sourceUrl": "https://baomoi.com/bai-toan-lam-phat-danh-cho-tan-chu-tich-ngan-hang-trung-uong-chau-au-c56902645.epi",
-   "region": "Châu Âu/NATO",
-   "topic": "kinh-te"
-  },
-  {
-   "date": "2027-01-01",
-   "category": "Kinh tế",
-   "title": "Chính phủ Campuchia đặt mục tiêu tăng trưởng 4,8% trong năm 2027",
-   "summary": "",
-   "sourceName": "Báo VietnamPlus",
-   "sourceUrl": "https://baomoi.com/chinh-phu-campuchia-dat-muc-tieu-tang-truong-4-8-trong-nam-2027-c56902479.epi",
-   "region": "",
-   "topic": "kinh-te"
-  },
-  {
-   "date": "2027-01-01",
-   "category": "Kinh tế",
-   "title": "Mbappe học cách làm giàu của Federer",
+   "date": "2027-01-02",
+   "category": "Công nghệ quân sự",
+   "title": "Iran lên tiếng về nguy cơ ô nhiễm phóng xạ sau vụ tấn công cơ sở hạt nhân Fordow",
    "summary": "",
    "sourceName": "Tạp chí Tri thức",
-   "sourceUrl": "https://baomoi.com/mbappe-hoc-cach-lam-giau-cua-federer-c56902466.epi",
-   "region": "",
-   "topic": "kinh-te"
+   "sourceUrl": "https://baomoi.com/iran-len-tieng-ve-nguy-co-o-nhiem-phong-xa-sau-vu-tan-cong-co-so-hat-nhan-fordow-c56905127.epi",
+   "region": "Trung Đông",
+   "topic": "the-gioi"
   },
   {
-   "date": "2027-01-01",
-   "category": "Kinh tế",
-   "title": "Phố Wall cảnh báo điều gì có thể làm đảo lộn kinh tế năm 2027?",
+   "date": "2027-01-02",
+   "category": "Chính trị",
+   "title": "Chủ tịch Quốc hội Iran cảnh báo đáp trả mạnh mẽ các cuộc tấn công của Mỹ và Israel",
    "summary": "",
    "sourceName": "Báo Tin Tức TTXVN",
-   "sourceUrl": "https://baomoi.com/pho-wall-canh-bao-dieu-gi-co-the-lam-dao-lon-kinh-te-nam-2027-c56902456.epi",
+   "sourceUrl": "https://baomoi.com/chu-tich-quoc-hoi-iran-canh-bao-dap-tra-manh-me-cac-cuoc-tan-cong-cua-my-va-israel-c56905098.epi",
+   "region": "Trung Đông",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Công nghệ quân sự",
+   "title": "Colombia mở chiến dịch quân sự mạnh tay, tiêu diệt 31 tay súng",
+   "summary": "",
+   "sourceName": "Báo Công An Nhân Dân",
+   "sourceUrl": "https://baomoi.com/colombia-mo-chien-dich-quan-su-manh-tay-tieu-diet-31-tay-sung-c56905031.epi",
+   "region": "",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Công nghệ quân sự",
+   "title": "Iran lên tiếng về nguy cơ ô nhiễm phóng xạ sau vụ tấn công cơ sở hạt nhân Fordow",
+   "summary": "",
+   "sourceName": "Báo Tin Tức TTXVN",
+   "sourceUrl": "https://baomoi.com/iran-len-tieng-ve-nguy-co-o-nhiem-phong-xa-sau-vu-tan-cong-co-so-hat-nhan-fordow-c56905019.epi",
+   "region": "Trung Đông",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Công nghệ quân sự",
+   "title": "Israel kích hoạt lá chắn tên lửa ba tầng, sẵn sàng ứng phó trên nhiều mặt trận",
+   "summary": "",
+   "sourceName": "Báo Tiền Phong",
+   "sourceUrl": "https://baomoi.com/israel-kich-hoat-la-chan-ten-lua-ba-tang-san-sang-ung-pho-tren-nhieu-mat-tran-c56904809.epi",
+   "region": "Trung Đông",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Chính trị",
+   "title": "Tổng thống Mỹ Trump tuyên bố đánh bại Iran dễ hơn đạt thoả thuận",
+   "summary": "",
+   "sourceName": "Báo Tiền Phong",
+   "sourceUrl": "https://baomoi.com/tong-thong-my-trump-tuyen-bo-danh-bai-iran-de-hon-dat-thoa-thuan-c56904810.epi",
+   "region": "Trung Đông",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Chính trị",
+   "title": "Tổng thống Trump lên tiếng về khả năng Lãnh tụ Tối cao Iran và Tư lệnh IRGC thiệt mạng",
+   "summary": "",
+   "sourceName": "Báo Tin Tức TTXVN",
+   "sourceUrl": "https://baomoi.com/tong-thong-trump-len-tieng-ve-kha-nang-lanh-tu-toi-cao-iran-va-tu-lenh-irgc-thiet-mang-c56904749.epi",
+   "region": "Trung Đông",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Công nghệ quân sự",
+   "title": "Tổng thống Mỹ tuyên bố họp báo về chiến dịch quân sự nhằm vào Iran",
+   "summary": "",
+   "sourceName": "Báo Nhân Dân",
+   "sourceUrl": "https://baomoi.com/tong-thong-my-tuyen-bo-hop-bao-ve-chien-dich-quan-su-nham-vao-iran-c56904692.epi",
+   "region": "Trung Đông",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Chính trị",
+   "title": "Tổng thống Trump: Chiến dịch tấn công Iran còn lâu mới kết thúc",
+   "summary": "",
+   "sourceName": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
+   "sourceUrl": "https://baomoi.com/tong-thong-trump-chien-dich-tan-cong-iran-con-lau-moi-ket-thuc-c56904716.epi",
+   "region": "Trung Đông",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Kinh tế",
+   "title": "EU chính thức cấm nhập khẩu LNG của Nga",
+   "summary": "",
+   "sourceName": "Đài Phát thanh và truyền hình Hà Nội",
+   "sourceUrl": "https://baomoi.com/eu-chinh-thuc-cam-nhap-khau-lng-cua-nga-c56904720.epi",
+   "region": "Châu Âu/NATO",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Công nghệ quân sự",
+   "title": "Triều Tiên đạt đột phá trong phòng thủ tên lửa",
+   "summary": "",
+   "sourceName": "Đài Phát thanh và truyền hình Hà Nội",
+   "sourceUrl": "https://baomoi.com/trieu-tien-dat-dot-pha-trong-phong-thu-ten-lua-c56904620.epi",
+   "region": "Đông Á",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Công nghệ quân sự",
+   "title": "Hé lộ những diễn biến mới trong chiến dịch quân sự của Mỹ nhằm vào Iran",
+   "summary": "",
+   "sourceName": "Báo Tin Tức TTXVN",
+   "sourceUrl": "https://baomoi.com/he-lo-nhung-dien-bien-moi-trong-chien-dich-quan-su-cua-my-nham-vao-iran-c56904750.epi",
+   "region": "Trung Đông",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Công nghệ quân sự",
+   "title": "Tổng thống Mỹ tuyên bố họp báo về chiến dịch quân sự nhằm vào Iran",
+   "summary": "",
+   "sourceName": "Báo Tin Tức TTXVN",
+   "sourceUrl": "https://baomoi.com/tong-thong-my-tuyen-bo-hop-bao-ve-chien-dich-quan-su-nham-vao-iran-c56904457.epi",
+   "region": "Trung Đông",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Công nghệ quân sự",
+   "title": "Mỹ lần đầu sử dụng 'mẹ của các loại bom' trong cuộc không kích mới nhắm vào Iran, sức mạnh của GBU-43/B thế nào?",
+   "summary": "",
+   "sourceName": "Báo Thế Giới & Việt Nam",
+   "sourceUrl": "https://baomoi.com/my-lan-dau-su-dung-me-cua-cac-loai-bom-trong-cuoc-khong-kich-moi-nham-vao-iran-suc-manh-cua-gbu-43-b-the-nao-c56904478.epi",
+   "region": "Trung Đông",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Chính trị",
+   "title": "Tổng thống Trump, Bộ trưởng Chiến tranh Mỹ nói lý do nối lại tấn công Iran",
+   "summary": "",
+   "sourceName": "Báo VTC News",
+   "sourceUrl": "https://baomoi.com/tong-thong-trump-bo-truong-chien-tranh-my-noi-ly-do-noi-lai-tan-cong-iran-c56904438.epi",
+   "region": "Trung Đông",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Công nghệ quân sự",
+   "title": "Truyền thông Mỹ tiết lộ thông tin đáng chú ý về chiến dịch quân sự nhằm vào Iran",
+   "summary": "",
+   "sourceName": "Báo Tin Tức TTXVN",
+   "sourceUrl": "https://baomoi.com/truyen-thong-my-tiet-lo-thong-tin-dang-chu-y-ve-chien-dich-quan-su-nham-vao-iran-c56904371.epi",
+   "region": "Trung Đông",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Công nghệ quân sự",
+   "title": "Ấn Độ và Pakistan trao đổi danh sách tù nhân và cơ sở hạt nhân",
+   "summary": "",
+   "sourceName": "Báo Thanh Hóa",
+   "sourceUrl": "https://baomoi.com/an-do-va-pakistan-trao-doi-danh-sach-tu-nhan-va-co-so-hat-nhan-c56904832.epi",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Công nghệ quân sự",
+   "title": "Hàn Quốc diễn tập bắn đạn thật đầu tiên trong năm mới",
+   "summary": "",
+   "sourceName": "Báo Thanh Hóa",
+   "sourceUrl": "https://baomoi.com/han-quoc-dien-tap-ban-dan-that-dau-tien-trong-nam-moi-c56904929.epi",
+   "region": "Đông Á",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Kinh tế",
+   "title": "Mỹ chính thức siết xuất khẩu chip sang Trung Quốc",
+   "summary": "",
+   "sourceName": "Báo Thanh Hóa",
+   "sourceUrl": "https://baomoi.com/my-chinh-thuc-siet-xuat-khau-chip-sang-trung-quoc-c56904859.epi",
+   "region": "Đông Á",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Ngoại giao",
+   "title": "Iran mời ngoại trưởng 5 nước tới đàm phán về an ninh khu vực",
+   "summary": "",
+   "sourceName": "Báo Tiền Phong",
+   "sourceUrl": "https://baomoi.com/iran-moi-ngoai-truong-5-nuoc-toi-dam-phan-ve-an-ninh-khu-vuc-c56904341.epi",
+   "region": "Trung Đông",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Công nghệ quân sự",
+   "title": "Iran đáp trả các cuộc tấn công, nhiều nước khu vực kích hoạt phòng không",
+   "summary": "",
+   "sourceName": "Báo Tin Tức TTXVN",
+   "sourceUrl": "https://baomoi.com/iran-dap-tra-cac-cuoc-tan-cong-nhieu-nuoc-khu-vuc-kich-hoat-phong-khong-c56904268.epi",
+   "region": "Trung Đông",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Công nghệ quân sự",
+   "title": "Thủ tướng Israel khẳng định chiến dịch nhằm gây tổn thất lâu dài cho năng lực hạt nhân và quân sự của Iran",
+   "summary": "",
+   "sourceName": "Báo Nhân Dân",
+   "sourceUrl": "https://baomoi.com/thu-tuong-israel-khang-dinh-chien-dich-nham-gay-ton-that-lau-dai-cho-nang-luc-hat-nhan-va-quan-su-cua-iran-c56904212.epi",
+   "region": "Trung Đông",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Công nghệ quân sự",
+   "title": "Hầm trú ẩn của Lãnh tụ Tối cao Iran bị không kích",
+   "summary": "",
+   "sourceName": "Chuyên trang An Ninh Thủ Đô - Báo Công an nhân dân",
+   "sourceUrl": "https://baomoi.com/ham-tru-an-cua-lanh-tu-toi-cao-iran-bi-khong-kich-c56904221.epi",
+   "region": "Trung Đông",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Chính trị",
+   "title": "Thủ tướng Israel tuyên bố đã đến lúc tạo ra 'thực tế mới' ở Trung Đông",
+   "summary": "",
+   "sourceName": "Báo Tiền Phong",
+   "sourceUrl": "https://baomoi.com/thu-tuong-israel-tuyen-bo-da-den-luc-tao-ra-thuc-te-moi-o-trung-dong-c56904147.epi",
+   "region": "Trung Đông",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Công nghệ quân sự",
+   "title": "Mỹ và Israel mở chiến dịch không kích quy mô lớn vào Iran",
+   "summary": "",
+   "sourceName": "Báo Công An Nhân Dân",
+   "sourceUrl": "https://baomoi.com/my-va-israel-mo-chien-dich-khong-kich-quy-mo-lon-vao-iran-c56904067.epi",
+   "region": "Trung Đông",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Công nghệ quân sự",
+   "title": "Israel khẳng định chiến dịch nhằm gây tổn thất lâu dài cho hạt nhân của Iran",
+   "summary": "",
+   "sourceName": "Báo VietnamPlus",
+   "sourceUrl": "https://baomoi.com/israel-khang-dinh-chien-dich-nham-gay-ton-that-lau-dai-cho-hat-nhan-cua-iran-c56904076.epi",
+   "region": "Trung Đông",
+   "topic": "the-gioi"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Kinh tế",
+   "title": "Lâm Đồng tăng tốc thực hiện mục tiêu tăng trưởng 11% năm 2027",
+   "summary": "",
+   "sourceName": "Báo Lâm Đồng",
+   "sourceUrl": "https://baomoi.com/lam-dong-tang-toc-thuc-hien-muc-tieu-tang-truong-11-nam-2027-c56905369.epi",
    "region": "",
    "topic": "kinh-te"
   },
   {
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "category": "Kinh tế",
-   "title": "MSI Katana 18 HX A14W: màn hình 300Hz, chip Core i9-14900HX, RTX 5070 nhưng chưa có giá bán",
-   "summary": "",
-   "sourceName": "Báo Lâm Đồng",
-   "sourceUrl": "https://baomoi.com/msi-katana-18-hx-a14w-man-hinh-300hz-chip-core-i9-14900hx-rtx-5070-nhung-chua-co-gia-ban-c56902647.epi",
-   "region": "",
-   "topic": "khoa-hoc-cong-nghe"
-  },
-  {
-   "date": "2027-01-01",
-   "category": "Kinh tế",
-   "title": "Ngành chip Hàn Quốc có thể tăng tốc đến năm 2027",
+   "title": "Khơi thông nguồn lực thúc đẩy tăng trưởng kinh tế",
    "summary": "",
    "sourceName": "Đài Phát thanh và truyền hình Hà Nội",
-   "sourceUrl": "https://baomoi.com/nganh-chip-han-quoc-co-the-tang-toc-den-nam-2027-c56902139.epi",
+   "sourceUrl": "https://baomoi.com/khoi-thong-nguon-luc-thuc-day-tang-truong-kinh-te-c56905324.epi",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Kinh tế",
+   "title": "Thuế VAT trở lại 10%: Doanh nghiệp và người tiêu dùng thích ứng ra sao?",
+   "summary": "",
+   "sourceName": "Tạp chí Petrotimes",
+   "sourceUrl": "https://baomoi.com/thue-vat-tro-lai-10-doanh-nghiep-va-nguoi-tieu-dung-thich-ung-ra-sao-c56905306.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Kinh tế",
+   "title": "Hà Tĩnh phát triển kinh tế tư nhân, tạo sức bật tăng trưởng",
+   "summary": "",
+   "sourceName": "Báo Hà Tĩnh",
+   "sourceUrl": "https://baomoi.com/ha-tinh-phat-trien-kinh-te-tu-nhan-tao-suc-bat-tang-truong-c56905267.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Kinh tế",
+   "title": "Thị trường Tết Dương lịch ổn định, chợ truyền thống trầm lắng",
+   "summary": "",
+   "sourceName": "Đài Phát thanh và truyền hình Hà Nội",
+   "sourceUrl": "https://baomoi.com/thi-truong-tet-duong-lich-on-dinh-cho-truyen-thong-tram-lang-c56905549.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Kinh tế",
+   "title": "Gỡ điểm nghẽn, lập lại cân bằng thị trường bất động sản",
+   "summary": "",
+   "sourceName": "Báo Công An Nhân Dân",
+   "sourceUrl": "https://baomoi.com/go-diem-nghen-lap-lai-can-bang-thi-truong-bat-dong-san-c56905246.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Kinh tế",
+   "title": "Vàng qua thời tăng nóng, nhà đầu tư đối mặt rủi ro kép trong năm 2027",
+   "summary": "",
+   "sourceName": "Tạp chí Vnbusiness",
+   "sourceUrl": "https://baomoi.com/vang-qua-thoi-tang-nong-nha-dau-tu-doi-mat-rui-ro-kep-trong-nam-2027-c56905221.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Kinh tế",
+   "title": "‘Cơn khát’ chip AI đẩy xuất khẩu Hàn Quốc phá vỡ kỷ lục lịch sử",
+   "summary": "",
+   "sourceName": "Tạp Chí Doanh Nhân Trẻ",
+   "sourceUrl": "https://baomoi.com/con-khat-chip-ai-day-xuat-khau-han-quoc-pha-vo-ky-luc-lich-su-c56905128.epi",
    "region": "Đông Á",
-   "topic": "khoa-hoc-cong-nghe"
+   "topic": "kinh-te"
   },
   {
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "category": "Kinh tế",
-   "title": "Galaxy Z Fold9, Z Flip9 và TriFold 2 rò rỉ cấu hình: giữ nguyên RAM, bộ nhớ vì giá chip tăng",
+   "title": "Philippines nâng thuế nhập khẩu gạo lên 20%",
    "summary": "",
-   "sourceName": "Báo Lâm Đồng",
-   "sourceUrl": "https://baomoi.com/galaxy-z-fold9-z-flip9-va-trifold-2-ro-ri-cau-hinh-giu-nguyen-ram-bo-nho-vi-gia-chip-tang-c56902068.epi",
-   "region": "",
-   "topic": "khoa-hoc-cong-nghe"
-  },
-  {
-   "date": "2027-01-01",
-   "category": "Kinh tế",
-   "title": "REDMI A8 Pro 5G dùng chip Snapdragon 4 Gen 5, pin 7.900 mAh và sẽ ra mắt ngày 11 tháng 1 tại Ấn Độ",
-   "summary": "",
-   "sourceName": "Báo Lâm Đồng",
-   "sourceUrl": "https://baomoi.com/redmi-a8-pro-5g-dung-chip-snapdragon-4-gen-5-pin-7-900-mah-va-se-ra-mat-ngay-11-thang-1-tai-an-do-c56901782.epi",
+   "sourceName": "Bnews",
+   "sourceUrl": "https://baomoi.com/philippines-nang-thue-nhap-khau-gao-len-20-c56905104.epi",
    "region": "Ấn Độ Dương - Thái Bình Dương",
-   "topic": "khoa-hoc-cong-nghe"
+   "topic": "kinh-te"
   },
   {
-   "date": "2027-01-01",
-   "category": "Công nghệ quân sự",
-   "title": "Galaxy XCover 8 Pro Scan đạt chứng nhận GCF: 5G, eSIM và máy quét mã vạch laser cho doanh nghiệp",
+   "date": "2027-01-02",
+   "category": "Kinh tế",
+   "title": "Phố Wall bước vào năm 2027 dưới áp lực ‘lãi suất cao lâu hơn’ từ Fed",
    "summary": "",
-   "sourceName": "Báo Lâm Đồng",
-   "sourceUrl": "https://baomoi.com/galaxy-xcover-8-pro-scan-dat-chung-nhan-gcf-5g-esim-va-may-quet-ma-vach-laser-cho-doanh-nghiep-c56901616.epi",
+   "sourceName": "Tạp Chí Doanh Nhân Trẻ",
+   "sourceUrl": "https://baomoi.com/pho-wall-buoc-vao-nam-2027-duoi-ap-luc-lai-suat-cao-lau-hon-tu-fed-c56905101.epi",
    "region": "",
-   "topic": "khoa-hoc-cong-nghe"
+   "topic": "kinh-te"
   },
   {
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "category": "Kinh tế",
-   "title": "Đào tạo nhân lực bán dẫn: Nhiệm vụ chiến lược để Việt Nam làm chủ công nghệ lõi",
+   "title": "Chứng khoán Việt Nam 2026: Những chuyển động trái chiều và triển vọng 2027",
    "summary": "",
-   "sourceName": "Báo Nhân Dân",
-   "sourceUrl": "https://baomoi.com/dao-tao-nhan-luc-ban-dan-nhiem-vu-chien-luoc-de-viet-nam-lam-chu-cong-nghe-loi-c56901521.epi",
+   "sourceName": "Báo Thời Báo Ngân Hàng",
+   "sourceUrl": "https://baomoi.com/chung-khoan-viet-nam-2026-nhung-chuyen-dong-trai-chieu-va-trien-vong-2027-c56905075.epi",
    "region": "Ấn Độ Dương - Thái Bình Dương",
-   "topic": "khoa-hoc-cong-nghe"
+   "topic": "kinh-te"
   },
   {
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "category": "Kinh tế",
-   "title": "Galaxy S27 Pro đạt chứng nhận IMDA ở Singapore: Hỗ trợ UWB, chip Exynos 2700 và RAM 12GB lộ diện",
+   "title": "Xăng dầu tiếp tục hưởng ba sắc thuế 0% đến hết quý I/2027",
    "summary": "",
-   "sourceName": "Báo Lâm Đồng",
-   "sourceUrl": "https://baomoi.com/galaxy-s27-pro-dat-chung-nhan-imda-o-singapore-ho-tro-uwb-chip-exynos-2700-va-ram-12gb-lo-dien-c56901227.epi",
+   "sourceName": "Đại Biểu Nhân Dân",
+   "sourceUrl": "https://baomoi.com/xang-dau-tiep-tuc-huong-ba-sac-thue-0-den-het-quy-i-2027-c56905076.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Kinh tế",
+   "title": "Cà Mau đặt mục tiêu xuất khẩu 3,1 tỷ USD trong năm 2027",
+   "summary": "",
+   "sourceName": "Báo Công Thương",
+   "sourceUrl": "https://baomoi.com/ca-mau-dat-muc-tieu-xuat-khau-3-1-ty-usd-trong-nam-2027-c56905097.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Kinh tế",
+   "title": "Các quỹ đầu tư quốc gia giảm rót vốn vào Mỹ, gia tăng đầu tư tại châu Á",
+   "summary": "",
+   "sourceName": "Báo Thanh Hóa",
+   "sourceUrl": "https://baomoi.com/cac-quy-dau-tu-quoc-gia-giam-rot-von-vao-my-gia-tang-dau-tu-tai-chau-a-c56905002.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Kinh tế",
+   "title": "Công Thương: Đột phá quản trị, vững nền tăng trưởng, rộng đường hội nhập",
+   "summary": "",
+   "sourceName": "Báo Công Thương",
+   "sourceUrl": "https://baomoi.com/cong-thuong-dot-pha-quan-tri-vung-nen-tang-truong-rong-duong-hoi-nhap-c56905021.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Kinh tế",
+   "title": "'Cá mập' sàn chứng khoán Việt Nam bị nhà đầu tư rút ròng 19.000 tỷ",
+   "summary": "",
+   "sourceName": "Tạp chí Tri thức",
+   "sourceUrl": "https://baomoi.com/ca-map-san-chung-khoan-viet-nam-bi-nha-dau-tu-rut-rong-19-000-ty-c56904948.epi",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Kinh tế",
+   "title": "Năm thành công với tăng trưởng kinh tế Việt Nam",
+   "summary": "",
+   "sourceName": "Thời báo Tài chính",
+   "sourceUrl": "https://baomoi.com/nam-thanh-cong-voi-tang-truong-kinh-te-viet-nam-c56904867.epi",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Kinh tế",
+   "title": "VinaCapital: Định giá thị trường đã rẻ, nhưng vẫn chờ lãi suất giảm",
+   "summary": "",
+   "sourceName": "Tạp chí VnEconomy",
+   "sourceUrl": "https://baomoi.com/vinacapital-dinh-gia-thi-truong-da-re-nhung-van-cho-lai-suat-giam-c56904914.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Kinh tế",
+   "title": "Phân bổ vốn của các quỹ đầu tư nhà nước: Mỹ vẫn dẫn đầu, châu Á gia tăng sức hút",
+   "summary": "",
+   "sourceName": "Báo Thời Báo Ngân Hàng",
+   "sourceUrl": "https://baomoi.com/phan-bo-von-cua-cac-quy-dau-tu-nha-nuoc-my-van-dan-dau-chau-a-gia-tang-suc-hut-c56904816.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Kinh tế",
+   "title": "ADB: Việt Nam cần nâng chất tăng trưởng, khơi thông nguồn lực tư nhân",
+   "summary": "",
+   "sourceName": "Báo Chính Phủ",
+   "sourceUrl": "https://baomoi.com/adb-viet-nam-can-nang-chat-tang-truong-khoi-thong-nguon-luc-tu-nhan-c56904876.epi",
+   "region": "Ấn Độ Dương - Thái Bình Dương",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Kinh tế",
+   "title": "APEC 2027: Kết nối hợp tác tài chính",
+   "summary": "",
+   "sourceName": "Bnews",
+   "sourceUrl": "https://baomoi.com/apec-2027-ket-noi-hop-tac-tai-chinh-c56904765.epi",
+   "region": "",
+   "topic": "kinh-te"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "Kinh tế",
+   "title": "Doanh nghiệp 'kỳ lân' trỗi dậy có tạo bước nhảy vọt trong chuyển đổi cơ cấu kinh tế Đức?",
+   "summary": "",
+   "sourceName": "Báo Thế Giới & Việt Nam",
+   "sourceUrl": "https://baomoi.com/doanh-nghiep-ky-lan-troi-day-co-tao-buoc-nhay-vot-trong-chuyen-doi-co-cau-kinh-te-duc-c56904775.epi",
    "region": "Châu Âu/NATO",
-   "topic": "khoa-hoc-cong-nghe"
+   "topic": "kinh-te"
   }
  ]
 }
