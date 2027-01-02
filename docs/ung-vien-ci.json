@@ -1,5 +1,5 @@
 {
-  "tao_luc": "2027-01-02T08:30:04+07:00",
+  "tao_luc": "2027-01-02T09:10:48+07:00",
   "moi_truong": "CI",
   "khung_ngay": [
     "2027-01-01",
@@ -241,14 +241,6 @@
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
-      "ngay": "2027-01-02",
-      "tieu_de": "New Year floods and landslides hit Indonesia",
-      "nguon": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss"
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Úc & Biển Đông",
       "ngay": "2027-01-01",
       "tieu_de": "Britain becomes first in Europe to enforce generational tobacco sales ban",
       "nguon": "The Straits Times",
@@ -261,6 +253,14 @@
       "tieu_de": "Law creating ‘smoke-free generation’ enters force in Britain",
       "nguon": "The Straits Times",
       "url": "https://www.straitstimes.com/world/europe/law-creating-smoke-free-generation-enters-force-in-britain"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2027-01-02",
+      "tieu_de": "Why Britain is in no position to lecture Hong Kong",
+      "nguon": "South China Morning Post",
+      "url": "https://www.scmp.com/opinion/world-opinion/article/3379557/why-britain-no-position-lecture-hong-kong"
     },
     {
       "lop": "RSS",
@@ -521,6 +521,22 @@
     {
       "lop": "RSS",
       "chu_de": "Úc & Biển Đông",
+      "ngay": "2027-01-02",
+      "tieu_de": "Eight new fungi found in Malaysia",
+      "nguon": "The Straits Times — Asia",
+      "url": "https://www.straitstimes.com/asia/se-asia/eight-new-fungi-found-in-malaysia"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
+      "ngay": "2027-01-02",
+      "tieu_de": "Taiwan vice president made rare visit to Austria - senior official",
+      "nguon": "The Straits Times — Asia",
+      "url": "https://www.straitstimes.com/asia/taiwan-vice-president-made-rare-visit-to-austria-senior-official"
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Úc & Biển Đông",
       "ngay": "2027-01-01",
       "tieu_de": "EU opposes any unilateral change across Taiwan Strait, spokesperson says",
       "nguon": "The Straits Times — Asia",
@@ -652,7 +668,16 @@
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
       "ngay": "2027-01-02",
-      "tieu_de": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+      "tieu_de": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+      "nguon": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+      "nhom": 8
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2027-01-02",
+      "tieu_de": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
       "nguon": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
       "nhom": 8
@@ -723,6 +748,15 @@
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
+      "ngay": "2027-01-02",
+      "tieu_de": "US and Israel launch strikes on Iran, Tehran responds with missiles",
+      "nguon": "France 24",
+      "url": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles",
+      "nhom": 8
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
       "ngay": "2027-01-01",
       "tieu_de": "Trump escalates trade war with Canada over vehicle tariffs",
       "nguon": "France 24",
@@ -764,24 +798,6 @@
       "nguon": "The Straits Times",
       "url": "https://www.straitstimes.com/world/historic-election-gains-put-new-faces-in-power-as-congress-convenes",
       "nhom": 5
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2027-01-01",
-      "tieu_de": "US raises tariff on Canadian autos to 35% from 25%, intensifying trade war",
-      "nguon": "The Straits Times",
-      "url": "https://www.straitstimes.com/world/united-states/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25",
-      "nhom": 4
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2027-01-02",
-      "tieu_de": "US and Israel launch fresh strikes on Iran as Tehran fires back",
-      "nguon": "South China Morning Post",
-      "url": "https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike",
-      "nhom": 8
     },
     {
       "lop": "RSS",
@@ -868,19 +884,19 @@
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
       "ngay": "2027-01-02",
-      "tieu_de": "House Democrats make it much harder to oust Hakeem Jeffries as speaker",
+      "tieu_de": "U.S. and Israel launch major strikes against Iran",
       "nguon": "Axios",
-      "url": "https://www.axios.com/2027/01/01/congress-rules-house-jeffries-speaker-vacate",
-      "nhom": 7
+      "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+      "nhom": 8
     },
     {
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
       "ngay": "2027-01-02",
-      "tieu_de": "U.S. and Israel launch major strikes against Iran",
+      "tieu_de": "House Democrats make it much harder to oust Hakeem Jeffries as speaker",
       "nguon": "Axios",
-      "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
-      "nhom": 8
+      "url": "https://www.axios.com/2027/01/01/congress-rules-house-jeffries-speaker-vacate",
+      "nhom": 7
     },
     {
       "lop": "RSS",
@@ -908,15 +924,6 @@
       "nguon": "CNBC",
       "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
       "nhom": 8
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2027-01-02",
-      "tieu_de": "Iran bắt đầu đáp trả chiến dịch tấn công của Mỹ - Israel",
-      "nguon": "VnExpress",
-      "url": "https://vnexpress.net/my-israel-mo-chien-dich-tan-cong-lon-vao-iran-5162735.html",
-      "nhom": 9
     },
     {
       "lop": "RSS",
@@ -989,6 +996,24 @@
       "nguon": "Dân Trí",
       "url": "https://dantri.com.vn/the-gioi/iran-phan-ung-truoc-thong-tin-my-can-nhac-dot-tan-cong-moi-20270101061444872.htm",
       "nhom": 9
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2027-01-02",
+      "tieu_de": "Republican lawmakers line up behind Trump’s action against Iran",
+      "nguon": "The Hill",
+      "url": "https://thehill.com/homenews/senate/6312347-republicans-trump-iran-strikes/",
+      "nhom": 7
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2027-01-02",
+      "tieu_de": "House Democrats to introduce Trump impeachment articles Sunday over Iran strikes",
+      "nguon": "The Hill",
+      "url": "https://thehill.com/the-120/6312330-khanna-gonzales-torres-impeach-trump/",
+      "nhom": 7
     },
     {
       "lop": "RSS",
@@ -1114,6 +1139,15 @@
       "tieu_de": "Live: US, Israel launch fresh strikes on Iran, Eisenkot says operation may be 'prolonged'",
       "nguon": "ABC News AU (world)",
       "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+      "nhom": 8
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2027-01-02",
+      "tieu_de": "US and Israel resume strikes on Iran in new year campaign",
+      "nguon": "Australian Financial Review",
+      "url": "https://www.afr.com/world/middle-east/us-israel-strike-iran-in-new-year-campaign-20270102-p61pq9?ref=rss&utm_medium=rss&utm_source=rss_feed",
       "nhom": 8
     },
     {
@@ -1462,6 +1496,15 @@
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
       "ngay": "2027-01-02",
+      "tieu_de": "‘Very serious and worrisome’ intelligence, weeks of deliberations preceded Trump’s new Iran strikes",
+      "nguon": "Fox News — Politics",
+      "url": "https://www.foxnews.com/politics/very-serious-worrisome-intelligence-weeks-deliberations-preceded-trumps-new-iran-strikes",
+      "nhom": 8
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2027-01-02",
       "tieu_de": "Democrats furious, promise swift response after Trump renews Iran strikes",
       "nguon": "Fox News — Politics",
       "url": "https://www.foxnews.com/politics/democrats-furious-promise-swift-response-trump-renews-iran-strikes",
@@ -1525,15 +1568,6 @@
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
       "ngay": "2027-01-02",
-      "tieu_de": "House Democrats to introduce Trump impeachment articles Sunday over Iran strikes",
-      "nguon": "The Hill — Hạ viện",
-      "url": "https://thehill.com/the-120/6312330-khanna-gonzales-torres-impeach-trump/",
-      "nhom": 7
-    },
-    {
-      "lop": "RSS",
-      "chu_de": "Nội bộ Mỹ",
-      "ngay": "2027-01-02",
       "tieu_de": "US, Israel launch new strikes against Iran, explosions heard nationwide",
       "nguon": "Al-Monitor",
       "url": "https://www.al-monitor.com/originals/2027/01/us-israel-launch-new-strikes-against-iran-explosions-heard-nationwide",
@@ -1570,7 +1604,7 @@
       "lop": "RSS",
       "chu_de": "Nội bộ Mỹ",
       "ngay": "2027-01-02",
-      "tieu_de": "US, Israel Attack Iran With Large-Scale Airstrikes; Massive MOAB ‘Mother of All Bombs’ Dropped",
+      "tieu_de": "US, Israel Launch Large-Scale Airstrikes Against Iran; Massive ‘Mother of All Bombs’ Dropped",
       "nguon": "Air & Space Forces Magazine",
       "url": "https://www.airandspaceforces.com/us-israel-attack-iran-large-scale-airstrikes-renewing-conflict/",
       "nhom": 8
@@ -1582,6 +1616,15 @@
       "tieu_de": "Trump’s higher auto tariffs create new trade dilemma for Canada’s Carney",
       "nguon": "The Japan Times",
       "url": "https://www.japantimes.co.jp/business/2027/01/02/economy/canada-carney-us-trade/",
+      "nhom": 4
+    },
+    {
+      "lop": "RSS",
+      "chu_de": "Nội bộ Mỹ",
+      "ngay": "2027-01-01",
+      "tieu_de": "U.S. raises tariff on Canadian autos, intensifying trade war",
+      "nguon": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/us-raises-tariff-canadian-cars/",
       "nhom": 4
     },
     {
