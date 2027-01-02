@@ -5,3 +5,4 @@
 [21:12Z] DONE event-scan (local): +1 su kien ngoai giao, +1 tap tran (Shaheen Al Jazeera), +5 think-tank; do tap tran thieu 3/28 truy van khong ra ket qua; cong Bao Moi con 8 ung vien chua xu ly
 [21:40Z] SKIP (CI, moc 04:40 VN) web-scan exit 10 (so da gui co dong [sang] 04:10 VN, 35 tin); event-scan exit 10 (xong 04:12 VN). Khong quet lai.
 [01:42Z] SKIP (CI, chay luc 08:42 VN) web-scan exit 10 (so da gui co dong [sang] 04:10 VN, 35 tin); event-scan exit 10 (xong 04:12 VN). Khong quet lai.
+[02:12Z] SKIP (CI) phien sang som: exit 12 "SKIP — 09:12 nam NGOAI khung cua o "sang" (03:00-09:00 gio VN). Cron GitHub tre bat dinh 2-4h nen phien nay khong phai ca that; KHONG claim, KHONG quet. Moc dung gio se lam." Ban tin [sang] 35 tin va su kien da gui luc 04:10-04:12 VN.
